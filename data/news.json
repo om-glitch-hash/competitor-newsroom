@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:00:40Z",
+ "updated": "2026-11-29T16:47:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1709,15 +1709,26 @@
    "first_seen": "2026-11-29T10:24:20Z"
   },
   {
-   "id": "3ac9d2727a47db63",
-   "company": "Axsome Therapeutics",
-   "title": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94Tk1XeGg2amZTNzlFT2p5MXp4cVB5Wk9NMUY2M2lINkM1MFl2akFiX1JVakY4bnhfaWNSYXVmN2wwSVczdGxrZGh2TXEtMHhUaEg1TXpwekMweEMxMUJ0bmNhVmdheFNN?oc=5",
-   "published": "2026-11-29T00:51:35Z",
-   "outlet": "Yahoo! Finance Canada",
+   "id": "51eb29d99975dd64",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio Trial Advances After Safety Review - Wisevoter",
+   "summary": "Annovis Bio Trial Advances After Safety Review Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOUDhEY25pcDNycC0zZEE2MGZFcTctTnRmNFk2SHlQN1NiZzlOUnh0aEtobGJ3TGhCQlY4Zkl3UkQyczNQOU1zeDRJMUR6ZnNYY2dZYlNtU3JqOHNiOXpna0p5NE5PMUc5OVV0dkk2OTNVMXc4b3RsRVRWcDVodlJ1MTI5MjZiQ2RoV2FFZw?oc=5",
+   "published": "2026-11-29T03:40:47Z",
+   "outlet": "Wisevoter",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
+   "first_seen": "2026-11-29T16:47:20Z"
+  },
+  {
+   "id": "84495311b54fe050",
+   "company": "Annovis Bio",
+   "title": "Annovis Clears Second Safety Review in Pivotal Alzheimer’s Trial - MyChesCo",
+   "summary": "Annovis Clears Second Safety Review in Pivotal Alzheimer’s Trial MyChesCo",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWDNsbnVaX3RBMVhTdkNuVjl2SmZrOHp6RTE0cnktWjk1M0VMRGdrNTVrVWx6UDNQU1pVSFdiZUtyOF8xOUtRQlRDOVZYY203SkdzeXV1X3JvVnplZTdoMHc3cUo3QTN6eHlDOWJFdXNwa1JFbDlaVDFVMmI0MXpwYjVTUkxmX1Fhb1I5d191WWtCcVI5cXFLeU9NSUFKZzU5U0t5S3ZHZXB6STBGS01KRTNzVDVLbnd2bkR0MA?oc=5",
+   "published": "2026-11-29T02:18:58Z",
+   "outlet": "MyChesCo",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-29T16:47:20Z"
   },
   {
    "id": "cabdb42763ff3b24",
@@ -3502,6 +3513,17 @@
    "first_seen": null
   },
   {
+   "id": "b94f4a10567121b1",
+   "company": "Alkermes",
+   "title": "Alkermes (NasdaqGS:ALKS) Stock Forecast & Analyst Predictions - Simply Wall St",
+   "summary": "Alkermes (NasdaqGS:ALKS) Stock Forecast & Analyst Predictions Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcGJsMWQwRnplUUNGVG5tRUpERllnMXZHU3BQSm44NF9faUZ1MjQ1SHdLdm5ETWU1cExTY1BIV3NjLXlXTWVRVDNLcGZSVXpXbngyNTZKSjJuRFhYQ2ktNUZDRkYxTEhMV18yOTZlYVhycVZLMk9qdm5hUjZkdXVIRFdHTTZBdDdiTHlJ?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "Simply Wall St",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "cdbcbce08799a1b7",
    "company": "MapLight Therapeutics",
    "title": "Form 4 MapLight Therapeutics Inc For: 25 November By Investing.com - Investing.com India",
@@ -4721,6 +4743,17 @@
    "outlet": "News-Medical",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T07:08:19Z"
+  },
+  {
+   "id": "3ac9d2727a47db63",
+   "company": "Axsome Therapeutics",
+   "title": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3RkxXU3J2Ym84NHNMNnF4dUZfVGJjRXd0eGRPaXhmeHF1NkhYdm9vcnE5OEpqNzA3UEZLN0V0cXFEOElkTURrc1pLMHJIQVZBRGxTUGh3cDl3ZGJfSXJOdXpDVQ?oc=5",
+   "published": "2026-11-24T05:55:15Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "3439e394fc186c23",
@@ -10993,6 +11026,17 @@
    "first_seen": null
   },
   {
+   "id": "af38c73d5ac227bb",
+   "company": "Rapport Therapeutics",
+   "title": "Rapport Therapeutics falls 5.09% in Monday's session - Global Banking & Finance Review",
+   "summary": "Rapport Therapeutics falls 5.09% in Monday's session Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZnhtdEdKVi11cDVFLVpOLVpwdW5pMl90MkhwcU9OcnQ4eXZsdEdOMlJfb3FNSmc5WHJTU01MZndvNlJMYW1NbjdRUXJSVV9mVkxCdU1ralBjTzhJOExINmdNNWFhSXBMZld1X05jUmtMSHFqQ0pneUNFR25Sb2RKY0NNU0tZOEJLU3pj?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "Global Banking & Finance Review",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "2e3f0d77ac3291a2",
    "company": "Alterity Therapeutics",
    "title": "Alterity Therapeutics (ASX:ATH) Shares in Focus: Why Is the Small-Molecule Iron Redistribution Drawing Attention? - Kalkine Media",
@@ -16621,6 +16665,17 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQX2F2S0Rja0tfd2tLdXlfc2xtb1pKU1BKMjBoSWNqZU1Ea0ppTWVpQ3lmYUZOYmlGSmtMRk15NGJ0MlhCNWJiSXdoNXJRTFFJWk9OX1hjSnFjYmMzbUlpMUdoRHlDM0Y5VXdXWkFzLW9xeHlMT05nWW9ja0xSOG5rNFZ4SGxwRWY4RVVPdDFKa2NvZkhwelBzeE5MX21MRmtkMGxzY2tFNkRiYzg?oc=5",
    "published": "2026-11-03T08:00:00Z",
    "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "97d31c8cfed89756",
+   "company": "Denali Therapeutics",
+   "title": "Denali Therapeutics Reports $17.8M Revenue, $70.1M Net Income in Q3 2026 - TradingView",
+   "summary": "Denali Therapeutics Reports $17.8M Revenue, $70.1M Net Income in Q3 2026 TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM1M0cGsyZHZveHZXQ0dmMERQUXFMTHFFNElvSTVMR01raTd5T1Bkd1B2VW1XbUxPeklXUW80Y2E2dkRZOWUwYWV3MW1qWWFVeGpUbUZTelFtM0ZuRHhUQktyM1BfWkJOc2ZnWWNLOERaUjFvVFBITUgxV3FtenVULWhqQS1RUThfTkZCZHVoQVlmNGlHRlA5Y1lYX21PLW16LWdmaVlRMzZaeFRvMmdNTXV5Z0FrSjVaMFR0UlUwcW5zekZzbHUwMkJIQQ?oc=5",
+   "published": "2026-11-03T08:00:00Z",
+   "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -36535,6 +36590,17 @@
    "first_seen": null
   },
   {
+   "id": "5cb7cbeb1357357a",
+   "company": "Insightec",
+   "title": "Data Sheet - Insightec",
+   "summary": "Data Sheet Insightec",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQejRCeHN6T3NzRWUwZlBlSnFoY2pYN0hpWVU2UmNmdklKcDhsMTZ5MGNNVXdnMXg1SUNHZzRtLXhWbzNwRGtIX0VNY0JQZXRzU2RtRTNuWm1JUzVHRDZVTVh5WDQxcmJlcjlmZWotb0xhdmpnbmdTZ0JmR1BxZF9zYnBBSXExRXdvaWF6dEotRFB0VTZ6RW8zcDRVSnN1d1hua2puRG1KdFE1TkVaTWc?oc=5",
+   "published": "2026-06-30T11:09:33Z",
+   "outlet": "Insightec",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "5a77bab2fb2eef41",
    "company": "Serina Therapeutics",
    "title": "Gannet BioChem and Serina Therapeutics Enter Development Partnership Supporting SER-252 Program - GlobeNewswire",
@@ -49629,7 +49695,7 @@
    "company": "Incannex Healthcare",
    "title": "Incannex Healthcare Delivers Transformational 2025 Progress and Outlines Well-Funded Outlook for 2026 - Incannex Healthcare",
    "summary": "Incannex Healthcare Delivers Transformational 2025 Progress and Outlines Well-Funded Outlook for 2026 Incannex Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1ZoU0VHUVRaakI2cHRVdW1tR25GdE9ocWppN1ZvNm9BM0MxVmY2emlHZzJzamo3ZnFSeE9fUEdVeHVtajdHQWdWTzA2ZEQ5dFlvV1k1d0ZYWnBUSlg1cUsyTGRmMlFLSWc4SWY1QjFnRDNNTjBxcW9MOVZNcldObkxFOGo2VXZtcWRmcDBUZWI5di12bW5kSVV0ZExrbTF6YktfVFJwRmpTdndoVnBPZDZDcGtUczBQM0ZZY19uNDU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15VU9vTk9TdDhyZ3B1Zm5iT1lqV3NWOHBmdGZETVVOdnBGanZVaEhQRkx3Y3lrdC1uQzJyZ3BNQ21ad2VYTEtQZ3BfXzMydw?oc=5",
    "published": "2026-01-14T08:00:00Z",
    "outlet": "Incannex Healthcare",
    "method": "newsroom via Google News (site:)",
@@ -49885,17 +49951,6 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNM19RZ3FDYzRvbG5zVXMzM05SMGJxTmRaTF9QUVN2bjRlZG04XzVxN3RXQUR1OXpsemxDM1puX0V4SjRVU25QYUpsREpzZlJlMlFOODlMSEdLWUtlUEhNSTV6a1IzRkJqUzhiQTBmQkNSenc5d1FkUktEY1V1RUtDanpzay1ibkNHUGZvelNfYU1kTEU3Uko0QmswRXNrVjJlY1pNVk14cjhkTUdyYWE0cUJWZGF6LXJVdUg2YjlkVjJCN2ZzMm5PUUJDMnJjQQ?oc=5",
    "published": "2026-01-12T08:00:00Z",
    "outlet": "Xenon Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "5cb7cbeb1357357a",
-   "company": "Insightec",
-   "title": "Data Sheet - Insightec",
-   "summary": "Data Sheet Insightec",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY2pYQ01RaksxOFNDV00xNG5QTzlFdm42UXVKQmt1c3Zmd05xT1I2MVB4U0haYnBXRmQtX05XcjZ6VV9FQk1GVWNQVDZOdzloZ0NCVlo1WjdIWURoamFMUVctX0dOcWxXTC0wZVZYWlE2anNyNWlOQTVhTFhBajdpazRtNkJocE5iV1JHZ19kb1c3S1RMR05KQQ?oc=5",
-   "published": "2026-01-11T22:36:36Z",
-   "outlet": "Insightec",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
