@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:28:18Z",
+ "updated": "2026-11-29T20:21:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,17 @@
  },
  "items": [
   {
+   "id": "16a5c32e4cd7cd50",
+   "company": "Axsome Therapeutics",
+   "title": "Axsome Therapeutics, Inc. (AXSM) options chain – Yahoo Finance - Yahoo Finance Singapore",
+   "summary": "Axsome Therapeutics, Inc. (AXSM) options chain – Yahoo Finance Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZHY5QTllR05PeWI0d2JNSVFRa3pMMVAzYVZ0eEpqd0tsOTBkUjdoVmdzQjVzajMyMnY0UGhvcG5VZEtpSHZFTEtrR3lmV00zX01tUDNmN0YzVHdyZFVISi1HaUt5bTRRQ0pmUk1hcFZ6XzBUOVN3eHdCMW8wajRqVXM5WW1RdnZQQnY1UnlsZUdYdw?oc=5",
+   "published": "2026-11-29T11:48:23Z",
+   "outlet": "Yahoo Finance Singapore",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-29T20:21:30Z"
+  },
+  {
    "id": "45347917c9b0c2a7",
    "company": "NRx Pharmaceuticals (Hope Therapeutics)",
    "title": "NRXP: HOPE Clinics Are No Longer Enough, Manufacturing And Defense Now Drive The Case - Simply Wall St",
@@ -2213,6 +2224,17 @@
    "outlet": "Teva Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-29T14:28:10Z"
+  },
+  {
+   "id": "be23edfd3f546045",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics (SER) Stock Price, News & Analysis - Stock Titan",
+   "summary": "Serina Therapeutics (SER) Stock Price, News & Analysis Stock Titan",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04VF9mZDh0bVl3clNFZVR0akxZRGtrRjNuWW4wdlRoYXpMX1dxR0NQSjlBYXd4ZUVtVzRJeDhLNTV4bmptRWlhUVpfa0xwOTZxRkE?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "outlet": "Stock Titan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-29T20:21:30Z"
   },
   {
    "id": "145c5d51a6d41078",
@@ -5381,6 +5403,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-23T08:03:38Z"
+  },
+  {
+   "id": "8047dbcaad2b1cb4",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Strengthens Evenamide Intellectual Property Portfolio - TradingView",
+   "summary": "Newron Strengthens Evenamide Intellectual Property Portfolio TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQalF5b1NhNm1TYzlGVUlhQklPUzdsLTJiZXZnZ21SdDJGREFhLUJsZHYzTW13RnZUSTFsUk5leGZtZUxQQmxzNnpMcW92YnBOSGpTM1BUVHkwX1doRXhPRFV5X1B2QUw0VlFDOE5rMTFlYXVDX1duZElYcmtrdkFYMENNZVV3OXZDSGxibmRRVktxMVo2cHZpUlo1OHN6LWFVVVM3aUc2WlA1ajA0eUN6d1k0U3I?oc=5",
+   "published": "2026-11-23T06:00:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "35a069401bbd5ed9",
@@ -13655,6 +13688,17 @@
    "first_seen": null
   },
   {
+   "id": "25dc1741c45e5209",
+   "company": "Johnson & Johnson (incl. Intra-Cellular)",
+   "title": "Johnson & Johnson challenges depression patients to expect more than ‘fine’ - Ad Age",
+   "summary": "Johnson & Johnson challenges depression patients to expect more than ‘fine’ Ad Age",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeUtUbnIwV0ptTUM2bjJGdG1hSjd4ZU4wd1lEVklhSXljU1FwUkhiVlM2ZFZueUdkLUluX005a19IN3htRGw3aWQ0WkNGSGJOSmZQQlNKOXhMN2g0WnppSnhPZVpmTDBiVF9ZV1NtVzJjZnhBTkQyX0pRdm5CdlBHOWZ5QXhsaXVIS3VlM05MZnNPNG5xSlVST3BIRlV3M2dOUmxHeWgwbHk?oc=5",
+   "published": "2026-11-09T14:00:00Z",
+   "outlet": "Ad Age",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "60202acb108332ff",
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Johnson & Johnson is backing a psychedelic-inspired depression startup in a $100 million round - Quartz",
@@ -13772,17 +13816,6 @@
    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRDdWN2pNX3ZBSjhqbGlvcjA4cjkzaG84VHFvVmZyUFRRaWExekppc1lVZUlRS3p5YTRsanlfR1dDOVBvYkJ5N3I5eUJxUldiQU53cUxLWDRYN1I4bXhUUnFWemZZRmVvZzRLcUtBUmdyZmdDbUlLdUxUcWFBYVE3N2s5OTRFdzZjOW5wVFJfRFdXN244ZFU0b1BfVEhfa2t0eWRqa3JvRWRwQ1B4Tk5OVGZhbXhrWTBvTng3V2paZXpfRjM4cDVrYmhzOU9kNnQ4RVFiZnRzeTRFcmlFbzVaQmp4QkVhXy01RUhuNU1iYlZ4SW5xWElQZ0pxclZudWNTT1E?oc=5",
    "published": "2026-11-09T10:23:04Z",
    "outlet": "TradingView",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "25dc1741c45e5209",
-   "company": "Johnson & Johnson (incl. Intra-Cellular)",
-   "title": "Johnson & Johnson challenges depression patients to expect more than ‘fine’ - Ad Age",
-   "summary": "Johnson & Johnson challenges depression patients to expect more than ‘fine’ Ad Age",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeUtUbnIwV0ptTUM2bjJGdG1hSjd4ZU4wd1lEVklhSXljU1FwUkhiVlM2ZFZueUdkLUluX005a19IN3htRGw3aWQ0WkNGSGJOSmZQQlNKOXhMN2g0WnppSnhPZVpmTDBiVF9ZV1NtVzJjZnhBTkQyX0pRdm5CdlBHOWZ5QXhsaXVIS3VlM05MZnNPNG5xSlVST3BIRlV3M2dOUmxHeWgwbHk?oc=5",
-   "published": "2026-11-09T08:00:00Z",
-   "outlet": "Ad Age",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -24094,13 +24127,13 @@
    "first_seen": null
   },
   {
-   "id": "e3e4c59eba12d293",
-   "company": "Usona Institute",
-   "title": "Protomartyr debut new single \"Exalted Eagles\" - Northern Transmissions",
-   "summary": "Protomartyr debut new single \"Exalted Eagles\" Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdzVkdFZXNWh6dFVWUWQtMmh3eTluNWo1SzV2Y0FNWTRiRXI4MlZMeUxielN0SktneE5UXy1xUm5DUlpieHIwWFJ4R0ZBOGFjdUt4dlN5alZ3WFk0c0xnTElLVDJEVDlMbi1SVEZ5QTY1R0RBZGU1UWVEZWZJSVAyRzdPc2Q?oc=5",
-   "published": "2026-09-25T07:00:00Z",
-   "outlet": "Northern Transmissions",
+   "id": "e51c162b1684797c",
+   "company": "Transcend Therapeutics",
+   "title": "Blake Mandell - BioSpace",
+   "summary": "Blake Mandell BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVN0ZoZEw4UGdHNThqdmNSMVE0X001QnJuSXNQMGZjNzVDWmdqNHl0aVcweUVvRi1hYTFDX2FOSUFRZTI2VDA3STVaNHZES00?oc=5",
+   "published": "2026-09-24T07:56:58Z",
+   "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -24110,19 +24143,8 @@
    "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
    "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
-   "published": "2026-09-24T14:42:15Z",
+   "published": "2026-09-24T07:00:00Z",
    "outlet": "Paste Magazine",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "e51c162b1684797c",
-   "company": "Transcend Therapeutics",
-   "title": "Blake Mandell - BioSpace",
-   "summary": "Blake Mandell BioSpace",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVN0ZoZEw4UGdHNThqdmNSMVE0X001QnJuSXNQMGZjNzVDWmdqNHl0aVcweUVvRi1hYTFDX2FOSUFRZTI2VDA3STVaNHZES00?oc=5",
-   "published": "2026-09-24T07:56:58Z",
-   "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -24871,6 +24893,17 @@
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE01bmNVVWw3b2s4TkMzSmlsS2RiaF9kODdZTHpIS19iSDJpTXJFck04X3U4LVNFTXdvVTVkMGlzLU1LSFBuMC04Rk9R?oc=5",
    "published": "2026-09-21T18:50:37Z",
    "outlet": "Stocktwits",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "e3e4c59eba12d293",
+   "company": "Usona Institute",
+   "title": "Protomartyr debut new single \"Exalted Eagles\" - Northern Transmissions",
+   "summary": "Protomartyr debut new single \"Exalted Eagles\" Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdzVkdFZXNWh6dFVWUWQtMmh3eTluNWo1SzV2Y0FNWTRiRXI4MlZMeUxielN0SktneE5UXy1xUm5DUlpieHIwWFJ4R0ZBOGFjdUt4dlN5alZ3WFk0c0xnTElLVDJEVDlMbi1SVEZ5QTY1R0RBZGU1UWVEZWZJSVAyRzdPc2Q?oc=5",
+   "published": "2026-09-21T17:04:41Z",
+   "outlet": "Northern Transmissions",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -25818,6 +25851,17 @@
    "published": "2026-09-18T07:00:00Z",
    "outlet": "Teva Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "280673e690cef529",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Needham maintains Buy rating on Xenon Pharmaceuticals, $60 price target - TradingView",
+   "summary": "Needham maintains Buy rating on Xenon Pharmaceuticals, $60 price target TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWk9xZFh2OWdILU1rMXhvYlNDa25KYndPUjA3cERvRWl0NW9oY1dmY0M5dTYyOTgzeEx5LXNlQzdjLXhLOVd3UnNkd2ZaaUg3bkpIWUtCT01yd2swSUM0RTFjQ0ZkZ2JHejlIdW5zcGROWWYyZFU1WlhVVFNXMFpEZ19pcUIwSWQ3M182VjJXUHZEbUJhZ2txMmQxdkxQa2xiSVlMV2V3Sm84ejZkVmZsTjVCZUEzaWVTdWZlMHFzSVRwT2FZaXZkd1poQQ?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -42933,6 +42977,17 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVctN0FlMkJTbG92LVVtMEg4ZE9NTXNqcldHNzdMdG9KVE5CTk1sTEpHa05UbW4wUnRsbGJwWktMenNicElwbTJZUHhMcXJqTkU3N2c0ZkJwUXhLYUJ6Y2lIRVpnOXliT0g0N0lOanhxSTM0Q09RdG12QjNGU2k5VTBpSjhuUEpWc0FPOHM1TXdJMTRlOGc3Szl1LXpSR0tyNlJVLQ?oc=5",
    "published": "2026-04-29T07:00:00Z",
    "outlet": "Psychiatric Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "e89729dbe4eb9f72",
+   "company": "Newron Pharmaceuticals",
+   "title": "Biopharma bites: AstraZeneca's camizestrant under FDA's microscope, and more from Newron, Gilead, OSR - FirstWord Pharma",
+   "summary": "Biopharma bites: AstraZeneca's camizestrant under FDA's microscope, and more from Newron, Gilead, OSR FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxWnJWcXlGOGkxdFJzSE4zMHpKaW1ROUpFWVhaNjNHaUQtZTVDN25XdVVRLWg0ZjRUM1p2bG8zUXFMRU1fMWp5TG1EcmFydEtIYzNF?oc=5",
+   "published": "2026-04-29T07:00:00Z",
+   "outlet": "FirstWord Pharma",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
