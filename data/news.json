@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:06:37Z",
+ "updated": "2026-11-29T08:22:51Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,17 @@
  },
  "items": [
   {
+   "id": "3ac9d2727a47db63",
+   "company": "Axsome Therapeutics",
+   "title": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94Tk1XeGg2amZTNzlFT2p5MXp4cVB5Wk9NMUY2M2lINkM1MFl2akFiX1JVakY4bnhfaWNSYXVmN2wwSVczdGxrZGh2TXEtMHhUaEg1TXpwekMweEMxMUJ0bmNhVmdheFNN?oc=5",
+   "published": "2026-11-29T00:51:35Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "cabdb42763ff3b24",
    "company": "BioVie",
    "title": "BioVie’s Promising Drug Signals Face A Cash Crunch - Finimize",
@@ -1817,6 +1828,17 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-27T22:39:29Z"
+  },
+  {
+   "id": "e1b4372eadfc79ec",
+   "company": "Johnson & Johnson (incl. Intra-Cellular)",
+   "title": "Johnson & Johnson (JNJ) Stock Price, Quote, News & History - Benzinga",
+   "summary": "Johnson & Johnson (JNJ) Stock Price, Quote, News & History Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1QTDlmU3pOSjVmTktCa2tWSktJUjhMSkdjaUk4Z0swcDk5T0htYXFlMzl1RURuZWtMdzd6S0ZkMDJCaV9CS3BSTlN3?oc=5",
+   "published": "2026-11-27T21:25:00Z",
+   "outlet": "Benzinga",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T13:53:47Z"
   },
   {
    "id": "4f812ab99beec64b",
@@ -2164,7 +2186,7 @@
    "company": "TG Therapeutics",
    "title": "TG Therapeutics (TGTX) Gets FDA Acceptance For Single Dose BRIUMVI Start - Simply Wall St",
    "summary": "TG Therapeutics (TGTX) Gets FDA Acceptance For Single Dose BRIUMVI Start Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNFlVeEJXYU5xWWFOTnF6bFJHVXEyaFpzNXN1aHpZVGc0bUZLVERsdzdxaG81SGp5amJOc2xrVWMzLS1OUlV3SXFleUZxYjFuU3hVamxXNG5aU0IwbG1KTW1jMUUxUzdCWHBRamhEbTVrNVFLeDJFTmhIYVg0T0w5bGRkaURlRlpncWhNc3lIQzF1azNiQnRuR2RsbEdRa1NRd2pDSDBhSGJqNEMzc0NIVWdSbmhLWnhCSGxadnBZVFBza2F6TnRRQmh5ZDJOd01HZHU5a1ZpV08wekVUTmk5a3hIUdIB6AFBVV95cUxPa3VPdWVKTjJQMjZJam1zREREQVlkVnFqeV83T1dxajZyYzNOU0laUGZkcEpmMm0tdEhKajJNNElOV0RLajRWQjRHbEx6ZVBiQUNfZVROaXZXeWw1d29MdEVmaUg0NXNtcVo5c1VYOGZ0LVl2SnNEd2NkUkhXMkZQMjlrNFRhNDI5bFlkdTdBZlR1S0NORXFxcWY1elcxWG80ZmRyYWZJejFkZDRyU1JvZi02TW12b1c1aGdmQnVma1Z2c3NOQ2xaRWM0Qm5xSHB0WjN5Wl9qdnhRQUUwdFlGS21QekZsdE10?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPa3VPdWVKTjJQMjZJam1zREREQVlkVnFqeV83T1dxajZyYzNOU0laUGZkcEpmMm0tdEhKajJNNElOV0RLajRWQjRHbEx6ZVBiQUNfZVROaXZXeWw1d29MdEVmaUg0NXNtcVo5c1VYOGZ0LVl2SnNEd2NkUkhXMkZQMjlrNFRhNDI5bFlkdTdBZlR1S0NORXFxcWY1elcxWG80ZmRyYWZJejFkZDRyU1JvZi02TW12b1c1aGdmQnVma1Z2c3NOQ2xaRWM0Qm5xSHB0WjN5Wl9qdnhRQUUwdFlGS21QekZsdE100gHoAUFVX3lxTE9rdU91ZUpOMlAyNklqbXNERERBWWRWcWp5XzdPV3FqNnJjM05TSVpQZmRwSmYybS10SEpqMk00SU5XREtqNFZCNEdsTHplUGJBQ19lVE5pdld5bDV3b0x0RWZpSDQ1c21xWjlzVVg4ZnQtWXZKc0R3Y2RSSFcyRlAyOWs0VGE0MjlsWWR1N0FmVHVLQ05FcXFxZjV6VzFYbzRmZHJhZkl6MWRkNHJTUm9mLTZNbXZvVzVoZ2ZCdWZrVnZzc05DbFpFYzRCbnFIcHRaM3laX2p2eFFBRTB0WUZLbVB6Rmx0TXQ?oc=5",
    "published": "2026-11-27T05:15:47Z",
    "outlet": "Simply Wall St",
    "method": "news search (newsroom not indexed)",
@@ -4569,17 +4591,6 @@
    "first_seen": "2026-11-24T07:08:19Z"
   },
   {
-   "id": "3ac9d2727a47db63",
-   "company": "Axsome Therapeutics",
-   "title": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3RkxXU3J2Ym84NHNMNnF4dUZfVGJjRXd0eGRPaXhmeHF1NkhYdm9vcnE5OEpqNzA3UEZLN0V0cXFEOElkTURrc1pLMHJIQVZBRGxTUGh3cDl3ZGJfSXJOdXpDVQ?oc=5",
-   "published": "2026-11-24T05:55:15Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "3439e394fc186c23",
    "company": "Supernus",
    "title": "SEC Filings - Supernus Pharmaceuticals",
@@ -5579,17 +5590,6 @@
    "outlet": "Moomoo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-22T21:17:39Z"
-  },
-  {
-   "id": "e1b4372eadfc79ec",
-   "company": "Johnson & Johnson (incl. Intra-Cellular)",
-   "title": "Johnson & Johnson (JNJ) Stock Price, Quote, News & History - Benzinga",
-   "summary": "Johnson & Johnson (JNJ) Stock Price, Quote, News & History Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1QTDlmU3pOSjVmTktCa2tWSktJUjhMSkdjaUk4Z0swcDk5T0htYXFlMzl1RURuZWtMdzd6S0ZkMDJCaV9CS3BSTlN3?oc=5",
-   "published": "2026-11-21T00:49:00Z",
-   "outlet": "Benzinga",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T13:53:47Z"
   },
   {
    "id": "7e6bdf058635be55",
@@ -7033,17 +7033,6 @@
    "first_seen": null
   },
   {
-   "id": "15aab8800f95d92b",
-   "company": "Filament Health",
-   "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Issued New United States Patent, Extending the Broadest Natural Psilocybin Patent Estate - Yahoo Finance",
-   "summary": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Issued New United States Patent, Extending the Broadest Natural Psilocybin Patent Estate Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlZxbEVvenQ0d1hNUFVrM2ZULVpuS1hrT0E4UmtnMU5mREhQRnZaelFDd21LRFRBd1hKUGNITXJ5N3BwTXBjNFJTMHd4aF90MDc4SV9mOTJkdk5hQjFOM2pBekU1SEd1MVhoVFM5RjFVZWxYODR4Mkk1NC1EVURjQ19ZdFhjSzB3b3lpV3hZUVhndUFobTdfTmR4Yw?oc=5",
-   "published": "2026-11-19T13:09:00Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T01:26:11Z"
-  },
-  {
    "id": "c71af82d91213f68",
    "company": "Luye Pharma",
    "title": "Luye Pharma Group Ltd. Announces Approval of Ruoxinlin for New Indication of Generalized Anxiety Disorder in China - www.marketscreener.com",
@@ -8485,17 +8474,6 @@
    "first_seen": null
   },
   {
-   "id": "0711c455202cca72",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals Beats On EPS As First FDA Approval Arrives, But Operating Losses And Slipping Timelines Undercut The Headline - Finviz",
-   "summary": "NRx Pharmaceuticals Beats On EPS As First FDA Approval Arrives, But Operating Losses And Slipping Timelines Undercut The Headline Finviz",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbUE5Y1plTDZBUUgtcHF6aXpCWFNMZmxjUUlUd3F2cUNFd0RQX1BIdFhvVVZUMzljRUF5LXJHZDFzMG9Qc0ppeW0xYm5ta0VlVEhBdmczZWFSc29XMy1XNk91aTVDNmctZmdQLWU1ckR0bDR3NUJlTGxXc3ZGbV90V2EzRWtTWDZ1T3hRWDF6QkhhR1VkSjFidURYTHRrb3Zid1RrVDdWZnl0Yi1yTXdCUDBjblRSNUVaVGxUcXdQRVI4NDJPTV9vRm12cWNaRFZodXpZcVV1b2o5ZFJydWhDR0ZGTG00SzhTeGxrdGVfWVE?oc=5",
-   "published": "2026-11-17T16:08:19Z",
-   "outlet": "Finviz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "746e9ad55356942e",
    "company": "MapLight Therapeutics",
    "title": "Maplight Therapeutics (NASDAQ:MPLT) Stock Rating Reaffirmed as Buy by Canaccord Genuity Group - MarketBeat",
@@ -8901,6 +8879,17 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-20T00:26:37Z"
+  },
+  {
+   "id": "0711c455202cca72",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals Beats On EPS As First FDA Approval Arrives, But Operating Losses And Slipping Timelines Undercut The Headline - Finviz",
+   "summary": "NRx Pharmaceuticals Beats On EPS As First FDA Approval Arrives, But Operating Losses And Slipping Timelines Undercut The Headline Finviz",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbUE5Y1plTDZBUUgtcHF6aXpCWFNMZmxjUUlUd3F2cUNFd0RQX1BIdFhvVVZUMzljRUF5LXJHZDFzMG9Qc0ppeW0xYm5ta0VlVEhBdmczZWFSc29XMy1XNk91aTVDNmctZmdQLWU1ckR0bDR3NUJlTGxXc3ZGbV90V2EzRWtTWDZ1T3hRWDF6QkhhR1VkSjFidURYTHRrb3Zid1RrVDdWZnl0Yi1yTXdCUDBjblRSNUVaVGxUcXdQRVI4NDJPTV9vRm12cWNaRFZodXpZcVV1b2o5ZFJydWhDR0ZGTG00SzhTeGxrdGVfWVE?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "Finviz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "a5d3c941b8ce7936",
@@ -28131,6 +28120,17 @@
    "first_seen": null
   },
   {
+   "id": "15aab8800f95d92b",
+   "company": "Filament Health",
+   "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Issued New United States Patent, Extending the Broadest Natural Psilocybin Patent Estate - Yahoo Finance",
+   "summary": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Issued New United States Patent, Extending the Broadest Natural Psilocybin Patent Estate Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU0JWYVFPT3RhZVZicWVvSW5VcW9HN3hPY21pb2x6azVSR2dZUDhTVHJYcy0zVlVsUWtNYW04NWxFZ200SEpjbVpuSFcycnREdjVjam5nSkphd1A4THVxMlBpLWIzRmFqMU1oS0szOU1vSVJXNnNQTjRMZUpKMzNxTTFjRFJxY2lfR0ppZlpJTHIzMVRfTXh2VWRxYw?oc=5",
+   "published": "2026-08-27T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T01:26:11Z"
+  },
+  {
    "id": "92f43fb3b076280f",
    "company": "NeuroOne Medical Technologies",
    "title": "NeuroOne reports successful large-animal StereoCED procedures, expects related revenue in Q4 2026 - TradingView",
@@ -33121,6 +33121,17 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaUh2OHNidG8tUjA0UDA2a2tlZGluRjhEOWRsY1NMaEU4UnJtOEFZUVViSnl6djRZc0cxMHlPS21pcGZiZFZTZkVZMlhNenA3V05CcnVRWnVENzhDQ3cxV2lQeW9sMTRiOGd4dXRVb2R1QjRVZmhZelZQYzdJajA1cGljX05KQ1hGdm5HNmNoeEJzSDdQMmpDa2ZtbjR1Z01FRm8yWWlJZzIxNW8?oc=5",
    "published": "2026-07-27T07:00:00Z",
    "outlet": "BioWorld News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "87694f328265335c",
+   "company": "Alkermes",
+   "title": "Alkermes plc Lobbying Profile, 2026 - OpenSecrets",
+   "summary": "Alkermes plc Lobbying Profile, 2026 OpenSecrets",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYm51b3VKa1Nqd3JfXzhONVhzY050SzdKajczam02X2pOeTNNUGN5NjhZMnBxODBBR2p5NGU5X0dFZDJzVzZ5cjhpeU1fLUdVYnZvYzBRNXpiRFZHaWpSRGdDejBkUGJlb2I5emtpdXpiVE9jZEpNaWhyamY5RmdtdUFGR0I5aTh0LXc?oc=5",
+   "published": "2026-07-27T02:33:00Z",
+   "outlet": "OpenSecrets",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
