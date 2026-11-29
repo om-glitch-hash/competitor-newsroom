@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:59:39Z",
+ "updated": "2026-11-29T07:06:37Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,17 +1654,6 @@
  },
  "items": [
   {
-   "id": "3ac9d2727a47db63",
-   "company": "Axsome Therapeutics",
-   "title": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94Tk1XeGg2amZTNzlFT2p5MXp4cVB5Wk9NMUY2M2lINkM1MFl2akFiX1JVakY4bnhfaWNSYXVmN2wwSVczdGxrZGh2TXEtMHhUaEg1TXpwekMweEMxMUJ0bmNhVmdheFNN?oc=5",
-   "published": "2026-11-29T00:51:35Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "cabdb42763ff3b24",
    "company": "BioVie",
    "title": "BioVie’s Promising Drug Signals Face A Cash Crunch - Finimize",
@@ -1674,6 +1663,17 @@
    "outlet": "Finimize",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-29T00:57:07Z"
+  },
+  {
+   "id": "f35aac57f9ac312c",
+   "company": "AtaiBeckley (Atai Beckley)",
+   "title": "AtaiBeckley Inc (B72.DU) Interactive Stock Chart - Yahoo! Finance Canada",
+   "summary": "AtaiBeckley Inc (B72.DU) Interactive Stock Chart Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oT3I2c3NnQkRfNWJZNzhrSzVnVXJ1R1NTRTZNSUtBTG9oeVhfNnJHa1VRamFFQTR0NElIUmxkMFhTUlAwdHBBMHFjbmkxNGFOYXhLTjJFbnJsMWdF?oc=5",
+   "published": "2026-11-28T23:16:12Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-29T07:06:37Z"
   },
   {
    "id": "a9ac2277a5b47807",
@@ -4569,6 +4569,17 @@
    "first_seen": "2026-11-24T07:08:19Z"
   },
   {
+   "id": "3ac9d2727a47db63",
+   "company": "Axsome Therapeutics",
+   "title": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3RkxXU3J2Ym84NHNMNnF4dUZfVGJjRXd0eGRPaXhmeHF1NkhYdm9vcnE5OEpqNzA3UEZLN0V0cXFEOElkTURrc1pLMHJIQVZBRGxTUGh3cDl3ZGJfSXJOdXpDVQ?oc=5",
+   "published": "2026-11-24T05:55:15Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "3439e394fc186c23",
    "company": "Supernus",
    "title": "SEC Filings - Supernus Pharmaceuticals",
@@ -4738,7 +4749,7 @@
    "company": "Xenon Pharmaceuticals",
    "title": "Wolf Popper LLP Continues Investigation on Behalf of Xenon Pharmaceuticals Inc. Investors - GlobeNewswire",
    "summary": "Wolf Popper LLP Continues Investigation on Behalf of Xenon Pharmaceuticals Inc. Investors GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQZWdSandyQWowREdrTDcydVJCdlExZklKTGJ4M2E4UWROLVlUY09jckxoQWZnQ0RiWnprS1dyaTYtRTZqSGo2SUtpQ2ppc3BvOHUtYkNKbEtsVXlPS29nLUFlNlpsbVQtbmJINGtWd0V4bTV4VGFSZmpWaDJYUmdjVWpTeHdfS2xaaFRqM0RWeTdDRFNnLWJzTWxOdENhVDNmT1JWWmpsV19ta1oyME1HT0x1UjluVHp2OWtWbjExUDJDSUtMSFhWNk45Um5ESHhvY2o3MzdIMHBadldLUERHQ2lRNVRadV9KZGJYOUVjcVlJaGdBOVJ5WHl3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUm5WTE9sOWRuYnpWMVRZczU1ZDg3OEpoNDNsbU1VYllZOXctZW1Td2o0Y0dnMUZZTFlRallPaWNYWmRFT0c2alBlY2k5QjduYkEtUzU2ckZaZ1plbmxMLTNfSWR4bFB3bDRoTEp2NXN1Zm1aWDBlcUdwdFZsMjVkamdiX29DYTFtSmdXeV9WcVlvR2hDa2ljYWtuUDF6S2VpdjNaRUxmV0VOVHJjUXZUeVlaT3h0WTVJSW5LcUtvaGJzRk82RFJ0QkdxTFMwbmM0bzNiRkxJY1N1bTMzR3loVEphOEMyVEdnLXNkS0JNckJzVW9vMVE?oc=5",
    "published": "2026-11-23T18:43:50Z",
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
@@ -7473,17 +7484,6 @@
    "first_seen": "2026-11-20T00:26:37Z"
   },
   {
-   "id": "76d4bd80e0f810c5",
-   "company": "BioVie",
-   "title": "Biovie CEO Cuong V Do buys $2,492 in company stock - Investing.com",
-   "summary": "Biovie CEO Cuong V Do buys $2,492 in company stock Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUEFUVTVrSHNpdlZHZk5CNzNqTHJkV0trVjVTT3Jham5VdVpzNXdRVjdlbklFSVdwLTRBSWNZYk5pRFctTk5IcEhQMzhYWlVWTmowWnlwcS1oRXZDZEotM0VnLXpYVkZ5cTZ0dTVZcWNFbTh0MjNCY3dGdXZrRUtMMWtLbUMxMnRha1BXanQtamQtc2hYWXZNNXlGWjFaTWkyNU9OTVZzQk1FZjZOclhBcHI4bw?oc=5",
-   "published": "2026-11-19T00:56:42Z",
-   "outlet": "Investing.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-19T17:11:01Z"
-  },
-  {
    "id": "03d69d6ba9d0ce14",
    "company": "BioVie",
    "title": "Biovie CEO Cuong V Do buys $2,492 in company stock By Investing.com - Investing.com India",
@@ -7878,6 +7878,17 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "76d4bd80e0f810c5",
+   "company": "BioVie",
+   "title": "Biovie CEO Cuong V Do buys $2,492 in company stock - Investing.com",
+   "summary": "Biovie CEO Cuong V Do buys $2,492 in company stock Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUEFUVTVrSHNpdlZHZk5CNzNqTHJkV0trVjVTT3Jham5VdVpzNXdRVjdlbklFSVdwLTRBSWNZYk5pRFctTk5IcEhQMzhYWlVWTmowWnlwcS1oRXZDZEotM0VnLXpYVkZ5cTZ0dTVZcWNFbTh0MjNCY3dGdXZrRUtMMWtLbUMxMnRha1BXanQtamQtc2hYWXZNNXlGWjFaTWkyNU9OTVZzQk1FZjZOclhBcHI4bw?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-19T17:11:01Z"
   },
   {
    "id": "4d66c7c588b7d9c2",
@@ -18891,6 +18902,17 @@
    "first_seen": null
   },
   {
+   "id": "faf4fb7785fab821",
+   "company": "Rapport Therapeutics",
+   "title": "Rapport Announces Proposed Public Offerings of Common Stock and... - Quantisnow",
+   "summary": "Rapport Announces Proposed Public Offerings of Common Stock and... Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNUjdpZm5KS0xXZlVyekVCdFJiTjZJVkN1NHc2Q1VURWQ4dWs5R1ljNHlXS1hvUFJkNXExOGtwdVNxY2l2X0pRZ3Excm5uR2lIZmZBT2dVTXcxLUFvTjZaR0dlM1Uxd2N6RlFXS3FXZUZsVEczSDR5ZV90dktfRkl5MlVkT0xhVmtXN1V0T1hpdG54c3RSMm5uNXlZV3dXRHB4QXdic1BnTndfZkJyWDNiZHBjeUM3VUZId1E?oc=5",
+   "published": "2026-10-27T07:00:00Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "7f878831bd4bb9de",
    "company": "Tonix Pharmaceuticals",
    "title": "Tonix Pharmaceuticals to Report Third Quarter 2026 Financial Results on November 9, 2026",
@@ -20295,6 +20317,17 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUF9hc3hvejFqMWJPN0NORWtVSGdUYkVYbFI1dUJzajQzRHFqWVB5UE1GUVFRMkcxb2MzMG5GcHZka3dKYWFHV0syRDNSQ0FESDhyN3BiSXAyQklZNGZxaTFIclJudzBmSFZ6QldPSXhERW9OczNJckFsTUtkZ05ZaWhjMnRCSjVhRVZCU2VVYjBQeXdxaDFzVXJJcVQxVUVBM0RUYkVJRlF2YjNr?oc=5",
    "published": "2026-10-19T07:00:00Z",
    "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "325912dc3c3b3135",
+   "company": "BioVie",
+   "title": "BioVie Presents Data on Bezisterim in Long COVID at the 2026 American Neurological Association Annual Meeting - WBOC TV",
+   "summary": "BioVie Presents Data on Bezisterim in Long COVID at the 2026 American Neurological Association Annual Meeting WBOC TV",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPMzE4ejgwQVVKc2Z4OVd1NFR4cTZiYm92eHMyVkRfWXBfSmMzR0JZMTFuV19IbW91Qk5Sd1IwLTNMNm9oSTNtaXpxaVoxM0N3WXAtSFNGbnBfcWxDMjBscDREWVRuOExCNGJOa1VsWFF5cUV6NjE4ZHZRaFZZcl9ReHlhTmJKSVJZbFBRMkstZlAtSGt2M2tqcDhGQnNacVRuZUNYNVZsRWpRQjg1YmZCYlh5X3Q0NzBRQ2ZUcmkteXZjeGhkZU5FaGIyN25lanRNVUEtU3ZXdmtrVmt0WlBtUVpiNkNkdm1udm9DNWVBMUNSMGN5cFlBR1k5U3pITldjaXYybzQtWW15ZVliUzFpUzZwVkUwcmdFSURtaldlZjlIS1ZpblZab3BzTQ?oc=5",
+   "published": "2026-10-19T07:00:00Z",
+   "outlet": "WBOC TV",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -23577,6 +23610,17 @@
    "first_seen": null
   },
   {
+   "id": "39f1f2e4c2a06952",
+   "company": "BioVie",
+   "title": "New to The Street Show 773 Premieres Tonight on Bloomberg Television, Featuring Glint, Sagtec Global, BioVie and SafeSpace Global - Yahoo Finance",
+   "summary": "New to The Street Show 773 Premieres Tonight on Bloomberg Television, Featuring Glint, Sagtec Global, BioVie and SafeSpace Global Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOS2hxMTNONGRqcDFZT2Y5cnNiNTRoajV3OFNpUlJSOXA0MjZpM19SOHhNQ1haTDFYclJZT0I3c095VmxGZnBUTXJpOGdoWXFGX0c0Tm9XbWZRbmlQVDhIeXZSbzliV2NnOWxvaDlhODY0SkJmbWdEb05fMmNVZ0U5ZWpZUElVT2x6dEI0QXNJYXEyODZ1cno5U2tqVVdBQQ?oc=5",
+   "published": "2026-09-26T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "d85d7e869f2bba2f",
    "company": "Regeneron",
    "title": "Our Mission in Neuroscience & Disease Research - Regeneron",
@@ -23672,17 +23716,6 @@
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOXM1cWFSZWc0N1Q1VHFmWk9pWTFqX3hWLTdreGZoekxabVBLdHZycUpiRXV6amd4bktMOHU4VjhKQVFWdmFNNzZkSzJldU5NS0pXUFdRTzBBTDlrdzQ1M01MdVo4amxaWDdjcU5FcE1ZMmNXRUFuSlJBRjBHbUNtRg?oc=5",
    "published": "2026-09-25T07:00:00Z",
    "outlet": "Shepherd Express",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "e3e4c59eba12d293",
-   "company": "Usona Institute",
-   "title": "Protomartyr debut new single \"Exalted Eagles\" - Northern Transmissions",
-   "summary": "Protomartyr debut new single \"Exalted Eagles\" Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdzVkdFZXNWh6dFVWUWQtMmh3eTluNWo1SzV2Y0FNWTRiRXI4MlZMeUxielN0SktneE5UXy1xUm5DUlpieHIwWFJ4R0ZBOGFjdUt4dlN5alZ3WFk0c0xnTElLVDJEVDlMbi1SVEZ5QTY1R0RBZGU1UWVEZWZJSVAyRzdPc2Q?oc=5",
-   "published": "2026-09-25T07:00:00Z",
-   "outlet": "Northern Transmissions",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -24013,6 +24046,17 @@
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02S3F1M2dDc2VRVkhYNktVc0NWXzRJbHN5SldnemRhRWNURjcydDhwaDg3M1BhM2RESGFtMkIzR2d5QnVFVElTbFVYeVpVN3NYZmFlcnFHY1k?oc=5",
    "published": "2026-09-24T07:00:00Z",
    "outlet": "Taiwan News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "108797ea420455dc",
+   "company": "Supernus",
+   "title": "Supernus Pharmaceuticals Investor Alert: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Supernus Pharmaceuticals, Inc. - SUPN - Business Wire",
+   "summary": "Supernus Pharmaceuticals Investor Alert: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Supernus Pharmaceuticals, Inc. - SUPN Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOcW9ac3pKOXNTVWk0WW1aRTJTTzdRY1V2MmI3c2tRMjN3MzlCRHpUUXhxR3BYZU1WRnNscW5wTHEycUJZbU1mVVhfMXBBR3ZCREczYlBHUXJVZXV4MFBUOXNxVkhYSm1BOWtJMXZoTTlQbGpVXzUyWXQ3dkpOeTFjNVZKXzItbFZsQk1rNmdOTnVNUm5oRTE4YVZpdEF1MFBpQ2NhbmZMZFJOVnpqUFVFRUZuRi0yYUlibDFmazhXc2xDRjVNUTBjUEh5OVJUbXk3dDhpdVNrVUlYaHE5UlBKRk1qSndxOFpCWTl1cDVycXY0cWh3c1FvSVg5Q2FKSkNWemlvR2pyWUxKX21wbXRaQmY5Zlpfdm1pcmR1SXpYbEhXQVZXX1kzMXpxVGdqZmdoVkV6TlB5dGRZWmZ0?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "outlet": "Business Wire",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -24607,6 +24651,17 @@
    "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE01bmNVVWw3b2s4TkMzSmlsS2RiaF9kODdZTHpIS19iSDJpTXJFck04X3U4LVNFTXdvVTVkMGlzLU1LSFBuMC04Rk9R?oc=5",
    "published": "2026-09-21T18:50:37Z",
    "outlet": "Stocktwits",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "e3e4c59eba12d293",
+   "company": "Usona Institute",
+   "title": "Protomartyr debut new single \"Exalted Eagles\" - Northern Transmissions",
+   "summary": "Protomartyr debut new single \"Exalted Eagles\" Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdzVkdFZXNWh6dFVWUWQtMmh3eTluNWo1SzV2Y0FNWTRiRXI4MlZMeUxielN0SktneE5UXy1xUm5DUlpieHIwWFJ4R0ZBOGFjdUt4dlN5alZ3WFk0c0xnTElLVDJEVDlMbi1SVEZ5QTY1R0RBZGU1UWVEZWZJSVAyRzdPc2Q?oc=5",
+   "published": "2026-09-21T17:04:41Z",
+   "outlet": "Northern Transmissions",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -29891,6 +29946,17 @@
    "first_seen": null
   },
   {
+   "id": "b14013991c7f1912",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals (NASDAQ:XENE) Presents High-Quality Technical Breakout Setup - ChartMill",
+   "summary": "Xenon Pharmaceuticals (NASDAQ:XENE) Presents High-Quality Technical Breakout Setup ChartMill",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdkxsVW5fWkJJaXk4aHVMa1BfZkQwS3FzUG5kMlo3RzRXdmZIajJhbW5CTnMtU3p3ME1XSlJrVm5IQm45Mk9mYnFtbVpvbnNXX0R2YU1FYkduQVBDUkYyd2c1a0hsVW9HV2djaHlodFVvVUJoRVhVZzJFeE9OQ3JNN1dmY3FWbFdKZnpMRGNMeHpXSkxZQ29ZYWtYbm5XMUlOVnI5aThrekhaYldoVy0zd0pNMFRmcE5ja0Rial9jQjYxbjJIYnRrZDhaSQ?oc=5",
+   "published": "2026-08-13T07:00:00Z",
+   "outlet": "ChartMill",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "12881245dab143be",
    "company": "NRx Pharmaceuticals (Hope Therapeutics)",
    "title": "Brian Korb | Board Member | NRx Pharmaceuticals, Inc. - NRx Pharmaceuticals",
@@ -30899,17 +30965,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84ZUxvNGVtZy1uWjVPbkVwRi1GMDlRc21pRm1kOFlTSEdFbmRZM1JsbUZILTJ0c0FuUi1TS194Y182c2tacjR6QXVTTFVLR3YzU3BVTmxVdEw5MWpy?oc=5",
    "published": "2026-08-08T07:00:00Z",
    "outlet": "YouTube",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "108797ea420455dc",
-   "company": "Supernus",
-   "title": "Supernus Pharmaceuticals Investor Alert: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Supernus Pharmaceuticals, Inc. - SUPN - Business Wire",
-   "summary": "Supernus Pharmaceuticals Investor Alert: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Supernus Pharmaceuticals, Inc. - SUPN Business Wire",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQSTNlQjVteHFrYnVOSU9NelRBRVpxazVvZjNPYTllVlItZnI2YmVJZVI4ZUhZX3ZzWVk5NzktNGlzQU00d21ZaUlFXzlDcWlINzJmQUpXQll1TzZ2d0tUcnRGdzhNajZJb0lnR2RwRTQ2WkhuZ05CWGdqV0o4eFV1VlA0eHJad2NLOHN6RzZIeGxzLTg0TXVES0RGc3dNZTkzcENHc0M0SmFDOUlGS1J5SWxaV0p0a1NKN2JRbDM4Y29NYVZIYV93Y1R6aEk1S041Z3gwR3hVbHc2eXpFc1E4d3hTTl9tMHFTMzFCUzNDcjl1TGY2VXVNSC14NmdVVFdMcm4zLWZJRXc1WHNGS0Y2QzBXM2NIeVVVcFRQVEhEd3VKcS0yOW0tZVV4YTVIUExuVU1jM2tvSi1heGtO?oc=5",
-   "published": "2026-08-07T07:00:00Z",
-   "outlet": "Business Wire",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -46263,7 +46318,7 @@
    "company": "Incannex Healthcare",
    "title": "Incannex Strengthens Clinical Development Pathway for IHL-42X Following Positive Phase 2 Outcomes - Incannex Healthcare",
    "summary": "Incannex Strengthens Clinical Development Pathway for IHL-42X Following Positive Phase 2 Outcomes Incannex Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3kyMGZ4Q2hpdGh6dy1hTWpCUkRCbEw3UDEwS250OFdyQWpkNDI2QmY3anBsa3VOcjlra2g4V2NyVXNsRzlsUTQyc3VDV3JUb2EtcHpjeTlhcjk2S2pQOUxlVzJKaWxnenhRbFlwYlRQNnNJZ3M2bWJWcTJEQWdObkREVV9ITUlnRGNmU25qQWxRanM0a3c1ay1RU0Y4cWM4S25seG1NNjc3cU80MGpyUlJZa2JpcjN0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Xdld0emFXTnlXQ3MxQlZxbUtJRV84YlJRLW90T0FGYW1wckRUT3FGd2oxR3RQMURGbDJ4Mnh3NUhiR1ljR01UYlE1R1J3QQ?oc=5",
    "published": "2026-03-12T07:00:00Z",
    "outlet": "Incannex Healthcare",
    "method": "newsroom via Google News (site:)",
