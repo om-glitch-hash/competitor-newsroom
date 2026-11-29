@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:02:16Z",
+ "updated": "2026-11-29T05:59:39Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,17 @@
  },
  "items": [
   {
+   "id": "3ac9d2727a47db63",
+   "company": "Axsome Therapeutics",
+   "title": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94Tk1XeGg2amZTNzlFT2p5MXp4cVB5Wk9NMUY2M2lINkM1MFl2akFiX1JVakY4bnhfaWNSYXVmN2wwSVczdGxrZGh2TXEtMHhUaEg1TXpwekMweEMxMUJ0bmNhVmdheFNN?oc=5",
+   "published": "2026-11-29T00:51:35Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "cabdb42763ff3b24",
    "company": "BioVie",
    "title": "BioVie’s Promising Drug Signals Face A Cash Crunch - Finimize",
@@ -1674,6 +1685,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-28T20:04:05Z"
+  },
+  {
+   "id": "7106268b0feaf0d6",
+   "company": "Rapport Therapeutics",
+   "title": "Rapport Therapeutics, Inc. (RAPP) stock price, news, quote and history - Yahoo Finance UK",
+   "summary": "Rapport Therapeutics, Inc. (RAPP) stock price, news, quote and history Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFUUMyYVBoczRhdnc1blJyTkdWM1pBTVJhX0JuZXViSDFYN0o3RVZoTTNSM2FaUFo3YjlHVjNJUGxiU2JsYXNTUjRsUTFKaUV5LWc?oc=5",
+   "published": "2026-11-28T10:51:43Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T22:40:18Z"
   },
   {
    "id": "f244175d3898b5bc",
@@ -3414,17 +3436,6 @@
    "first_seen": "2026-11-21T15:29:13Z"
   },
   {
-   "id": "7106268b0feaf0d6",
-   "company": "Rapport Therapeutics",
-   "title": "Rapport Therapeutics, Inc. (RAPP) stock price, news, quote and history - Yahoo Finance UK",
-   "summary": "Rapport Therapeutics, Inc. (RAPP) stock price, news, quote and history Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFUUMyYVBoczRhdnc1blJyTkdWM1pBTVJhX0JuZXViSDFYN0o3RVZoTTNSM2FaUFo3YjlHVjNJUGxiU2JsYXNTUjRsUTFKaUV5LWc?oc=5",
-   "published": "2026-11-25T04:53:04Z",
-   "outlet": "Yahoo Finance UK",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T22:40:18Z"
-  },
-  {
    "id": "38f532b9bf6cfede",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Cybin D/B/A Helus Pharma (HELP.NE) stock price, news, quote and history - Yahoo Finance UK",
@@ -4556,17 +4567,6 @@
    "outlet": "News-Medical",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T07:08:19Z"
-  },
-  {
-   "id": "3ac9d2727a47db63",
-   "company": "Axsome Therapeutics",
-   "title": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "Axsome Therapeutics Inc (19X.HM) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3RkxXU3J2Ym84NHNMNnF4dUZfVGJjRXd0eGRPaXhmeHF1NkhYdm9vcnE5OEpqNzA3UEZLN0V0cXFEOElkTURrc1pLMHJIQVZBRGxTUGh3cDl3ZGJfSXJOdXpDVQ?oc=5",
-   "published": "2026-11-24T05:55:15Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "3439e394fc186c23",
@@ -7020,6 +7020,17 @@
    "outlet": "TMX Newsfile",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "15aab8800f95d92b",
+   "company": "Filament Health",
+   "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Issued New United States Patent, Extending the Broadest Natural Psilocybin Patent Estate - Yahoo Finance",
+   "summary": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Issued New United States Patent, Extending the Broadest Natural Psilocybin Patent Estate Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUlZxbEVvenQ0d1hNUFVrM2ZULVpuS1hrT0E4UmtnMU5mREhQRnZaelFDd21LRFRBd1hKUGNITXJ5N3BwTXBjNFJTMHd4aF90MDc4SV9mOTJkdk5hQjFOM2pBekU1SEd1MVhoVFM5RjFVZWxYODR4Mkk1NC1EVURjQ19ZdFhjSzB3b3lpV3hZUVhndUFobTdfTmR4Yw?oc=5",
+   "published": "2026-11-19T13:09:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T01:26:11Z"
   },
   {
    "id": "c71af82d91213f68",
@@ -19606,6 +19617,17 @@
    "first_seen": null
   },
   {
+   "id": "df7e7b127fc743e5",
+   "company": "AskBio (Bayer)",
+   "title": "AskBio Announces 5 Presentations at the European Society of Gene and Cell Therapy (ESGCT) 33rd Annual Congress - AskBio",
+   "summary": "AskBio Announces 5 Presentations at the European Society of Gene and Cell Therapy (ESGCT) 33rd Annual Congress AskBio",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1POV9YNWxZazljQ1ZNRS1vWVdjd09aSHUxNmVzTHE2QmFYLU04dGZKVXNreEo5bmpOdVRubkFqUHJUdE95X3Bmbmk2aW9fbTh0OS04SDBWX0VGc0RXeUVBMjY0NHZNcW8?oc=5",
+   "published": "2026-10-22T07:00:00Z",
+   "outlet": "AskBio",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "fc81163acd32289e",
    "company": "Neumora Therapeutics",
    "title": "0001193125-26-161489 - Neumora",
@@ -23995,17 +24017,6 @@
    "first_seen": null
   },
   {
-   "id": "108797ea420455dc",
-   "company": "Supernus",
-   "title": "Supernus Pharmaceuticals Investor Alert: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Supernus Pharmaceuticals, Inc. - SUPN - Business Wire",
-   "summary": "Supernus Pharmaceuticals Investor Alert: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Supernus Pharmaceuticals, Inc. - SUPN Business Wire",
-   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOcW9ac3pKOXNTVWk0WW1aRTJTTzdRY1V2MmI3c2tRMjN3MzlCRHpUUXhxR3BYZU1WRnNscW5wTHEycUJZbU1mVVhfMXBBR3ZCREczYlBHUXJVZXV4MFBUOXNxVkhYSm1BOWtJMXZoTTlQbGpVXzUyWXQ3dkpOeTFjNVZKXzItbFZsQk1rNmdOTnVNUm5oRTE4YVZpdEF1MFBpQ2NhbmZMZFJOVnpqUFVFRUZuRi0yYUlibDFmazhXc2xDRjVNUTBjUEh5OVJUbXk3dDhpdVNrVUlYaHE5UlBKRk1qSndxOFpCWTl1cDVycXY0cWh3c1FvSVg5Q2FKSkNWemlvR2pyWUxKX21wbXRaQmY5Zlpfdm1pcmR1SXpYbEhXQVZXX1kzMXpxVGdqZmdoVkV6TlB5dGRZWmZ0?oc=5",
-   "published": "2026-09-24T07:00:00Z",
-   "outlet": "Business Wire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "7de0d80ad027e5b6",
    "company": "Otsuka",
    "title": "Otsuka Presents New Phase 3b Results for SIMTRIYO® (centanafadine) Highlighting Consistent Improvements Across ADHD Symptoms, Anxiety, and Associated Features in Adults with ADHD and Comorbid Anxiety Disorders at Psych Congress 2026",
@@ -25521,6 +25532,17 @@
    "published": "2026-09-18T07:00:00Z",
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "9491b5f403e7bd76",
+   "company": "Teva",
+   "title": "Teva Announces New Olanzapine LAI (TEV-'749) Post Hoc Data Highlighting High Rates of Stabilization and Long-Term Efficacy as Once-Monthly Subcutaneous Injectable for the Treatment of Schizophrenia in Adults - Teva Pharmaceuticals",
+   "summary": "Teva Announces New Olanzapine LAI (TEV-'749) Post Hoc Data Highlighting High Rates of Stabilization and Long-Term Efficacy as Once-Monthly Subcutaneous Injectable for the Treatment of Schizophrenia in Adults Teva Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxNb1labEtkZFB0N0U0LVRJVjdpWVYxNjBqXzdPQmMyeVk1WmY3MzBfNGk0MUplSUktYzFzclVYODBwZlJ3dVhqR2tTX0puV3pLNFQ0ejVIZXhxUm83NUxhaUQ3TE1qZWdmaGI1OHg4LWE2NTM2eVVKaGR4Y1FSRUpmWkFBb3pCOE5DTU5CQnZTNFd6aThSSEJ0aXNHMUpjSnVlTlQ4Y0YxTzRzWHprR0x6WXVpeU1nemFBMHpDWjQ3QkRRTEVzcG1ZUlBGRXlUaHRyNnNLQU9SNzRRaFRTTElNcy1zcTEtc3lNT3FlbDFsUnE3Y3gyeVNlR3dZazlWdERlMHVoTnh5VUYyUWR1UGQxNmtiX25DYWVuOVlETFNZUnkzcDNOcVM2bGNCWXpjS0kyZkxjOF9ON0FvdFpjeGpGMG9sREFET01KMURuanB2ZGJ5TEtIZERJOXhYdlhRWHg5Q2ttWDE5LUMtNEktdFZ4WkNSeWhaRHp4WjlYenRtMG5MRXU1RHE1QkVtNUY4QjduM3NKYndXYk1GMXM2VjE5OFEzT0oxbUtMTFlpaA?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "Teva Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -27834,6 +27856,17 @@
    "first_seen": null
   },
   {
+   "id": "c80ba4eb3142967a",
+   "company": "AskBio (Bayer)",
+   "title": "AskBio Presents Baseline Characteristics from Phase 2 Heart Failure Gene Therapy Trial of Umiposgene Parvec (AB-1002) at European Society of Cardiology Congress - AskBio",
+   "summary": "AskBio Presents Baseline Characteristics from Phase 2 Heart Failure Gene Therapy Trial of Umiposgene Parvec (AB-1002) at European Society of Cardiology Congress AskBio",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPajZYVjBpcE0xbE03dzZWZW9QSHVxazVLMnVxUVdBOVpaeHVqTVYycmx2dTY0T295VFZBZmNJaXNsc1hVV1ZFYVdvNW51THhNR1VILWU4UllUVElUOFV5aUVxUzhBNUd5MnFLRGxZQlhILWdBMlpaYl9EX0d3UW16ZEh2VTY2c2xpZ0phdTNmNlBKdw?oc=5",
+   "published": "2026-08-31T07:00:00Z",
+   "outlet": "AskBio",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "65bbb93c2f698921",
    "company": "Teva",
    "title": "What Is Teva Pharmaceutical Industries (TEVA) Gaining From This Bankruptcy Drug Deal? - Yahoo Finance",
@@ -28041,17 +28074,6 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": null
-  },
-  {
-   "id": "15aab8800f95d92b",
-   "company": "Filament Health",
-   "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Issued New United States Patent, Extending the Broadest Natural Psilocybin Patent Estate - Yahoo Finance",
-   "summary": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Issued New United States Patent, Extending the Broadest Natural Psilocybin Patent Estate Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPU0JWYVFPT3RhZVZicWVvSW5VcW9HN3hPY21pb2x6azVSR2dZUDhTVHJYcy0zVlVsUWtNYW04NWxFZ200SEpjbVpuSFcycnREdjVjam5nSkphd1A4THVxMlBpLWIzRmFqMU1oS0szOU1vSVJXNnNQTjRMZUpKMzNxTTFjRFJxY2lfR0ppZlpJTHIzMVRfTXh2VWRxYw?oc=5",
-   "published": "2026-08-27T07:00:00Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T01:26:11Z"
   },
   {
    "id": "92f43fb3b076280f",
@@ -30877,6 +30899,17 @@
    "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE84ZUxvNGVtZy1uWjVPbkVwRi1GMDlRc21pRm1kOFlTSEdFbmRZM1JsbUZILTJ0c0FuUi1TS194Y182c2tacjR6QXVTTFVLR3YzU3BVTmxVdEw5MWpy?oc=5",
    "published": "2026-08-08T07:00:00Z",
    "outlet": "YouTube",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "108797ea420455dc",
+   "company": "Supernus",
+   "title": "Supernus Pharmaceuticals Investor Alert: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Supernus Pharmaceuticals, Inc. - SUPN - Business Wire",
+   "summary": "Supernus Pharmaceuticals Investor Alert: Kahn Swick & Foti, LLC Investigates Adequacy of Price and Process in Proposed Sale of Supernus Pharmaceuticals, Inc. - SUPN Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQSTNlQjVteHFrYnVOSU9NelRBRVpxazVvZjNPYTllVlItZnI2YmVJZVI4ZUhZX3ZzWVk5NzktNGlzQU00d21ZaUlFXzlDcWlINzJmQUpXQll1TzZ2d0tUcnRGdzhNajZJb0lnR2RwRTQ2WkhuZ05CWGdqV0o4eFV1VlA0eHJad2NLOHN6RzZIeGxzLTg0TXVES0RGc3dNZTkzcENHc0M0SmFDOUlGS1J5SWxaV0p0a1NKN2JRbDM4Y29NYVZIYV93Y1R6aEk1S041Z3gwR3hVbHc2eXpFc1E4d3hTTl9tMHFTMzFCUzNDcjl1TGY2VXVNSC14NmdVVFdMcm4zLWZJRXc1WHNGS0Y2QzBXM2NIeVVVcFRQVEhEd3VKcS0yOW0tZVV4YTVIUExuVU1jM2tvSi1heGtO?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "outlet": "Business Wire",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -41430,6 +41463,17 @@
    "first_seen": null
   },
   {
+   "id": "a69bd2806705dd93",
+   "company": "AskBio (Bayer)",
+   "title": "AskBio Announces 6 Presentations at American Society of Gene and Cell Therapy (ASGCT) 29th Annual Meeting - AskBio",
+   "summary": "AskBio Announces 6 Presentations at American Society of Gene and Cell Therapy (ASGCT) 29th Annual Meeting AskBio",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xZ2tfUV9PTXVYekhBZjkwdnNURWlSNWxWMWc5WFhvSmN6NVFQc0tRbUxMTG9iZnpjb29pVl9xSnhhc1c0Z0Y5elZaWDhrUmlkWDJ0REdrN010UHFaZE5zTHVMcFE0NkJ0N1BPR1lVdnhpVHRjV3Bz?oc=5",
+   "published": "2026-05-07T07:00:00Z",
+   "outlet": "AskBio",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "b96238ce2fe63505",
    "company": "Supernus",
    "title": "Supernus Pharmaceuticals to Participate in the Bank of America 2026 Health Care Conference - Supernus Pharmaceuticals",
@@ -41746,6 +41790,17 @@
    "published": "2026-05-04T19:20:30Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "5439b58b2ddffab4",
+   "company": "Teva",
+   "title": "Innovative Therapeutic Areas in Neuroscience | Teva - Teva Pharmaceuticals",
+   "summary": "Innovative Therapeutic Areas in Neuroscience | Teva Teva Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTG9IYnVQNXdTZjJhWGRLRzE1cWdtNE1ZTVdLblhYb01FRXpSaENxa2NpZURsd1VjWFljeEJVQnlIWklJUEp3dWQ3RExUSUdQbVFlclVCQnZZOW9NSUtYTXBwX2dzekpWZmV4bngyOTdBRFpuX1ZTUERuOVlwS2lqeTRR?oc=5",
+   "published": "2026-05-04T11:01:09Z",
+   "outlet": "Teva Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -43311,6 +43366,17 @@
    "first_seen": null
   },
   {
+   "id": "962d491f3f9ad9cc",
+   "company": "Rapport Therapeutics",
+   "title": "Rapport Therapeutics Presents RAP-219 Focal Onset Seizure - GlobeNewswire",
+   "summary": "Rapport Therapeutics Presents RAP-219 Focal Onset Seizure GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPQVlfQ2xDLWdFMGI0NHJZTmpwUHM3dWdsYTVwa1NnSmVMclRiTlVVQ1loNlkyUTNRRzVodFVNRTk3SlYyaGg3V2RQdXpUaWhLSi1ZOHVLQ01DUEQwLVhpVG1GcDhONU1RSXNiS3ktanRncEtnU0tnLTFYTUZGUVJWbGZvRUkyTDA1NDNaZWRyLWdIVTBjTkhFN2Z3WGlBeUloT0VzVkZURi1rcGVCLUJZNTFLTW9qaTI3eURwRXotSjZDeDBZTXpORGNSXzdfWWF6MEVGYVFIdDQzM3lqMTZ6X1NtS3hyY2lVQjF3Z2Z1b1AtUGgtbGhWSHM1OFB6NEc3dGp1MGh3d25hNWNXVWZPcU1zVGpSeXAwWFhVc1JTNjdLVWlLVDBvd3p4Y0tKVjh2MDREYjRxTk5OakIyTldPUW5kWUFsNmU5NDlicllzbjVjd3g1aXg4bDA5ODVBaTRxMm8tZFJVUW1Wa3Iz?oc=5",
+   "published": "2026-04-21T07:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "26e786ba25aacbdf",
    "company": "AskBio (Bayer)",
    "title": "AskBio’s Viralgen to Supply Commercial-Scale Drug Product for REGENERATE-PD Investigational Gene Therapy Phase II Trial for Parkinson’s Disease",
@@ -43407,6 +43473,17 @@
    "published": "2026-04-20T07:00:00Z",
    "outlet": "AAstocks",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "f15479e776b81c61",
+   "company": "AskBio (Bayer)",
+   "title": "AskBio's Viralgen to Supply Commercial-Scale Drug Product for REGENERATE-PD Investigational Gene Therapy Phase II Trial for Parkinson’s Disease - AskBio",
+   "summary": "AskBio's Viralgen to Supply Commercial-Scale Drug Product for REGENERATE-PD Investigational Gene Therapy Phase II Trial for Parkinson’s Disease AskBio",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcXA4ZldCd3ZwSFBSZkkwLXVDRnduQ0N0ODdaUHVCSlV0RGU1cV9lZU9rTzdzaEdtbXk5Vk5pcjlFNmJnTzFsLWlLbEE2Z3RtWFUyemtJZE1ydkxNS3dZclYzUHNFQ0xvaHpQNU8wSmpnVVQ1U2NYdjBJVlRfM05pNXhqeXptNS1od0tlS2ctb2tGckNBbWNTRDhtOHVIb3FJSDJrRkR0QXdGVUxQRjFGczBMQlhKQ3c4UmphTU5yUWRQVzZYM3dremI0c1BuZ3ItVXZsaHBvOXV2Vk1X?oc=5",
+   "published": "2026-04-20T07:00:00Z",
+   "outlet": "AskBio",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -44364,6 +44441,17 @@
    "published": "2026-04-01T07:00:00Z",
    "outlet": "HMP Global Learning Network",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "75150970042af948",
+   "company": "AskBio (Bayer)",
+   "title": "AskBio Announces Completion of Enrollment in Phase 2 Clinical Trial of AB-1002 Investigational Gene Therapy for Heart Failure - AskBio",
+   "summary": "AskBio Announces Completion of Enrollment in Phase 2 Clinical Trial of AB-1002 Investigational Gene Therapy for Heart Failure AskBio",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONW1JeGVqTHJZbTI4SEhQY2w0QXRhTTFHUGd0N1JrTWJLSVoweUF6TGJLSnYybTZYcUpPUXNVbnlCQWRTTWxKV0ZiSmh5UF9relpGb05uTWw2YmZraUVScUpPampOVVJ5cXp5ZmtfVXBkVnQxVll2TEM3RGdIRUlfUXdxUXJjRXZLRGxsSEtwa1Z3REdscm9rSC10Sml4VHJNNDFMWEp2cHlORjdlVU9rWVFfODFZbExyTWROZ2JnQVR3TjhMTVZKWDZKa0E?oc=5",
+   "published": "2026-04-01T07:00:00Z",
+   "outlet": "AskBio",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -46175,7 +46263,7 @@
    "company": "Incannex Healthcare",
    "title": "Incannex Strengthens Clinical Development Pathway for IHL-42X Following Positive Phase 2 Outcomes - Incannex Healthcare",
    "summary": "Incannex Strengthens Clinical Development Pathway for IHL-42X Following Positive Phase 2 Outcomes Incannex Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Xdld0emFXTnlXQ3MxQlZxbUtJRV84YlJRLW90T0FGYW1wckRUT3FGd2oxR3RQMURGbDJ4Mnh3NUhiR1ljR01UYlE1R1J3QQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ3kyMGZ4Q2hpdGh6dy1hTWpCUkRCbEw3UDEwS250OFdyQWpkNDI2QmY3anBsa3VOcjlra2g4V2NyVXNsRzlsUTQyc3VDV3JUb2EtcHpjeTlhcjk2S2pQOUxlVzJKaWxnenhRbFlwYlRQNnNJZ3M2bWJWcTJEQWdObkREVV9ITUlnRGNmU25qQWxRanM0a3c1ay1RU0Y4cWM4S25seG1NNjc3cU80MGpyUlJZa2JpcjN0?oc=5",
    "published": "2026-03-12T07:00:00Z",
    "outlet": "Incannex Healthcare",
    "method": "newsroom via Google News (site:)",
@@ -49834,6 +49922,17 @@
    "first_seen": null
   },
   {
+   "id": "abbf4248ace9c3f1",
+   "company": "AskBio (Bayer)",
+   "title": "AskBio Announces FDA Acceptance of Investigational New Drug (IND) Application for AB-1009 Gene Therapy for Treatment of Late-Onset Pompe Disease (LOPD) - AskBio",
+   "summary": "AskBio Announces FDA Acceptance of Investigational New Drug (IND) Application for AB-1009 Gene Therapy for Treatment of Late-Onset Pompe Disease (LOPD) AskBio",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNWRXR2dyeWhUdFQtX2RYRDU2NDBvZW42T25WSm4tNEo5b0ZWdldFQWN3Tms2SjZhYWhLOVpGWVZLRFZ6M2NjN1RtRzhwTlRyMEcxRkpOY2cxX1c4dXZaUHMyZGdwZmxpeERGNGVzRVlRUVU0MXVsNjZuOWIxVVMyUW00SGYwekhyXzRYWDNGT0RJb0V0NFhtWWwyM3EzUUZXWWdIb2ViZHM4ZHM?oc=5",
+   "published": "2026-01-08T08:00:00Z",
+   "outlet": "AskBio",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "a88349c2e5495e5a",
    "company": "Protagenic Therapeutics",
    "title": "Protagenic Therapeutics, Inc. (PTIX) Company Information - Simply Wall St",
@@ -51470,6 +51569,17 @@
    "published": "2025-12-09T08:00:00Z",
    "outlet": "PR Newswire",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "fc52c71af28db819",
+   "company": "AskBio (Bayer)",
+   "title": "AskBio’s AB-1005 and AB-1002 Receive Pioneering Regenerative Medical Product Designation in Japan - AskBio",
+   "summary": "AskBio’s AB-1005 and AB-1002 Receive Pioneering Regenerative Medical Product Designation in Japan AskBio",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lc0J0TnNQRm95X0Zfc05TeGZQYkQyQnkzSDduZGcwcGtLRnVkV3VRdzNjczRyNFNPRW0tUlZIUXd4VUxSeUtVQ1o3THBCRHotV3pfcGR1MmhlVlhzcU0zaHJCdHpEX1dEM3lvQW4xRFR5NmxYZkVvWjA5Q00?oc=5",
+   "published": "2025-12-09T08:00:00Z",
+   "outlet": "AskBio",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
