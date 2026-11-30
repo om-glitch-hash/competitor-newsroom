@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:16:47Z",
+ "updated": "2026-11-30T00:04:35Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1663,6 +1663,17 @@
    "outlet": "Simply Wall St",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-29T22:18:59Z"
+  },
+  {
+   "id": "7487bd8957e11782",
+   "company": "Alkermes",
+   "title": "(ALKS) Risk Channels and Responsive Allocation - Stock Traders Daily",
+   "summary": "(ALKS) Risk Channels and Responsive Allocation Stock Traders Daily",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeWl3R1FldE9ud3p0c3BONXY0WHdkSHlzbkdQQzhKYlV0LXlORnNhTGZzeWxJWUtDbXJnTXQzbERrVmY1N1V2cTExT0JNMnpQbVg1MDdyY3ltdXFqT25zaTRlS0Z0UW5BVklvbDN0WXlFYlpCTmNOV0xBQmFWNUVfWG50TFpobnFreXNrS2NvYUZWczhDYVhac0YwbWpfQ19KWW1GZ21uZWNCVWJLQjdJczRfRHJ3N0QzR0RjZERGWkZnZw?oc=5",
+   "published": "2026-11-29T15:50:02Z",
+   "outlet": "Stock Traders Daily",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-30T00:04:35Z"
   },
   {
    "id": "16a5c32e4cd7cd50",
@@ -6846,6 +6857,17 @@
    "first_seen": "2026-11-21T01:26:11Z"
   },
   {
+   "id": "01089d6ba32dd013",
+   "company": "Neuphoria Therapeutics",
+   "title": "With Research Halted, Neuphoria Therapeutics (NASDAQ:NEUP) Turns Its Focus to the Scancell Merger - kalkine.ca",
+   "summary": "With Research Halted, Neuphoria Therapeutics (NASDAQ:NEUP) Turns Its Focus to the Scancell Merger kalkine.ca",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVdXY3MyT0J5QndQamtnc0xKd0JIb0Nzc3ItT0ZhUUJRU0cxRVNHVDJHcGw3R2ZiTlFCcWV1cHFRSmlIdmVINFc1M21yTW1pZzV0THdBRGY1dG1zd1c2Q0ZKWFMxYTNMeXVXQmQ4by1tN2VOdmQ1MWZLbWpZQlR4UWM2eHE0enlYSlRGZmpWRUFINDF1dEhKTUFLSEIwZlNyclhZTTdYc1BMc1lNTEVrb1JYTmMxYXEzdkU2QnlONlh3bHdsZHpZ?oc=5",
+   "published": "2026-11-19T19:54:00Z",
+   "outlet": "kalkine.ca",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T01:26:11Z"
+  },
+  {
    "id": "d1f9d2ba8ae96567",
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Vice President, Clinical Science (Neuroscience), Beerse - Johnson & Johnson Careers",
@@ -7427,17 +7449,6 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T11:58:34Z"
-  },
-  {
-   "id": "01089d6ba32dd013",
-   "company": "Neuphoria Therapeutics",
-   "title": "With Research Halted, Neuphoria Therapeutics (NASDAQ:NEUP) Turns Its Focus to the Scancell Merger - kalkine.ca",
-   "summary": "With Research Halted, Neuphoria Therapeutics (NASDAQ:NEUP) Turns Its Focus to the Scancell Merger kalkine.ca",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVdXY3MyT0J5QndQamtnc0xKd0JIb0Nzc3ItT0ZhUUJRU0cxRVNHVDJHcGw3R2ZiTlFCcWV1cHFRSmlIdmVINFc1M21yTW1pZzV0THdBRGY1dG1zd1c2Q0ZKWFMxYTNMeXVXQmQ4by1tN2VOdmQ1MWZLbWpZQlR4UWM2eHE0enlYSlRGZmpWRUFINDF1dEhKTUFLSEIwZlNyclhZTTdYc1BMc1lNTEVrb1JYTmMxYXEzdkU2QnlONlh3bHdsZHpZ?oc=5",
-   "published": "2026-11-19T08:00:00Z",
-   "outlet": "kalkine.ca",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T01:26:11Z"
   },
   {
    "id": "526a570e2714e193",
@@ -27625,17 +27636,6 @@
    "first_seen": null
   },
   {
-   "id": "e1dcf458c56465a9",
-   "company": "Resilient Pharmaceuticals (ex-Lykos)",
-   "title": "Elon Musk’s Inner Circle Is Pouring Cash Into Making Psychedelics Mainstream - WSJ",
-   "summary": "Elon Musk’s Inner Circle Is Pouring Cash Into Making Psychedelics Mainstream WSJ",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU2lmWXZTQkIxbTdmQXRTTEJXNUcyRVhrcGd3TkxnWXRlbFZ2VXE2b1VNV3RTQVRGS003UkE1WXZVdnJiWVBIdlFIOXBOcUNZaGt3eDU0STFBLWphQkFWWHZrdXB0UnZNemRJZ1FNYTZQRlZNU25uQnJRczhXY0ZMeWM3LUIzeXh1aXNQdHp1Tm0xOHVsTXdEVHZiRG0yM181SkN4MGJNdFhvR3NlVUZoczhRTVg1cG03dlNjTU1iSQ?oc=5",
-   "published": "2026-09-05T16:01:27Z",
-   "outlet": "WSJ",
-   "method": "news search (no newsroom found)",
-   "first_seen": null
-  },
-  {
    "id": "56a50c7412b9f554",
    "company": "Insightec",
    "title": "Job opportunity: Field Service Specialist - North California - Insightec",
@@ -27644,6 +27644,17 @@
    "published": "2026-09-05T14:59:11Z",
    "outlet": "Insightec",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "e1dcf458c56465a9",
+   "company": "Resilient Pharmaceuticals (ex-Lykos)",
+   "title": "Elon Musk’s Inner Circle Is Pouring Cash Into Making Psychedelics Mainstream - WSJ",
+   "summary": "Elon Musk’s Inner Circle Is Pouring Cash Into Making Psychedelics Mainstream WSJ",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU2lmWXZTQkIxbTdmQXRTTEJXNUcyRVhrcGd3TkxnWXRlbFZ2VXE2b1VNV3RTQVRGS003UkE1WXZVdnJiWVBIdlFIOXBOcUNZaGt3eDU0STFBLWphQkFWWHZrdXB0UnZNemRJZ1FNYTZQRlZNU25uQnJRczhXY0ZMeWM3LUIzeXh1aXNQdHp1Tm0xOHVsTXdEVHZiRG0yM181SkN4MGJNdFhvR3NlVUZoczhRTVg1cG03dlNjTU1iSQ?oc=5",
+   "published": "2026-09-05T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (no newsroom found)",
    "first_seen": null
   },
   {
@@ -29092,7 +29103,7 @@
    "company": "Supernus",
    "title": "Indivior's Supernus Merger Could Broaden Its Growth Engine in 2026 - The Globe and Mail",
    "summary": "Indivior's Supernus Merger Could Broaden Its Growth Engine in 2026 The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOOE9GWjNGaTJVYzF5azk1Ry1RdGZ2bHRJaTJ4VVgwOUl6MXY0NGZVRjVBSXZ0M2xVTTVTbHhxU1NkTnRUekRxMHEzNTVJQzZDY09Dd2FSdFlvTjZrdmxlZHdSVGFneEZ2ZFJieGxicjdaZmV3azEwUEpCZEpwTDJyY3dmU1dYUlVLUnNuOUZmbkJuQ19lVExWamkwWkEzWVRNZ3dxOC1CdkRBRklTMEZFVEVrRXNVVWRNamllNVJjNGxVeHdwZDlsTkt3ZDNWa082cHNaeW1vbkM1N0ktTFFLdmdxWC0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcTg1NVlMc01SY3AzdlRXNFVJelpKcVdNejJjTHdwSWY3SU1NMDdhMGtVcmx2ajZTTTBoX3RXUVlGYmpyeURERVVDbmJrRDl5Rmgybnp6QkoyTUpwdXJpM1hLekRKeHBkR3AtOWpjMGsxUVZKbVJSNDUyRW5uVlFXNnhkSDRzNE9oNVU2cU1MYTM4YXRaWGszWUVpMFk4UU1CZkNUTmRUajRqd3F5MFlMU1plSXp0T05tSXM5VmpQcUJTWTM3VWhYWnFZS29YVF8wN3BTV1Z5ZElPSWFmNlU2ZWJScGk?oc=5",
    "published": "2026-08-21T07:00:00Z",
    "outlet": "The Globe and Mail",
    "method": "news search (newsroom not indexed)",
@@ -46127,6 +46138,17 @@
    "first_seen": null
   },
   {
+   "id": "ff5595468e382553",
+   "company": "Insightec",
+   "title": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor - Insightec",
+   "summary": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor Insightec",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1BrUTdrNjgxQWRqMDNEZVNrbVFYUFVzSnZuR1BxUUxVcjlJTHZ5S29GTHUzZURXY0NpaHY4eVoxVjRRZF9ON1d1cG1NQ1Bqbjc0bzVEOU5lMjN3N25TaERMZlBrMG5wVGpYYm1VZzVKdnp3enhWSmN6MlhEMHE3OTh6R3lxR0NqMDVLUE1xLS12UlpONXZEYl81SUZNRWdkc1pzTkYxanRzVnZZU05qbDZQMGJwdXZZbzRYQjItWUZwSVU?oc=5",
+   "published": "2026-03-24T07:00:00Z",
+   "outlet": "Insightec",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "2d7196288f1d8baf",
    "company": "TG Therapeutics",
    "title": "Careers 181 PatientSupport-Mgr - TG Therapeutics",
@@ -48855,17 +48877,6 @@
    "first_seen": null
   },
   {
-   "id": "ff5595468e382553",
-   "company": "Insightec",
-   "title": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor - Insightec",
-   "summary": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor Insightec",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdDJJaV83cmlJT00yNWx1RmJtQkJLbzFQd1A1aURMenVCU1A0YUFaejJSZXpnc0pyUkRCSExrV3Y0YXUzUnh0SXU3dUFQMWRwV3ZsdTRQOTd1Ry1hLWxQeEJkbXVsdHJoU1pkdU5lSjZjR3dxZlF3MnNOdGVmakpFZHVZcjVhZTlSYnFScGVMclN0VXRJM2EtODVB?oc=5",
-   "published": "2026-02-05T08:00:00Z",
-   "outlet": "Insightec",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "40d11825c3981520",
    "company": "Denali Therapeutics",
    "title": "Denali Therapeutics Presents Enzyme TransportVehicle™ Progress Across Three Clinical Programs for Treatment of Lysosomal Storage Disorders at 2026 WORLDSymposium - Denali Therapeutics",
@@ -49882,7 +49893,7 @@
    "company": "Incannex Healthcare",
    "title": "Incannex Healthcare Delivers Transformational 2025 Progress and Outlines Well-Funded Outlook for 2026 - Incannex Healthcare",
    "summary": "Incannex Healthcare Delivers Transformational 2025 Progress and Outlines Well-Funded Outlook for 2026 Incannex Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15VU9vTk9TdDhyZ3B1Zm5iT1lqV3NWOHBmdGZETVVOdnBGanZVaEhQRkx3Y3lrdC1uQzJyZ3BNQ21ad2VYTEtQZ3BfXzMydw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1ZoU0VHUVRaakI2cHRVdW1tR25GdE9ocWppN1ZvNm9BM0MxVmY2emlHZzJzamo3ZnFSeE9fUEdVeHVtajdHQWdWTzA2ZEQ5dFlvV1k1d0ZYWnBUSlg1cUsyTGRmMlFLSWc4SWY1QjFnRDNNTjBxcW9MOVZNcldObkxFOGo2VXZtcWRmcDBUZWI5di12bW5kSVV0ZExrbTF6YktfVFJwRmpTdndoVnBPZDZDcGtUczBQM0ZZY19uNDU?oc=5",
    "published": "2026-01-14T08:00:00Z",
    "outlet": "Incannex Healthcare",
    "method": "newsroom via Google News (site:)",
