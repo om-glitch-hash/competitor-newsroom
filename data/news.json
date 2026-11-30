@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:20:23Z",
+ "updated": "2026-11-30T13:53:46Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,160 @@
  },
  "items": [
   {
+   "id": "eb17a9bade52b374",
+   "company": "Amneal",
+   "title": "Trial status changed Active not recruiting → Unknown: Project 1 Aim 2, Adaptations of the Brain in Chronic Pain With Opioid Exposure",
+   "summary": "NCT05463367 · Ph 2 · Unknown · Northwestern University · Opioid Use, Opioid Dependence, Opioid-use Disorder · also tracked under Merz Therapeutics (Inbrija, ex-Acorda)",
+   "link": "https://clinicaltrials.gov/study/NCT05463367",
+   "published": "2026-11-30T13:53:46Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "e329926f0f0132ee",
+   "company": "UCB",
+   "title": "Trial status changed Recruiting → Unknown: A Phase 3 Study of Rotigotine in Combination with Rivastigmine in Mild to Moderate Alzheimer's Disease",
+   "summary": "NCT06702124 · Ph 3 · Unknown · I.R.C.C.S. Fondazione Santa Lucia · Alzheimer Disease",
+   "link": "https://clinicaltrials.gov/study/NCT06702124",
+   "published": "2026-11-30T13:53:46Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "6acb4509f0d00ff1",
+   "company": "Otsuka",
+   "title": "Trial status changed Active not recruiting → Completed: A Trial of the Efficacy and Safety of SEP-363856 in Acutely Psychotic Participants With Schizophrenia",
+   "summary": "NCT06894212 · Ph 3 · Completed · Otsuka Pharmaceutical Development & Commercialization, Inc. · Schizophrenia",
+   "link": "https://clinicaltrials.gov/study/NCT06894212",
+   "published": "2026-11-30T13:53:46Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "b92a76206cefabc7",
+   "company": "Otsuka",
+   "title": "Trial primary completion changed 2026-10-20 → 2026-10-19: A Trial of the Efficacy and Safety of SEP-363856 in Acutely Psychotic Participants With Schizophrenia",
+   "summary": "NCT06894212 · Ph 3 · Completed · Otsuka Pharmaceutical Development & Commercialization, Inc. · Schizophrenia",
+   "link": "https://clinicaltrials.gov/study/NCT06894212",
+   "published": "2026-11-30T13:53:46Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "51956ccf3274bf33",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne and Zimmer amend agreement to add 2027 purchase requirements - Investing.com Canada",
+   "summary": "NeuroOne and Zimmer amend agreement to add 2027 purchase requirements Investing.com Canada",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTHQ1VDU0MzR4Sm1SdWwzYkRpb1R2NkgwNjhNcjVBb2hnOUxIb3VsYTZFUzcxZS1xZ2NEZk9GQk1ENGRVZlpoZW9UbGJWcVZLMjRDZUhqNDVoS28yXzJ5bUlHbXR3R2VnWk9obV9CLWZfR2VZcUZHTXJRTWk1UGE2eGtjU2N1S3ppNGk2U3lEQmR5dUFERXEtcG83bjZobjJZUEgtREp6aUUyby1KaVZuRS03eDkybmx3QmhPQWFpb2dVQTlqa1UxQlFR?oc=5",
+   "published": "2026-11-30T13:48:02Z",
+   "outlet": "Investing.com Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "1474539cac48e026",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne and Zimmer Biomet extend partnership w... - Pluang",
+   "summary": "NeuroOne and Zimmer Biomet extend partnership w... Pluang",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGJGWF8yOUVVZkFraWs1ck5pX1hyOUJTOHo3UlBFaklBSGs5cTJGSW9yOGd5VHIyUlY3eThlMVRVRjE1b1UyNmdFdDhGdkxmVTdjOWF4bTlJN3RLMU51b2ZVdmlXSVVaVFRxSjBFTFVuNDI5NU1reTVXOU5qY3l6ampkOTdkTVRTSU5XTThMbHJmV1czZGVqVlRMeWdxQS02ZGtkSA?oc=5",
+   "published": "2026-11-30T13:45:21Z",
+   "outlet": "Pluang",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "2e17e309736c6230",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne® and Zimmer Biomet Continue Strategic Partnership in Growing Neurosurgery Market - The Manila Times",
+   "summary": "NeuroOne® and Zimmer Biomet Continue Strategic Partnership in Growing Neurosurgery Market The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPMWFwVnhqZ0V2bVc0aElpUDZ0YnNyNzgzS0owZXFmZnJ4NTV4NWUyaHV6SUJSZW5FQVJjTWp6bFZ0MzFxN0xDUWRQMU80ZVJISnNVdVQ3THA0YWdZcXZJSFUxeXd2Tm9qc2wtUzRURlhxdk9MUmd5aEFBdzhhelZ5RFpvN295ZkJsdG0zOXlrQlR2M2c2bnZCM2NPMGFIV0pVVDlrb0pQODFIQzlGWEZUNE5QYVJCUlFFSGt3UjZRVlZ4WTdEZ3BGT0NIcUYwZU5qYUh4SU1IODhNaHRkdmotamNvam1NNDhkQk1aSENoZEYzcjVH0gH6AUFVX3lxTE4tY3RiUjF6MUtkOXpWZjVfYUQ2VkxsM2xlUWRsLVB3akhjU2VDVGE1YUFiaEE0RDhESkU1QXZPRUZsTE5iVGdFeEgyemNMaFVTR1R4TjBPSGs2czdyOFd5cHgwbFZsYmZnSjd4RGNuY2F2b1kxeFBtcjJvbVVEQXRtcjZXT3RlZWRKb25aOHdxcGJLbFRnX3hxbnpNMjVQaGFhR21XdmZOMkxTeUR1UnVkMV9rY1ZoVHg3LUF1Zlp4S3RfcExTVDhNcFVUY0tzSWk5cENkdVlKSGZMZVVwMlI4eUY2OW9mZTFaeFJ6MGhkNUZ2RC1UU1hZZ2c?oc=5",
+   "published": "2026-11-30T13:45:16Z",
+   "outlet": "The Manila Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "9f378f5591f5d91e",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NMTC: NeuroOne Medical Technologies Corporation filed SEC Form 8-K... - Quantisnow",
+   "summary": "NMTC: NeuroOne Medical Technologies Corporation filed SEC Form 8-K... Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFdndGxhUVIxSktiRkl3em1zTjFqc1R5Zm5BN0dWQlEwM0hMUDVOalNkbVNiTUFwWEJfM19Db1lsWklueWpEODdybGZMbTlBLS1JS05CcGZwUnFfblY4anRoVk5teUgwMUlacGp5REdDU1dQNG9Oek1xSjBVLVRMV2hTVG8xNHo3bXBuUm5kMjZFUWwxMVFVZjBFbVJybnBqVHNMS2l1RmRnUS0wSzJj?oc=5",
+   "published": "2026-11-30T13:31:50Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "8e62e6603deda2d2",
+   "company": "NeuroOne Medical Technologies",
+   "title": "Quarterly minimums for NeuroOne's brain electrodes begin in 2027 and are expected to rise annually. - Stock Titan",
+   "summary": "Quarterly minimums for NeuroOne's brain electrodes begin in 2027 and are expected to rise annually. Stock Titan",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVXJ3cmpKclVlUlRvRUNjQXJ5a3BYNEliamF4QzhJQUZDVnUzT0xsWkZYVnpTLUplNlFYazlhNkdqSmRJU3B3V3ZsNFhPd3dxdi1DeVAzZ3JrQnF2Y0dtbXlDclo2Z21ZcDVqRGxUeG1KelROdldobjZYYm1wQWVxYTNkeUhMZFc0ZnU4SFF2aHRQM3RsNjRGaFZNU2dXSzVWN1hVWEZkM1VnLVNscXVhX2tCdzJwckU?oc=5",
+   "published": "2026-11-30T13:30:00Z",
+   "outlet": "Stock Titan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "00e5c88385f66849",
+   "company": "Alkermes",
+   "title": "Alkermes stock price target held at $57 by RBC ahead of key data readout - Investing.com",
+   "summary": "Alkermes stock price target held at $57 by RBC ahead of key data readout Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdHVHTVZXMTE1QVBwNjdtSzdCN09FV0VhM3BjRE9SMXFvTEkza2dIZVYweTE4akh1dE5BRjkzOTgwc2lGSzVfeEJFSm9NbV81OGZtWDhWOEwtUElENGtkYWc5bDlGM1BzTDhSTVlXN0FyQlEtVVhPWjhOSk5IeW4tdUpvWXFOMFN5M0xzcWNDNE82VEZvQmhRcHlOX1MzNDJseGZJMFRFN1BZM3k1LTdmUzlQUTVodlFIZGlBN29BbGdDUzR2eU1EMk55MA?oc=5",
+   "published": "2026-11-30T12:56:25Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "3d693eaf76142b79",
+   "company": "Johnson & Johnson (incl. Intra-Cellular)",
+   "title": "Johnson & Johnson announces positive topline results for investigational bispecific antibody JNJ-7528 in atopic dermatitis - Johnson & Johnson",
+   "summary": "Johnson & Johnson announces positive topline results for investigational bispecific antibody JNJ-7528 in atopic dermatitis Johnson & Johnson",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNNGxwc1FZNkpDTjVRZm1Od2RuOUtYMF9pdV85MG1oNFYzOXdvN3NrMXZjVzRmVmRRR3ZTeGEwRVhYVXFYNms1Y3ZqdnJrTFAyYkhCMEt3RGFwNGt6ZUJWdnNhV1Vjd2xISU5WNnVUX1E3LVZxNWk5ajBIMUU2aThsaWJkd2ZYd1ZmVjk4Mm5zSEtVMVFRdXBJbzR3VFNaQXNRZ2hOWXB3SUdTV2szeVQ1RFRaYm9iMWZ1MTJhbEVvR3FiNWNDcldRbEZ2a0hJRjNaUkhxeW52bVNxbG9KUnBzSlYtN2ZxODM3ZnRpM3Yydmtra2hiMVRXS1U3VXI?oc=5",
+   "published": "2026-11-30T12:44:53Z",
+   "outlet": "Johnson & Johnson",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "1d8d924b3e92a229",
+   "company": "Filament Health",
+   "title": "Rhelion Life Sciences Reports Second Quarter 2027 Results and Provides Corporate Update - TradingView",
+   "summary": "Rhelion Life Sciences Reports Second Quarter 2027 Results and Provides Corporate Update TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSmtMeW84TFotakd6Vzg3WkNVb3pGTTNzYVA3Um01QnFUWWxPRWZIYVZCSXd0X0dOX09pdnB1akJrR2ZOeURGMEF2Q2ozaTByTDFYRzU4RzhuMDNzQUUxN1BtNXNZRWpwcExlQUdzQXRaTlBFZVdRMFQyb3lseFpTUzRmMTNrVG4xMldJSk0wV3VOTTlHd3VRZ2dHckVPem14aVBLRVlqZTJSd2VqQ3d4QUhGaHJaemoxb2NKMjlIY2tKVk51a09HS2xicWx6ckllYV9DcHRmNGtaZGQ1UkFsZ3JkUkw?oc=5",
+   "published": "2026-11-30T12:25:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "96de1b61dedc65cb",
+   "company": "Amneal",
+   "title": "New trial registered: Effects of Device Aided Therapies on Chronic Pain and Impulse Control Behaviours in Patients With Parkinson's Disease",
+   "summary": "NCT07964008 · Recruiting · Insel Gruppe AG, University Hospital Bern · Parkinsons Disease, Device-assisted Therapies · also tracked under Merz Therapeutics (Inbrija, ex-Acorda)",
+   "link": "https://clinicaltrials.gov/study/NCT07964008",
+   "published": "2026-11-30T12:00:00Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "233aeca710a75fe6",
+   "company": "Tortugas Neuroscience",
+   "title": "New trial registered: A Pharmacokinetic Study of HS-10380 Tablets in Participants With Hepatic Impairment and Normal Hepatic Function",
+   "summary": "NCT07964203 · Ph 1 · Not yet recruiting · Jiangsu Hansoh Pharmaceutical Co., Ltd. · Hepatic Insufficiency",
+   "link": "https://clinicaltrials.gov/study/NCT07964203",
+   "published": "2026-11-30T12:00:00Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
    "id": "3e2f258daaa1cedf",
    "company": "Annovis Bio",
    "title": "Form 8K Annovis Bio Inc For: 30 November By Investing.com - Investing.com Canada",
@@ -1779,7 +1933,7 @@
    "company": "TG Therapeutics",
    "title": "TG Therapeutics (TGTX) Faces A Valuation Test On FDA Acceptance Of New BRIUMVI Dosing - Simply Wall St",
    "summary": "TG Therapeutics (TGTX) Faces A Valuation Test On FDA Acceptance Of New BRIUMVI Dosing Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbW5FQ2cwZXI5ekpFWThRbmdzVU8waHJoSVFxdndMNEh1SWdlNTZKc3N1blpESWFlaGJfQkd1ZHRpMm9tZ0hkRk5obnBrN3diam5UaGRhWmg5TmlvQmtVWS1FZDhNamhxNW54OHhTeWRGc09XN2cwVUR3dy1yd1FFOXFPRE5reGZVbXpkWUNjU21kME5BZ1l0N2Y0bHppcVFpMTNrdGU0ZTRHV09DSVhWWVlkREtVcUNQVk1FR0tKS1NmN2VTeWw2OFBEMGJIcG1MX0xLVENEemRmQUVfNWlreTRJTdIB6AFBVV95cUxPektXOGU2WHotZm45Vkl4RmthcGhLTWM3bEZtb2dxQXUyQU9paW9yaVRUUDhUSXA5NzVIWXhzMjdFRlZfMWVNV0JXdkFKcXRqME44NXlyWGkzVjN0MWpSeHdFZGh4SjZ0NmlPUUJZd0lZNTBNRUd6c0JlS2tZcmxCdHRCYThEdWZHSXNVMGxhaUhzcjJyakJUVkFXRzRGUndaNXZ0OXA2ZFQ1ZGJJcVhyRVNsenVYTGdzX25JUnRBUTVKcExZOGpKSGk5eDBWY1FwaG5zT0plMDllWTM1eVdCbVJsRm5ycGRU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPektXOGU2WHotZm45Vkl4RmthcGhLTWM3bEZtb2dxQXUyQU9paW9yaVRUUDhUSXA5NzVIWXhzMjdFRlZfMWVNV0JXdkFKcXRqME44NXlyWGkzVjN0MWpSeHdFZGh4SjZ0NmlPUUJZd0lZNTBNRUd6c0JlS2tZcmxCdHRCYThEdWZHSXNVMGxhaUhzcjJyakJUVkFXRzRGUndaNXZ0OXA2ZFQ1ZGJJcVhyRVNsenVYTGdzX25JUnRBUTVKcExZOGpKSGk5eDBWY1FwaG5zT0plMDllWTM1eVdCbVJsRm5ycGRU0gHoAUFVX3lxTE96S1c4ZTZYei1mbjlWSXhGa2FwaEtNYzdsRm1vZ3FBdTJBT2lpb3JpVFRQOFRJcDk3NUhZeHMyN0VGVl8xZU1XQld2QUpxdGowTjg1eXJYaTNWM3QxalJ4d0VkaHhKNnQ2aU9RQll3SVk1ME1FR3pzQmVLa1lybEJ0dEJhOER1ZkdJc1UwbGFpSHNyMnJqQlRWQVdHNEZSd1o1dnQ5cDZkVDVkYklxWHJFU2x6dVhMZ3NfbklSdEFRNUpwTFk4akpIaTl4MFZjUXBobnNPSmUwOWVZMzV5V0JtUmxGbnJwZFQ?oc=5",
    "published": "2026-11-29T11:11:22Z",
    "outlet": "Simply Wall St",
    "method": "news search (newsroom not indexed)",
@@ -1905,6 +2059,17 @@
    "outlet": "Webull",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-30T01:35:52Z"
+  },
+  {
+   "id": "23523c7b923cdeb9",
+   "company": "Neurocrine Biosciences",
+   "title": "Neurocrine Biosciences, Inc. (NBIX) stock price, news, quote and history - Yahoo Finance Singapore",
+   "summary": "Neurocrine Biosciences, Inc. (NBIX) stock price, news, quote and history Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52b0QycDJJcTExUU11YktNYmg3MnBFUFFjWUh3VFlfN2NkT3podjc5Q2NVR0JJaTZYbGk4YzVTZjhWUG0xTFljZEl0WjdOWTVOd3c?oc=5",
+   "published": "2026-11-28T14:03:57Z",
+   "outlet": "Yahoo Finance Singapore",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T01:26:11Z"
   },
   {
    "id": "4f812ab99beec64b",
@@ -2158,17 +2323,6 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-28T12:52:17Z"
-  },
-  {
-   "id": "23523c7b923cdeb9",
-   "company": "Neurocrine Biosciences",
-   "title": "Neurocrine Biosciences, Inc. (NBIX) stock price, news, quote and history - Yahoo Finance Singapore",
-   "summary": "Neurocrine Biosciences, Inc. (NBIX) stock price, news, quote and history Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE52b0QycDJJcTExUU11YktNYmg3MnBFUFFjWUh3VFlfN2NkT3podjc5Q2NVR0JJaTZYbGk4YzVTZjhWUG0xTFljZEl0WjdOWTVOd3c?oc=5",
-   "published": "2026-11-27T18:30:11Z",
-   "outlet": "Yahoo Finance Singapore",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T01:26:11Z"
   },
   {
    "id": "2da4727b8a399275",
@@ -4356,6 +4510,17 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVEpXb3NIUFlSa09LRldPeHMtb0RuUXZyWkVMcVE3bllfeThxVFVGejF6WG1VQkZobTJRSlZQMEFsRTBjaS0tcl9seWJ6ektwVVZYX21CUEdMenVyd2Y5am93WnViTnJCWmxPaEZHT3cxdTY3dE52amRqcFlQbXJ0WS13T2UwYlZxajE4OUtycXA0X25GZ0xxZXlRNDJvVV9CMnRUYXRhVVM0RGtWT0UxdktQTll1eURj?oc=5",
    "published": "2026-11-24T19:07:25Z",
    "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "dff51f2fdb3dd608",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics Stock Soars After FDA Accepts BRIUMVI sBLA - Benzinga",
+   "summary": "TG Therapeutics Stock Soars After FDA Accepts BRIUMVI sBLA Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeUdQUlRzWklMN3JlUzgwcVk4eXlLakRxSGdsXzlyeUdWOHZ2MnVJcTk4NG9ydG9JMk40TFo5N2o0a3pNTlVWc2hONkNORHItemZYSFJucDZ0ekJmNjM3cnZjSnhLR0k2dkMtYVdtYzRieFFpdUhkTjdFUG9lSDNuZDlZRVpTbl9kNzBadmpyZFBPVi13SEdUdHVBUmhqOEo2aDFBRjBfX2JmekwwZ1N2ZFQwWTU0MkZJSVBF?oc=5",
+   "published": "2026-11-24T19:07:25Z",
+   "outlet": "Benzinga",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -8485,17 +8650,6 @@
    "first_seen": "2026-11-19T17:13:38Z"
   },
   {
-   "id": "513fe200d129cf24",
-   "company": "Gain Therapeutics",
-   "title": "Gain Therapeutics completes 12-month Phase 1b dosing of rexaceract in Parkinson's - Dealroom",
-   "summary": "Gain Therapeutics completes 12-month Phase 1b dosing of rexaceract in Parkinson's Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTJ0NmFWLWNMeDdWQVZvUmVLbndaWU12ZjdycDRYWF9KTlFNODktNkNKcDVBdlZOZkxIck1xQ19ONUl3NzhtdTEyUnlMaDZELXFrUTdFZi1FMnp1MzBPWjI3QmZta3dpS3B1VHlwS1FMSkhkUU9yb3RkWUU0Sk1HR3FtSEhQOC1WY2lqMHdzNGlac1h0Y0tSZ2dUdzJydkZiTVk0V04xZ0NnMHc4WE8taDJha0wwdw?oc=5",
-   "published": "2026-11-18T07:24:43Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T01:26:11Z"
-  },
-  {
    "id": "ebbe1cb3a86c04a2",
    "company": "Alterity Therapeutics",
    "title": "Alterity Therapeutics Limited (ATH.AX) Seasonal returns chart - Yahoo Finance UK",
@@ -8538,6 +8692,17 @@
    "outlet": "Helus Pharma",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "513fe200d129cf24",
+   "company": "Gain Therapeutics",
+   "title": "Gain Therapeutics completes 12-month Phase 1b dosing of rexaceract in Parkinson's - Dealroom",
+   "summary": "Gain Therapeutics completes 12-month Phase 1b dosing of rexaceract in Parkinson's Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeTJ0NmFWLWNMeDdWQVZvUmVLbndaWU12ZjdycDRYWF9KTlFNODktNkNKcDVBdlZOZkxIck1xQ19ONUl3NzhtdTEyUnlMaDZELXFrUTdFZi1FMnp1MzBPWjI3QmZta3dpS3B1VHlwS1FMSkhkUU9yb3RkWUU0Sk1HR3FtSEhQOC1WY2lqMHdzNGlac1h0Y0tSZ2dUdzJydkZiTVk0V04xZ0NnMHc4WE8taDJha0wwdw?oc=5",
+   "published": "2026-11-18T02:15:59Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T01:26:11Z"
   },
   {
    "id": "3597fbb82c354a30",
@@ -23753,6 +23918,17 @@
    "first_seen": null
   },
   {
+   "id": "34c46947e6f2cff8",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Eyes First FDA-Approved Delayed Sleep-Wake Disorder Drug - Benzinga",
+   "summary": "Vanda Eyes First FDA-Approved Delayed Sleep-Wake Disorder Drug Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU0tnMzEydGVfaGRZYkhjVXJhVmtkMGtuRkdqUDBzWF9TTnEwWVZjUkFPRXR6LXlfOUdNVEdFVXU0QTVOczNYQWhJc1NpZG9ZUGZlNHE5RUtNb1o2ajJDS2NtbktnMFdUc0dnRWF6c2ZlNFFIaWNxTndoMGphbXhjcFp3UnRXMmlnamFqQ05xQ3paTC1yU2xhN1czOU5qaU1sYjRSWjBwcVc1YzMxRFhYdy1xVVA3anFyNEdn?oc=5",
+   "published": "2026-09-30T07:00:00Z",
+   "outlet": "Benzinga",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "b7301a3802afac20",
    "company": "Sensorium Therapeutics",
    "title": "Two Investigational Paths in GAD: Company-Reported Results on DT120 ODT and SNTX-2643 - Psychiatrist.com",
@@ -27453,7 +27629,7 @@
    "company": "Incannex Healthcare",
    "title": "Incannex Healthcare Provides Corporate Update on Clinical Progress, Intellectual Property and Capital Position - Incannex Healthcare",
    "summary": "Incannex Healthcare Provides Corporate Update on Clinical Progress, Intellectual Property and Capital Position Incannex Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUF9PbUoyalctV0xFRjQ4SGpHSjBOcUlEVFVtSnN3dGR0UGctYlNoeWJmM1JSTE9JZ1g2bktFVWlyWW4tc3VLTTd5c0x1V3VSdm1kbVRiYlMtRUNabXhIQVV3alNxTWFwSXZ0emxxZUJhdkhMdll4by1yVGZnVTVuNlRrTm93M0h2S1NoeFN1cnVtb2JjVUc3eGtUQzZIbFJ0cmJwNlFTU2g2Vktxc2tvRXVZRWs4czI1WDZOSEFNWlM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DMlBhd0dRbVVTdWxMbUVPczd5RUhnUEJ1cDlyOG4zenFqTzlFVEFIRWhueXdmRWxQQ3Ewa3R3c24wMERHejRUVXAzNF9JQQ?oc=5",
    "published": "2026-09-09T07:00:00Z",
    "outlet": "Incannex Healthcare",
    "method": "newsroom via Google News (site:)",
@@ -30261,6 +30437,17 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPS2lLWE9EREF4UDlURlR0UWNSTmVoTll3V0hETW5nSXlsTVdCYk85Ul83MFJSbW0wUEhBNmx4a0dIYmlyc3dxc1pGN2Q5cXU3YUpOeWRfbnE1U0ZqY0kwSWFudnhOSE5rcnQ2TGlIUjBnVVZtTUxESzRRd2ppeVp3UUNaOTEzOHF4ZnBtM2RNY2JRX29ZVUYyQ0ltOA?oc=5",
    "published": "2026-08-14T07:00:00Z",
    "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "f931bec95a61d6ea",
+   "company": "MapLight Therapeutics",
+   "title": "MapLight bags USD 150m after muscarinic schizophrenia Phase II win - AllSci",
+   "summary": "MapLight bags USD 150m after muscarinic schizophrenia Phase II win AllSci",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPODlCLXVnemdwQS00VU5mcXE0djZUenNYdUxfQU5LdWFRTWJ5UFoyNlJxaXdTb24wbkd6NFhTWTFDYkI2STlrb2szeFB0RUNPVG5NcXRORUl0R2x6ZmYxdUNOR1p6X3lyZmtRQjk4QzZhZlZ5N1NRd3k4c1RhdFhBM1RsNzk0R1JITlE?oc=5",
+   "published": "2026-08-14T07:00:00Z",
+   "outlet": "AllSci",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -44950,6 +45137,28 @@
    "first_seen": null
   },
   {
+   "id": "5768f8c6ffd17eec",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics (ATHE) director reports significant option holdings - Stock Titan",
+   "summary": "Alterity Therapeutics (ATHE) director reports significant option holdings Stock Titan",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUnc0ZzIwMlpmc0F6MTQwazVtS3VjSmpUdnN1bFU1R2hIdEtEcTZoUFNZbE5rS1JaUDY3ZDlxSFNxY1RkbG1zelhRclhlVHhOMUpObDFQdkh0MGRiWHZoYkZVakpVeDhUdFMzaE5Gb2ljTERjSzJDeDFQc3c5MEhjRncxZlJ4YTF6SVlRalM1ckdzSGQzY0xGcERla0JzTnNNdzBIODJ1ajhGV0JEZENxelVUbWFSV3VyTFo1MUhmcEJWM25XYnZZQmZTaw?oc=5",
+   "published": "2026-04-10T07:00:00Z",
+   "outlet": "Stock Titan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "8aa03fcdfc1c5309",
+   "company": "Alterity Therapeutics",
+   "title": "ATHE (ATHE) director Babarczy files initial insider Form 3 disclosure - Stock Titan",
+   "summary": "ATHE (ATHE) director Babarczy files initial insider Form 3 disclosure Stock Titan",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPNDJPdWRpRXEzYzY5ZGNRZDE4bUhYc1JqQ3NHOC02RmEtSVh3NVNpNktDOF9mUTBwSHhsZ2s4TDJ4QnNNT1YwZ0ZuNlFOeGNCSk1oS09jRHViUV96UTM5bmpjc21zakZ5djhUckxndGZvbmoyMHJlZUktd2JEWlNvWEdzY2Z2emh5TjN2U3RuRnhWTkowTWNvSjBFQzVkMlNBTnA2dk5LMTlXTEZMN1ZqYldlTlNpS1ljWkMxTm5BdDZxTHU4eXVtT3VXQQ?oc=5",
+   "published": "2026-04-10T07:00:00Z",
+   "outlet": "Stock Titan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "c3f912760927ecb2",
    "company": "Spinogenix",
    "title": "Spinogenix’s Fragile X Syndrome drug shows normalisation of brain function",
@@ -45320,6 +45529,17 @@
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcW5QS3pBMVo2NEgtMmhNMHljNTNsMlFqcmhsNjBLV0FWUVlMMkJfS0xaVXJtNFFIWTJrNVVsejJfMUZzNWJlWWcwb3I1MW9MTDhmLU8zR3Y2b3IxeTNaTHlpcmNpeWlGMlFhNGhvcE1qMGQwaUh5ZDJGOHVVRGFTY3BNcElzWUk0dzBfcjBzdHRkcm5GSWw0bzQwT0JCeU9ZcWRxVmdOYXJFbnYxMXNGZFVUYw?oc=5",
    "published": "2026-04-02T07:00:00Z",
    "outlet": "citybiz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "1eb3b1ad630b2997",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio - The Pharma Letter",
+   "summary": "Annovis Bio The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqX1lON2hLY1ZVMmZqaHJyemlISWt4Y20xWlptVVA3VzNrV3pKbmVOU3BETUZxWVdqOS1pdXJyalQtVkhXdEs4eEtUcTVQbV9WUk9KSUh6REZmOVYwaW9mQU80aEJGZUct?oc=5",
+   "published": "2026-04-01T21:30:18Z",
+   "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -46520,6 +46740,17 @@
    "published": "2026-03-24T07:00:00Z",
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "ff5595468e382553",
+   "company": "Insightec",
+   "title": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor - Insightec",
+   "summary": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor Insightec",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1BrUTdrNjgxQWRqMDNEZVNrbVFYUFVzSnZuR1BxUUxVcjlJTHZ5S29GTHUzZURXY0NpaHY4eVoxVjRRZF9ON1d1cG1NQ1Bqbjc0bzVEOU5lMjN3N25TaERMZlBrMG5wVGpYYm1VZzVKdnp3enhWSmN6MlhEMHE3OTh6R3lxR0NqMDVLUE1xLS12UlpONXZEYl81SUZNRWdkc1pzTkYxanRzVnZZU05qbDZQMGJwdXZZbzRYQjItWUZwSVU?oc=5",
+   "published": "2026-03-24T07:00:00Z",
+   "outlet": "Insightec",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -49251,17 +49482,6 @@
    "first_seen": null
   },
   {
-   "id": "ff5595468e382553",
-   "company": "Insightec",
-   "title": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor - Insightec",
-   "summary": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor Insightec",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdDJJaV83cmlJT00yNWx1RmJtQkJLbzFQd1A1aURMenVCU1A0YUFaejJSZXpnc0pyUkRCSExrV3Y0YXUzUnh0SXU3dUFQMWRwV3ZsdTRQOTd1Ry1hLWxQeEJkbXVsdHJoU1pkdU5lSjZjR3dxZlF3MnNOdGVmakpFZHVZcjVhZTlSYnFScGVMclN0VXRJM2EtODVB?oc=5",
-   "published": "2026-02-05T08:00:00Z",
-   "outlet": "Insightec",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "40d11825c3981520",
    "company": "Denali Therapeutics",
    "title": "Denali Therapeutics Presents Enzyme TransportVehicle™ Progress Across Three Clinical Programs for Treatment of Lysosomal Storage Disorders at 2026 WORLDSymposium - Denali Therapeutics",
@@ -50278,7 +50498,7 @@
    "company": "Incannex Healthcare",
    "title": "Incannex Healthcare Delivers Transformational 2025 Progress and Outlines Well-Funded Outlook for 2026 - Incannex Healthcare",
    "summary": "Incannex Healthcare Delivers Transformational 2025 Progress and Outlines Well-Funded Outlook for 2026 Incannex Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1ZoU0VHUVRaakI2cHRVdW1tR25GdE9ocWppN1ZvNm9BM0MxVmY2emlHZzJzamo3ZnFSeE9fUEdVeHVtajdHQWdWTzA2ZEQ5dFlvV1k1d0ZYWnBUSlg1cUsyTGRmMlFLSWc4SWY1QjFnRDNNTjBxcW9MOVZNcldObkxFOGo2VXZtcWRmcDBUZWI5di12bW5kSVV0ZExrbTF6YktfVFJwRmpTdndoVnBPZDZDcGtUczBQM0ZZY19uNDU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15VU9vTk9TdDhyZ3B1Zm5iT1lqV3NWOHBmdGZETVVOdnBGanZVaEhQRkx3Y3lrdC1uQzJyZ3BNQ21ad2VYTEtQZ3BfXzMydw?oc=5",
    "published": "2026-01-14T08:00:00Z",
    "outlet": "Incannex Healthcare",
    "method": "newsroom via Google News (site:)",
