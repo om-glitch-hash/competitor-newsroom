@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:53:46Z",
+ "updated": "2026-11-30T14:59:11Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,17 @@
  },
  "items": [
   {
+   "id": "829252c3dce8dcb7",
+   "company": "Filament Health",
+   "title": "S&P/TSX Venture Composite Small Cap Growth Stock Rhelion Life Sciences (CN:RHEL) Trends Today as Q2 2027 results and corporate update following its first full quarter operating Filament Health - kalkine.ca",
+   "summary": "S&P/TSX Venture Composite Small Cap Growth Stock Rhelion Life Sciences (CN:RHEL) Trends Today as Q2 2027 results and corporate update following its first full quarter operating Filament Health kalkine.ca",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNcXZVai1RRWVaSjVUWDY2MkNYUVZsRF9nMmQ2bnRBdjh6T3JnVlVicU00YS02a1lDX2lHYlh4TVFxbEp6NWd0WE1QVDE1UmxwaGQ4UzYwOExBcjJoT2tlSWw0TThzcC1SWHdaa0ZVNm90Smc3SlhkaVp0bzg0ejVwdm9NRVhTMXJ4QS1DMGxMR3BQZlI5VkdMbTd6Qjg0WmxqZk1tLVU3QTZrMzNVbDFvWWY0SHc3QXRBbWJBVW1nY0h5VXRIaXpWQzNXSUR0OVpremJJaXNabU84aUJYVEVvY2xwY3ZrNmdxSEFyWWpjYU9HUkFTWGFPYWxjRENNVktGVkxnR3lfNldkZ3ZvRGVEZU1tUzE5Q2dOYmtoNVBZSlA3MWFfYU9hcTRnOFlSOS1NbFpVMEVSbjZxLXZiYUJhdlhoMS0?oc=5",
+   "published": "2026-11-30T14:25:00Z",
+   "outlet": "kalkine.ca",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-30T14:59:11Z"
+  },
+  {
    "id": "eb17a9bade52b374",
    "company": "Amneal",
    "title": "Trial status changed Active not recruiting → Unknown: Project 1 Aim 2, Adaptations of the Brain in Chronic Pain With Opioid Exposure",
@@ -2213,6 +2224,17 @@
    "outlet": "Mugglehead Investment Magazine",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-27T22:39:29Z"
+  },
+  {
+   "id": "2112cea389f6dba8",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio gets NYSE notice after 30‑day average share price falls below US$1 - Mugglehead Investment Magazine",
+   "summary": "Annovis Bio gets NYSE notice after 30‑day average share price falls below US$1 Mugglehead Investment Magazine",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00M1QtTEpCQlRvS0xIa0cxUXhheGtYcjRHeThOWFVUNGpPODlUSnhqZEc2aDNIVnZQNGpfd1RJYVhFdHFOMVhZOHdoc0ZKSHpJdlV5UFcxcU03ek5iaWhzclBoUDUySmJKQzVvbXBGbW9pRWJ4bnYw?oc=5",
+   "published": "2026-11-27T22:22:02Z",
+   "outlet": "Mugglehead Investment Magazine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-30T14:59:11Z"
   },
   {
    "id": "2001756fbca8a506",
@@ -6241,17 +6263,6 @@
    "first_seen": "2026-11-22T05:27:34Z"
   },
   {
-   "id": "e95e3fd188a1ecfb",
-   "company": "International Stem Cell Corp (ISCO)",
-   "title": "International Stem Cell 3Q 2026: Revenue $147K, EPS $1.4 — 10-Q Summary - TradingView",
-   "summary": "International Stem Cell 3Q 2026: Revenue $147K, EPS $1.4 — 10-Q Summary TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd0t5N3BmMGVuaHdnVHRWeUtZdThibTBWUnpNS3BBSzVRMGRicDctRmM0TmdZNUNtM3ZPMzIwZ1BXQkJ6Q1IxaHhhR1BOaGpRTmZjVmZTcUFuUFI0MTgwY0l6R3RFMzdrcTRzLVBDcnk1eTFVaWptclItT2pGdjN1WjgyN3U3MGNmUWhRbFRXS0RHZTBfNjduSXh5RE8wRnpvVmJ2LTNKSW1HbTVRN3hUVGNJeFFVazZwN1VhekYtajhWOGdyQlE?oc=5",
-   "published": "2026-11-20T22:21:00Z",
-   "outlet": "TradingView",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-20T23:15:33Z"
-  },
-  {
    "id": "593491affc6a3db1",
    "company": "International Stem Cell Corp (ISCO)",
    "title": "Management says a unit sale lifted substantial doubt about International Stem Cell (ISCO) staying in business. - Stock Titan",
@@ -6789,6 +6800,17 @@
    "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T01:26:11Z"
+  },
+  {
+   "id": "e95e3fd188a1ecfb",
+   "company": "International Stem Cell Corp (ISCO)",
+   "title": "International Stem Cell 3Q 2026: Revenue $147K, EPS $1.4 — 10-Q Summary - TradingView",
+   "summary": "International Stem Cell 3Q 2026: Revenue $147K, EPS $1.4 — 10-Q Summary TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQd0t5N3BmMGVuaHdnVHRWeUtZdThibTBWUnpNS3BBSzVRMGRicDctRmM0TmdZNUNtM3ZPMzIwZ1BXQkJ6Q1IxaHhhR1BOaGpRTmZjVmZTcUFuUFI0MTgwY0l6R3RFMzdrcTRzLVBDcnk1eTFVaWptclItT2pGdjN1WjgyN3U3MGNmUWhRbFRXS0RHZTBfNjduSXh5RE8wRnpvVmJ2LTNKSW1HbTVRN3hUVGNJeFFVazZwN1VhekYtajhWOGdyQlE?oc=5",
+   "published": "2026-11-20T08:00:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-20T23:15:33Z"
   },
   {
    "id": "9354da7e88682c43",
@@ -36025,6 +36047,17 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZEJMdW8yTXkxX2xDc1I1LXdOVUlHQ0tyMDRhcXNiQmotLUlCUGx6NzdlRm1FNVd1VWZWUFJpcjRzaXNZSVJXZ09vZDhMVjZRc1RmZmZVSkhqVXR4V3ZVRVVVRWFsVU1pWld5T3RXbFlmYXRqZGNYay1CUk5fY2REMlYwdzU?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "Financial Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "28ecdefe2e018895",
+   "company": "AtaiBeckley (Atai Beckley)",
+   "title": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions - PR Newswire",
+   "summary": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPaFBnWWZZNFc0NjRKbll6YjVJazJ4RWtueG9EVzlFc3pUdk5PTndXQmNlZTlvaWNJNmNQMXBYWkt4bzg2anRoX2J1YjRHSjVJaDFidkMwM2ZVaUZfQkFBcGtkUzVjcE9famx1ZHNGall6bnIwaG9qbnE1MC1ONU5CeTVuSzdfd19XbHd5alRhejlCOWp0NEpZakpsQkt2cEtYSzVNM2pzOG8zOEZoNmY5alhZZE04Rzh6ajU0Y1NZc285ZDlJVEVMRTNkUUN1dzIwbmctanlOY3REdV8tcXp1dUxtODEyTEs2am8zcW9uZzJHX01IUGhVRTBIcEtSVlh6ejNIRDhR?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "outlet": "PR Newswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
