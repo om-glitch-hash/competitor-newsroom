@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:21:29Z",
+ "updated": "2026-12-01T16:28:11Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,17 @@
  },
  "items": [
   {
+   "id": "dcadd3214fa6b7c0",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics at Evercore ISI HealthCONx: BRIUMVI sales top $1 billion - Investing.com Canada",
+   "summary": "TG Therapeutics at Evercore ISI HealthCONx: BRIUMVI sales top $1 billion Investing.com Canada",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdWlUNFF2eldxLXhSTi1ZdHExU29FN1JWNy1wbWE1VWEwSFl4YjZ2WWlobk1QSWg4WEZvYU15Y1RfU0FTaWEzOERpb0Ryd1J4Skw1RVRDYWhDZG1ONmZzblg0bER0d0NYZ3ZqWVVqUkJON2o5bzJkdGtZeERiblhkT0JidHZwZjh5OVNqWmFIcE9XaThfMmlpdGkyUkc0OF9wNDNtcnhWOHBxaC1IVzAwRzFXMWctRW40d1JPSDNhQzFtRlhHc0dOZ0E0UQ?oc=5",
+   "published": "2026-12-01T15:47:42Z",
+   "outlet": "Investing.com Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-01T16:28:11Z"
+  },
+  {
    "id": "9ebe5a4d9d6ad871",
    "company": "Insightec",
    "title": "Trial status changed Active not recruiting → Completed: MR-guided Focused Ultrasound Plus GCase",
@@ -1718,6 +1729,28 @@
    "outlet": "Benzinga",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-01T14:21:29Z"
+  },
+  {
+   "id": "b4625aab471a05a1",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals at Evercore ISI HealthCONx: launch nears - Investing.com",
+   "summary": "Xenon Pharmaceuticals at Evercore ISI HealthCONx: launch nears Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUm9DYXpYOXI1bk1IWFZhOEpUUXRVcGJaaGU2NUZvQTVrWW5jTk9adlJiY0VpTUlscmpKSWZhTXVTRWFCMC1BT0o0Q3UxM0NkeXRMYXhhQW40Sld2Y2ZEOER3T1JHRUNkdjZkcFBGTmxXVFA3eTVDMHd0UUE0TkVfdVN1RUtpYnpockwxdkpHRmRFYWlKeUFkOWVWN1ZIM2hnS3Z3RzI5Q3BSSjMxenhlVlp6VG5ZZlFE?oc=5",
+   "published": "2026-12-01T13:46:38Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-01T16:28:11Z"
+  },
+  {
+   "id": "5ca80963188e5576",
+   "company": "Xenon Pharmaceuticals",
+   "title": "XENE: Azetukalner’s MDD readout and seizure launch preparations lead a pivotal year - TradingView",
+   "summary": "XENE: Azetukalner’s MDD readout and seizure launch preparations lead a pivotal year TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbU9TdFl1M3VDUzY3a25vM0tnVDZiZV9iYUZhRGlrc1BRZnl4MllSQUt5cWxyekdmSHhXOUNVcDRfR2l3a1UxZnRoZENvdlhsdklrNjNmM2ExSVNQcDZmV2tpVURUN2R6dHVMMVRPdDlheVJieDNjVUhhaXlDUFRyQ2dreUhBREFOR3p5ekZpLWZ2NjBNNE5zRmFMQzItUGVWZ0pGOG12c0NhMHFPOTZER2ZWMTA1UlRNMUwtQzg2ejFtaUhuRHN5T2w4M0VMSTFaZkZ1d3RpNEhiazU3UnBpbHNmWUN6UUEtRFkydGtrbS13ZU1VaUV2Ry1HUDloUQ?oc=5",
+   "published": "2026-12-01T13:44:53Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-01T16:28:11Z"
   },
   {
    "id": "c4849d99a4e3e0fb",
@@ -1806,6 +1839,17 @@
    "outlet": "Investing.com Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-01T14:21:29Z"
+  },
+  {
+   "id": "d2578061b5fd4d61",
+   "company": "Rapport Therapeutics",
+   "title": "Rapport reports sustained seizure reductions and favorable tolerability with RAP-219 - TradingView",
+   "summary": "Rapport reports sustained seizure reductions and favorable tolerability with RAP-219 TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcUpXeHRSY29MMHB5YnpmTTJBNnNCNG9NbUtzY080YlFIdlNDV3pMQzNZMC15Mnp6VkNpM2JuLUtibkRXWk1KS0dRWloxWkpUX1lUZnRVZnA2YU9vUF9FY2JoSGhfMXFWeTlGZlRLTEhQelZkTklteFZHbXNielVyeWs3aWNRNnZIenM5OXpjRnFNN2ZuUmttYXFzalJ1bUdfUk9uUXJKV2NFZk5oYjA1NC1mbGdOLVNtSjE0WEFRZjgzcmtobXB6VnptSERUV0xuQ2lzUk1mR1ZEZUpULWQ0?oc=5",
+   "published": "2026-12-01T12:33:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-01T16:28:11Z"
   },
   {
    "id": "0687d3ce587f9ce5",
@@ -1951,23 +1995,12 @@
    "first_seen": "2026-12-01T09:57:56Z"
   },
   {
-   "id": "5b2021fc845d5d73",
-   "company": "Novartis",
-   "title": "Sales Representative - Neuroscience - Ontario Northwest - Novartis",
-   "summary": "Sales Representative - Neuroscience - Ontario Northwest Novartis",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUTJhN0o3b1NFaXBwNVNGT0JBMFR1eERSaXphMGVDUW5xbWV4NjNpby1KUFhlR1FQNWljUDBvcFNwUF8wUjlhdHpjOEE5dndTVXFyeDdadDBnOFdHbV9xdGFwS29fQkVad0IzWkpkeWlKZzhmdTVFSVctZFctMnNZSmQ3Z3NwYVJwOFFPOUhtYzlKMG44XzIxVmQyN1BTdS0xbHcxLUZoM2wyeGdLZWxXdHRhZmlVcW55bGY4ZmZHZGVLbGI3SkFkag?oc=5",
-   "published": "2026-12-01T05:28:35Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "3b843ef869cb5844",
    "company": "Novartis",
    "title": "Therapy Area Head - Immunology & Neuroscience - Novartis",
    "summary": "Therapy Area Head - Immunology & Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcS1ER0xWNk5PdDkxTnpNWVExRTNLNmRIVTBKbEVYOXhBVGkyMEhuNG9NR1FXbHJWNzUtVzBUcllhTy1TeVF1VEZONnNFdUVCd2pUX29Pby1uNmw0cHplMFlGM1JJOGRDeFo4dUtMRk9fcGZvSFdSTzBwdUZtWm15ZWtEQjFvazRrdUJBUndJWTB6dVBhYUV4Tmo4eGxHLTc3b19GWldNemF0NWphcnFETDkydTJzb3NNbG5r?oc=5",
-   "published": "2026-12-01T05:11:51Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPR196UHNsTWJkb3dXR0ludmNpb0JMWGctNjZRR1U1dlN2UVk0QVB0LUVpR3FBUTFzTDVoVkxtSV9oY0sydDFlLWtPcmdkOUJhRVc3clJZTHEtTFh0bnhTel84TGNJZGlNUlFEQ1ZvYnZYSDZ5ZXE1VHpiWjBiRnA3aGZVS3BwaVRFcjgzNEJFN3ZvcVAxdG4zd1Zrb1pQRU1IOXFQUjZaYnlFYUxjRXQ3VlpjTXdDdHRhTXVj?oc=5",
+   "published": "2026-12-01T04:53:10Z",
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
@@ -2193,17 +2226,6 @@
    "first_seen": "2026-12-01T14:21:29Z"
   },
   {
-   "id": "09dc9da2ee08778e",
-   "company": "Novartis",
-   "title": "Neuroscience Territory Account Specialist – Albany / White Plains - Novartis",
-   "summary": "Neuroscience Territory Account Specialist – Albany / White Plains Novartis",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNkJHWkVmaWxhalhBQ0wwMkJFTng5S0NwWmM0MHFMMXlSRlZJblNkTmpqVHVtSTJHUjQ5dW92bW1HVDgxOHpCZUtfQVdZNUhrbjMwQXZ6SWN2S1FLV3YxSTJUU2NUZ3J0UEpUMy00LS10MS1zU09GZDdLUFN1ZzM2d0VfWUFrVUpEbzNvQlRnMTRmbTl2cl9wczQ3bTJDOHFvU3hXZE5NTHFMcnN0c3lodFM3RTV0QUkyd1R6M2k3S2xlN2VLTnNaYkVoU1BpR0tYaFFjenZ3?oc=5",
-   "published": "2026-11-30T22:55:43Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "a3be86f01408c186",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics Inc (19X.HA) Recent Insider Transactions - Yahoo Finance - Yahoo! Finance Canada",
@@ -2213,6 +2235,28 @@
    "outlet": "Yahoo! Finance Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-01T12:05:34Z"
+  },
+  {
+   "id": "09dc9da2ee08778e",
+   "company": "Novartis",
+   "title": "Neuroscience Territory Account Specialist – Albany / White Plains - Novartis",
+   "summary": "Neuroscience Territory Account Specialist – Albany / White Plains Novartis",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONW1RZWtwbHJxU1dNTUVFc1ROXzFibWtVYVRhdm1XcTVoa3FoYko2WEdOTnpURk1lQ0c1eFNwdTd0YmQwQXNwVnBnNENCZDh0MEtfc1J2OEViLWE3XzN4azlFVnVnRjk4TzcweEJjVDJKX19iSk04YmlUd2NFT2IxQjA4VnpMdkdiR2twaWdJcjBJQXk5RmRORFp1ZFdmbmZJMnVidEI5MEczWlU1bkcyWm1GZlA4S1lzUVJNRThtMlJTM0ZzVUZGVXJLaV8xazZpNW9NMF9n?oc=5",
+   "published": "2026-11-30T21:55:14Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "5b2021fc845d5d73",
+   "company": "Novartis",
+   "title": "Sales Representative - Neuroscience - Ontario Northwest - Novartis",
+   "summary": "Sales Representative - Neuroscience - Ontario Northwest Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZk56OF9wWU5VZmpTOVplcUJhVWlzRWFKazVJeVVIX2RGdXV2WkEybUFTLVA3akZzMEMydHkySk9UcnRiSVFOZVMzQVB5NTVOdjU1djRIOGFlV1dhdUpDUTNmN3hCS0l5NkFrbW96aFhTNmgzdEdRZ0hoOW1lUURpQWZNblFMaTc5Q0U1MzVQdGpXbXdoYlFaZy1hSEotcW5XcmlPTEZFZnpqc1JiT0Fwd2VKZkZzSEJkQTBVR0VZUDlQN1dZbW5vdzhn?oc=5",
+   "published": "2026-11-30T21:31:23Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "fd356666a0fac0c9",
@@ -2461,7 +2505,7 @@
    "company": "NeuroOne Medical Technologies",
    "title": "NMTC: NeuroOne Medical Technologies Corporation filed SEC Form 8-K... - Quantisnow",
    "summary": "NMTC: NeuroOne Medical Technologies Corporation filed SEC Form 8-K... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQjFKWWFCbWlQY0d2UlBmUXg4WEZ6bmJqeFl2VTJXaE5qdGhTaVctclRpRlJNb1dHV29neVZlcG5yVVpWZ1dKMUxKaXZ3aGhpRWJIeElHMlhqazRyeHVjZnExVGR4SlYzR05BUXR3WjBUNzhfMUdaaW16eUJVRFNvZVREU2JQc2toVXM0dHU5OENpN2s3cWZqNXlZNWlNZXFSd0w1UExfNE5JcTliRWZoaFpLZ3c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFdndGxhUVIxSktiRkl3em1zTjFqc1R5Zm5BN0dWQlEwM0hMUDVOalNkbVNiTUFwWEJfM19Db1lsWklueWpEODdybGZMbTlBLS1JS05CcGZwUnFfblY4anRoVk5teUgwMUlacGp5REdDU1dQNG9Oek1xSjBVLVRMV2hTVG8xNHo3bXBuUm5kMjZFUWwxMVFVZjBFbVJybnBqVHNMS2l1RmRnUS0wSzJj?oc=5",
    "published": "2026-11-30T13:31:04Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
@@ -2576,6 +2620,17 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-11-30T12:20:23Z"
+  },
+  {
+   "id": "9cc5fe7a7a079da6",
+   "company": "Annovis Bio",
+   "title": "Form 8K Annovis Bio Inc For: 30 November By Investing.com - Investing.com India",
+   "summary": "Form 8K Annovis Bio Inc For: 30 November By Investing.com Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONFcwdlJ1bEY4dkRpX3pyeGZiRWkta3luY2FlUFRHdVVqYWZibkFVNUlDdVV3MUxOeTloVE1oYjJrak1ObEtVdmM1TU0wZjNDUmc5ZkpOc3JiRkI2bGFMYXFzYnd5dlR4bUFWNGpsU2ZYMTlXMllUbEpmbHk5YTI0WW5UN3hwVEoxSm9KTFhYUDRBcjdjSTdfVVZWRXBFQWct?oc=5",
+   "published": "2026-11-30T11:20:47Z",
+   "outlet": "Investing.com India",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-01T16:28:11Z"
   },
   {
    "id": "d2b1fc9d20e5a519",
@@ -2752,6 +2807,17 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-29T11:21:11Z"
+  },
+  {
+   "id": "7480e82e2c8dde4e",
+   "company": "Novartis",
+   "title": "Account Manager, Neuroscience - Novartis",
+   "summary": "Account Manager, Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTDl4cWEza19XYm5BYm82SmNyemtCZFQ1T3JVYlZXNGxzY3QyZVdQNWVvVS1lbUhPa043MnQ4bHlocXplUzVQNkVGdmdPdDM2dU1zVVNPQVpJb19aS1BjdTRuM1RkQWhDalQzSmp0YXl3YThhZ3RwMTdZRWR6VFYyZ0ZTSDFwclE0MHVMQjRmYUJ4RVZneTROM3h0cTk0Z0ZhU1hCR3hWVlZPZw?oc=5",
+   "published": "2026-11-29T08:00:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "6ce950cc2f17e5a9",
@@ -3643,6 +3709,17 @@
    "outlet": "Yahoo! Finance Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-27T22:39:29Z"
+  },
+  {
+   "id": "df3b7318ee245189",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio, Inc. (ANVS) options chain – Yahoo Finance - Yahoo Finance Singapore",
+   "summary": "Annovis Bio, Inc. (ANVS) options chain – Yahoo Finance Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd0ZpOEMtb2F2aXZfRENWQ0JvZzZiTUIxRU4tZVYwZnJXMjFlWmQza2ZwNUMwOE1Jc0xHY2tGZ0pMWGwzczhIeFNhczJucEljTGs4elY2XzlkRTRwc1BiUUxZWmpHUE1qX0hISnVPVk9hdUJXTkNybW9vYkREa0Z5TmNyMFpGemVRMVBId1BISjA5dw?oc=5",
+   "published": "2026-11-27T02:04:42Z",
+   "outlet": "Yahoo Finance Singapore",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "d4b130c63d17a66d",
@@ -11015,17 +11092,6 @@
    "first_seen": null
   },
   {
-   "id": "f2b7cf6370664423",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Announces Positive Topline Results from Phase 3 APPROACH Study evaluating HLP003 as Adjunctive Treatment in Major Depressive Disorder - Helus Pharma",
-   "summary": "Helus Pharma Announces Positive Topline Results from Phase 3 APPROACH Study evaluating HLP003 as Adjunctive Treatment in Major Depressive Disorder Helus Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lZ2hJclNJU1FQTUFvMFdDTzZrbEtNRmZHdWJaTEVBclphMmp2b1BCV01keGtSeXhFUnJQM0tRaEdiZS1zQ1NJR1ozRQ?oc=5",
-   "published": "2026-11-16T14:57:56Z",
-   "outlet": "Helus Pharma",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "d3562dab017e7d39",
    "company": "BioVie",
    "title": "BioVie says bezisterim shows distinct responses in two Long COVID patient groups - Proactive financial news",
@@ -12544,6 +12610,17 @@
    "first_seen": null
   },
   {
+   "id": "f2b7cf6370664423",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Announces Positive Topline Results from Phase 3 APPROACH Study evaluating HLP003 as Adjunctive Treatment in Major Depressive Disorder - Helus Pharma",
+   "summary": "Helus Pharma Announces Positive Topline Results from Phase 3 APPROACH Study evaluating HLP003 as Adjunctive Treatment in Major Depressive Disorder Helus Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ0JhQkZrRFJWeWdWYjhUcjN3YVVIYTR5elVLdGxUMFh1Zkh6WVNyclJrQk95SzNVRUI2djJrRW1yS1dCRzZmbWpFWlJVM2x2bEVHR2RMS2czbU5zMHZxYlduY095MmNaYi04TFEtS1FSVHZRR0hTWFdCR2F6TGJwTTlaTVBrdElLYlpBV0tCa3JIUXpfUk8wSnVNbWZRR3hBam9oUVp6b1ZIZktqYnlaWm9FRldhcHo2eWUw?oc=5",
+   "published": "2026-11-15T20:02:29Z",
+   "outlet": "Helus Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "bba4b93ac6bc6f1d",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma to Present Topline Results from Phase 3 APPROACH Study Evaluating HLP003 as Adjunctive Treatment in Major Depressive Disorder - Helus Pharma",
@@ -13234,6 +13311,17 @@
    "published": "2026-11-13T01:13:20Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "10ca61f211fd2fd4",
+   "company": "Novartis",
+   "title": "Medical Science Liaison - Neuroscience - Novartis",
+   "summary": "Medical Science Liaison - Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmJlNnhnUGZFU3BEX3h1OUtTN2hDNVNlREk1anc5eWJiS1J4YXVBUWZkdnVFLVdDTkVPcEtTZGZjVE5Ja3dkc2k2XzQ5Z3Nwc2FsX0lrVU5CQkdhSjZCYTM2eDhZNWJKY1VUS2Fkc0RrMkt3b0FDX2V3VGhKbFJRUXlrbHkzNXdVUlI4alNyTE5xUmFEZFh2dDNib1dCcXg4MGNKUVc5QmdlTkw3VHhzNm54SUc?oc=5",
+   "published": "2026-11-13T00:45:17Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -13992,17 +14080,6 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQd2wyd1JzNmtRNE9VNXJoU2p1RjhpVDczSXlIUmN0YUxUdFI3UVJ0YjRRc1BuWHZyRTY4TkNHYXREbmxKRUdvNjVwdmdWU2M3cTJTZjR5SUhqOWlyRktabEc5ajN3ZlZhVTRCa0NkN3Q5Y3ZTU0ozci1DSzA5NkxwVzg2U1pWcFE3dm5CWVFZQXVBV3VKMG9NTFNaMklhQQ?oc=5",
    "published": "2026-11-11T08:33:38Z",
    "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "10ca61f211fd2fd4",
-   "company": "Novartis",
-   "title": "Medical Science Liaison - Neuroscience - Novartis",
-   "summary": "Medical Science Liaison - Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQVphaFV1QmhwT2NfWGpSb1I4WFBROWZTSFJPbGQ4Z3JNZDVOV0VrZ3pIRmhvTmxPQWVkNXVDWGsxLUNYUUVhT1NPTjZ6VEViWDFMcXlpVVlWMFQ1X25fNEpXWjhlYkpJcUFublFEdE5HNlVMVjd0Yi1ucFBjTng1MjJrWWgyTWRJdEhsYUFGNnkzT1RiS3BFeTA1NWJBN0trdk4yV0huTnRiYXZfS2R2SDBaWnI?oc=5",
-   "published": "2026-11-11T08:00:00Z",
-   "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -15916,17 +15993,6 @@
    "summary": "LEQVIO® (inclisiran) ROE in Primary Care | Novartis Pro Portal Novartis",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMFo0TlhWbzZ1UFpnZGJKNGFTN3FMVG5LSmktc2E3NEFzZjVJSkVxYk5zeUx6T1hfdlk5WURrT1BJY1VoQ1NYNzVOemVpdkZiRFhPRTZrV3ZPN201OFRsZzZvQVdpU0ZRZ2xJZzRBbXRKZ2o5cjloOFhpNWlRc1dKV2c0SFNRbktaNUl0aTRGaVM0ajlfMUs4?oc=5",
    "published": "2026-11-07T00:19:41Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "7480e82e2c8dde4e",
-   "company": "Novartis",
-   "title": "Account Manager, Neuroscience - Novartis",
-   "summary": "Account Manager, Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXFwcUQ0a1lXT2JnZGhQQ204MVFUVE1qY2NVcFE3eHNWdl9BT1hqTjdxaXlicS0tenRWRC1KZ3JDTl9tTENzVlVkYXd6NXA3cmlidTZrRHdialhYTzRQT2lCQjdDa0t6bTZ1YlpCcmM1VXJ6RzJBOVVtRWFrenBYRG5lT21ieXJQeU5pSlRpcnNEY1FYX2RiOTJrNmlXdmVsOGVzR0xlcktFQQ?oc=5",
-   "published": "2026-11-06T21:46:23Z",
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
@@ -20116,7 +20182,7 @@
    "company": "Arvinas",
    "title": "Arvinas to Report Third Quarter 2026 Financial Results on November 3, 2026 - Arvinas",
    "summary": "Arvinas to Report Third Quarter 2026 Financial Results on November 3, 2026 Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRTlhQcmFUNUt3b2t1elpaOXoxRVJESTg4N1hqY3k1bGljLTg2WUJIOTdwalZYMzVpRVUyUjN3T09hc3hYUDYyQnNUdTQwZw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORm1PUVpxUzlZUDh4RTdxNEZZajlMZENhbjNLYVk5TWNBWUNSNHgwX016QW95cVdIb1lYejZVWWlSSlRBUEllSHNmcnAzZ29iOHBSempDY1NLOF9tYkwwellmQ0pFV2YxQm4xOEp0Z0ZTNWhGc2hTLVdtUUc2ODM5VnNNT3VlVXI4aVNxV2hsdk0yMTVBTHVIWlBPNnY1dU1jVC1XX1FaWDBpVzlxc1ZYcUw4X05ZNlRQNkVQLU5R?oc=5",
    "published": "2026-10-27T07:00:00Z",
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:)",
@@ -25312,6 +25378,17 @@
    "published": "2026-09-28T07:00:00Z",
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "ac0f97f032452e9f",
+   "company": "iRegene Therapeutics",
+   "title": "iRegene Therapeutics's NouvSight001 Cleared for Clinical Trials in the U.S. and China for Retinitis Pigmentosa - Yahoo Finance",
+   "summary": "iRegene Therapeutics's NouvSight001 Cleared for Clinical Trials in the U.S. and China for Retinitis Pigmentosa Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYjR0ajk1VE5lZnQ1VThtWVFlVHRKM25ZY0JZdDNyOFRxNDJlcFFNYVI0U2hWNEhVWjc5bVlBUjVvd0RvcXBWSkp2c2RueDNhMHhuQ09lQXQxSUF6YXNrZzNtXy1BenB5WWZNcTY5N0hhVHJQZjVXR0l0LTZ1VlZ4cmV0bFhqalJOaWRQZkNfRDZyQ1ZyeFhFV0ZPSGJMRnU1b2Vld2MzUW0tVzRTQm10eXln?oc=5",
+   "published": "2026-09-28T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (no newsroom found)",
    "first_seen": null
   },
   {
@@ -32583,17 +32660,6 @@
    "published": "2026-08-10T16:02:03Z",
    "outlet": "Minerva Neurosciences",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "df3b7318ee245189",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio, Inc. (ANVS) options chain – Yahoo Finance - Yahoo Finance Singapore",
-   "summary": "Annovis Bio, Inc. (ANVS) options chain – Yahoo Finance Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1BPZVZUTTM3UWdkS2w3UkpUUDV2QzBhREhPcldRNFZZeTdFXzk4aU1UU0hVUEZTZ0UwLTk4bmRidHp3czRVRUZCNVZXX2RaTHE0TGlDeUhLb01TdV9qSHBGbXVNR1EwMVhWUFdBX1JyYVJOU3Iwb1oxMF91eTQwVlZnX012ZXRXU09lSnlyRlpRZw?oc=5",
-   "published": "2026-08-10T15:15:56Z",
-   "outlet": "Yahoo Finance Singapore",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -51829,7 +51895,7 @@
    "company": "Incannex Healthcare",
    "title": "Incannex Healthcare Delivers Transformational 2025 Progress and Outlines Well-Funded Outlook for 2026 - Incannex Healthcare",
    "summary": "Incannex Healthcare Delivers Transformational 2025 Progress and Outlines Well-Funded Outlook for 2026 Incannex Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15VU9vTk9TdDhyZ3B1Zm5iT1lqV3NWOHBmdGZETVVOdnBGanZVaEhQRkx3Y3lrdC1uQzJyZ3BNQ21ad2VYTEtQZ3BfXzMydw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1ZoU0VHUVRaakI2cHRVdW1tR25GdE9ocWppN1ZvNm9BM0MxVmY2emlHZzJzamo3ZnFSeE9fUEdVeHVtajdHQWdWTzA2ZEQ5dFlvV1k1d0ZYWnBUSlg1cUsyTGRmMlFLSWc4SWY1QjFnRDNNTjBxcW9MOVZNcldObkxFOGo2VXZtcWRmcDBUZWI5di12bW5kSVV0ZExrbTF6YktfVFJwRmpTdndoVnBPZDZDcGtUczBQM0ZZY19uNDU?oc=5",
    "published": "2026-01-14T08:00:00Z",
    "outlet": "Incannex Healthcare",
    "method": "newsroom via Google News (site:)",
