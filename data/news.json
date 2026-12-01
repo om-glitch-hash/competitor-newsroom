@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:55:07Z",
+ "updated": "2026-12-01T07:11:59Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,28 @@
  },
  "items": [
   {
+   "id": "8ace2d226f661b69",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics Reports Cessation of 430,000 Unexercised Options on 29 November 2026 - Kalkine",
+   "summary": "Alterity Therapeutics Reports Cessation of 430,000 Unexercised Options on 29 November 2026 Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR1RlRTNwSFRaRDRUOVpQWDFiT1piVXlhczMzM1RLY2k3ZW5KR1RlT2ZISDV5Q3pzTUFYUmxOWVNKaHVnSFdhYnRYamRYbXdET3RuTE9WdlVWMHdlaEQ3TkkxNng2WWdNUjdzOHZMbHFOVXhnQTBhbnNwSHFpS0VCOThBTVk4dFVSSXpsQ1ptWFRIeXFsVGh4TnJYSEhVM01FRVMtUFpIWGJfUmxXUHR0NHFNc21Kak5qLXZ2WmFYem1KT2FnX0dUTkxBZw?oc=5",
+   "published": "2026-12-01T06:08:33Z",
+   "outlet": "Kalkine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-01T07:11:59Z"
+  },
+  {
+   "id": "34c7926c50f9b9d0",
+   "company": "Novartis",
+   "title": "Medical Neuroscience Head - Novartis",
+   "summary": "Medical Neuroscience Head Novartis",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQjAtRXlCRi1VTThSdWpmNTdtUnZWaS1jT1pJcENOUlhvdGdqT3RYV2JDRzB5NURNdFlIU19ieUJmT0ItWG5rZHhsN001d0U0N2lYYXBBUFVXZTRYUXo4VHpoZThzb3pqc2tUenJXWTFYMjVMdFhlUVFJY3Uzei11WG5aRUNGbUZHQWt5RXB2aHM3VXFmOVMtb1N6TW9tNGlrckpJYWVB?oc=5",
+   "published": "2026-12-01T04:50:07Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-01T07:11:59Z"
+  },
+  {
    "id": "09d1c343ba975f26",
    "company": "Alterity Therapeutics",
    "title": "What Does FDA Alignment Mean for Alterity Therapeutics (ASX:ATH) and ATH434? - Kalkine",
@@ -1779,11 +1801,33 @@
    "company": "Novartis",
    "title": "Neuroscience Territory Account Specialist – Albany / White Plains - Novartis",
    "summary": "Neuroscience Territory Account Specialist – Albany / White Plains Novartis",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcFM3alF6RnlVU3NwQk9YajJLd2ZJT2NwVHJXeEdJeHhwb09MZmEzdzg2a2VIcS16TEQ1MW1ib2tUZllydVc4cWJGeU1mSDF4dHZLeW8zVlRmWFlqUGdSQUhYOUo1aVdCVWJ6UHhJM2w5cE5FbzNnVmxHX1ctRVFBQTdOTXRZZHVFbjRPcG1hSXFzWjR4ano2aTQzT0trd0xUYzA5MUI0WmE4TUJMQmhaajI0d19JZGM4VUNQZWZZdDlvV0x5QUdKVmltOUdWNWxxdlgxOHRn?oc=5",
-   "published": "2026-12-01T01:47:53Z",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNkJHWkVmaWxhalhBQ0wwMkJFTng5S0NwWmM0MHFMMXlSRlZJblNkTmpqVHVtSTJHUjQ5dW92bW1HVDgxOHpCZUtfQVdZNUhrbjMwQXZ6SWN2S1FLV3YxSTJUU2NUZ3J0UEpUMy00LS10MS1zU09GZDdLUFN1ZzM2d0VfWUFrVUpEbzNvQlRnMTRmbTl2cl9wczQ3bTJDOHFvU3hXZE5NTHFMcnN0c3lodFM3RTV0QUkyd1R6M2k3S2xlN2VLTnNaYkVoU1BpR0tYaFFjenZ3?oc=5",
+   "published": "2026-11-30T22:55:43Z",
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "5b2021fc845d5d73",
+   "company": "Novartis",
+   "title": "Sales Representative - Neuroscience - Ontario Northwest - Novartis",
+   "summary": "Sales Representative - Neuroscience - Ontario Northwest Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMlN4cWRBc241NldjTFNleEpZZmdDb3VnMzRoNDhMREpQRmFlSF9SNDRNYmpfS1lZRUh2dy15cGNZT3R5UE9RUUJmVzZSY01fLThScWNndDV5cHViRFFtSENYaGE2VXhDQ0N6bHNCbkcxZ1ZTQzR4dW1tTENiaHc3Rnpnd1dqNGVxMkZNNkM4S1VMNWEzdmh2WXUtaXl4T2xrNGZJaHRmcUhIeFlNRGpLVTBiQ1lWR1c0SC1KZl91T0thT3UxOHY0Tg?oc=5",
+   "published": "2026-11-30T21:14:29Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "fd356666a0fac0c9",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne® and Zimmer Biomet Continue Strategic Partnership in Growing Neurosurgery Market - Ortho Spine News",
+   "summary": "NeuroOne® and Zimmer Biomet Continue Strategic Partnership in Growing Neurosurgery Market Ortho Spine News",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSGx1cGw1eWxvTHpxR0xrQWIwV3NUMl9Jb01SbFFiN19XQVJJd0hHOHR3M3N4X201Vm9nZ3BnZU55TVVhTHFtMjVYYmJvNTNuNXNqdktMMkJXM2JaWTJvbjM3U1gxcXV0WGVYaXBCSE9MYTlsU3hFanNvU0dpYW9oS0I4QmRnUFBDQ2dLMU9lLWlLNE9EYXU3aEJjZTNGLXdqRWxfRjNGRi0yZjVNUlNONWhOeUFMMW52aEhfaDN6b3hPMnU0VVE?oc=5",
+   "published": "2026-11-30T21:10:17Z",
+   "outlet": "Ortho Spine News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-01T07:11:59Z"
   },
   {
    "id": "717b38b8c6f8d6a0",
@@ -1817,17 +1861,6 @@
    "outlet": "firstcoastnews.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-30T20:27:18Z"
-  },
-  {
-   "id": "7480e82e2c8dde4e",
-   "company": "Novartis",
-   "title": "Account Manager, Neuroscience - Novartis",
-   "summary": "Account Manager, Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU9xREtXbWlJVWw0Ry02aXlGazZHWm1TZnJSOU9OTXV5Q3FyNGJ6VnNHS2xSTFNUTWQ5djZZd2JxZ0Y5ZHVROEY0T1ZiTWQwbm5ybVRiU3ExektBX1FscnktOTBfczZoZkVSWnFnaC1rQlJQbU1wXy1aUllrOUs1OTFRMEM1czFfMlRMLTQyNkZ0SUdVV1JvX3Q5MWp4VVotT2xwVG1mT0tQQQ?oc=5",
-   "published": "2026-11-30T18:49:49Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "d8f258669de52a3d",
@@ -2444,17 +2477,6 @@
    "outlet": "Yahoo! Finance Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T21:13:37Z"
-  },
-  {
-   "id": "5b2021fc845d5d73",
-   "company": "Novartis",
-   "title": "Sales Representative - Neuroscience - Ontario Northwest - Novartis",
-   "summary": "Sales Representative - Neuroscience - Ontario Northwest Novartis",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOWpjY084RXlCWVZyRUJYYUZpM1ltZnVzbkN6VjlGQXZ1T1pBVGFRbW9RdG13dlpsZGZCTldISTVuYzh2Tkw2MENILWJZbzcyVld6S0ZTTXpZZ3p2eWZKQWdPaVRaNlBHejZiQUNlX250Y2duQnJkTThxeFNETGZrSlFFVWdscEI0VTBMMEFBWEo5SE5GNGxjdnF6d3RkSF9TbnNGdWNSN1FoeEhERVZmQ0xESTdxWDJzY3ZkdXFBSTk1cDNOendaNQ?oc=5",
-   "published": "2026-11-28T13:14:17Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "7106268b0feaf0d6",
@@ -9886,7 +9908,7 @@
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Stock Rises 12% in the Past Month on Pipeline Progress - TradingView",
    "summary": "Xenon Stock Rises 12% in the Past Month on Pipeline Progress TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUE1FQVdxNXZvOGpaRmlvMnhFQXRubjNzOFhNLUFWZU5BSUIxY0xpWk5qY2lmX3VFczgtNjFZQUNpTjI0Y3NIbTBSWFVyQnhUZlZWdlE4bkpKZjlxWHpZRVVRd0lrM0pURDZNY3B3N2ZaTlBlR3N6d0VjZExTTHlldXhVc0MzUmkwajNyZE9sc1VLNnZGRnVOSlEtVk12amk4TnViOThaRnFyWDNCNTB3eE1JOVU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWEJKVENORmtWTXRzRXNmcWE1eUh1VGRxNDhZWV9nTU9ZQW1DYWw4WmpEOWhzdUtXSUJMOGdwYlYwVGhUVzRlRFNZbHh0THlLUnBtRkVmRmtjZXA0czNVdzYzX1FkSDF4VDdIMHU3MENfWXpqVUpNUnJjQVBkcmlJUk11d2YyMC1adEFPQWEtN2ZwQmM1U0xyWG1QMGJWZEFuUWVkN0NXSVdJeDc3MXJnRmFZLVk2QQ?oc=5",
    "published": "2026-11-17T08:00:00Z",
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
@@ -10582,17 +10604,6 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOakcteWhjdjk5eEp2U3FRaDdPYmNTVGhQZ3pwVU5saGdfaG9SaFl1ZzFsV29hNEIxTUhSN0s5MWNrRzFnRWU5b1ZQLU9Zejlncmx1cHl1OG9KZzQya2Z2eFpWSk1EMnQyN1VFZXowQXdnZXZrVzFDUlV2TzJ1dzY5dXZFenpRcWlTZTFFdkR1a2N4Wkh5WS1vQzdwaEdjWEhNNG44R3dONGpkaEdHeVNUbUZuM0NNN1JXTDdfaF9TYzFZN2M1SGxIOE5sTQ?oc=5",
    "published": "2026-11-16T14:58:57Z",
    "outlet": "Investing.com India",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "f2b7cf6370664423",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Announces Positive Topline Results from Phase 3 APPROACH Study evaluating HLP003 as Adjunctive Treatment in Major Depressive Disorder - Helus Pharma",
-   "summary": "Helus Pharma Announces Positive Topline Results from Phase 3 APPROACH Study evaluating HLP003 as Adjunctive Treatment in Major Depressive Disorder Helus Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9lZ2hJclNJU1FQTUFvMFdDTzZrbEtNRmZHdWJaTEVBclphMmp2b1BCV01keGtSeXhFUnJQM0tRaEdiZS1zQ1NJR1ozRQ?oc=5",
-   "published": "2026-11-16T14:57:56Z",
-   "outlet": "Helus Pharma",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -12115,6 +12126,17 @@
    "first_seen": null
   },
   {
+   "id": "f2b7cf6370664423",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Announces Positive Topline Results from Phase 3 APPROACH Study evaluating HLP003 as Adjunctive Treatment in Major Depressive Disorder - Helus Pharma",
+   "summary": "Helus Pharma Announces Positive Topline Results from Phase 3 APPROACH Study evaluating HLP003 as Adjunctive Treatment in Major Depressive Disorder Helus Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ0JhQkZrRFJWeWdWYjhUcjN3YVVIYTR5elVLdGxUMFh1Zkh6WVNyclJrQk95SzNVRUI2djJrRW1yS1dCRzZmbWpFWlJVM2x2bEVHR2RMS2czbU5zMHZxYlduY095MmNaYi04TFEtS1FSVHZRR0hTWFdCR2F6TGJwTTlaTVBrdElLYlpBV0tCa3JIUXpfUk8wSnVNbWZRR3hBam9oUVp6b1ZIZktqYnlaWm9FRldhcHo2eWUw?oc=5",
+   "published": "2026-11-15T20:02:29Z",
+   "outlet": "Helus Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "bba4b93ac6bc6f1d",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma to Present Topline Results from Phase 3 APPROACH Study Evaluating HLP003 as Adjunctive Treatment in Major Depressive Disorder - Helus Pharma",
@@ -13501,17 +13523,6 @@
    "first_seen": null
   },
   {
-   "id": "506cc5f655e7a4c2",
-   "company": "Lundbeck",
-   "title": "Lundbeck CEO plays down margin pressure from Vyepti’s success - MedWatch",
-   "summary": "Lundbeck CEO plays down margin pressure from Vyepti’s success MedWatch",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DVFNTWjhiY3hfcEVoLUh6eUZRYXo3Mjg1T0VGSDB4RTk4ZkNxc0VieGNJYTVJM3Boa0tHdk5rRlRDVnVSVlVqdGFhc1hYUzlDazh5bk8zY2dwR0Y5VVVQUzA3NHRrMWVORU9MaTRpSQ?oc=5",
-   "published": "2026-11-11T12:47:42Z",
-   "outlet": "MedWatch",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "0d6d8b12d9fb57cf",
    "company": "NRx Pharmaceuticals (Hope Therapeutics)",
    "title": "NRx Pharmaceuticals launches preservative-free ketamine sales in U.S. - StreetInsider",
@@ -13575,6 +13586,17 @@
    "published": "2026-11-11T08:33:38Z",
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "506cc5f655e7a4c2",
+   "company": "Lundbeck",
+   "title": "Lundbeck CEO plays down margin pressure from Vyepti’s success - MedWatch",
+   "summary": "Lundbeck CEO plays down margin pressure from Vyepti’s success MedWatch",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9DVFNTWjhiY3hfcEVoLUh6eUZRYXo3Mjg1T0VGSDB4RTk4ZkNxc0VieGNJYTVJM3Boa0tHdk5rRlRDVnVSVlVqdGFhc1hYUzlDazh5bk8zY2dwR0Y5VVVQUzA3NHRrMWVORU9MaTRpSQ?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "outlet": "MedWatch",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -15498,6 +15520,17 @@
    "summary": "LEQVIO® (inclisiran) ROE in Primary Care | Novartis Pro Portal Novartis",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMFo0TlhWbzZ1UFpnZGJKNGFTN3FMVG5LSmktc2E3NEFzZjVJSkVxYk5zeUx6T1hfdlk5WURrT1BJY1VoQ1NYNzVOemVpdkZiRFhPRTZrV3ZPN201OFRsZzZvQVdpU0ZRZ2xJZzRBbXRKZ2o5cjloOFhpNWlRc1dKV2c0SFNRbktaNUl0aTRGaVM0ajlfMUs4?oc=5",
    "published": "2026-11-07T00:19:41Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "7480e82e2c8dde4e",
+   "company": "Novartis",
+   "title": "Account Manager, Neuroscience - Novartis",
+   "summary": "Account Manager, Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONXFwcUQ0a1lXT2JnZGhQQ204MVFUVE1qY2NVcFE3eHNWdl9BT1hqTjdxaXlicS0tenRWRC1KZ3JDTl9tTENzVlVkYXd6NXA3cmlidTZrRHdialhYTzRQT2lCQjdDa0t6bTZ1YlpCcmM1VXJ6RzJBOVVtRWFrenBYRG5lT21ieXJQeU5pSlRpcnNEY1FYX2RiOTJrNmlXdmVsOGVzR0xlcktFQQ?oc=5",
+   "published": "2026-11-06T21:46:23Z",
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
@@ -22081,6 +22114,17 @@
    "first_seen": null
   },
   {
+   "id": "0dbef17ddb9af2cd",
+   "company": "Alkermes",
+   "title": "Clinton County commissioners recognize Alkermes for support of Job & Family Services - Wilmington News Journal",
+   "summary": "Clinton County commissioners recognize Alkermes for support of Job & Family Services Wilmington News Journal",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMURKcDBmWjAxSmxSM2hQVzRfNEM3dHYyd3FXNG5XbFE3NVF6R21fVnhHMjJvRThhblphN2lNT0FVaGxWalVsOVQxRUtkaTVqME9ybUtFYVNRZkJaSkFTU3FqT0E2STRSTzl0UnVheTh6dW43dFp5UGRyM2ZCX2RteFR2MGNWcEZ5bFJzdHBkSGhibnIyYmZCUUE1dnRGcFNzaVZXYTlxVXVadjdGOTZJeVk4c3ZjVVBC?oc=5",
+   "published": "2026-10-14T07:00:00Z",
+   "outlet": "Wilmington News Journal",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "7bb3beedf9d876a7",
    "company": "Seaport Therapeutics",
    "title": "Population Pharmacokinetic Modeling of Oral GlyphAllo in Healthy Volunteers Strengthens Evidence for Lymphatic Absorption of Glyph Prodrugs",
@@ -25139,6 +25183,17 @@
    "first_seen": null
   },
   {
+   "id": "6f153d977d32ea9b",
+   "company": "Alkermes",
+   "title": "Alkermes (ALKS) Reports Early ADHD Drug Results. Can a Larger Trial Show it Works? - Yahoo Finance",
+   "summary": "Alkermes (ALKS) Reports Early ADHD Drug Results. Can a Larger Trial Show it Works? Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcnRLb29tMGUyMF9sRFZXQkxuRTlTT3N3OUJFNTBCekVMaFNoUUFEaXpfRU5ITlktZWMwcEVaeTdUaXlyWXlsV1Itb19PUlFoWmFkQzR2MmF5X2cwcTRrYnJIT0UwTUhmQzR5WGRDTFc2bV9ZcF8zSTJVMDJOekJYdU1hNHlXZTBQcjQ0bGx3dG83WjdmRDFqRg?oc=5",
+   "published": "2026-09-25T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "e51c162b1684797c",
    "company": "Transcend Therapeutics",
    "title": "Blake Mandell - BioSpace",
@@ -26877,6 +26932,17 @@
    "first_seen": null
   },
   {
+   "id": "03d3eb70a32e69fa",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Stifel reiterates Buy on Xenon Pharmaceuticals stock after trial pause - Investing.com",
+   "summary": "Stifel reiterates Buy on Xenon Pharmaceuticals stock after trial pause Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQekR3azUyVWlHYWVkOHR1Z2VOdjYyUWdlNTZKTmx1YjNyYWNoeXJyNkp3TjBNcFlyT2tGSzVyZXJ5WnhlWFhQZHBRZVByVzgtMVJTWVJHREVMVWZKcU5uS3RkWXZ6ZVlVR3FYalNmcDl3RVgwUlVJRHFSVDNCczA3Skt6cWRtR1J4ZFlSc1ZOazlLZjhyOWthXzJIMWhVeDJDWV9DcHBRX0xRVnB1bmtENVF6TjNkMWtrdHpxV0hEU3pNLW1LXzMxcWNR?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "175772e2e85dcdcf",
    "company": "Aspen Neuroscience",
    "title": "Peter Thompson, M.D.",
@@ -27093,6 +27159,17 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOHc5OGdQSDdWbjZQczdzT3pTVHVqMlNvX21FcWd4RXBOVlA3eU5KMVVaR2cybTVsTXpxdW0zZ2RRVDF2a1ZjRmVzWVhWVWcxc1BQX3F5RjZVQzgtMGJkNW5fZjlYWkEzZzVuOFpTTFpWNXNuRWpzZjRwUXp0OHRGOVNMTDAwd0J6Um9iUjV6RDBFd3I5NDNueGwwVERmZw?oc=5",
    "published": "2026-09-17T07:00:00Z",
    "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "69fa743a4c0bfb46",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals submits NDA for epilepsy drug azetukalner - Investing.com",
+   "summary": "Xenon Pharmaceuticals submits NDA for epilepsy drug azetukalner Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHJXYTBqdmNiRTVRLUU0N2FzZ0VVd2EtY0JRd0VRN1FLSnNfUnRDa2pNNUZlWnVPRERsY0FRWlIzRF94QkZlS2xxQUtVN3ZDS2dXM3RwNUhRRnhIU0VIRUV6dE9sZVVWNjVPRktRbU5fTzhJc0JDYzB3UnRaRnFBbkNZUGpRR3F3NVhENlBlZlh6X213ZnRPYnhCY3lCaGJzOVNaa29pSkdpWWJxNXUzWWZsNDZXQXZPZWE3Ng?oc=5",
+   "published": "2026-09-17T07:00:00Z",
+   "outlet": "Investing.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -28146,7 +28223,7 @@
    "company": "Incannex Healthcare",
    "title": "Incannex Healthcare Provides Corporate Update on Clinical Progress, Intellectual Property and Capital Position - Incannex Healthcare",
    "summary": "Incannex Healthcare Provides Corporate Update on Clinical Progress, Intellectual Property and Capital Position Incannex Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUF9PbUoyalctV0xFRjQ4SGpHSjBOcUlEVFVtSnN3dGR0UGctYlNoeWJmM1JSTE9JZ1g2bktFVWlyWW4tc3VLTTd5c0x1V3VSdm1kbVRiYlMtRUNabXhIQVV3alNxTWFwSXZ0emxxZUJhdkhMdll4by1yVGZnVTVuNlRrTm93M0h2S1NoeFN1cnVtb2JjVUc3eGtUQzZIbFJ0cmJwNlFTU2g2Vktxc2tvRXVZRWs4czI1WDZOSEFNWlM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DMlBhd0dRbVVTdWxMbUVPczd5RUhnUEJ1cDlyOG4zenFqTzlFVEFIRWhueXdmRWxQQ3Ewa3R3c24wMERHejRUVXAzNF9JQQ?oc=5",
    "published": "2026-09-09T07:00:00Z",
    "outlet": "Incannex Healthcare",
    "method": "newsroom via Google News (site:)",
@@ -29689,6 +29766,17 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHR5SDVzNWhZQzZJS3c3QjZ3bFlnR3BBSVJxVk1pWk8xZnhoVFZlVS1pMFNLMmpFdV82N25lS29wd0lQVjhfemhCQS13TUNUR1owZFpSMGd2bzlwUGJ1cTZKZS0zYm1RLUs4LVJtNGdVYzhpWmVjMU0wdjV5SVpxaFkzU2RGQ05BMEY0bUpUYVdGWmozWXZqbFBtdE9zanJXS3R3b3FQWUtRVkE?oc=5",
    "published": "2026-08-26T07:00:00Z",
    "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "76cfe079abe5bab4",
+   "company": "Zambon",
+   "title": "Zambon Announces European Commission Approval of Hopledo® for Adults with Parkinson's Disease and Moderate to Severe Motor Fluctuations - Business Wire",
+   "summary": "Zambon Announces European Commission Approval of Hopledo® for Adults with Parkinson's Disease and Moderate to Severe Motor Fluctuations Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNVU5oUlhuLTNWXzQwa3RwZ2VJY2JoVU9RemdqOUwzeGNmRkhaSUN6NFpIVGNfbTJwa2R5QWp1SjhaSW5jc3BJSHNwdWZxNW44UzBRdUpYTFJ2TkJPUndma09DNWU0cWd4Q21icnFKSUJhOEVrQkxTTEhfSVBOT3AzdVpBNkM5dU52R1lib3htcmQ0MWNyWl85dzQ5UFBzdk9LRktqdXpFSGk2cnZhN1JMSzhxVXlGYnc5dVJjaHEzcmtEUUhydExMdVJOeVBkNVROa1lsSmp1UlhjajhJT3pfOFR1ZXJqeF9VLWk5SzFFeFp5WUFoVzlhaVhVaWc5NTU0cy1oaTBoN1JPd2dhNjc4VFE2OVRhQkxhNmc?oc=5",
+   "published": "2026-08-26T07:00:00Z",
+   "outlet": "Business Wire",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -31339,6 +31427,17 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQV9VSUF1YnJYSWx6RjdIV2trNnY2M010TmFlRDZOS1Y3Z2t5LVRnSTVCeWhVM25JT193b29oS1pCMGs1S3lYYVB3dm1CLWw0WW9ocU04emZzNEttNndiNHB0U3Vidjd4cDJrY3RjZEpmN0dKZDZxY0V2emtOR1RrUkk5SWNCVGFCeXZ6YzV5Njl5OFpo?oc=5",
    "published": "2026-08-13T07:00:00Z",
    "outlet": "PharmExec.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "e23be3ed51a918c2",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals (XENE) Q2 2026 Earnings Call Transcript - The Motley Fool",
+   "summary": "Xenon Pharmaceuticals (XENE) Q2 2026 Earnings Call Transcript The Motley Fool",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNVB0TmNDY19BVk9lb0FFSjR5dkMyb1Q1VkhqMGNSYjZ0MGhwZkJ0TURGNXVXUTBjT3VzS0t0R1dqb3lYN0hRQ1lLRjQxWUp3ZGVsUF9VdWZTVlZNdnZrMTR3dVJXb1ZhRUc3Rk0zRWJQNUhuWm9lMjdJYkhCeG40cmdxTXVXMHBLTWJFckJXUmNVUW4yT1FqamV5UFVyUHBSUlVwU09TdF8zNmNEZmNaUlYyMUZ3eUJITVE?oc=5",
+   "published": "2026-08-13T07:00:00Z",
+   "outlet": "The Motley Fool",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -47381,17 +47480,6 @@
    "first_seen": null
   },
   {
-   "id": "ff5595468e382553",
-   "company": "Insightec",
-   "title": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor - Insightec",
-   "summary": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor Insightec",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1BrUTdrNjgxQWRqMDNEZVNrbVFYUFVzSnZuR1BxUUxVcjlJTHZ5S29GTHUzZURXY0NpaHY4eVoxVjRRZF9ON1d1cG1NQ1Bqbjc0bzVEOU5lMjN3N25TaERMZlBrMG5wVGpYYm1VZzVKdnp3enhWSmN6MlhEMHE3OTh6R3lxR0NqMDVLUE1xLS12UlpONXZEYl81SUZNRWdkc1pzTkYxanRzVnZZU05qbDZQMGJwdXZZbzRYQjItWUZwSVU?oc=5",
-   "published": "2026-03-24T07:00:00Z",
-   "outlet": "Insightec",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "2d7196288f1d8baf",
    "company": "TG Therapeutics",
    "title": "Careers 181 PatientSupport-Mgr - TG Therapeutics",
@@ -50161,6 +50249,17 @@
    "published": "2026-02-06T08:00:00Z",
    "outlet": "Parkinson's News Today",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "ff5595468e382553",
+   "company": "Insightec",
+   "title": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor - Insightec",
+   "summary": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor Insightec",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdDJJaV83cmlJT00yNWx1RmJtQkJLbzFQd1A1aURMenVCU1A0YUFaejJSZXpnc0pyUkRCSExrV3Y0YXUzUnh0SXU3dUFQMWRwV3ZsdTRQOTd1Ry1hLWxQeEJkbXVsdHJoU1pkdU5lSjZjR3dxZlF3MnNOdGVmakpFZHVZcjVhZTlSYnFScGVMclN0VXRJM2EtODVB?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "outlet": "Insightec",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -53966,28 +54065,6 @@
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT1V0YlhEMUoxUlVKeVZXYzUyNmFldHpFT0FJcUJZYkhDZWtsbW5ZRFdOb3I3Rm96VDN4bjhIaVdxdWh1eEJ2Q2VkMFJycXlfT1JFV0ZJRm1yZ1NfNER0WVVHazBVbS0wVTJOc1N6RUVVZFJuQmdxUkdRbG5HVVVfaGFtcVZRc1FOM29kUm9jbTBpellmWHJFeDR0dFRjaFg0VTktaEFKWXAzR0s0dmhaeXZ3cS1hODFaMUE?oc=5",
    "published": "2025-12-01T08:00:00Z",
    "outlet": "Boehringer Ingelheim",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "c8298e85b42d7a7c",
-   "company": "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)",
-   "title": "Group Companies | About Us | Tanabe Pharma Corporation - 田辺ファーマ株式会社",
-   "summary": "Group Companies | About Us | Tanabe Pharma Corporation 田辺ファーマ株式会社",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiaWNvWHdZbTlITmpiODFGYzFlZm1EV1E2cktkOFdoRUMyOWNHZDNjQUoyUlY3RjBrRmZPYnhIUGE3ejdzOHotbFNJSTR2RjEzVVQwOXR1TnltWlBMbDA5dw?oc=5",
-   "published": "2025-12-01T06:47:33Z",
-   "outlet": "田辺ファーマ株式会社",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "acb21f9ffbabc06e",
-   "company": "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)",
-   "title": "Pipeline | R&D | Tanabe Pharma Corporation - 田辺ファーマ株式会社",
-   "summary": "Pipeline | R&D | Tanabe Pharma Corporation 田辺ファーマ株式会社",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5mM1RmaW1Lam9hQ1pjdnJ0VkRwclQ4RWVuanVxR3gxb0c2YlRMQW5EODVKQ2RmX1g3VmhBTHp5LVltWGthUkV6Q1hBaURmNVFpNzd5V0dKbjc4SjMzYVNpZzZRWHc?oc=5",
-   "published": "2025-12-01T05:43:14Z",
-   "outlet": "田辺ファーマ株式会社",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   }
