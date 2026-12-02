@@ -165,7 +165,7 @@
   "feed": "https://news.google.com/rss/search?q=S.Biomedics+Parkinson&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"S.Biomedics Parkinson\", null]",
-  "checked": "2026-11-28T23:14:26Z"
+  "checked": "2026-12-02T18:13:21Z"
  },
  "Aspen Neuroscience": {
   "feed": "https://aspenneuroscience.com/feed/",
@@ -226,7 +226,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Xinzhi%22+Parkinson&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"Xinzhi\\\" Parkinson\", null]",
-  "checked": "2026-12-02T16:16:40Z"
+  "checked": "2026-12-02T18:13:21Z"
  },
  "Zambon": {
   "feed": "https://news.google.com/rss/search?q=%22Zambon%22+%28%22Hopledo%22+OR+%22Crexont%22+OR+%22Parkinson%22+OR+%22levodopa%22+OR+%22Xadago%22+OR+%22safinamide%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -247,16 +247,16 @@
   "checked": "2026-11-30T16:01:53Z"
  },
  "UCB": {
-  "feed": "https://news.google.com/rss/search?q=%22UCB%22+%28%22Parkinson%22+OR+%22Neupro%22+OR+%22rotigotine%22+OR+%22UCB0022%22+OR+%22minzasolmin%22+OR+%22glovadalen%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aucb.com+%28%22Parkinson%22+OR+%22Neupro%22+OR+%22rotigotine%22+OR+%22UCB0022%22+OR+%22minzasolmin%22+OR+%22glovadalen%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.ucb.com/newsroom\", null, null, [\"Parkinson\", \"Neupro\", \"rotigotine\", \"UCB0022\", \"minzasolmin\", \"glovadalen\"]]",
-  "checked": "2026-11-28T23:14:26Z"
+  "checked": "2026-12-02T18:13:21Z"
  },
  "Regeneron": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aregeneron.com+%28%22Parkinson%22+OR+%22synuclein%22+OR+%22LRRK2%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Regeneron%22+%28%22Parkinson%22+OR+%22synuclein%22+OR+%22LRRK2%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://investor.regeneron.com/news-releases\", null, null, [\"Parkinson\", \"synuclein\", \"LRRK2\"]]",
-  "checked": "2026-12-02T16:16:40Z"
+  "checked": "2026-12-02T18:13:21Z"
  },
  "Definium Therapeutics (formerly MindMed)": {
   "feed": "https://ir.definiumtx.com/news-events/press-releases/rss",
@@ -280,7 +280,7 @@
   "feed": "https://news.google.com/rss/search?q=Aprix+PSX-001&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Aprix PSX-001\", null]",
-  "checked": "2026-12-02T16:16:40Z"
+  "checked": "2026-12-02T18:13:21Z"
  },
  "NeuroDerm": {
   "feed": "https://news.google.com/rss/search?q=site%3Aneuroderm.com&hl=en-US&gl=US&ceid=US:en",
@@ -329,7 +329,7 @@
   "feed": "https://news.google.com/rss/search?q=Arcadia+Medicine+AM-1002+MDMA&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Arcadia Medicine AM-1002 MDMA\", null]",
-  "checked": "2026-12-01T14:21:29Z"
+  "checked": "2026-12-02T18:13:21Z"
  },
  "Sensorium Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22Sensorium+Therapeutics%22+OR+%22SENS-01%22&hl=en-US&gl=US&ceid=US:en",
@@ -377,7 +377,7 @@
   "feed": "https://news.google.com/rss/search?q=Palisades+Therapeutics+PT-150&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Palisades Therapeutics PT-150\", null]",
-  "checked": "2026-12-02T11:50:00Z"
+  "checked": "2026-12-02T18:13:21Z"
  },
  "Honeybrains Biotech": {
   "feed": "https://news.google.com/rss/search?q=%22Honeybrains%22+OR+%22HB-1+PTSD%22&hl=en-US&gl=US&ceid=US:en",
@@ -494,10 +494,10 @@
   "checked": "2026-11-26T17:40:21Z"
  },
  "Xenon Pharmaceuticals": {
-  "feed": "https://news.google.com/rss/search?q=%22Xenon+Pharmaceuticals%22&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Axenon-pharma.com&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://investor.xenon-pharma.com/news-releases\", null, null, null]",
-  "checked": "2026-11-28T23:14:26Z"
+  "checked": "2026-12-02T18:13:21Z"
  },
  "Vanda Pharmaceuticals": {
   "feed": "https://news.google.com/rss/search?q=site%3Avandapharmaceuticalsinc.gcs-web.com&hl=en-US&gl=US&ceid=US:en",
