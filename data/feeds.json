@@ -39,7 +39,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Dizlin%22+OR+%22Infudopa%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.dizlin.com/\", null, \"\\\"Dizlin\\\" OR \\\"Infudopa\\\"\", null]",
-  "checked": "2026-11-30T16:01:53Z"
+  "checked": "2026-12-02T11:50:00Z"
  },
  "NeuroOne Medical Technologies": {
   "feed": "https://news.google.com/rss/search?q=%22NeuroOne+Medical+Technologies%22&hl=en-US&gl=US&ceid=US:en",
@@ -78,10 +78,10 @@
   "checked": "2026-11-28T23:14:26Z"
  },
  "Denali Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=%22Denali+Therapeutics%22+%28%22BIIB122%22+OR+%22DNL151%22+OR+%22LRRK2%22+OR+%22Parkinson%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Adenalitherapeutics.com+%28%22BIIB122%22+OR+%22DNL151%22+OR+%22LRRK2%22+OR+%22Parkinson%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://investors.denalitherapeutics.com/news-releases\", null, null, [\"BIIB122\", \"DNL151\", \"LRRK2\", \"Parkinson\"]]",
-  "checked": "2026-11-28T23:14:26Z"
+  "checked": "2026-12-02T11:50:00Z"
  },
  "Amneal": {
   "feed": "https://investors.amneal.com/rss/pressrelease.aspx",
@@ -135,7 +135,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Neuron23%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.neuron23.com/news\", null, null, null]",
-  "checked": "2026-11-30T16:01:53Z"
+  "checked": "2026-12-02T11:50:00Z"
  },
  "Abli Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=Abli+Therapeutics+risvodetinib&hl=en-US&gl=US&ceid=US:en",
@@ -147,7 +147,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Kyowa+Kirin%22+%28%22Nourianz%22+OR+%22istradefylline%22+OR+%22Parkinson%22%29&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.kyowakirin.com/media_center/news_releases/\", null, null, [\"Nourianz\", \"istradefylline\", \"Parkinson\"]]",
-  "checked": "2026-11-28T23:14:26Z"
+  "checked": "2026-12-02T11:50:00Z"
  },
  "NRG Therapeutics": {
   "feed": "https://www.nrgtherapeutics.com/feed/",
@@ -226,7 +226,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Xinzhi%22+Parkinson&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"Xinzhi\\\" Parkinson\", null]",
-  "checked": "2026-12-02T09:31:01Z"
+  "checked": "2026-12-02T11:50:00Z"
  },
  "Zambon": {
   "feed": "https://news.google.com/rss/search?q=%22Zambon%22+%28%22Hopledo%22+OR+%22Crexont%22+OR+%22Parkinson%22+OR+%22levodopa%22+OR+%22Xadago%22+OR+%22safinamide%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -280,13 +280,13 @@
   "feed": "https://news.google.com/rss/search?q=Aprix+PSX-001&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Aprix PSX-001\", null]",
-  "checked": "2026-12-02T09:31:01Z"
+  "checked": "2026-12-02T11:50:00Z"
  },
  "NeuroDerm": {
-  "feed": "https://news.google.com/rss/search?q=%22NeuroDerm%22&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aneuroderm.com&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://neuroderm.com/\", null, null, null]",
-  "checked": "2026-11-28T23:14:26Z"
+  "checked": "2026-12-02T11:50:00Z"
  },
  "Otsuka": {
   "feed": "https://www.otsuka.co.jp/en/company/newsreleases/release.xml",
@@ -377,7 +377,7 @@
   "feed": "https://news.google.com/rss/search?q=Palisades+Therapeutics+PT-150&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Palisades Therapeutics PT-150\", null]",
-  "checked": "2026-12-01T14:21:29Z"
+  "checked": "2026-12-02T11:50:00Z"
  },
  "Honeybrains Biotech": {
   "feed": "https://news.google.com/rss/search?q=%22Honeybrains%22+OR+%22HB-1+PTSD%22&hl=en-US&gl=US&ceid=US:en",
@@ -401,7 +401,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Aprotagenic.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.protagenic.com/news\", null, null, null]",
-  "checked": "2026-11-30T16:01:53Z"
+  "checked": "2026-12-02T11:50:00Z"
  },
  "Ananda Scientific": {
   "feed": "https://news.google.com/rss/search?q=%22Ananda+Scientific%22&hl=en-US&gl=US&ceid=US:en",
@@ -572,10 +572,10 @@
   "checked": "2026-11-26T17:40:21Z"
  },
  "Idorsia": {
-  "feed": "https://news.google.com/rss/search?q=%22Idorsia%22+%28%22daridorexant%22+OR+%22PTSD%22+OR+%22Quviviq%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aidorsia.com+%28%22daridorexant%22+OR+%22PTSD%22+OR+%22Quviviq%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.idorsia.com/media/news-details\", null, null, [\"daridorexant\", \"PTSD\", \"Quviviq\", \"psychiatr\"]]",
-  "checked": "2026-11-29T20:21:30Z"
+  "checked": "2026-12-02T11:50:00Z"
  },
  "Teva": {
   "feed": "https://news.google.com/rss/search?q=site%3Atevapharm.com+%28%22Uzedy%22+OR+%22olanzapine%22+OR+%22TEV-749%22+OR+%22Igalmi%22+OR+%22BXCL501%22+OR+%22schizophrenia%22+OR+%22bipolar%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
