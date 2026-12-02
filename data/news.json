@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:28:38Z",
+ "updated": "2026-12-02T04:42:14Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,17 @@
  },
  "items": [
   {
+   "id": "2be46f15e300acdc",
+   "company": "Alterity Therapeutics",
+   "title": "What Does an FDA Phase 3 Pathway Mean for Alterity Therapeutics (ASX:ATH) and ATH434? - Kalkine",
+   "summary": "What Does an FDA Phase 3 Pathway Mean for Alterity Therapeutics (ASX:ATH) and ATH434? Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd2tvSHNxcGs2UVpUWnlxdnkxYlJxY2I1S2stZERTU2NjYWx6YXJTdGRLS3pGVjBkYXNiV3ZJZVR1bzVOZ1o3NUotWnVzN2lJQlpIMWNNdEwxaVFwSEZvRlZfMVIyUDAyeEF0U1FXM3g4dmoxeG13TVptQjBFb1g5ZWZ1RjdONWZodHl6TC04VTdCeFVUdXFfSFp5aHNnQ3hpSmR5MUxjV2tNUmhNSTNuZ1JFX1hrVDNDakFBQw?oc=5",
+   "published": "2026-12-02T04:22:00Z",
+   "outlet": "Kalkine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-02T04:42:14Z"
+  },
+  {
    "id": "7f65875ddd37ab76",
    "company": "Serina Therapeutics",
    "title": "Director Gregory Bailey Buys 4,902 Shares of Serina Therapeutics Inc (SER) - GuruFocus",
@@ -1823,8 +1834,8 @@
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Product Director Access Marketing - Caplyta, Titusville - Johnson & Johnson Careers",
    "summary": "Product Director Access Marketing - Caplyta, Titusville Johnson & Johnson Careers",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTFkxZmYxX3pLc2hZcUpVOUJ2NGpUVnJlQlU2a3lLdVJZc2paR01wNE02MDluSFZKWWQwRVBreHZnMVVIWW56dmxmT1BBVW5HcGpTZE5fRUNkUW5fT1JrdTh6bzJmN1kwUk5RalJjT2tVVF8zaW5rRV9qbjBNOVdPR3JVb24yd00yTXJxN1g0UWg?oc=5",
-   "published": "2026-12-01T20:24:43Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUUdBZXlyZlhncW1DM0g2QmJ5eDVMWW1zOWFsU3hEQzc1ODd2TVp1MWVkc2lrZWhINllUQ2o0eUkwZ1hKX3BKUy1qUTdiMHU4SVRYZm54aW0xRFAtUDZPUWZBRXJlb21OS2xJX081NjM3ZlpuOUpQYnl4SjlpeVJxSEYtZnRxYnBsTjEyTXZoNEFXTVNZ?oc=5",
+   "published": "2026-12-01T20:16:11Z",
    "outlet": "Johnson & Johnson Careers",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-01T22:20:52Z"
@@ -1883,6 +1894,17 @@
    "outlet": "Bergen Record",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T00:08:50Z"
+  },
+  {
+   "id": "d8d10a289a205816",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio, Inc. (ANVS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "Annovis Bio, Inc. (ANVS) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyUDlUaGxyRk9yNGtacEc1Q2pRaTdLb2xrczVoczd5UGR4OEw5dmdFQTVFekpNdEJGZUJjc1ZvVXlOX05NVmh1dUJ3eWtvVF83cGc?oc=5",
+   "published": "2026-12-01T15:27:21Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T03:17:37Z"
   },
   {
    "id": "9ebe5a4d9d6ad871",
@@ -2037,17 +2059,6 @@
    "outlet": "Pluang",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-01T14:21:29Z"
-  },
-  {
-   "id": "d8d10a289a205816",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio, Inc. (ANVS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "Annovis Bio, Inc. (ANVS) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAyUDlUaGxyRk9yNGtacEc1Q2pRaTdLb2xrczVoczd5UGR4OEw5dmdFQTVFekpNdEJGZUJjc1ZvVXlOX05NVmh1dUJ3eWtvVF83cGc?oc=5",
-   "published": "2026-12-01T13:13:15Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T03:17:37Z"
   },
   {
    "id": "479ab3c54c1f8936",
@@ -2331,6 +2342,17 @@
    "summary": "Medical Science Liaison - Neuroscience Novartis",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb3ZyN3RHSVFiS1NHMi1tMlBOMERUNG1rUl9ULWxaSnZhZmZWb3M1TENvQjlSTTkxaTQ2WndfSWx0d2lvSElHdEJieDhxRWoydWFTOC1nYmgxODFvSFJaeUZGM3FuNGlQWnotekctcmhRSVlmb3YybUxVUzdJLW5ybzk4M0FKRnVUbHZFaE1xMHRsY2ZCNksyWWVLaFlsZmhqNFp5QVdOSjFCN25PaUVWcG1oZ2o?oc=5",
    "published": "2026-12-01T05:23:13Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "7480e82e2c8dde4e",
+   "company": "Novartis",
+   "title": "Account Manager, Neuroscience - Novartis",
+   "summary": "Account Manager, Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb3NiZ1BLSVBYcjMxOEUwd21IWkpNOFRfNWhsUHllaGNoWGFFenV3RldZTU5McmJTZUQzOVg3dk52WWpENHNCcG5jN05Vci00eEx2VGsySFZRZ0Npal9rSFJVZzU5MVBUWGhFX1hMeFJVbmhxcGVSSW8xdF93S1E5SGVxZENTM2dueW5kM3Y4aHRMckRnZWxoOEdDblpfdWN0ZkJhOTB0dkk2dw?oc=5",
+   "published": "2026-12-01T05:22:33Z",
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
@@ -2901,7 +2923,7 @@
    "company": "NeuroOne Medical Technologies",
    "title": "NMTC: NeuroOne Medical Technologies Corporation filed SEC Form 8-K... - Quantisnow",
    "summary": "NMTC: NeuroOne Medical Technologies Corporation filed SEC Form 8-K... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQjFKWWFCbWlQY0d2UlBmUXg4WEZ6bmJqeFl2VTJXaE5qdGhTaVctclRpRlJNb1dHV29neVZlcG5yVVpWZ1dKMUxKaXZ3aGhpRWJIeElHMlhqazRyeHVjZnExVGR4SlYzR05BUXR3WjBUNzhfMUdaaW16eUJVRFNvZVREU2JQc2toVXM0dHU5OENpN2s3cWZqNXlZNWlNZXFSd0w1UExfNE5JcTliRWZoaFpLZ3c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFdndGxhUVIxSktiRkl3em1zTjFqc1R5Zm5BN0dWQlEwM0hMUDVOalNkbVNiTUFwWEJfM19Db1lsWklueWpEODdybGZMbTlBLS1JS05CcGZwUnFfblY4anRoVk5teUgwMUlacGp5REdDU1dQNG9Oek1xSjBVLVRMV2hTVG8xNHo3bXBuUm5kMjZFUWwxMVFVZjBFbVJybnBqVHNMS2l1RmRnUS0wSzJj?oc=5",
    "published": "2026-11-30T13:31:04Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
@@ -3214,17 +3236,6 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-29T11:21:11Z"
-  },
-  {
-   "id": "7480e82e2c8dde4e",
-   "company": "Novartis",
-   "title": "Account Manager, Neuroscience - Novartis",
-   "summary": "Account Manager, Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUXo4YmtlTVZfRTI0UXItWlgwU2JlRUFBaHpyV2VFZVJ4SHhzTTE4aWN3U3dlMkUxbEZQT2pqOVR2bEVqUkdsZXZsLWhSTGprNmo2bFItenpEYkhueVFtYUlMY0RoOGpsUzZhSWpWT2pURjVhZEU3TTd2eFA3b2lxRGk0T0hCbUZRWEpnbzZyMnBlMlJfb1I3S0w4LWhjMHVXMDRpbDRkT0Y0UQ?oc=5",
-   "published": "2026-11-29T08:00:00Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "6ce950cc2f17e5a9",
@@ -4173,17 +4184,6 @@
    "first_seen": null
   },
   {
-   "id": "c3802e028a7e11ab",
-   "company": "Remepy",
-   "title": "Full list of Israeli high-tech funding rounds in 2026 - calcalistech.com",
-   "summary": "Full list of Israeli high-tech funding rounds in 2026 calcalistech.com",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hV1d2c0FZTk5qeF85dGpPZE95SndRQVhRRTJySkh6NjJwNklHenJzNHFKSGlodUJndy0ydzBobVYycGt3TUxHZ1k1VC0zcTI5OVdOOXhhN0JOTWpiaTJFeEpvM24yeGs?oc=5",
-   "published": "2026-11-26T15:36:00Z",
-   "outlet": "calcalistech.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T01:26:11Z"
-  },
-  {
    "id": "0371184c1860202e",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics (AXSM) Stock Trades At A Discount As Its 345% Run Continues - Simply Wall St",
@@ -4430,7 +4430,7 @@
    "company": "Alterity Therapeutics",
    "title": "Alterity Therapeutics (ASX:ATH) Shares Fall 7.3%: What Did the Chairman Say About Phase 3? - Kalkine",
    "summary": "Alterity Therapeutics (ASX:ATH) Shares Fall 7.3%: What Did the Chairman Say About Phase 3? Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLTItc0Q0WFFqTkhRRVc1TzcySWdhWmxfYU15RFFQTnQ5ZjdRRUhpOTV1QjZpQWNRd3hYdWJIZGZpem8yaURZNXpLQURFeDFNNldHWmVEOU9ad19RNFVoVTVwSTdsSW5oTVMzeGxfV2Y5ckNISVRXM1pXZ0dGTDdydDVMN2pIR1RNVVlSNHoxNm41MHc3UXVDellkcC1oMVRuM25vdnh0OEk3dDZNblNqX19zNk9kdGVIY21MMnpzaEt4dEh1eFY2U2lRVkE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3VKa1N5Q3VXVldrTUhBMlZsYUNuZnByU2FaZjFqNnp5LVJxay14dWgyeFA0cTdDSER4Mmdqdm90S1pzX3ZxRW1sUTE5OGc4dHlGeFBLMFNyMmJsaUEtNWc0SGRhT29pNjE0MUNyT0plencwc1JpT1d1amRUbG13ay1VdkZqa0t0WWRSYXg1VzlNTFh3Y0NPWV9qak5XTzh3ZGFnTWpqV0ZOQWMyOE8xQmxBVGtxMWh0V0JSbG9lMA?oc=5",
    "published": "2026-11-26T03:42:00Z",
    "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
@@ -10740,6 +10740,17 @@
    "first_seen": null
   },
   {
+   "id": "f502ff822a7d5d3f",
+   "company": "Luye Pharma",
+   "title": "LUYE PHARMA GROUP LTD. 綠葉製藥集團有限公司 - 绿叶制药集团",
+   "summary": "LUYE PHARMA GROUP LTD. 綠葉製藥集團有限公司 绿叶制药集团",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9KTW5YMHBmT1F4dFI3ZnpoS084R0sxUEluSktjcE5JcHhOVXF4dGdMQnN3SjdfQUVHM1ItMDdlTFZVUFVEb0Z6bEJxQU9wVG9IOWs4UzZmVVhMT1dpNnE3OFotTE5mdVZHSzRTUW9XTlkyc3lidkJPdA?oc=5",
+   "published": "2026-11-17T10:04:06Z",
+   "outlet": "绿叶制药集团",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "1804baef234020d7",
    "company": "Teva",
    "title": "Teva Pharmaceutical Industries stock wins FDA approval for IGALMI - ad-hoc-news.de",
@@ -11056,6 +11067,17 @@
    "published": "2026-11-17T08:00:00Z",
    "outlet": "The Globe and Mail",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "6210d17c3df24b35",
+   "company": "Luye Pharma",
+   "title": "News - Luye Pharma Group - 绿叶制药集团",
+   "summary": "News - Luye Pharma Group 绿叶制药集团",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lR1lxSG1LUFZDUXROWFRRUHYwU3puMUlkNjBwVXgtbnc1bFV6TE5VRkxlMUVTTHJYVFBkOEN1OVpTWkYzSEpRVEJoT3Y?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "绿叶制药集团",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -30265,6 +30287,17 @@
    "first_seen": null
   },
   {
+   "id": "fce751edce6c9c04",
+   "company": "Gain Therapeutics",
+   "title": "GAIN THERAPEUTICS - Gain Therapeutics",
+   "summary": "GAIN THERAPEUTICS Gain Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQTZGeDFRY2k3RUJsV1pTTjE0X2RpV0FoMHVhSFRsNG1GSEN5cFVKN1JyVVFOSlIweHJjNzhkOGlna0JuOVJKTkN2U3JUQ2JjRERjX2pYZEdHREZ5Q1hFUWhyVEYxcmRWUEtUcVdTbVR1cEx6amtrZnh3OW1PMGxGX0t6YUoySERuMDJyek16eHNMVnFFMlN2UEZR?oc=5",
+   "published": "2026-08-31T20:47:43Z",
+   "outlet": "Gain Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "aa64bf4433d6ccf8",
    "company": "Suven Pharmaceuticals",
    "title": "Suven Life Sciences Ltd Share Price Today NSE/BSE Charts - Alice Blue",
@@ -38853,6 +38886,17 @@
    "published": "2026-07-03T07:00:00Z",
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "a7408b544ab308b0",
+   "company": "Luye Pharma",
+   "title": "Chairman Liu Dianbo’s Message On the 32nd Anniversary of Luye Life Sciences Group - 绿叶制药集团",
+   "summary": "Chairman Liu Dianbo’s Message On the 32nd Anniversary of Luye Life Sciences Group 绿叶制药集团",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpcGFsbmtOZU9ic0dhNHpfcjVGMVJxb091WDhDOFpmUWhOV3Q5NnB3eEc5R3hlNm5weF9HbVF6eTQ5V2hHbFVCMWV6c3pzR1EwMVEtcjkwRlJ3YU05TzBXQlFWMWk?oc=5",
+   "published": "2026-07-02T07:56:32Z",
+   "outlet": "绿叶制药集团",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -47645,17 +47689,6 @@
    "first_seen": null
   },
   {
-   "id": "f502ff822a7d5d3f",
-   "company": "Luye Pharma",
-   "title": "LUYE PHARMA GROUP LTD. 綠葉製藥集團有限公司 - 绿叶制药集团",
-   "summary": "LUYE PHARMA GROUP LTD. 綠葉製藥集團有限公司 绿叶制药集团",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UT3hZNVhpMkNqNWNLdmRERFI0bXEyOU9nTkxVaV96M3p6LVFMLU5HVThpdjhRbjJkYWZwRVN0UFZ0TnJiR0FmNFNody0yOGZ2NDZTWkFXZUlTbXJfbmJMREV5aTViVDhicHk0TzQyZG1kRXdZQ1RyaA?oc=5",
-   "published": "2026-03-31T07:00:00Z",
-   "outlet": "绿叶制药集团",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "53b4591970296f0d",
    "company": "Idorsia",
    "title": "Daridorexant delivers outstanding results in a Phase 2 study in children with insomnia - Idorsia",
@@ -49636,6 +49669,17 @@
    "first_seen": null
   },
   {
+   "id": "54e9bd4c75648127",
+   "company": "Idorsia",
+   "title": "Idorsia expands QUVIVIQ’s global footprint through new partnership with Pharmalink - Yahoo Finance UK",
+   "summary": "Idorsia expands QUVIVIQ’s global footprint through new partnership with Pharmalink Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkxJMnJ0RHhEMHdFUzdlVE5uWFNtZXdCUVBScFA0QndrWEtOeWg4RVJ4UkpkLTlFSEpSOFRsWVNiT0JCMFdNdkEzdHRJOXkyZkpMX2JFYW1MbS1TNGQ3bmhhU1NOX2hYX0xuS0tuampmNENLTHJBeUQwSm4zSDhPVzgtMERLdEs3TFFsRDN4X0NoWDQ?oc=5",
+   "published": "2026-03-10T07:00:00Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "e0bd22e69f2f1e60",
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Science to - Prevail Therapeutics",
@@ -49731,17 +49775,6 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSktSZzljSUJUSzdqdGVqUFVpSkZFWUpGQ01qUlBtUHR0Tm1oMTJPa1FYakdpQ0VYMlExZUVwd2lXUGRLd0QxdVQ3dm4tV3lFMkRzbXBha2VkQ3JUS3R2TmZqZXBFVHVXdmVNVWZTY3NDeUN3RzQ3UlpQclJfeTYwWjc3V2NmaHdfYVQwbFItYnVYenZiTk5JZzVuMGxpTlBrZlpmSjM2UGsxMXJoRGtmcnluUk12ZEk2amZLVlJBY2dmTWx4?oc=5",
    "published": "2026-03-09T07:00:00Z",
    "outlet": "Psychedelic Alpha",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "54e9bd4c75648127",
-   "company": "Idorsia",
-   "title": "Idorsia expands QUVIVIQ’s global footprint through new partnership with Pharmalink - Yahoo Finance UK",
-   "summary": "Idorsia expands QUVIVIQ’s global footprint through new partnership with Pharmalink Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkxJMnJ0RHhEMHdFUzdlVE5uWFNtZXdCUVBScFA0QndrWEtOeWg4RVJ4UkpkLTlFSEpSOFRsWVNiT0JCMFdNdkEzdHRJOXkyZkpMX2JFYW1MbS1TNGQ3bmhhU1NOX2hYX0xuS0tuampmNENLTHJBeUQwSm4zSDhPVzgtMERLdEs3TFFsRDN4X0NoWDQ?oc=5",
-   "published": "2026-03-09T07:00:00Z",
-   "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -49842,17 +49875,6 @@
    "published": "2026-03-09T07:00:00Z",
    "outlet": "Clinical Trials Arena",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "fce751edce6c9c04",
-   "company": "Gain Therapeutics",
-   "title": "GAIN THERAPEUTICS - Gain Therapeutics",
-   "summary": "GAIN THERAPEUTICS Gain Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHI1SEN6VFNXV3gtZERTRWpMS1A1b3JCNDhjbkJZeUJUMm1pdTF5WEVyRWl1SnlSQjJ3N3hScU9EcEpjNWlJbjFqdmRNcXBTNk1zbHQtdklNYkwxc183SFVoQ3lGTEZwOGN6eVVFMi1LREVnbjZOazd3b2JoOWxHR0UwYzBqZDZsWlBFRmY5OVVFc1lG?oc=5",
-   "published": "2026-03-09T06:23:56Z",
-   "outlet": "Gain Therapeutics",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -52868,6 +52890,17 @@
    "outlet": "BioXconomy",
    "method": "news search (no newsroom found)",
    "first_seen": null
+  },
+  {
+   "id": "c3802e028a7e11ab",
+   "company": "Remepy",
+   "title": "Full list of Israeli high-tech funding rounds in 2026 - calcalistech.com",
+   "summary": "Full list of Israeli high-tech funding rounds in 2026 calcalistech.com",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5hV1d2c0FZTk5qeF85dGpPZE95SndRQVhRRTJySkh6NjJwNklHenJzNHFKSGlodUJndy0ydzBobVYycGt3TUxHZ1k1VC0zcTI5OVdOOXhhN0JOTWpiaTJFeEpvM24yeGs?oc=5",
+   "published": "2026-01-08T15:05:20Z",
+   "outlet": "calcalistech.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T01:26:11Z"
   },
   {
    "id": "c1720d230ad96d15",
