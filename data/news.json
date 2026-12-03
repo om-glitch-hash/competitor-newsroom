@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:11:46Z",
+ "updated": "2026-12-03T12:33:16Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,50 @@
  },
  "items": [
   {
+   "id": "2ece6fdaeb409d5f",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics Unveils SER-290, a POZ-Enabled - GlobeNewswire",
+   "summary": "Serina Therapeutics Unveils SER-290, a POZ-Enabled GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNUko4bVhHNVZxNDhHaUw4N2dUR1E2SUlWXzRMN3RNODVHZUtwYVBQSjBnWFphQUQ5Y0xmalF0T2ZSdkNLUjFLRjdrLXA3R2NMTGRrWXpCcFlhbTJLdzBjRHJEWkY2YjFRWTRaX29YRmNiR3gyQ2ZkYmFHT3ZQc1JsNE00V3pzU1dBOGFrQlpXNWJJc0lOTk9mdEZxOWlpUDEyQS1HcW5mSldodGE1eldoR0FKRWd5NkwxRzhvRG1MWWpqR3kwSW5PSHc3VHFuS0ZySzM3RlVTd1NnQlBsV0ZqdmtPcjdUQkNEaHFlMXY1eG5hTC1GdTIxRUNrTkdDbGlFLWwzeVBrVkxOekV2bk5wWC1qcXI5N0N4?oc=5",
+   "published": "2026-12-03T12:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
+   "id": "cf56c908d8009734",
+   "company": "BioVie",
+   "title": "BIVI: SEC Form EFFECT filed by BioVie Inc. - Quantisnow",
+   "summary": "BIVI: SEC Form EFFECT filed by BioVie Inc. Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOHNIOW9nUVRYbTh6d0ZHdVRFUmhBZkZIRVNRMHNrT0Zwd1FPa0R4YXNsWUdMNDcyU0hLa09uWEJobW9iQ2tOWVVhVkt2bXNGdC0xdTFXOHloQmxGN3N4Q3llampLTmdKbmI3UEc2S19UVFdwTnVQU0pCTk9tVmtUdjBJa1o?oc=5",
+   "published": "2026-12-03T11:09:32Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
+   "id": "88c9a3af4ec0145d",
+   "company": "BioVie",
+   "title": "BIOVIE INC. SEC Filing (Dec 3, 2026) - Stock Titan",
+   "summary": "BIOVIE INC. SEC Filing (Dec 3, 2026) Stock Titan",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS1BORVFwNExzVHp1dEt6Y3pGOGhJSjY0VmFsQmhkb2hJUXNoTXE4N0tFVEN3U0kwS3pBaW5Qd0JrMFBqeFdjaVE2RjdKU1RSeXRENEVVNXVJbzNBOHJTenlSUy1zcGtGUWdmWXQ4bExmMV8xUUxtWWY1X1VUSlNyVW1BN3lLNk9wYkE2c2pvWmk0ZVJz?oc=5",
+   "published": "2026-12-03T11:04:21Z",
+   "outlet": "Stock Titan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
+   "id": "4a5ad03c6c667744",
+   "company": "Novartis",
+   "title": "Senior Scientist I - Novartis",
+   "summary": "Senior Scientist I Novartis",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdlNBRjdnRUZBV0tCTlBCQWE3c25wWjZPZVg1UzhLSEJlWnNoVUZiMVo0bmNUQ1gxamhOS0JMTnhZLWZUNFFVSVlCWjFaaDNKYWppcHAzTTFBWnFHMV9UY2I1S1NUQ0pmZWM1QnJWemxaUTlVNkdoSldPVkpfNDN1cFBNclpPSFluVDBPVndzWkdPV0J6cEhOTGs0S24?oc=5",
+   "published": "2026-12-03T07:43:04Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
    "id": "975936db13a84e79",
    "company": "Alterity Therapeutics",
    "title": "Alterity Therapeutics (ASX:ATH) Slips With Pivotal Trial Preparations in Focus - Kalkine",
@@ -1663,6 +1707,28 @@
    "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-03T07:22:01Z"
+  },
+  {
+   "id": "e609c449014370dc",
+   "company": "Novartis",
+   "title": "Head Due Diligence and Coordinator for Global Health - Novartis",
+   "summary": "Head Due Diligence and Coordinator for Global Health Novartis",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYUh4SWdLLXhLUE9UTFBOT3ZWdzVqZlVDR1F5TDZNdU5Pal82SHA4Nm00VWJ6WTBPUldEYmI0MDRac1QxVlA2d2N2YUJldEFVbXFGOTFFcmY2OGJwNDJxb0pxX0xSU0lPWGt6SnBRNkhVRjJaTUF5QW5ieXhva1ZPM0Fnd3E2U2pmNC1HMjVEQVEwWmVSZzJFTDM1SmV0TnNCMUFiSGM4c2ZWc1lEajk3U2JhRVdWb2xST3NoYg?oc=5",
+   "published": "2026-12-03T02:19:11Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
+   "id": "f10e4c8580d4acf9",
+   "company": "Novartis",
+   "title": "Commercial Portfolio Manager - Novartis",
+   "summary": "Commercial Portfolio Manager Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOGZMUTJBN3p0LVhNTGRZX0NMMWZKZ3FlLWZUV3dkMmZFSEtLOVRKY0IyazFlZkRfWlkyZ2FqdGRzT2NpZC1mNGZvVW1lSlJHZ3VyVU5ieW9mNFhBOFUyamt4TTFnRHkyMXZ0eEZpbnRPMnl4T3Vfbm9OWWRESGRHN1FnbENqTzI2bEJNTkVQWExvZU5HcnJ6NFprT1g2YjFIemc?oc=5",
+   "published": "2026-12-03T00:12:54Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T12:33:16Z"
   },
   {
    "id": "2134a4f53aa1b4e2",
@@ -1676,6 +1742,17 @@
    "first_seen": "2026-12-03T00:09:07Z"
   },
   {
+   "id": "4cdf50e24af2bae8",
+   "company": "Novartis",
+   "title": "Director, Scientific Portfolio Strategy and Project Management - Novartis",
+   "summary": "Director, Scientific Portfolio Strategy and Project Management Novartis",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObGkwQmhjZlpTc2R4ZlZNc3hXb1lQV2hDMkJTNlFWb0h0dXBrSUVnWlhOaDl0aXg5aTdlY0RIN0dBTE12VmdiMFh1RXNWcUR0bkVJbGdQN2JKSUZrMEZKS3k3QXoxdUVVcHVKOTVlSjNZNWNDb1J0NVMwcHpXUkx4eWpXZ2xqSThPQnFDWDBUWlUwQUItdWQyZmZucXlUZng2Qk9MZGRMYldYREU3aTVUb0Y4NURnVG9ReTVfX0RZdXliS0Zhel9MV3VCZVk0V09Ncnl1YXJn?oc=5",
+   "published": "2026-12-02T22:08:41Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
    "id": "2b9279a3dbed6606",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics, Inc. (AXSM) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
@@ -1685,6 +1762,17 @@
    "outlet": "Yahoo! Finance Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-03T04:54:52Z"
+  },
+  {
+   "id": "e479908fa8cdfa09",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics Appoints Edward A. Sturchio as General Counsel and Corporate Secretary - The Manila Times",
+   "summary": "Serina Therapeutics Appoints Edward A. Sturchio as General Counsel and Corporate Secretary The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM3l3ZTdyNXVoeHhkZ0JKNTk0M2RIZl9UcWZtQlBtY2xfLTdjNVI4Y2JBejNKNVRyYWl3SWdLVVJzdnNvZ2RnV3VwOXkxX1pUUzMtT1drM1gyVHU5M25XTWlqMi1vUGh5QUZvZXZseF9zdnBaUEsyQ25mY2trZjNIbjl6MW81RVZLSlFMR0ZlenhoUHJJTmtNXzFYN0hheWVKT0xPbDIxM1pIQUt3MktVMXhySXhVT200T2xuVEhnQnppaFJWZXE2NHNVR1lmYXlrLVZyTUdZbi1GaGlWNmlJajBhdzdLV1dwT1FkSFRucWJOMkxDejdWZE5UTdIB-wFBVV95cUxPM3l3ZTdyNXVoeHhkZ0JKNTk0M2RIZl9UcWZtQlBtY2xfLTdjNVI4Y2JBejNKNVRyYWl3SWdLVVJzdnNvZ2RnV3VwOXkxX1pUUzMtT1drM1gyVHU5M25XTWlqMi1vUGh5QUZvZXZseF9zdnBaUEsyQ25mY2trZjNIbjl6MW81RVZLSlFMR0ZlenhoUHJJTmtNXzFYN0hheWVKT0xPbDIxM1pIQUt3MktVMXhySXhVT200T2xuVEhnQnppaFJWZXE2NHNVR1lmYXlrLVZyTUdZbi1GaGlWNmlJajBhdzdLV1dwT1FkSFRucWJOMkxDejdWZE5UTQ?oc=5",
+   "published": "2026-12-02T21:37:28Z",
+   "outlet": "The Manila Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T12:33:16Z"
   },
   {
    "id": "4347a1d1139fe996",
@@ -1784,6 +1872,39 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-03T02:40:27Z"
+  },
+  {
+   "id": "8644a3fc780f60e6",
+   "company": "Novartis",
+   "title": "Brand Manager, Immunology - Novartis",
+   "summary": "Brand Manager, Immunology Novartis",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT2EwSnJ2SFhNR3FyRHlBQlY3V3VFbHBsYWx3cmZlZlR2cmRNWFE3clBaSmU3TUI5TWt3QVdCWnFreldpMDhPbjJZMjRBaEVPVl9DdkhEQTVXeHRjSlhkZThUc1loMkJtbVVNUFlpbjNlcUM1Nm9KRTN1QnpTX2ZMa3V2MUk3SU1mYW9qX2hfRFY3Y2lfMEpBRERPdFI?oc=5",
+   "published": "2026-12-02T20:31:56Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
+   "id": "8407b65de52886e9",
+   "company": "Novartis",
+   "title": "Director, International Medical Affairs, Cell Therapy - Novartis",
+   "summary": "Director, International Medical Affairs, Cell Therapy Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQlRxeHRkRDFVMFdsaV81a3NBN1VfVkZQbkd1Q2FUck5xb2R4TDVPT1c3WS1FSWNlOU1nbkpLUm5SLXVjZ184bTR3VUw0QWlYazRueVlOMXlvYU9CYmlfUHk2Mnc5UERsQ0xXRHJob1dzVGFTTExrMG9zc3pKanJMdTZYd0NpalFacF9OclF1OVFhTEZPYkxaSU9Tc3lvYkt2UG05ZkdoaHNmaGZzOFBQZEM5aFlmT2NRN3F1bi1YUTU5UDFHTXZSSA?oc=5",
+   "published": "2026-12-02T20:29:54Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
+   "id": "0e92bd998800c1fe",
+   "company": "Novartis",
+   "title": "MEDICAL SCIENTIFIC LIAISON (MSL) - Novartis",
+   "summary": "MEDICAL SCIENTIFIC LIAISON (MSL) Novartis",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWUZOanRaYTd4N0N2MmRTRXdYYkp2SjFkZ1NrZHByTnRwZHJZVDVqbzR0clRXOVRGVll5SWFhOVZVVmx5NDZYeTVlOVZUbmJQSTlaclJOWkVGcW5XNEM1RmZEc2FuYTJzWUFqYmljSDBHRXNSSW5WWngtUTNJUFRnUEt3aWRKXzYydFE3UnlIMmZJTXdBaVJKbUxoakxiUXhWWld0RQ?oc=5",
+   "published": "2026-12-02T20:13:53Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T12:33:16Z"
   },
   {
    "id": "b4c1f639a32d17c2",
@@ -1927,6 +2048,17 @@
    "outlet": "Benzinga",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T16:16:40Z"
+  },
+  {
+   "id": "b2ad1e48eb9f3c94",
+   "company": "Novartis",
+   "title": "Regulatory Affairs Pharmacist - Novartis",
+   "summary": "Regulatory Affairs Pharmacist Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN29DaUcxOEdSRFdwRFhjU2lxZTJYVVREZmdnWXkyUUUwdm42VmpMYWpPRXdJdUpmcHpkUXdTY1NfUDcyaXpVN0RYdTJWYWNPb2xuX1FheDFjYWROTTd5UnVvRW82enczLVFzSFhKZVNPLU9jVDF4Q045WERxNVdCXzVQazZwd2k5ZWUxVGJTMy0zSTdpcTk3Tmp4WU9ybEZuV1FV?oc=5",
+   "published": "2026-12-02T14:41:44Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T12:33:16Z"
   },
   {
    "id": "7becf747d5603228",
@@ -2290,6 +2422,17 @@
    "outlet": "Boehringer Ingelheim",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T07:22:01Z"
+  },
+  {
+   "id": "aa9c5f733cb56620",
+   "company": "Novartis",
+   "title": "Six ways Novartis is building a more sustainable company - Novartis",
+   "summary": "Six ways Novartis is building a more sustainable company Novartis",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUV9ZaEwzTWJYZlphR0U4cjVzcU9BS2luZy11VmlnaV9WU05xOTkzbU1qRzl1WWhpSEpOa21WUVhzb2FMN0dyaFh4REctc0JFbzdnbl82a2laUUg5enNWUFpRVDZIaFVrcm5yeW1wRjdEdmtXLUVCdkpzSHZoNzZCWkVGMWhpVzRwSjdHZQ?oc=5",
+   "published": "2026-12-02T09:20:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T12:33:16Z"
   },
   {
    "id": "19cee1f852424b28",
@@ -2688,17 +2831,6 @@
    "first_seen": "2026-12-02T18:13:21Z"
   },
   {
-   "id": "8905a936a292d828",
-   "company": "Johnson & Johnson (incl. Intra-Cellular)",
-   "title": "Product Director Access Marketing - Caplyta, Titusville - Johnson & Johnson Careers",
-   "summary": "Product Director Access Marketing - Caplyta, Titusville Johnson & Johnson Careers",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaHVyN3JrbThZaW82dGNmMV9lc1cxMDVDQWEwMEFPVHNNNnRBdExTTUNrbGZUWElBWHoxa1lVd0RfM3FkT3VGdzZ5NkQ5MVpqblNWVmN3WlVmT0JkdFNtcXAwRFJiX19LcmFEdEpXYjRTQV9SaVowd19ybnRCOFZEYWk2ZjRzQjRHTlhfcFJvQU1GMmJm?oc=5",
-   "published": "2026-12-01T20:24:46Z",
-   "outlet": "Johnson & Johnson Careers",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-01T22:20:52Z"
-  },
-  {
    "id": "8389653628bd5c39",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics (NASDAQ:AXSM) Stock Actively Traded Today: Third Quarter Results, AUVELITY Alzheimer's Launch and Pipeline - kalkine.com",
@@ -2708,6 +2840,17 @@
    "outlet": "kalkine.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T09:31:01Z"
+  },
+  {
+   "id": "8905a936a292d828",
+   "company": "Johnson & Johnson (incl. Intra-Cellular)",
+   "title": "Product Director Access Marketing - Caplyta, Titusville - Johnson & Johnson Careers",
+   "summary": "Product Director Access Marketing - Caplyta, Titusville Johnson & Johnson Careers",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRlRnR0lYdDdYN3l5WFhjNl9Sa2dkR1lSMjU0Rko0VEpPeV9hajh6R1lXSWF4V0JFYWZvcjlvMzZLNGpKM3hBQnBJVWFCdmJwRkNtLXRTRUM3aU1scGhfVVp4eFhKc0szdWVOektyakRWQzF1NHdkTTdXMFR2eFNfOUNkX3BQWW0ySWhLdEVjOE5wcE14?oc=5",
+   "published": "2026-12-01T20:16:11Z",
+   "outlet": "Johnson & Johnson Careers",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-01T22:20:52Z"
   },
   {
    "id": "7384ad59fb73b379",
@@ -3260,6 +3403,17 @@
    "first_seen": "2026-12-03T04:54:52Z"
   },
   {
+   "id": "cec7d2b4ee32b175",
+   "company": "Novartis",
+   "title": "Manager - Legal Operations (Legal Innovation Hub) - Novartis",
+   "summary": "Manager - Legal Operations (Legal Innovation Hub) Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTDZQeXp2Y2ozRjhqSGxEY3FnSXV1NFJaa0FQV3RzeXhMYmlBM3B0OU9sTkN0MzVwVVVpX1VHUFJkbnV5YVRGSm4zU2NmNG1NYWZnM2dEdDI3RV9aNnBaa2lrdkc5RkpSa0w0MXNCNnpxd0VOUm84bjYwMTBRZ1E1a0ZpdVBFMnRpWFIyYUtqbmtFMmJWZE9aVTdfRTJESWUzdnJWVERpWVdfV2sxTXh1ajJ3dEtyYUhkV1Q5NEVTWkc?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
    "id": "cc1345481a9f59ef",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics Inc (19X.HA) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
@@ -3324,6 +3478,17 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T02:28:38Z"
+  },
+  {
+   "id": "7480e82e2c8dde4e",
+   "company": "Novartis",
+   "title": "Account Manager, Neuroscience - Novartis",
+   "summary": "Account Manager, Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb3NiZ1BLSVBYcjMxOEUwd21IWkpNOFRfNWhsUHllaGNoWGFFenV3RldZTU5McmJTZUQzOVg3dk52WWpENHNCcG5jN05Vci00eEx2VGsySFZRZ0Npal9rSFJVZzU5MVBUWGhFX1hMeFJVbmhxcGVSSW8xdF93S1E5SGVxZENTM2dueW5kM3Y4aHRMckRnZWxoOEdDblpfdWN0ZkJhOTB0dkk2dw?oc=5",
+   "published": "2026-12-01T05:22:33Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "09dc9da2ee08778e",
@@ -3649,8 +3814,8 @@
    "company": "Novartis",
    "title": "Sales Representative - Neuroscience - Ontario Northwest - Novartis",
    "summary": "Sales Representative - Neuroscience - Ontario Northwest Novartis",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMlN4cWRBc241NldjTFNleEpZZmdDb3VnMzRoNDhMREpQRmFlSF9SNDRNYmpfS1lZRUh2dy15cGNZT3R5UE9RUUJmVzZSY01fLThScWNndDV5cHViRFFtSENYaGE2VXhDQ0N6bHNCbkcxZ1ZTQzR4dW1tTENiaHc3Rnpnd1dqNGVxMkZNNkM4S1VMNWEzdmh2WXUtaXl4T2xrNGZJaHRmcUhIeFlNRGpLVTBiQ1lWR1c0SC1KZl91T0thT3UxOHY0Tg?oc=5",
-   "published": "2026-11-30T21:14:29Z",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZk56OF9wWU5VZmpTOVplcUJhVWlzRWFKazVJeVVIX2RGdXV2WkEybUFTLVA3akZzMEMydHkySk9UcnRiSVFOZVMzQVB5NTVOdjU1djRIOGFlV1dhdUpDUTNmN3hCS0l5NkFrbW96aFhTNmgzdEdRZ0hoOW1lUURpQWZNblFMaTc5Q0U1MzVQdGpXbXdoYlFaZy1hSEotcW5XcmlPTEZFZnpqc1JiT0Fwd2VKZkZzSEJkQTBVR0VZUDlQN1dZbW5vdzhn?oc=5",
+   "published": "2026-11-30T21:31:23Z",
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
@@ -3852,6 +4017,17 @@
    "outlet": "",
    "method": "ClinicalTrials.gov",
    "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "ed32262219ff3a1c",
+   "company": "Novartis",
+   "title": "Novartis reports topline results from Phase III clinical trials of Rhapsido® (remibrutinib) in hidradenitis suppurativa (HS) - Novartis",
+   "summary": "Novartis reports topline results from Phase III clinical trials of Rhapsido® (remibrutinib) in hidradenitis suppurativa (HS) Novartis",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVGNwR3NfQ2FYNlRrekM4MlNLR01oei01a2dRdzFScWNwb0Q3cTFsZ3dZU01HV1lPelVvcGZpMDVIS09zZS1uTWVoNnhjbG5PM3ZHeXRGLW1DOWw1WkFQaU12cmNMUjhudk9HZ1UtOE4wZTgzU05GbU5IMEJNNVJTQnlrX3R3THZlR1VNX3FJSEJNdnA5azlWWFVtMlVnM1Q1WS1ZdXR5N0FFcEUybDJaaXlCU29lLTJBWVB4UmZJcUVfdUtaZkNGU1pRNVFkU1g1bDdOMEVoY3djOG45dUpfeE8tZTdJVVNNR2xCOUJwcWQwRlpEV1l3?oc=5",
+   "published": "2026-11-30T13:50:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-11-30T17:05:26Z"
   },
   {
    "id": "86ac746b8acde3b2",
@@ -4116,17 +4292,6 @@
    "outlet": "Investing.com Nigeria",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-03T00:09:07Z"
-  },
-  {
-   "id": "ed32262219ff3a1c",
-   "company": "Novartis",
-   "title": "Novartis reports topline results from Phase III clinical trials of Rhapsido® (remibrutinib) in hidradenitis suppurativa (HS) - Novartis",
-   "summary": "Novartis reports topline results from Phase III clinical trials of Rhapsido® (remibrutinib) in hidradenitis suppurativa (HS) Novartis",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxORFFTbHVOSTdyNURfSnZZdV9kT0x5OUMtZlliRXZwanJSYjFIYkJRb3JkNXJqbnJWLVpzT1g0VHR2NVl5SEFNQXhrckhjUHptb181VF9vQlFRZ3BsT0IyZW1RbVNVYlo3YW1YOHZ0eVlyci1wYVAxYjlWeUpFR0V2Z05NOFpveUtINkh6Z0dRQUw3UnE1ajRZTjhFb1JTSTByMmZ5aHdrRXpKV0YyNFRObzVZQWMxX3NQdWNmUlc4Y2FpVU1FbEE2R1hCLXcySlpNbFlsaG96Wmd5RWdtOE9ZclNwaFFQZFdYWE05YUdNWQ?oc=5",
-   "published": "2026-11-30T06:00:00Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-11-30T17:05:26Z"
   },
   {
    "id": "160b66674662452a",
@@ -5475,7 +5640,7 @@
    "company": "Alterity Therapeutics",
    "title": "Alterity Therapeutics (ASX:ATH) Shares Fall 7.3%: What Did the Chairman Say About Phase 3? - Kalkine",
    "summary": "Alterity Therapeutics (ASX:ATH) Shares Fall 7.3%: What Did the Chairman Say About Phase 3? Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLTItc0Q0WFFqTkhRRVc1TzcySWdhWmxfYU15RFFQTnQ5ZjdRRUhpOTV1QjZpQWNRd3hYdWJIZGZpem8yaURZNXpLQURFeDFNNldHWmVEOU9ad19RNFVoVTVwSTdsSW5oTVMzeGxfV2Y5ckNISVRXM1pXZ0dGTDdydDVMN2pIR1RNVVlSNHoxNm41MHc3UXVDellkcC1oMVRuM25vdnh0OEk3dDZNblNqX19zNk9kdGVIY21MMnpzaEt4dEh1eFY2U2lRVkE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM3VKa1N5Q3VXVldrTUhBMlZsYUNuZnByU2FaZjFqNnp5LVJxay14dWgyeFA0cTdDSER4Mmdqdm90S1pzX3ZxRW1sUTE5OGc4dHlGeFBLMFNyMmJsaUEtNWc0SGRhT29pNjE0MUNyT0plencwc1JpT1d1amRUbG13ay1VdkZqa0t0WWRSYXg1VzlNTFh3Y0NPWV9qak5XTzh3ZGFnTWpqV0ZOQWMyOE8xQmxBVGtxMWh0V0JSbG9lMA?oc=5",
    "published": "2026-11-26T03:42:00Z",
    "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
@@ -8071,7 +8236,7 @@
    "company": "Novartis",
    "title": "Twice-yearly* Leqvio® (inclisiran) reduced cardiovascular event risk in first outcomes study of an siRNA therapy in ASCVD - Novartis",
    "summary": "Twice-yearly* Leqvio® (inclisiran) reduced cardiovascular event risk in first outcomes study of an siRNA therapy in ASCVD Novartis",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQR2xNaVVwQTk2cTU2aFFmOHRFVzZVNmVScjlTbzZtM2tUTTFRcFllQ1lEYWFNRUhVbEpTUkdWYnc1T2hGM2U2MVV3RC1KQjM1QVN4T2RxdWJ6SFI5TzRhek96bUJfdlZDVk5vMlF6cHc4VWVrVm1LeVhQNU91azE1b21HLUN5Mkd2cDBzTUpJZnd5ZjRYYW1pM08wd1lacFU2cmVHZ291TkJuQzhNWkc5bVVGZ0R0TXBLOE1BemxQbjM3Q245UURPMzRkVnp5MmJHcmVYLWtvNnBEdi1TOUZscllpV0g?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNXNrX1d6QUVZOHJiUkUzNjh4d21sWFBPam1STDVudHpoOXE0UXRqejlRcWtOVWM4MzhxSkV3VlZJR01rUEtUb25Fcm1HWlhLQmswcmFGaU1uQTVOLTYwY3dWUWFReHR3MEpma0JzU3VXNGtwSzREc1VGcnFESFliV3lvaHROb2JuMS1SLUdzLU1VUnNUMVdUTEpMdlJrVjFEM2VGRVVtQ1ZQQnZjOGFNWnNCbEY5V2dXaU00STJJV0FCWGMxU1pqVi1feW5SbXJBenpmN25hS0dHQW5RTENLU200YU5GWGs3bXlteg?oc=5",
    "published": "2026-11-23T08:00:00Z",
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
@@ -9649,17 +9814,6 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T06:24:45Z"
-  },
-  {
-   "id": "7480e82e2c8dde4e",
-   "company": "Novartis",
-   "title": "Account Manager, Neuroscience - Novartis",
-   "summary": "Account Manager, Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZlFKcXYxWWJHbDMwbzZNaEhSVi00dTk5Qnc1TlBBZy14dVppUW9ZLUJRZ3ZWeF83bnJSLVlZMWczMFBNT0FhSWZrU21VZjZocks5X3ZLd19hOTg4dXExU2VzZVpiZk1sdUQ2dDRIWjYzV0s4LWJONkpzMmw4VjRUYUN2VUtJMmludFZhSUZqXzd5cnJ4Z1NyVGt1UzVZODRBeEtmcmZzZUs4QQ?oc=5",
-   "published": "2026-11-19T17:19:45Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "f2e1afca3b448005",
@@ -13941,6 +14095,17 @@
    "first_seen": null
   },
   {
+   "id": "d84abf3628a3d569",
+   "company": "Teva",
+   "title": "U.S. FDA Approves IGALMI® as First At-Home Acute Treatment for Agitation Associated with Schizophrenia, Schizoaffective Disorder, or Bipolar I or II Disorder in Adults - Teva Pharmaceutical Industries Ltd Investor Relations",
+   "summary": "U.S. FDA Approves IGALMI® as First At-Home Acute Treatment for Agitation Associated with Schizophrenia, Schizoaffective Disorder, or Bipolar I or II Disorder in Adults Teva Pharmaceutical Industries Ltd Investor Relations",
+   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNUl9XZWpfUUszVV9OamJvbG1vVkZpRnhlQ2VrRUt1MnpObmVhV2dzLXNnTDJZRk9xOURQX2lYX29qS20zQUZfQVpCaWprSTNFMmNLMVoxajdVcnFsYU1zUXdXRUszN1hQOTA2aTdXa2FVUU02MkRyVThmeUJRcDhUVUdpU1JtdFZmbnNIa2RZaURJeUdBZDJjdmpfdVgyd29fZ1ppR05SMnJ6Z09XRUJ4MmZqS2U4UTZzMHFTcEFSU2pIanpPY3V2aVJZR1VIbTdiVzZ5Tk9NZHhuUi1oVTl1WW9EQWxnaVUyc0d4Q0JZUFhTRktqOW5hdmpUcnZtSm43WEhOZ0wwNXREc3RMb0N3R0hrYzl4VW41Nll4QkkyZG9ZQnNoZk1KN2Y4UEcwNExFS01SNmtZSFhjV1FkUmJUT0JHQWxoY0QtMWZtYnJVUG12My1JZXhXSU1yeERDT0Q4WXhfemJ5cTFjd2NGQ2RzWThyLXJXZUE?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "Teva Pharmaceutical Industries Ltd Investor Relations",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "2e3f0d77ac3291a2",
    "company": "Alterity Therapeutics",
    "title": "Alterity Therapeutics (ASX:ATH) Shares in Focus: Why Is the Small-Molecule Iron Redistribution Drawing Attention? - Kalkine Media",
@@ -16412,6 +16577,17 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQno5dW9MaDVuNVZrZWcyQlJpUm1qbUhVVVg0XzhwSnRJUVF2cTFaQWVEelFlb1pmTjN3bkM4eGFDT1l6MTBfOGQtVXhLOHlTSTh6OEpza0dTNWFkenRsQ2ZkVTRUMWVKWVlCeHNQRS1tY05hOS1PS0lwRHhfTWw0clJjQjVidVlFaTVocW9wZFdjMDg4T0ZtU2FOWjFFZExlWnFtNWpxeHluZ1BSeE5yY2duRzEtd2s?oc=5",
    "published": "2026-11-10T08:00:00Z",
    "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "02c9dd56b4db4966",
+   "company": "Gain Therapeutics",
+   "title": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration - Gain Therapeutics",
+   "summary": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration Gain Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOeE44Rndfd1FsbE5fVVk0YVNKNGlnZW1kb2JqcXNHM0pLc2F2bUI5RTBfVzFFc0VYNE11UjB6c05LNTdDa1o0ZE5MejNKMW1zQjhzRjhna21xaTFVUHBuZlFNMVZLeTBtUFExR0FneTJzeW5DQ3U2RG42N1Y2clBJQUNRZGhFSWFyc1lKV1ZkRzN0RWd1TXlFNU5MelBKVl91S2pteDNvQ2t0akYyT0V4LXlxNGRtZjQ3WWJWa3M3OGlGWEpvTWtWbV9wRk9aMjBaaVBxUnlsRGZTdEw2eWtRRkFTTmgta2lSVEFnOTFWTUE4UnhuNWV2MkJxY3E0dVB0U3RFdEpkY3FMdlNwMEZLeVl4Z3FHTUQwdXkzZEhOa2RIbXFsSm9SZ3g5alFiMlhnaHA4S1dJYTRCTW1NdHdnQUdFQzh6M3V2dnprbnZjaV85eUhQSXhZTW1Qa01fV2k4NEl1UXJEVjVJeVVfdlE?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "outlet": "Gain Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -22202,6 +22378,17 @@
    "first_seen": null
   },
   {
+   "id": "d94b42a854f65b53",
+   "company": "Teva",
+   "title": "Teva Acquires Worldwide Rights to BXCL501, Further Expanding Innovative Neuroscience Pipeline - Teva Pharmaceutical Industries Ltd Investor Relations",
+   "summary": "Teva Acquires Worldwide Rights to BXCL501, Further Expanding Innovative Neuroscience Pipeline Teva Pharmaceutical Industries Ltd Investor Relations",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNR29UT1B0Y1FxdExPV196TkdZZmU0c242dXRnemlEdUQwdmgwcXFuXzR4UEFIeFE4Qy00T3VJY1BveWhDc0h2azZ4cFZSa1B4MTlxWU5ONkNlM09GMzlDTHFGQWs5MjVrNk5UTFNQY1ItbEJ6MERzbjhPVGtVWXNhbkZrUzBHeVJLUktXVlJ0RFNzLXdILW9HT2g1WnBNT3hsS1ZIQjBaWlNHMF9QenFITXZUTlhtNDBDbDZEdFZsbGN2dUJGUk9oZHJwdWpLNVdYWFNFNkx5NlBYOFBaaW1YVTZCRE1hejFfOFhKaTlaUnNMaTJyUmFDUW9RMGhvcW5rMzd0aC0tTjR5ZWszVDZhRDB4QTV1eUk?oc=5",
+   "published": "2026-10-27T07:00:00Z",
+   "outlet": "Teva Pharmaceutical Industries Ltd Investor Relations",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "7f878831bd4bb9de",
    "company": "Tonix Pharmaceuticals",
    "title": "Tonix Pharmaceuticals to Report Third Quarter 2026 Financial Results on November 9, 2026",
@@ -22452,17 +22639,6 @@
    "published": "2026-10-24T00:41:52Z",
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "2cf35cbec44fb95a",
-   "company": "Idorsia",
-   "title": "Media Release - Idorsia",
-   "summary": "Media release Idorsia",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcmt2TDZucDZsaGMxdkRjdGE1UGNzMGNBRHdiaG1mVjhUQWMzSHQ1ei1keTJ3a1d6TlgyaEkxZHVQaFNVckxaQ3YxX2ZJRGozNEdTdnNQaEtzLWRteVJoOGtud1lwbVhPOGxKNFBOX2gwa1BMMG9UVVV2bl96ZTZuZHdSVnBVRDY3N0ZYdGhuSmtGVGI5aDZhVG5nRWRYZw?oc=5",
-   "published": "2026-10-23T19:47:19Z",
-   "outlet": "Idorsia",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -25172,6 +25348,17 @@
    "first_seen": null
   },
   {
+   "id": "2cf35cbec44fb95a",
+   "company": "Idorsia",
+   "title": "Media Release - Idorsia",
+   "summary": "Media release Idorsia",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcVpuUkp5OVI1Mzkwdm9ZX3JoWTJZTDJrUjBBdk81NTdYaUdTNGFNeUJ6UDJLY0lkRzk1dExfMDY2QUJQZFpxRGg0WVE2S24zcWhyNTJiTHVYek1pY1QtYlJxeHpqNTB2VXRXTmVFSUg0RjRzaVdaX1NnUDVkUEZZX2pmQnpnM3ozN3BuRnpYTWNmRFlYY1JXRDBobXYxdw?oc=5",
+   "published": "2026-10-08T17:59:20Z",
+   "outlet": "Idorsia",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "b6a443243cd0bd8b",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics to Attend the 2026 Maxim Growth Summit - Gain Therapeutics",
@@ -26301,17 +26488,6 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53Z1hnUUJVX1JoR3VTRFpiODZUOWF4V0hGSUVQUVVuTlAxT0gxRU4xSXVoNWRzaHA0T3FnWHhlcFBTRlk3TjBBR3lpTWdadW9HUG1kOTFKVlY4OGVQeUpJYjZZeU5WMlhJYWtFM3AxZm01QXNzTEVB?oc=5",
    "published": "2026-10-01T18:07:40Z",
    "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "02c9dd56b4db4966",
-   "company": "Gain Therapeutics",
-   "title": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration - Gain Therapeutics",
-   "summary": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration Gain Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOeE44Rndfd1FsbE5fVVk0YVNKNGlnZW1kb2JqcXNHM0pLc2F2bUI5RTBfVzFFc0VYNE11UjB6c05LNTdDa1o0ZE5MejNKMW1zQjhzRjhna21xaTFVUHBuZlFNMVZLeTBtUFExR0FneTJzeW5DQ3U2RG42N1Y2clBJQUNRZGhFSWFyc1lKV1ZkRzN0RWd1TXlFNU5MelBKVl91S2pteDNvQ2t0akYyT0V4LXlxNGRtZjQ3WWJWa3M3OGlGWEpvTWtWbV9wRk9aMjBaaVBxUnlsRGZTdEw2eWtRRkFTTmgta2lSVEFnOTFWTUE4UnhuNWV2MkJxY3E0dVB0U3RFdEpkY3FMdlNwMEZLeVl4Z3FHTUQwdXkzZEhOa2RIbXFsSm9SZ3g5alFiMlhnaHA4S1dJYTRCTW1NdHdnQUdFQzh6M3V2dnprbnZjaV85eUhQSXhZTW1Qa01fV2k4NEl1UXJEVjVJeVVfdlE?oc=5",
-   "published": "2026-10-01T14:28:28Z",
-   "outlet": "Gain Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -29327,6 +29503,17 @@
    "published": "2026-09-18T07:00:00Z",
    "outlet": "Webull",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "6406111426ef1697",
+   "company": "Teva",
+   "title": "Teva Announces New Olanzapine LAI (TEV-'749) Post Hoc Data Highlighting High Rates of Stabilization and Long-Term Efficacy as Once-Monthly Subcutaneous Injectable for the Treatment of Schizophrenia in Adults - Teva Pharmaceutical Industries Ltd Investor Relations",
+   "summary": "Teva Announces New Olanzapine LAI (TEV-'749) Post Hoc Data Highlighting High Rates of Stabilization and Long-Term Efficacy as Once-Monthly Subcutaneous Injectable for the Treatment of Schizophrenia in Adults Teva Pharmaceutical Industries Ltd Investor Relations",
+   "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxNb1labEtkZFB0N0U0LVRJVjdpWVYxNjBqXzdPQmMyeVk1WmY3MzBfNGk0MUplSUktYzFzclVYODBwZlJ3dVhqR2tTX0puV3pLNFQ0ejVIZXhxUm83NUxhaUQ3TE1qZWdmaGI1OHg4LWE2NTM2eVVKaGR4Y1FSRUpmWkFBb3pCOE5DTU5CQnZTNFd6aThSSEJ0aXNHMUpjSnVlTlQ4Y0YxTzRzWHprR0x6WXVpeU1nemFBMHpDWjQ3QkRRTEVzcG1ZUlBGRXlUaHRyNnNLQU9SNzRRaFRTTElNcy1zcTEtc3lNT3FlbDFsUnE3Y3gyeVNlR3dZazlWdERlMHVoTnh5VUYyUWR1UGQxNmtiX25DYWVuOVlETFNZUnkzcDNOcVM2bGNCWXpjS0kyZkxjOF9ON0FvdFpjeGpGMG9sREFET01KMURuanB2ZGJ5TEtIZERJOXhYdlhRWHg5Q2ttWDE5LUMtNEktdFZ4WkNSeWhaRHp4WjlYenRtMG5MRXU1RHE1QkVtNUY4QjduM3NKYndXYk1GMXM2VjE5OFEzT0oxbUtMTFlpaA?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "Teva Pharmaceutical Industries Ltd Investor Relations",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -34625,8 +34812,8 @@
    "company": "Annovis Bio",
    "title": "Annovis Bio, Inc. (ANVS) options chain – Yahoo Finance - Yahoo Finance Singapore",
    "summary": "Annovis Bio, Inc. (ANVS) options chain – Yahoo Finance Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1BPZVZUTTM3UWdkS2w3UkpUUDV2QzBhREhPcldRNFZZeTdFXzk4aU1UU0hVUEZTZ0UwLTk4bmRidHp3czRVRUZCNVZXX2RaTHE0TGlDeUhLb01TdV9qSHBGbXVNR1EwMVhWUFdBX1JyYVJOU3Iwb1oxMF91eTQwVlZnX012ZXRXU09lSnlyRlpRZw?oc=5",
-   "published": "2026-08-10T15:15:56Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTHYxLXdGT3hSb21vQmpiMTdhdUNpUkFaaGJQbTc5SkpRZS05WU9OZGdGQjBTWXp5SlJxeHNIZ2xVTkpmYVdwVlhKejVtUFQ4UmNieGRRbzJndmFJaVc2Mkl2OVBxOFZ6THJ2MnNQSGZqblVuZmN1a2ozV3VNclEtSUJlNEs1RWF3TXdXcUlIS1RKQQ?oc=5",
+   "published": "2026-08-10T15:18:54Z",
    "outlet": "Yahoo Finance Singapore",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
@@ -38397,7 +38584,7 @@
    "id": "2ea8d47d81bae72a",
    "company": "AtaiBeckley (Atai Beckley)",
    "title": "Lilly to enter psychedelics field with $3.8B AtaiBeckley buy - FirstWord Pharma",
-   "summary": "Lilly to enter psychedelics field with $3.8B AtaiBeckley buy FirstWord Pharma",
+   "summary": "Lilly to enter psychedelics field with $3.8B AtaiBeckley buy FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wVHRxZ21KNDdZN0dOY1hGcmRBZldTVXVCZHpyOWRxMTVfb0lueFBEeVUxNmFVZFdwOHViMndJTkNycHJla25RWW41QWpRVnBLTWNn?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "FirstWord Pharma",
@@ -43509,6 +43696,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "dbf009ade97d4058",
    "company": "NRx Pharmaceuticals (Hope Therapeutics)",
    "title": "NRXP - NRX Pharmaceuticals Inc Stock Price and Quote - Finviz",
@@ -43549,17 +43747,6 @@
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1CcU53ZDRCVE1aNGc2VVZwa0JDbmd6UG4yYmJRU2VwclZ3eVhJYjdRcFBIc0pacEhZYVhXTEdwMnFhQWpaa2c?oc=5",
    "published": "2026-05-28T07:01:15Z",
    "outlet": "Finviz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -47106,6 +47293,17 @@
    "first_seen": null
   },
   {
+   "id": "6e7b0817fc6e4a7a",
+   "company": "Idorsia",
+   "title": "Idorsia reports strong Q1 2026 performance with 74% QUVIVIQ sales growth year-on-year - Idorsia",
+   "summary": "Idorsia reports strong Q1 2026 performance with 74% QUVIVIQ sales growth year-on-year Idorsia",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGJLc04zRVBscE1vN3dqNjZSSm1nNENReGJqd2dWRmRIZVZoVUNZU250NDlqSVJRcVI1bXZiM2FIRHAtZjh3cUExR0FLWm5SVktwVG5EeXFxbmFGc2k5YXpFYlI4WHdCWnhIcURvZDhZS19zeW0xWHoyYmV0b3ctQmhHbjBfZnM?oc=5",
+   "published": "2026-04-28T10:47:57Z",
+   "outlet": "Idorsia",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "14634fec0d0799dd",
    "company": "Annovis Bio",
    "title": "Annovis Publishes Phase 2/3 Alzheimer's Trial Results in Nature Portfolio - Annovis Bio",
@@ -48723,6 +48921,17 @@
    "first_seen": null
   },
   {
+   "id": "4187e867bb791468",
+   "company": "Cerevance",
+   "title": "Cerevance: - Cerevance",
+   "summary": "Cerevance: Cerevance",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY2FnU1h0LWVUbkJWZzdYZUczRTlhcHJXT2JtRmVMX2QwZTlieWxkRzU0YWI5S3JtZUNFZlVhWkQ1RkU2Z3NFRTdqdG5FVlJVQURyRkFadm5yZGJNS0wtV1B0eV9EZEVtSFNhQkdTemszQWRwUE92eC14aVlNN1ZNNEY2SHRvV1RlMXg0RXlrNlVJVTl3WlBKdlM2eFhNVmxRU2s2c3ptQVJuUXdrNEVMNTBZRQ?oc=5",
+   "published": "2026-04-08T07:00:00Z",
+   "outlet": "Cerevance",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "367d5d226e3a221e",
    "company": "Biogen",
    "title": "Leading the way across the blood–brain barrier - Biogen",
@@ -49148,17 +49357,6 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1seExubnNMYjFzSF9BaGQ2allISkt2a3IyMGNhU2ZjRjdpTkdyclVLR1FMMGxaaXZOd2xWaUlteG9YZllOM2dnbUk1amw2QVA4TWlBN0IzNFREZWM?oc=5",
    "published": "2026-03-31T09:46:36Z",
    "outlet": "Helus Pharma",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "6e7b0817fc6e4a7a",
-   "company": "Idorsia",
-   "title": "Idorsia reports strong Q1 2026 performance with 74% QUVIVIQ sales growth year-on-year - Idorsia",
-   "summary": "Idorsia reports strong Q1 2026 performance with 74% QUVIVIQ sales growth year-on-year Idorsia",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcXRfNmItZ0E1WmxKRGhxc0p4UlNYWmJUSGxsLXZPUTRKWHA2SUlxdjFUX0g5NEpHQnJKb2pfVkdyN3ZiTTZFRnZxM0JRVmh1emE2SjN1OFpKV01jdXFFUVNxZU1LNWdUYlRWaVFuSDFjRnVoMHpuak55VkxtcUQzSkZ1U3pHbFJpN21mWDlNZmhIMGJfVEQ5MnRxWFBSaklRYW9KeS1Pa0d4N2JHVnVuYmFzNUw?oc=5",
-   "published": "2026-03-31T07:00:00Z",
-   "outlet": "Idorsia",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -52152,17 +52350,6 @@
    "published": "2026-02-23T11:39:49Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "4187e867bb791468",
-   "company": "Cerevance",
-   "title": "Cerevance: - Cerevance",
-   "summary": "Cerevance: Cerevance",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNalM5aS1GRnkyVkYzdnYzS0Mtc3BwVThrb196cEl3NUhwRUZxSVFhR1NmamNwVzJqdlY0Y1g5RmM1cUxrQ1NadHY3WS1RT3lhMzA5UXdLQ2UtN3IyblU2WWppcVN3Q0U1Z0xtVVBsYkEzRmxDV2VKOUh3bmEzcmpCdjBtbmhFWDR5OTVqTDJqUkNvMTZpVWVnaTdqa21LRkVJbFIwejBQSnJFY1E?oc=5",
-   "published": "2026-02-23T08:00:00Z",
-   "outlet": "Cerevance",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -55221,6 +55408,17 @@
    "published": "2026-01-06T08:00:00Z",
    "outlet": "NeurologyLive",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "7871383b47a80360",
+   "company": "Gain Therapeutics",
+   "title": "Gain Therapeutics Highlights Biomarker Evidence Supporting Disease-Modifying Potential of GT-02287 - Gain Therapeutics",
+   "summary": "Gain Therapeutics Highlights Biomarker Evidence Supporting Disease-Modifying Potential of GT-02287 Gain Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPaXJhV21kSkVEMHhobHI4MjI2SUdXYUNuZUxOanJHeWwtNnpnMDJwQzI3R1dSQ19YcXRaVEY1RkdJcTdjcXZUY2Jwa3Bwa0VRUVVpX2RGZEJUcEMtQjh2VlFBeTNDN09YZHZqOUFHUXpFNWpyc3Ezc3g5c2t2WkhGRlRUUjNwQ3NXMkhvS283UWVtbDJVaGtBNHAzMElsS2Rfb0J2OE1qVkk4WEZwTnVLRWlSWXMxREZBRXdKLXNvbEVHTjJOd2NaWERucEdoZFpsWlVGYTgzSDN6NUlMMkFlbTE0OC0tTXJlNUg3MnJMbVU1Mm1kOXdxR2lSMWZIMldLbnc?oc=5",
+   "published": "2026-01-06T08:00:00Z",
+   "outlet": "Gain Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
