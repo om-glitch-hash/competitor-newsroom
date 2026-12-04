@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:24:07Z",
+ "updated": "2026-12-04T23:26:05Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -22198,6 +22198,17 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRlZVdmRzUWVWZEdwaWc5SDI3RlNiZHlXNUVwQnV3QVVhRkRuUGIycFkxUnNSbENDWTNPNDR0bUxEV0xPRkNPSVo2aDJzU3pmeHcwd2NYTXZZN3k2aDNuVktUc0ZKLWlUWDNDMVpfWTZIREl2QnNDbVowcml2LTdUaXpxX2t0OTVwT2xIUmZBaE1OQ0xVUlVIUld1SzVCTWhYck1GbHFwSEVrX01sZW5aMThDVVc0VzYyNXVxVjlOTQ?oc=5",
    "published": "2026-10-30T07:00:00Z",
    "outlet": "StreetInsider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "348048ab3a42e8d4",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio, Inc. Receives Continued Listing Standard Notice from the NYSE - GlobeNewswire",
+   "summary": "Annovis Bio, Inc. Receives Continued Listing Standard Notice from the NYSE GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZEVqaExtT25BeUJTaTY3VDh1ZWRSWF9uM1NwSXlKcFJPaFlfOHRFS0c5RWtndWR3N0k0UnUzQm1EVUctMmNTTkctaDNYT0UwQ3FkQ0FYZjVTMmdGQklILVRHNHRibkFVMjNudTJHNFNHMEJTcGJqWUJFbTQ5ZnUzN2llaEs5QXpkMHA0Z1NUeFUtZHF2ZGR2X2lfc3YzVGtwcFJIQ210ZTJuYTBuTkNnRFoxR3lHb2RvSG9lVmZPTERsME9kc1N1UWlLUk90dUFSaDdjNGdTaS1GekYw?oc=5",
+   "published": "2026-10-30T07:00:00Z",
+   "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -45544,17 +45555,6 @@
    "first_seen": null
   },
   {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T13:07:30Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "dbf009ade97d4058",
    "company": "NRx Pharmaceuticals (Hope Therapeutics)",
    "title": "NRXP - NRX Pharmaceuticals Inc Stock Price and Quote - Finviz",
@@ -45595,6 +45595,17 @@
    "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1CcU53ZDRCVE1aNGc2VVZwa0JDbmd6UG4yYmJRU2VwclZ3eVhJYjdRcFBIc0pacEhZYVhXTEdwMnFhQWpaa2c?oc=5",
    "published": "2026-05-28T07:01:15Z",
    "outlet": "Finviz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Drug Discovery News",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -46135,6 +46146,17 @@
    "published": "2026-05-26T07:00:00Z",
    "outlet": "getthewordout.com.au",
    "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
+   "id": "f6e931ead1a469a7",
+   "company": "Biogen",
+   "title": "Biogen, Denali scrap Parkinson's drug after failure in mid-to-late stage study - ETPharma",
+   "summary": "Biogen, Denali scrap Parkinson's drug after failure in mid-to-late stage study ETPharma",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcC16MGI5bm5RRG5hYU1ldlpHRzNDVFdJMHdhVTJNUWhSd1gzdnNLMjlZc0JkSW5CenM3SjVhaUVyeHVQMWhkSHZNR2F2TUVXSUZRTDRpdEk1THZhQ2diQU43UVhvS1NXN3NrQmVldUJKbWR1N2s3WVFsdEN2SzVuMUMzbWpybnIyZzN4TGFSYlFvVU9xUkpTVURoa2pnUG90X011YWZpaTVFS0tILXlUZnpFUGdpTXZ2UlY4SFVTME1aNWZhTzRPcHNjRGRnWkdTUjczX2RWcE9MdkpYTnJiOGdKM2VxYnJJaG9oSVNzM01KZ9IB9wFBVV95cUxOcUlmRDNOWkRmVV9JUEJLaWRqZUpWNzlqYmtSdmw3TGh1b29rTHBPZllpN3FkTHExclozM05MSGVuejdlZnRId1J3NnA1b3kzQmZwRnZiRm5jaXpFaXRlSk84VlhoZ1dFcHRQSlJSRXBuTlJXOEExWXlnRjlBWmp6WU50UDFveVlpOGw0Q2pRZlpiWWV6Y19KcTl5WWdyemdPSVdYMW1ienBVVmNYd0RXUm9uR2pfMzAzN0xzODloRlEta2NVWUxVVkwzUWE3bVVVRHNYREUzYkk4empWQ3ZCWlduN18xTmJYbWhUOTFEb2RZYS1aNG9B?oc=5",
+   "published": "2026-05-26T07:00:00Z",
+   "outlet": "ETPharma",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
