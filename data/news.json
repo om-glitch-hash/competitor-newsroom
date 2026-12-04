@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:51:10Z",
+ "updated": "2026-12-04T14:12:52Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,50 @@
  },
  "items": [
   {
+   "id": "24572f8ef9522100",
+   "company": "Johnson & Johnson (incl. Intra-Cellular)",
+   "title": "Trial primary completion changed 2027-03-16 → 2027-10-21: Study of ITI-1284 as an Adjunctive Treatment in Patients With Generalized Anxiety Disorder",
+   "summary": "NCT06480383 · Ph 2 · Recruiting · Intra-Cellular Therapies, Inc. · Generalized Anxiety Disorder",
+   "link": "https://clinicaltrials.gov/study/NCT06480383",
+   "published": "2026-12-04T14:12:52Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-04T14:12:52Z"
+  },
+  {
+   "id": "452db36d6d977954",
+   "company": "Filament Health",
+   "title": "Trial status changed Recruiting → Completed: Digital Intervention for Psychedelic Preparation (DIPP): Comparing Meditation and Music-Based Programs",
+   "summary": "NCT06815653 · Ph 1 · Completed · University College, London · Healthy",
+   "link": "https://clinicaltrials.gov/study/NCT06815653",
+   "published": "2026-12-04T14:12:52Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-04T14:12:52Z"
+  },
+  {
+   "id": "49bb7ce2321a7fce",
+   "company": "Filament Health",
+   "title": "Trial primary completion changed 2026-03 → 2026-09-21: Digital Intervention for Psychedelic Preparation (DIPP): Comparing Meditation and Music-Based Programs",
+   "summary": "NCT06815653 · Ph 1 · Completed · University College, London · Healthy",
+   "link": "https://clinicaltrials.gov/study/NCT06815653",
+   "published": "2026-12-04T14:12:52Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-04T14:12:52Z"
+  },
+  {
+   "id": "46bf8a48aaf8d7f0",
+   "company": "Xenon Pharmaceuticals",
+   "title": "0001193125-26-424428 | 4 - Xenon Pharmaceuticals Inc.",
+   "summary": "0001193125-26-424428 | 4 Xenon Pharmaceuticals Inc.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX1pkXzhRUnM2V28tWEE4RlBrUDFvX29pSlB0dmI0dlYtQzBCQVRpZkxWU2RUNU4xRDY0OHZVd0xFSVZGNEFJX0dWRGVjT0NZc21iRGRpUnR2WEl0NmtKLVNKcG04T2g2WmFnUnA0Q0xWNFZNNzk0VnNQRjFtN1lnaXB4WW9OQQ?oc=5",
+   "published": "2026-12-04T11:26:33Z",
+   "outlet": "Xenon Pharmaceuticals Inc.",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-04T14:12:52Z"
+  },
+  {
    "id": "3e98463debeeb731",
    "company": "Roche",
    "title": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... - ForPatients",
@@ -2191,17 +2235,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T12:33:16Z"
-  },
-  {
-   "id": "3439e394fc186c23",
-   "company": "Supernus",
-   "title": "SEC Filings - Supernus Pharmaceuticals",
-   "summary": "SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxQV3hOSXN6TEtTMTZzMFNRN01rRUN3MG5FZFdoMEY0UV9BYTRERkEtN1Q5YmR2dy0ydmk3ZVNib0RpS0N2ZE1GOW1fcUdwTmphLW1rZS16OU80YVZGTW5mYmNwbHZhSnpyeWhjUjN6NXdGM09yaVhvODBqNmFqTk8wUHR2TW5vdTd1RmNocDVJUHlSQ25rNVdORFdENjBSNHM4Z3JEeDFTN2ZndHBUaG0zc2hDcjBhaUtEempVZi16QzRCOUJEQ1JQdWh1LWVlNWJta21ycVQ4QV9OOXotSno5WUdZWU9HcEhSOGRaaUthbjEzTXVrVW1ZM3lUR1N5VVhTUlJYUFRHSm0ySzJ6a0Z6UzZaTWw3ZTl1anhseXBpaHBTMUlQaFgzR29NSmpfWTdNWUh1SmNaWXdoZWFISWRXR3d3UVBoZTFJRHpFUHBR?oc=5",
-   "published": "2026-12-03T01:01:17Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "f10e4c8580d4acf9",
@@ -2983,6 +3016,17 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T19:15:33Z"
+  },
+  {
+   "id": "5bd75b4a20c6bade",
+   "company": "Serina Therapeutics",
+   "title": "Form 4 Serina Therapeutics Inc: Gregory Bailey (Director) For: 30 November - Investing.com Canada",
+   "summary": "Form 4 Serina Therapeutics Inc: Gregory Bailey (Director) For: 30 November Investing.com Canada",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxON0FEV0psWDJyVUphazBZb2pOdjkzbXlQV09LY2FuWW5EQVNtZWNwM21VQjVNN0VFX2FFZkVFTUI0OW9ELUd3aVh3SnhyNDZiNkZ5Sl85VzFaTG9yNjNWdXpweHV3b0JkVWd4Qm1MaFJmaTJ3RVJicDhZTWR4VTZSTlR3cHB4bWRudE5GNEZseldjYWk0aGtZX012RXoyMjBVVnFNaXItMG9yZHBSN0wxLXo0elB1OW5HcUNZUGRxT1ZJWGtlZ0lheFJsWQ?oc=5",
+   "published": "2026-12-02T11:16:44Z",
+   "outlet": "Investing.com Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-04T14:12:52Z"
   },
   {
    "id": "be3b00fe56d5a497",
@@ -8439,6 +8483,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
+  },
+  {
+   "id": "3439e394fc186c23",
+   "company": "Supernus",
+   "title": "SEC Filings - Supernus Pharmaceuticals",
+   "summary": "SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQeWpnZ2hlX1BHTl9sTUtZMWtrTTNJTjBBQkRWblpwM2Y1MnBUSHdlTDFPTzZFLU9nZmhfVFVIbkpKMjI3dTNzNDMwVmhqbVFDbE1TY1BWcTM4SElLTDBsblF2cEVLWFFjRTBOWTRPUzFfTkg1VkFjVGlKa1VMczFGdWFXd1V4MGtNRTRjNjFkZFJBTmQxcFlnbkxUb2VOMEdSR3QwajJQZ282aU1zSlZqQ3hoRTNmSVhobXVxeEUzQWRPNnZwRlZDQ2VWbklMclM5ajlFOW95d3R2bm9ic1lPcWlQTnVleU1vQzM5T2RDeHpMSlhKTm9nTE1qdWd3RHZBRk9QMTRhSERxNks5YTJMTlJDSXdVXzROZngzWWRLY3BhMFJXWURTVDRwdWkyVEF2eVZadg?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "abc3733c888fe298",
@@ -23654,6 +23709,17 @@
    "first_seen": null
   },
   {
+   "id": "2cf35cbec44fb95a",
+   "company": "Idorsia",
+   "title": "Media Release - Idorsia",
+   "summary": "Media release Idorsia",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcmt2TDZucDZsaGMxdkRjdGE1UGNzMGNBRHdiaG1mVjhUQWMzSHQ1ei1keTJ3a1d6TlgyaEkxZHVQaFNVckxaQ3YxX2ZJRGozNEdTdnNQaEtzLWRteVJoOGtud1lwbVhPOGxKNFBOX2gwa1BMMG9UVVV2bl96ZTZuZHdSVnBVRDY3N0ZYdGhuSmtGVGI5aDZhVG5nRWRYZw?oc=5",
+   "published": "2026-10-23T19:47:19Z",
+   "outlet": "Idorsia",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "55cd5491f442a53e",
    "company": "Minerva Neurosciences",
    "title": "Minerva Corporate Presentation - Minerva Neurosciences",
@@ -26437,17 +26503,6 @@
    "first_seen": null
   },
   {
-   "id": "2cf35cbec44fb95a",
-   "company": "Idorsia",
-   "title": "Media Release - Idorsia",
-   "summary": "Media release Idorsia",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcVpuUkp5OVI1Mzkwdm9ZX3JoWTJZTDJrUjBBdk81NTdYaUdTNGFNeUJ6UDJLY0lkRzk1dExfMDY2QUJQZFpxRGg0WVE2S24zcWhyNTJiTHVYek1pY1QtYlJxeHpqNTB2VXRXTmVFSUg0RjRzaVdaX1NnUDVkUEZZX2pmQnpnM3ozN3BuRnpYTWNmRFlYY1JXRDBobXYxdw?oc=5",
-   "published": "2026-10-08T17:59:20Z",
-   "outlet": "Idorsia",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "b6a443243cd0bd8b",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics to Attend the 2026 Maxim Growth Summit - Gain Therapeutics",
@@ -27578,6 +27633,17 @@
    "published": "2026-10-02T07:00:00Z",
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "54ec92c4ab0cec79",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) - Xenon Pharmaceuticals Inc.",
+   "summary": "Xenon Pharmaceuticals Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) Xenon Pharmaceuticals Inc.",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83NzY2dFNINEVVZUFKSVdaYXB2dkdNTFRfSk5LMWw3UzM5eEMtMFd3Z0MySTRob05OWndMTzE5VEt0QkRuaHJDUUlVdS1XMVJzOEZRdnlqeWRwSmNp?oc=5",
+   "published": "2026-10-02T07:00:00Z",
+   "outlet": "Xenon Pharmaceuticals Inc.",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -45115,17 +45181,6 @@
    "first_seen": null
   },
   {
-   "id": "54ec92c4ab0cec79",
-   "company": "Xenon Pharmaceuticals",
-   "title": "Xenon Pharmaceuticals Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) - Xenon Pharmaceuticals Inc.",
-   "summary": "Xenon Pharmaceuticals Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) Xenon Pharmaceuticals Inc.",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMUxjS1ViQmRoZzBxZ2c0VXFTTUN2cWdGY2Q2VXNxNnFJX2VVZWt5NVh4WXB2NVNNeW1TY3JQOE9BZ2dlYlZsSjdoWF9yM2lUY3BKVUFuTGdMbjBkcE13SlBiaUZBY2E2ZklMWFhLZklxdUJHYmk4R2YzMXZObUVLbV9GYV9TNU9YUGtxejlteVZzWFRWemc3U3JNaE5Sc2ZVdm4xZnBFWGV4ejVHN2Ezcm51WkxpM0U5YU1kNVpSM3hvSm11X1VSTm5rSQ?oc=5",
-   "published": "2026-05-29T07:00:00Z",
-   "outlet": "Xenon Pharmaceuticals Inc.",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "500da0d28f78aa85",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Pharmaceuticals Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) - Xenon Pharmaceuticals",
@@ -48294,6 +48349,17 @@
    "first_seen": null
   },
   {
+   "id": "ffd7e96ee036e84f",
+   "company": "Neurocrine Biosciences",
+   "title": "Neurocrine Biosciences Announces Initiation of Phase 1 Clinical Study Evaluating NBIP-'2118, a Corticotropin - neurocrine.gcs-web.com",
+   "summary": "Neurocrine Biosciences Announces Initiation of Phase 1 Clinical Study Evaluating NBIP-'2118, a Corticotropin neurocrine.gcs-web.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43cHVBX2NWRmdfLTRjUVVDQkNyWlJycXBmdmE0YkJHLVV3OE1HakM1ODZqV1doMld5TXVoUlM1RXhEbFZ1SUpibnRWRUpqS3BLLTBMYW8wclE?oc=5",
+   "published": "2026-05-04T07:00:00Z",
+   "outlet": "neurocrine.gcs-web.com",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "ea1f1ead53c98f20",
    "company": "Arvinas",
    "title": "How The Arvinas (ARVN) Story Is Shifting With Vepdeg And ARV-102 Milestones - Yahoo Finance",
@@ -48884,17 +48950,6 @@
    "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE40R0k4bmxteEJPbXlyaEFxT2ZDUlk0V2wxaGdYMTg2Y0dQV29VX1V4Z3dlMTYzck5kT3ZpZnliN0c?oc=5",
    "published": "2026-04-28T12:35:23Z",
    "outlet": "Remepy",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "6e7b0817fc6e4a7a",
-   "company": "Idorsia",
-   "title": "Idorsia reports strong Q1 2026 performance with 74% QUVIVIQ sales growth year-on-year - Idorsia",
-   "summary": "Idorsia reports strong Q1 2026 performance with 74% QUVIVIQ sales growth year-on-year Idorsia",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMGJLc04zRVBscE1vN3dqNjZSSm1nNENReGJqd2dWRmRIZVZoVUNZU250NDlqSVJRcVI1bXZiM2FIRHAtZjh3cUExR0FLWm5SVktwVG5EeXFxbmFGc2k5YXpFYlI4WHdCWnhIcURvZDhZS19zeW0xWHoyYmV0b3ctQmhHbjBfZnM?oc=5",
-   "published": "2026-04-28T10:47:57Z",
-   "outlet": "Idorsia",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -51033,6 +51088,17 @@
    "first_seen": null
   },
   {
+   "id": "6e7b0817fc6e4a7a",
+   "company": "Idorsia",
+   "title": "Idorsia reports strong Q1 2026 performance with 74% QUVIVIQ sales growth year-on-year - Idorsia",
+   "summary": "Idorsia reports strong Q1 2026 performance with 74% QUVIVIQ sales growth year-on-year Idorsia",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcXRfNmItZ0E1WmxKRGhxc0p4UlNYWmJUSGxsLXZPUTRKWHA2SUlxdjFUX0g5NEpHQnJKb2pfVkdyN3ZiTTZFRnZxM0JRVmh1emE2SjN1OFpKV01jdXFFUVNxZU1LNWdUYlRWaVFuSDFjRnVoMHpuak55VkxtcUQzSkZ1U3pHbFJpN21mWDlNZmhIMGJfVEQ5MnRxWFBSaklRYW9KeS1Pa0d4N2JHVnVuYmFzNUw?oc=5",
+   "published": "2026-03-31T07:00:00Z",
+   "outlet": "Idorsia",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "3df336146895f7d6",
    "company": "Annovis Bio",
    "title": "Annovis Publishes Historical Review of Buntanetap in The Scientist - Annovis Bio",
@@ -52108,17 +52174,6 @@
    "published": "2026-03-24T07:00:00Z",
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "ff5595468e382553",
-   "company": "Insightec",
-   "title": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor - Insightec",
-   "summary": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor Insightec",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOS1BrUTdrNjgxQWRqMDNEZVNrbVFYUFVzSnZuR1BxUUxVcjlJTHZ5S29GTHUzZURXY0NpaHY4eVoxVjRRZF9ON1d1cG1NQ1Bqbjc0bzVEOU5lMjN3N25TaERMZlBrMG5wVGpYYm1VZzVKdnp3enhWSmN6MlhEMHE3OTh6R3lxR0NqMDVLUE1xLS12UlpONXZEYl81SUZNRWdkc1pzTkYxanRzVnZZU05qbDZQMGJwdXZZbzRYQjItWUZwSVU?oc=5",
-   "published": "2026-03-24T07:00:00Z",
-   "outlet": "Insightec",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -54935,6 +54990,17 @@
    "published": "2026-02-06T08:00:00Z",
    "outlet": "Parkinson's News Today",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "ff5595468e382553",
+   "company": "Insightec",
+   "title": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor - Insightec",
+   "summary": "NHS England approves funding for MR-guided Focused Ultrasound to treat Essential Tremor Insightec",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdDJJaV83cmlJT00yNWx1RmJtQkJLbzFQd1A1aURMenVCU1A0YUFaejJSZXpnc0pyUkRCSExrV3Y0YXUzUnh0SXU3dUFQMWRwV3ZsdTRQOTd1Ry1hLWxQeEJkbXVsdHJoU1pkdU5lSjZjR3dxZlF3MnNOdGVmakpFZHVZcjVhZTlSYnFScGVMclN0VXRJM2EtODVB?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "outlet": "Insightec",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
