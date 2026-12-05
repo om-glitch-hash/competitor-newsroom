@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:22:41Z",
+ "updated": "2026-12-05T22:15:35Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1828,6 +1828,17 @@
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-05T02:55:47Z"
+  },
+  {
+   "id": "1bdfd8dff8234c5e",
+   "company": "BioVie",
+   "title": "BioVie (BIVI) CEO Do received 350,000 Stock Option (right to buy) - Quantisnow",
+   "summary": "BioVie (BIVI) CEO Do received 350,000 Stock Option (right to buy) Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPemRWenpoSF9UYjM4QVBvaHRyNVo5Q2RoR3YwdVh3d3I5Q0VMUU5TYVRmMXVVTnltY3hQTG9GcF91UmQ1WUI3eVc1M3RWeUpEcGtCMWxrd1R6VXhrOEdVT3ZINFdLSEJhM0xxVEZsNl9EVUhRZV9XamMyMjlwYUhXV0cxWFRQZXJWdXZqVENQQWVIaEJ4M2p2U0pIT2pSWWp3c0E?oc=5",
+   "published": "2026-12-05T02:39:50Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-05T22:15:35Z"
   },
   {
    "id": "5a0c3bbe122d231c",
@@ -10553,17 +10564,6 @@
    "first_seen": "2026-11-22T11:13:47Z"
   },
   {
-   "id": "d650cfd1e5b7c2c7",
-   "company": "Alterity Therapeutics",
-   "title": "PwC resigns as auditor of Alterity Therapeutics (ATHE), which has a shareholder-approved successor. - Stock Titan",
-   "summary": "PwC resigns as auditor of Alterity Therapeutics (ATHE), which has a shareholder-approved successor. Stock Titan",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSXhfaGtDYzYyOS1sa05rZk5xZHVBR2xPWWJrMzZzQnRHak9IVUxDQ0N3ZG1qU2xscURuMFNJQXg2cldYbkdmZWNGYVFTVS1EZzJJQkdMdUtiOFdXdVlFOGFoLV9HaklnZ0pqX2RBMEVJelpZRU1CWUo2OFlMWHJTSWROd0lYU1U5MndEZ1BFT2p2a09SMU5ndEs4TzdEQ1k5QUZPNEg2aXBsLTlDZ1NLVUhxZERKV1JDaHY2bXl3?oc=5",
-   "published": "2026-11-20T11:05:03Z",
-   "outlet": "Stock Titan",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-20T12:04:08Z"
-  },
-  {
    "id": "bdc650abff8522f6",
    "company": "Alterity Therapeutics",
    "title": "A new U.S. patent extends ATH434 protection to 2045. Alterity (ATHE) is preparing for Phase 3. - Stock Titan",
@@ -10595,6 +10595,17 @@
    "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T01:26:11Z"
+  },
+  {
+   "id": "d650cfd1e5b7c2c7",
+   "company": "Alterity Therapeutics",
+   "title": "PwC resigns as auditor of Alterity Therapeutics (ATHE), which has a shareholder-approved successor. - Stock Titan",
+   "summary": "PwC resigns as auditor of Alterity Therapeutics (ATHE), which has a shareholder-approved successor. Stock Titan",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSXhfaGtDYzYyOS1sa05rZk5xZHVBR2xPWWJrMzZzQnRHak9IVUxDQ0N3ZG1qU2xscURuMFNJQXg2cldYbkdmZWNGYVFTVS1EZzJJQkdMdUtiOFdXdVlFOGFoLV9HaklnZ0pqX2RBMEVJelpZRU1CWUo2OFlMWHJTSWROd0lYU1U5MndEZ1BFT2p2a09SMU5ndEs4TzdEQ1k5QUZPNEg2aXBsLTlDZ1NLVUhxZERKV1JDaHY2bXl3?oc=5",
+   "published": "2026-11-20T08:00:00Z",
+   "outlet": "Stock Titan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-20T12:04:08Z"
   },
   {
    "id": "d35da7803969560c",
