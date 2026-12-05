@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:27:34Z",
+ "updated": "2026-12-05T11:25:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,28 @@
  },
  "items": [
   {
+   "id": "1b5a932b92a7b138",
+   "company": "Annovis Bio",
+   "title": "Pharma Co. Publishes Parkinson's Data, Faces Further Funding Concerns - Streetwise Reports",
+   "summary": "Pharma Co. Publishes Parkinson's Data, Faces Further Funding Concerns Streetwise Reports",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORFlNcHRMcUo3RG5FdTRxYmZlSDhFRjNiczNhRHZGeUd4NXNtT0szQk02WjVGSGY5OGdGWHBaWGhRbl93WGE4Tk1EdXd2aVpRZUg2OVJidk9hME5sdndsdW9MU0NwQ0wzLWROTnlOenpRT0EwazVLYjEwdDVfb3d5V21Sd3d3Rll4RFo0UVNhZzYxV0ZiamkyeGMzbmhxc0xaakFkNnczcC1oMEEwZ0ZWbzFhREk1QnRyNU1tQlExNEtiZw?oc=5",
+   "published": "2026-12-05T09:56:15Z",
+   "outlet": "Streetwise Reports",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-05T10:27:34Z"
+  },
+  {
+   "id": "a2b6b598b8265bfe",
+   "company": "Alkermes",
+   "title": "0001964306-26-000538 | 144 - Alkermes",
+   "summary": "0001964306-26-000538 | 144 Alkermes",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYnNmNkdsYmxadU9HZTNreng1bl9MRUdVUm1GTHM2U0RNVkhTRDhncVNpVjY5X2g1X1VpZmEzU0Q3YVotVTZIZERlWVRzUkM1cjJzNnRyaC1zdmFTamFJUDZQVHgxZjlGZ283MGd0YXVEcXhtYmJzUUFiWjh2UHdteDFIVQ?oc=5",
+   "published": "2026-12-05T07:39:46Z",
+   "outlet": "Alkermes",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-05T11:25:25Z"
+  },
+  {
    "id": "4a62d981b562ce68",
    "company": "AtaiBeckley (Atai Beckley)",
    "title": "B72.SG Interactive Stock Chart | Atai Beckley Inc. Stock - Yahoo Finance",
@@ -1751,17 +1773,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
-  },
-  {
-   "id": "1b5a932b92a7b138",
-   "company": "Annovis Bio",
-   "title": "Pharma Co. Publishes Parkinson's Data, Faces Further Funding Concerns - Streetwise Reports",
-   "summary": "Pharma Co. Publishes Parkinson's Data, Faces Further Funding Concerns Streetwise Reports",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORFlNcHRMcUo3RG5FdTRxYmZlSDhFRjNiczNhRHZGeUd4NXNtT0szQk02WjVGSGY5OGdGWHBaWGhRbl93WGE4Tk1EdXd2aVpRZUg2OVJidk9hME5sdndsdW9MU0NwQ0wzLWROTnlOenpRT0EwazVLYjEwdDVfb3d5V21Sd3d3Rll4RFo0UVNhZzYxV0ZiamkyeGMzbmhxc0xaakFkNnczcC1oMEEwZ0ZWbzFhREk1QnRyNU1tQlExNEtiZw?oc=5",
-   "published": "2026-12-04T22:35:00Z",
-   "outlet": "Streetwise Reports",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-05T10:27:34Z"
   },
   {
    "id": "54ec92c4ab0cec79",
@@ -4426,6 +4437,17 @@
    "first_seen": "2026-12-01T12:05:34Z"
   },
   {
+   "id": "0d3e8e2abb798513",
+   "company": "Novartis",
+   "title": "Neuroscience Territory Account Specialist – New Orleans - Novartis",
+   "summary": "Neuroscience Territory Account Specialist – New Orleans Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSDNMQ2tzMmtMM28zaS1HOHM3Y2p3WnVLM05wc3VVVDFKTHNvYW1zWTZRMkhUVDNzU3BCV3VXZlRPU1JHaV8yQjVabHlVbWs2c0loeG1JbGNjMnhlNWJtZzNfcjdEZDh1VmJLVEF0dUpwS3JIVVdMYno0U2RBeWJPajhHWDIzM2l1Y3g1N1RhcHUzVXV6ZGtTcklTU1dyT3pWV1ZvcXplYmNQQlRVcjBMTE1tZVpLdDA3OE8ydDRmeVNRTzF3VFhxTXpRWQ?oc=5",
+   "published": "2026-12-01T11:12:15Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "7257e2776b397f2c",
    "company": "Rapport Therapeutics",
    "title": "Rapport Therapeutics Reports Initial Long-Term FOS-901 Data Showing Durable Seizure Reduction and Favorable Tolerability for RAP-219 - Quiver Quantitative",
@@ -4619,6 +4641,17 @@
    "summary": "Sales Representative - Neuroscience - Ontario Northwest Novartis",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUTJhN0o3b1NFaXBwNVNGT0JBMFR1eERSaXphMGVDUW5xbWV4NjNpby1KUFhlR1FQNWljUDBvcFNwUF8wUjlhdHpjOEE5dndTVXFyeDdadDBnOFdHbV9xdGFwS29fQkVad0IzWkpkeWlKZzhmdTVFSVctZFctMnNZSmQ3Z3NwYVJwOFFPOUhtYzlKMG44XzIxVmQyN1BTdS0xbHcxLUZoM2wyeGdLZWxXdHRhZmlVcW55bGY4ZmZHZGVLbGI3SkFkag?oc=5",
    "published": "2026-12-01T05:28:35Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "09dc9da2ee08778e",
+   "company": "Novartis",
+   "title": "Neuroscience Territory Account Specialist – Albany / White Plains - Novartis",
+   "summary": "Neuroscience Territory Account Specialist – Albany / White Plains Novartis",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcmRianFHVk9XNXpoUEdfeGM2M1pEWFFycXlIeTYyMk9KWFRjTVhEOVRMNkNlQzh6UTVReFV4UUNRM2lubnM5X1ZwdTl1d210X3Y2YXRoMG5HMktHbXNqNlNsd3lnT3ZQbXFDcm0zOER3aE9Rd1ZhbDlfbmo2ZHJLTTQ5SXF0bm1ZX2Z3eElUM29mQ1B0WFI5VXlNVHVPeG00MEpqM2Q4QXplWThkNVVGZmMtbndoVWtjZ2QzTlZwOUFsdUdibDcwZXoxRzFCYTl1dkVhVW1R?oc=5",
+   "published": "2026-12-01T05:20:35Z",
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
@@ -4963,17 +4996,6 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T02:28:38Z"
-  },
-  {
-   "id": "09dc9da2ee08778e",
-   "company": "Novartis",
-   "title": "Neuroscience Territory Account Specialist – Albany / White Plains - Novartis",
-   "summary": "Neuroscience Territory Account Specialist – Albany / White Plains Novartis",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNkJHWkVmaWxhalhBQ0wwMkJFTng5S0NwWmM0MHFMMXlSRlZJblNkTmpqVHVtSTJHUjQ5dW92bW1HVDgxOHpCZUtfQVdZNUhrbjMwQXZ6SWN2S1FLV3YxSTJUU2NUZ3J0UEpUMy00LS10MS1zU09GZDdLUFN1ZzM2d0VfWUFrVUpEbzNvQlRnMTRmbTl2cl9wczQ3bTJDOHFvU3hXZE5NTHFMcnN0c3lodFM3RTV0QUkyd1R6M2k3S2xlN2VLTnNaYkVoU1BpR0tYaFFjenZ3?oc=5",
-   "published": "2026-11-30T22:55:43Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "a3be86f01408c186",
@@ -14671,7 +14693,7 @@
    "company": "MapLight Therapeutics",
    "title": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... - Quantisnow",
    "summary": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FoVkFZYUd5Skxjem5wbE42ZjBEbi1UZ0xFTjJWRUpNOW1IOUJWSlRVNGd3Sks0SDFQSzN6Y2lHN3hIc2hCVkFKMGlhN01aYUVla1BpdjdIX0REUWlhT1dNMGFKWERtMnQ0ZWlnQWZwX2s3aURLTE8zRXNFT1kyQjFEcFBkWTM0cVNXN1RtSk0xSkR0MXQ5dGVNeW1vbWYyTzB1TWNMS2o?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmtiSHNSMDNJUlBvWnRnckNISFd4S3lHZ3FiT3Z3aGIzXzZDbVBqNmFORm1TY19wN3JDRG9Ycmc1bU4zU0lZZEczVVpGaDloR2VybXl1em9vVmU3NElFWlRob3h3NmYtdTZSVnZ5TWNyZnVtbnlid1FndlpEc1BUV2JlSF9VaUgwajVIci1LcWdKdFItVHNKT21ucHpiamdHR3Z5NmlwY1FNUU56bXc?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
@@ -27306,17 +27328,6 @@
    "first_seen": null
   },
   {
-   "id": "0d3e8e2abb798513",
-   "company": "Novartis",
-   "title": "Neuroscience Territory Account Specialist – New Orleans - Novartis",
-   "summary": "Neuroscience Territory Account Specialist – New Orleans Novartis",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQU3VoY3B0U0ZpQXpVUEtsNDJxTktGUE51MVd5TDM2UjNQWWFmSkpQYjRNOFBINDd4MVVaZElrdU1oSjJhNURLWVdQcjJOSFJqMnNmQlhMRkJ0TW9BWmc3M2hIaFdldGVkd3d1YlJ6MnZCWFp4a3hPVnpQd3ZhUkdva0FNVDRnM0QzSl9TYjBJSXdOdDVMbEJxMGg0alp2dExLZVJJNXNNeGlubGVvdUtEY0lHamNSeGxPT0JrVWZ1cExDZWs?oc=5",
-   "published": "2026-10-07T14:53:01Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "d0c2a6bdd6c6ba6d",
    "company": "Teva",
    "title": "Schizophrenia Market to Gain Momentum During the Forecast Period (2026-2036), with Growing Pipeline of Novel and Long-Acting Therapies | DelveInsight - Yahoo Finance",
@@ -38863,6 +38874,17 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPYV9tUEg0MkdTNEhrMmhOT3Q3bWtHc0Z1SlFCYnVpdmo1bnFKTEJqbFZWRExJa2s2UE1JRTZlX1JJTUlZVTFQZHdKeEZSVU1jVnVvaU5lZDZMUF9mQTMxaFRkX1ZweHRpN2s2SHZWVkpRcFhBZlVzenZEQXRONm5yMlJXZnFITFRMQVNzMS1KTnlIbjV6aVpXeEtYUUk2QQ?oc=5",
    "published": "2026-07-28T07:00:00Z",
    "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "9bbdf62e4c70991d",
+   "company": "MapLight Therapeutics",
+   "title": "MapLight's schizophrenia candidate clears one bar but misses another - The Pharma Letter",
+   "summary": "MapLight's schizophrenia candidate clears one bar but misses another The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVkzU2JFRTAwQWhYdWUxRUxtbjJ0bV9lQlFhWEc5MV9pTE9LU00wVTk5aTRaLTBoTmhEVldjTG8zX05pc2NHRlI2TWJFdEUwV2Rib1dVNmxYdUp0Uk91RGdOTF9ZUGJUUFlBWTNnREdmNDA4ZU05YXhmQ1NYQ1Z6TzFZR1lnOUNJVHpaU0xkZTl1Ym03NVp5cEVieXRfTV9TNWljQlYwOWxVUi1oTVE1RQ?oc=5",
+   "published": "2026-07-28T07:00:00Z",
+   "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -58113,6 +58135,17 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaDFJYTFxd1lZeVEySUJpSEE5WWRLdDFBcHNscGZFZGNQX084UjVacmZtbXAyMFY5Y0V2UmVPSWsyY1g4YmNvQmFwclZuQi1zUk9sY0VkZ01pNFFPMTJHaEgtajRseUJibFB4UXdpcWtDc1FoaTFNR0E3ZXNzOW1mUFJmVXNCNktxMlpicUpCZjkya1gtREQ3aTJhQ094UmRhbnJN?oc=5",
    "published": "2026-01-05T08:00:00Z",
    "outlet": "JUVE Patent",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "d4b3c44e5d915c6e",
+   "company": "MapLight Therapeutics",
+   "title": "Fast Track Designation Granted: ML-007C-MA for Alzheimer Disease Psychosis - Psychiatric Times",
+   "summary": "Fast Track Designation Granted: ML-007C-MA for Alzheimer Disease Psychosis Psychiatric Times",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdFRTMG1jLXBvb1RNckNKeGVrWk1NUUhjQ1ZsWjFKaFBDa0dNdkY3NmpxakpBT2MxZTJFSjljdzdob1R5QmRGOUE0OGhTMHVyRXdzN2Z4Xy1CQTZheUx2RW14YWhFWHF1NkZBbGlTOVRXalZFRG1wY3YybVdWZmo3YUpEQjhRMVlRRHhzVzdkTFljbHJxSnRrVmRGeUs3TzhGWC1vdkR2elRKUHdzMG9WMA?oc=5",
+   "published": "2026-01-05T08:00:00Z",
+   "outlet": "Psychiatric Times",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
