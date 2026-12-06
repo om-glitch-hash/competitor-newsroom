@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:56:01Z",
+ "updated": "2026-12-06T07:00:07Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1707,6 +1707,17 @@
    "outlet": "Investing.com UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T05:56:01Z"
+  },
+  {
+   "id": "ae7e95079d64898e",
+   "company": "Supernus",
+   "title": "0001625297-26-000030 | 8-K | XBRL Viewer | Supernus INC - Supernus Pharmaceuticals",
+   "summary": "0001625297-26-000030 | 8-K | XBRL Viewer | Supernus INC Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92RDQ2c2tmSjdLd2N3RGY2X3V2RGtheGNkR3RpSnlEUTRpN3ZEYzdmZ2RNcnBpQUlrRldGSk1hbXVJQnp4QVM5eVdnT0dGNWNNR2Y2WW95TC1hdw?oc=5",
+   "published": "2026-12-05T17:49:22Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-06T07:00:07Z"
   },
   {
    "id": "fae988fb3881c6e9",
@@ -19853,7 +19864,7 @@
    "title": "BioVie prices USD 4.74m offering after dual Phase II readouts for bezisterim - AllSci",
    "summary": "BioVie prices USD 4.74m offering after dual Phase II readouts for bezisterim AllSci",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVFYNGRteUJDR214ZmFFNGlmalozbFdVZFRianFyc1dGZHpBd1haVXF0MXZLSTVET2dDTTNfVXV0bnl6Z2VfN2xKZ1ZiRmdtTTVjQnVEZkN2N0FlMGZMWkJfOGtnczhmQ2tpX3pkdEQ4UFVnd1JwaDB2eXJhWlBUUkZ3X2trMmRh?oc=5",
-   "published": "2026-11-05T08:40:07Z",
+   "published": "2026-11-05T08:00:00Z",
    "outlet": "AllSci",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
@@ -20813,6 +20824,17 @@
    "published": "2026-11-04T08:00:00Z",
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "4b22367d68127c96",
+   "company": "Supernus",
+   "title": "Form 4 for Gemayel Georges filed 11/04/2026 - Supernus Pharmaceuticals",
+   "summary": "Form 4 for Gemayel Georges filed 11/04/2026 Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91RlNCRUdvVVR3cTdYOTdkcEJzQTVFY0dLclR5MkZCWnI4d2RtVU5pblc5MWozQktmM1VpRkR1S2N6TWFxbG9qck9hRGxoWS1lQVg0OUpCYTBLOGktNFhPSmNuWHdnVDJhVG5DVHF2RWRUTENDQmNvRVJCUWNBQQ?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -23049,17 +23071,6 @@
    "first_seen": null
   },
   {
-   "id": "89fde5d35994c022",
-   "company": "Idorsia",
-   "title": "Idorsia reports accelerating QUVIVIQ growth, advances key value drivers, and reaffirms full-year financial guidance - Yahoo Finance UK",
-   "summary": "Idorsia reports accelerating QUVIVIQ growth, advances key value drivers, and reaffirms full-year financial guidance Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeHc2R3V6bF9iQko1ZDJnQzRKVWpWV2JxNE54dlFlQUExRU1kZnI2N3Q2ekJhYU5VTFRKbDA4Y2RSX3NzRThMcXR0dzh0endKd3BHdGQtUXF6VF85dW5RSlREWm0wclhQU3Bac3dZUTZ0WlktUGh5bTA5eXNveU9wc0s3RHc2ZVVkMVJtQndDVjFBVFctdU0w?oc=5",
-   "published": "2026-10-29T07:00:00Z",
-   "outlet": "Yahoo Finance UK",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "6f0c965764112d8e",
    "company": "Idorsia",
    "title": "Idorsia Q3FY26 Results: QUVIVIQ sales up 54% YoY, loss narrows - scanx.trade",
@@ -23112,6 +23123,17 @@
    "published": "2026-10-28T10:30:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "89fde5d35994c022",
+   "company": "Idorsia",
+   "title": "Idorsia reports accelerating QUVIVIQ growth, advances key value drivers, and reaffirms full-year financial guidance - Yahoo Finance UK",
+   "summary": "Idorsia reports accelerating QUVIVIQ growth, advances key value drivers, and reaffirms full-year financial guidance Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeHc2R3V6bF9iQko1ZDJnQzRKVWpWV2JxNE54dlFlQUExRU1kZnI2N3Q2ekJhYU5VTFRKbDA4Y2RSX3NzRThMcXR0dzh0endKd3BHdGQtUXF6VF85dW5RSlREWm0wclhQU3Bac3dZUTZ0WlktUGh5bTA5eXNveU9wc0s3RHc2ZVVkMVJtQndDVjFBVFctdU0w?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -35754,6 +35776,17 @@
    "first_seen": null
   },
   {
+   "id": "4bc86f7cb864f9e3",
+   "company": "MapLight Therapeutics",
+   "title": "MapLight Therapeutics Reports Second Quarter 2026 Financial Results and Provides Business Update - The Manila Times",
+   "summary": "MapLight Therapeutics Reports Second Quarter 2026 Financial Results and Provides Business Update The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQThCVjF2Q2s0ek5Sd3hzejdob1ZUSkJ5SXNIWG1vWjd0LWNIOUFCN0ZhekNRbFJsLWpYR1F4Qzd4NUgyZHdESmRlanplbUR2OWNNbGoxN2puQ3dtbmZ5WmlJSFlUbVI0QndVUVZFbHdFbVFmOWt4b2M1ZGdVUV9pMFdENjlYU0ZGQTdxSm5jdjhsVnp1RUdRendHR1d2V2h5dWNpT3RkM1RpUFo4QzNuLTBuaFdfelM0OVlHNU11QzRVUEZNQzVidjhJZTVjdVlDZTJIakJaR0FkMmdzNlUzRy1TcWxaN3lSdkl4SHFQT284LXNxcm56VFdSU2p3bmvSAYQCQVVfeXFMT3RjWU0zUFJGd2xIR3ZESXB1Y3dzRkdFZnl0dmYxakdCN2wtc2dNZ3N4a3FhdGxRWEpLZGR5dEhhZGhLVFRkZEs3YmpjT2toTmwwZjBQM01tYmVxUGZOZVE3M29weVhsQ1Z6TnNMdzNCcDlKbWZ0Q3VlMU1jWEswY1dybXlDTnZxdlJiVWhvNEdtWVFKZUxSa3hDbGlKbFJaa1F0Yy13cldwY2VMQ25VcHhGNG1pck5MYnpyLVFHRXVyWEY2c1ZNV0RqS2QzWnl6N0Z0dlhGZktMNVI4U0hNMURETk5wUm1pc25uWWIxTV9NdERRV2VHVDVwUmZkLUlOLWUwamM?oc=5",
+   "published": "2026-08-14T07:00:00Z",
+   "outlet": "The Manila Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "b239f327f75db30f",
    "company": "MapLight Therapeutics",
    "title": "MapLight Therapeutics - The Pharma Letter",
@@ -36135,6 +36168,17 @@
    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZ1MzUmhzLWd5NW9UUXVGN3lyVUlyZWl4NkJKdFBrekpOQ1RPMDd3SDU2LWJwSFFpVFJ2NE1JMHUtZUZrZkp5eHVVM1V6bGhpb09QZFIwV0IzWmwtcWVPVUc0UExidXNKTU1fcmtZc29aQjdMeUpUVnBXa2U0TTBUa21MS1lTWXZJbGpZMGs3TnBzdFJQbU0zYjBzWFA4Nmdrdjg0TDcxT1o2a1FSaFFGZFBjbXctbHN1Z0p4UGRFU25teVR6c2FUV25GalFpNlladTBzeUFXaUZJaENsNXfSAeMBQVVfeXFMUFlLU3hiN0Y1YmxRSHVPa2ozLVBxQjdLb1BvNHdtdlA5RlRLWl93NzZ4SnJMZ3VrOEptdEtnQXFFYmVSY1FNakdseVFXUjBGeHB3VUdwaF9neFFyLU00c0FvbzZpN19ndWxvaTFCdWZyOXR2blhtRE1YY0hxbDY2Y1BQWlc3dEZSZjRnTVVacXQxVkJBbnRORGkwSmpSeWJpMkQxREtxZ1BwZUxhcWo2UnNYS2NtTWZXVHZaVlVSUFRzRGI4alU5azZ6MWg3X3BfUmYzR0NLWXdmbGZIU3NPdVBVX0U?oc=5",
    "published": "2026-08-13T07:00:00Z",
    "outlet": "The Manila Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "fc9de55ad60771e1",
+   "company": "MapLight Therapeutics",
+   "title": "MapLight Therapeutics 2Q 2026: Net loss $60.2M, EPS $(1.32) — 10-Q Summary - TradingView",
+   "summary": "MapLight Therapeutics 2Q 2026: Net loss $60.2M, EPS $(1.32) — 10-Q Summary TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzNrSEU4ellSYkpURXBBbTFac0txWHJHZHVfSHlVb0NtSWowcDVxejZzY1o0eXpFYUthVjJQNWlWdGFwX3NvdnJRNE5nOEs5YWluUUVEODBTRDh5LXI1Sks5WkZoLUs2MmNCMFI3LUJQM2t1N185YnVOc25yTmVCTzZqN2locjFmYjc5TURweWh2ZTRBQVdBM3BMenhjT21tS2ZnMW80QUViRlNhNFluT3hBeUVQd3ZTMVB5X3JlNFVvUjl3UXZr?oc=5",
+   "published": "2026-08-13T07:00:00Z",
+   "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
