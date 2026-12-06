@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:25:17Z",
+ "updated": "2026-12-06T11:21:08Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,17 @@
  },
  "items": [
   {
+   "id": "6a44cabf22e1e54b",
+   "company": "Novartis",
+   "title": "Principal Scientist, Neuroscience - Novartis",
+   "summary": "Principal Scientist, Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORVE5bXZqNkVUWkdfcHAtVGxPakM0RmZUR0ZoRUt4MW5wc0pqd3NNYlZ4dXF0Q0tiazNKX2wyLXV6UWtoU1VNQVpucjlGY2IycUg5REFEbXR3cDExQ0NTSGVmTklidUZIamFRTzZLdDhsck5xLV9idlIwS1hYUDhhbVhZM0JxNlJJWVZLY1pWUnVCanVGbE5rOEJXbjg4NU5PSWp4aTRCaw?oc=5",
+   "published": "2026-12-06T10:57:25Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-11-30T17:05:26Z"
+  },
+  {
    "id": "a643df5e257688cb",
    "company": "Serina Therapeutics",
    "title": "Serina Therapeutics (SER) FDA Approvals, PDUFA Dates & Drug Alerts 2026 $SER - MarketBeat",
@@ -2083,17 +2094,6 @@
    "first_seen": "2026-12-05T00:25:53Z"
   },
   {
-   "id": "b6ad1e966c6a29d3",
-   "company": "Serina Therapeutics",
-   "title": "Live Serina Therapeutics, Inc. (SER) Technical Analysis - Traders Union",
-   "summary": "Live Serina Therapeutics, Inc. (SER) Technical Analysis Traders Union",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52TlNSdXJnLUpLbE5BOXRyUTFrYzRKemZXMlI3Z0FVQnF3Unp5dElKSEsxU0ExMGtXR1hyUVdJLXRHQkR0ZXZOUmZ3UmdVZnl1aG1SbmpRRTNKTVB2c3l2Y3QzN2pXWEdOR3hMS0ln?oc=5",
-   "published": "2026-12-04T10:17:51Z",
-   "outlet": "Traders Union",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-02T20:13:40Z"
-  },
-  {
    "id": "70870e5889f3f18b",
    "company": "Herantis Pharma",
    "title": "Herantis: Competitor setbacks and Roche deal shape outlook for HER-096 - Inderes",
@@ -2125,6 +2125,17 @@
    "outlet": "Simply Wall St",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T09:36:07Z"
+  },
+  {
+   "id": "008413d5378ef256",
+   "company": "Boston Scientific",
+   "title": "Clinical Specialist | Urology - Sacral Neuromodulation | Cincinnati, OH - Boston Scientific",
+   "summary": "Clinical Specialist | Urology - Sacral Neuromodulation | Cincinnati, OH Boston Scientific",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT21QdTZFdmV1WVNlWURqQ1VVNmNBZUc0azMyMnlZdVFDSS14dW9XMHVlRUIyQVdmeXhXYTcxSUs2VUhoSVRnMUk4WHpnNTVpUmdXdTFPdmZDdTB1STllWUs2Nk9RTnFGei05aXpvd1ZWcExHLVlxLTFxUGNkUHREVlFUbllUMEVqbGsyd2FGSnFpb1VRdV9Zdi00SVR4MENrTnVhUjBnc2h3QWd4TmwtLU5UMjV3UzhabktWU2ItOC0zb1pJNVFMZl9tYlhPZExBRE53?oc=5",
+   "published": "2026-12-04T08:00:00Z",
+   "outlet": "Boston Scientific",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "c15d55fa46d85348",
@@ -3071,6 +3082,17 @@
    "outlet": "Wisevoter",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "b6ad1e966c6a29d3",
+   "company": "Serina Therapeutics",
+   "title": "Live Serina Therapeutics, Inc. (SER) Technical Analysis - Traders Union",
+   "summary": "Live Serina Therapeutics, Inc. (SER) Technical Analysis Traders Union",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE52TlNSdXJnLUpLbE5BOXRyUTFrYzRKemZXMlI3Z0FVQnF3Unp5dElKSEsxU0ExMGtXR1hyUVdJLXRHQkR0ZXZOUmZ3UmdVZnl1aG1SbmpRRTNKTVB2c3l2Y3QzN2pXWEdOR3hMS0ln?oc=5",
+   "published": "2026-12-02T18:11:25Z",
+   "outlet": "Traders Union",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-02T20:13:40Z"
   },
   {
    "id": "200f03a39dda3d31",
@@ -6041,17 +6063,6 @@
    "outlet": "jiji press",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-30T09:53:43Z"
-  },
-  {
-   "id": "6a44cabf22e1e54b",
-   "company": "Novartis",
-   "title": "Principal Scientist, Neuroscience - Novartis",
-   "summary": "Principal Scientist, Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1rUGVDYVppeTNEemI2YTJHa25FdElLdVpMblBLSE9xYWZEbUJzdWpndVZlNTFMV0FzZEkyMW9EWVZiQnlxTVJVdldKdUtyOGNocUZISXJNeWZmRGVnUWpsYVlBempNNG1jTXVrcXZZb2JFWmE1SU9FNEV2UmlEcVBJYlIxQm1BVFU5VkN5UEVjSEp3ZkFQam80VnRvWW1KTnJUQzEzb1gxQjZJb3Vr?oc=5",
-   "published": "2026-11-28T02:58:10Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-11-30T17:05:26Z"
   },
   {
    "id": "a365a9e6ecab3220",
@@ -19331,17 +19342,6 @@
    "first_seen": null
   },
   {
-   "id": "008413d5378ef256",
-   "company": "Boston Scientific",
-   "title": "Clinical Specialist | Urology - Sacral Neuromodulation | Cincinnati, OH - Boston Scientific",
-   "summary": "Clinical Specialist | Urology - Sacral Neuromodulation | Cincinnati, OH Boston Scientific",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNT21QdTZFdmV1WVNlWURqQ1VVNmNBZUc0azMyMnlZdVFDSS14dW9XMHVlRUIyQVdmeXhXYTcxSUs2VUhoSVRnMUk4WHpnNTVpUmdXdTFPdmZDdTB1STllWUs2Nk9RTnFGei05aXpvd1ZWcExHLVlxLTFxUGNkUHREVlFUbllUMEVqbGsyd2FGSnFpb1VRdV9Zdi00SVR4MENrTnVhUjBnc2h3QWd4TmwtLU5UMjV3UzhabktWU2ItOC0zb1pJNVFMZl9tYlhPZExBRE53?oc=5",
-   "published": "2026-11-07T00:21:44Z",
-   "outlet": "Boston Scientific",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "179d2594fe385c49",
    "company": "Novartis",
    "title": "LEQVIO® (inclisiran) ROE in Primary Care | Novartis Pro Portal - Novartis",
@@ -19875,7 +19875,7 @@
    "title": "BioVie prices USD 4.74m offering after dual Phase II readouts for bezisterim - AllSci",
    "summary": "BioVie prices USD 4.74m offering after dual Phase II readouts for bezisterim AllSci",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVFYNGRteUJDR214ZmFFNGlmalozbFdVZFRianFyc1dGZHpBd1haVXF0MXZLSTVET2dDTTNfVXV0bnl6Z2VfN2xKZ1ZiRmdtTTVjQnVEZkN2N0FlMGZMWkJfOGtnczhmQ2tpX3pkdEQ4UFVnd1JwaDB2eXJhWlBUUkZ3X2trMmRh?oc=5",
-   "published": "2026-11-05T08:40:07Z",
+   "published": "2026-11-05T08:00:00Z",
    "outlet": "AllSci",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
