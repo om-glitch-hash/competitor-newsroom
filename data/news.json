@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:52:56Z",
+ "updated": "2026-12-06T04:58:17Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,17 @@
  },
  "items": [
   {
+   "id": "2113135af36ede75",
+   "company": "Boston Scientific",
+   "title": "Senior Financial Analyst - Neuromodulation - Boston Scientific",
+   "summary": "Senior Financial Analyst - Neuromodulation Boston Scientific",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQkdyS0VablNVOU0yRFhBeHNOaElpMlYzVmZqZjNxbTNFcE9HanRqeTNNanVQcTFsOGpvbDVqQUpLamdILWF0ajZteWdHc0NjMnJKeXpxRlFNWU9QMzZRbUlYbzA1OEl0ZXdKV2FWcHhCWFVZaVRsTFRUa1hiNjJ1MVRENFVzb09WbU9rdTQzS2RscE5oQkZZNEw5SWlaN2hOa3ZTaXhYLV80M3Az?oc=5",
+   "published": "2026-12-06T02:55:03Z",
+   "outlet": "Boston Scientific",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T19:15:33Z"
+  },
+  {
    "id": "e8708988e98131d8",
    "company": "Serina Therapeutics",
    "title": "Form 4 Serina Therapeutics Inc: Edward A. Sturchio Jr (General Counsel) For: 1 December - Investing.com India",
@@ -2081,17 +2092,6 @@
    "outlet": "Simply Wall St",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T09:36:07Z"
-  },
-  {
-   "id": "2113135af36ede75",
-   "company": "Boston Scientific",
-   "title": "Senior Financial Analyst - Neuromodulation - Boston Scientific",
-   "summary": "Senior Financial Analyst - Neuromodulation Boston Scientific",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQkdyS0VablNVOU0yRFhBeHNOaElpMlYzVmZqZjNxbTNFcE9HanRqeTNNanVQcTFsOGpvbDVqQUpLamdILWF0ajZteWdHc0NjMnJKeXpxRlFNWU9QMzZRbUlYbzA1OEl0ZXdKV2FWcHhCWFVZaVRsTFRUa1hiNjJ1MVRENFVzb09WbU9rdTQzS2RscE5oQkZZNEw5SWlaN2hOa3ZTaXhYLV80M3Az?oc=5",
-   "published": "2026-12-04T08:00:00Z",
-   "outlet": "Boston Scientific",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-03T19:15:33Z"
   },
   {
    "id": "c15d55fa46d85348",
@@ -16405,17 +16405,6 @@
    "first_seen": null
   },
   {
-   "id": "7e552f8a09c7a983",
-   "company": "Alterity Therapeutics",
-   "title": "Alterity Therapeutics (ASX:ATH): What Comes After Its Phase 2 Regulatory Discussions? - Kalkine",
-   "summary": "Alterity Therapeutics (ASX:ATH): What Comes After Its Phase 2 Regulatory Discussions? Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaWpPWVBrb2RKMlJCWTVUaVBlQlhvRzU0aUNjcDRjUkRKS1BsdklXRmZ1bjBza0hkWHRmcVNGSTI3aHYyWmlEVl9TbmVQNlhRTzBoVThUS3pvUmxJbDJtaWs4b3hWbXFtS2kyQWVhVzFmZXYxcm9OUUxYTjR1UG9IdE1BYXJFSjNMY2N4d1ROUHZMU0Fac25fY3RaY2pwUU94WXlJMUc1ZHAwVnMzUGY1TjY1ak5BRjJoT0kw?oc=5",
-   "published": "2026-11-13T08:00:00Z",
-   "outlet": "Kalkine",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "575f7f3162592f31",
    "company": "NRx Pharmaceuticals (Hope Therapeutics)",
    "title": "NRx Pharmaceuticals, Inc. (NASDAQ:NRXP) to Report Third Quarter 2026 Financial Results and Provide Corporate Update - NRx Pharmaceuticals",
@@ -16434,6 +16423,17 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQlZ6YzVmaDZ2SmdEZlZ6ZHdDNTRkSHlNT2FudFgyamdPWDlQWGpHMWdMMzJFSWFTaWJjcnVJcTlyZlE1VlVzUWdYdDczQ1loQktzMVFtS3NBbEpjSDlVZExNbzhBOHl2cktVUUNSSDF0V0p0Z3BmUzlFXzdTWkpBRm1oVmxsRDYzemVYOFVYdF9FS0dqa29OcC1CTV9QdUdsbzZwU1VFdm5uS0RtbmhkY2ExTzFjd2QtdHBMMjFBNmtad0lrUzdv?oc=5",
    "published": "2026-11-13T07:02:06Z",
    "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "7e552f8a09c7a983",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics (ASX:ATH): What Comes After Its Phase 2 Regulatory Discussions? - Kalkine",
+   "summary": "Alterity Therapeutics (ASX:ATH): What Comes After Its Phase 2 Regulatory Discussions? Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaWpPWVBrb2RKMlJCWTVUaVBlQlhvRzU0aUNjcDRjUkRKS1BsdklXRmZ1bjBza0hkWHRmcVNGSTI3aHYyWmlEVl9TbmVQNlhRTzBoVThUS3pvUmxJbDJtaWs4b3hWbXFtS2kyQWVhVzFmZXYxcm9OUUxYTjR1UG9IdE1BYXJFSjNMY2N4d1ROUHZMU0Fac25fY3RaY2pwUU94WXlJMUc1ZHAwVnMzUGY1TjY1ak5BRjJoT0kw?oc=5",
+   "published": "2026-11-13T04:25:00Z",
+   "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
