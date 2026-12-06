@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:17:44Z",
+ "updated": "2026-12-06T18:15:12Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -4908,6 +4908,17 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T02:28:38Z"
+  },
+  {
+   "id": "10ca61f211fd2fd4",
+   "company": "Novartis",
+   "title": "Medical Science Liaison - Neuroscience - Novartis",
+   "summary": "Medical Science Liaison - Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb3ZyN3RHSVFiS1NHMi1tMlBOMERUNG1rUl9ULWxaSnZhZmZWb3M1TENvQjlSTTkxaTQ2WndfSWx0d2lvSElHdEJieDhxRWoydWFTOC1nYmgxODFvSFJaeUZGM3FuNGlQWnotekctcmhRSVlmb3YybUxVUzdJLW5ybzk4M0FKRnVUbHZFaE1xMHRsY2ZCNksyWWVLaFlsZmhqNFp5QVdOSjFCN25PaUVWcG1oZ2o?oc=5",
+   "published": "2026-12-01T05:23:13Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "09dc9da2ee08778e",
@@ -14568,17 +14579,6 @@
    "first_seen": null
   },
   {
-   "id": "bdf7bb97bc027788",
-   "company": "BioVie",
-   "title": "BioVie Presents New Biomarker Data Highlighting Biomarker-Defined Endotypes and Neuropeptide Y Response to Bezisterim at the 4th Long COVID International Conference 2026 - GlobeNewswire",
-   "summary": "BioVie Presents New Biomarker Data Highlighting Biomarker-Defined Endotypes and Neuropeptide Y Response to Bezisterim at the 4th Long COVID International Conference 2026 GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOTzV3Sm9Rd25XelhwV1pxdXlJdG92M1Zsd1ZESFJ1TktiUF9pMjVFNm9JQ3ZYMjdyWURoUnRFNm5DdVZnc1N5TGxxa1RCVDRudS1tSUlJSGlfWklDclF2SU5ralYyNEVXV3NGenNrTWZ0dENucDYxZFZkU1l2OFNiMlQ1bURWdkhpcTlGR0l0MTFjODdpMlQ3Z3ZjaG5SOUZzODJEUUd6cUtCUEtDRjBiYjB3dm9ISU9LYVd6RWZPUy1NLU5BRzl5TE9oR0dTYkF1clVnZUtJa2s5SE9PcnRUU3dlX2UwamZudEJyUEdzWjVGRm1Rem1EOTlJU1RpR0ZhX3VLNVlxT2VEM0ZtOUpXMDVXc1ozdnhLSi1Hekk2cWw0YjA0anJwVVkyYkFmaURFUVNMZjNVYTEySWREcjEwZkRiWVk2aTJxLUR6QlNUYnB1QXRRNHE4SHhNVWdWQQ?oc=5",
-   "published": "2026-11-16T13:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "17784900597f00de",
    "company": "MapLight Therapeutics",
    "title": "MapLight Therapeutics Q3 2026: $172.5M Nine-Month Net Loss - kalkine.com",
@@ -14861,6 +14861,17 @@
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zX2lhUVdvM1B2WmNqYTB6VFBzOS02VjdKUHlZWWhaNlhaanVyZW93bzU3M1hMRkZUcUxwTDhCRzJSVlotdThOY25iZVgzS09qa0xhVjBPZTFKSFRvTTVn?oc=5",
    "published": "2026-11-16T08:43:16Z",
    "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "bdf7bb97bc027788",
+   "company": "BioVie",
+   "title": "BioVie Presents New Biomarker Data Highlighting Biomarker-Defined Endotypes and Neuropeptide Y Response to Bezisterim at the 4th Long COVID International Conference 2026 - GlobeNewswire",
+   "summary": "BioVie Presents New Biomarker Data Highlighting Biomarker-Defined Endotypes and Neuropeptide Y Response to Bezisterim at the 4th Long COVID International Conference 2026 GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxOTzV3Sm9Rd25XelhwV1pxdXlJdG92M1Zsd1ZESFJ1TktiUF9pMjVFNm9JQ3ZYMjdyWURoUnRFNm5DdVZnc1N5TGxxa1RCVDRudS1tSUlJSGlfWklDclF2SU5ralYyNEVXV3NGenNrTWZ0dENucDYxZFZkU1l2OFNiMlQ1bURWdkhpcTlGR0l0MTFjODdpMlQ3Z3ZjaG5SOUZzODJEUUd6cUtCUEtDRjBiYjB3dm9ISU9LYVd6RWZPUy1NLU5BRzl5TE9oR0dTYkF1clVnZUtJa2s5SE9PcnRUU3dlX2UwamZudEJyUEdzWjVGRm1Rem1EOTlJU1RpR0ZhX3VLNVlxT2VEM0ZtOUpXMDVXc1ozdnhLSi1Hekk2cWw0YjA0anJwVVkyYkFmaURFUVNMZjNVYTEySWREcjEwZkRiWVk2aTJxLUR6QlNUYnB1QXRRNHE4SHhNVWdWQQ?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -16578,17 +16589,6 @@
    "published": "2026-11-13T01:13:20Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "10ca61f211fd2fd4",
-   "company": "Novartis",
-   "title": "Medical Science Liaison - Neuroscience - Novartis",
-   "summary": "Medical Science Liaison - Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmJlNnhnUGZFU3BEX3h1OUtTN2hDNVNlREk1anc5eWJiS1J4YXVBUWZkdnVFLVdDTkVPcEtTZGZjVE5Ja3dkc2k2XzQ5Z3Nwc2FsX0lrVU5CQkdhSjZCYTM2eDhZNWJKY1VUS2Fkc0RrMkt3b0FDX2V3VGhKbFJRUXlrbHkzNXdVUlI4alNyTE5xUmFEZFh2dDNib1dCcXg4MGNKUVc5QmdlTkw3VHhzNm54SUc?oc=5",
-   "published": "2026-11-13T00:45:17Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -19919,7 +19919,7 @@
    "title": "BioVie prices USD 4.74m offering after dual Phase II readouts for bezisterim - AllSci",
    "summary": "BioVie prices USD 4.74m offering after dual Phase II readouts for bezisterim AllSci",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVFYNGRteUJDR214ZmFFNGlmalozbFdVZFRianFyc1dGZHpBd1haVXF0MXZLSTVET2dDTTNfVXV0bnl6Z2VfN2xKZ1ZiRmdtTTVjQnVEZkN2N0FlMGZMWkJfOGtnczhmQ2tpX3pkdEQ4UFVnd1JwaDB2eXJhWlBUUkZ3X2trMmRh?oc=5",
-   "published": "2026-11-05T08:40:07Z",
+   "published": "2026-11-05T08:00:00Z",
    "outlet": "AllSci",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
@@ -20457,7 +20457,7 @@
    "company": "Supernus",
    "title": "SEC Filings - Supernus Pharmaceuticals",
    "summary": "SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQVFlJYnpBLVBuQnp0QWxpYWxWYWZlYWduYlVSNVlSRHE1cEpycXk3bnNDYzkxRk1ZLUExMTNLMGt3TW5hcndjSmVYS1ZodGh4Y3YwZmoyTFJSUzdxeEdmaU04OWQzYmtISGZsNU1NOVZTSW1QLTVQZFI4bFUyb1c3VXVaQUNMUmZ6SWtDMHFBNVJmS1hEVFBjakdRWFhuVUhLQnE2SW5tOWl3MlpnMHRfUlMxY05uWXVBTUswSVE0Qi1xN0dxcjE5ZEJhdE91c01Pa3kyZFpwLUZVRFRfQm5mVHoweUdlYkVoaXE3Q09FbWpCczZaRWE3N2lWeF9xSXhRV0ZSMjliLUtXcEtwQ1k2ZDRTeXcxZ3kzbVU5VDNJOG9ZbXN0Z0pHMHZLbF93Y1VrLVdybE9DZFRBNEJIdFkwcU84RFlycVRrWER1a205MA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNUDNDdTFsdW84SWZQUjRoOVE0SmN5REcxQlJIamdGMkpNU3BFWWYxU2hzOTNGenQzM0hYTGZHenBHOUc2ek41N2VaUzlKOEZ2RTl6ajlsQy1DSHBVNmJlRTl6Rm9fcGd1VDVFNG1EZC0zWENXZnBfYk5zaHppdlZMRnBEUlJWTHp5UWJjWWdsdTU0NEd3OUlPTTV2R1IyR1NGZTNUT2c3NGNaQ0UyT1h5bmdWQWthZkkyNzVWME9RY3ZqQ0ZwS3ZweWhpQU14Vlh3aWxHd0JFdGR3RHJiSnhISzRLV1I2X2Z5Q3hVR241ZlFETy11a2FfTTI3aWNXRld0MVJ6b1N5RnlCb0VBbXFoWXV4cHJjUTY0MVpia3NucjJpaG1fZWhONGtiRTQ1N1pPMXEySi03T0VualllaHN3dTJIMA?oc=5",
    "published": "2026-11-04T08:00:00Z",
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
@@ -24248,6 +24248,17 @@
    "first_seen": null
   },
   {
+   "id": "99ec5cad20915894",
+   "company": "Idorsia",
+   "title": "Idorsia seeks US label update for QUVIVIQ daytime functioning benefits – first patients enrolled in Dari-Dream - Yahoo Finance UK",
+   "summary": "Idorsia seeks US label update for QUVIVIQ daytime functioning benefits – first patients enrolled in Dari-Dream Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWZYMnZQU2pqM0ZMejltYXpja0lPRDRGdURYRlMtMXZreU94QWtLTW1ibjJSVUdfNlBQZW13ZzByRFkzdWhIR0VZbnJBdkRVMThzOXV5bk5HMUZQQjRaUXU0X0RWMVhZaEVhbXRON0JMNGFraUcwU3U4VXdZMS1QOVllWTQxQQ?oc=5",
+   "published": "2026-10-27T07:00:00Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "7f878831bd4bb9de",
    "company": "Tonix Pharmaceuticals",
    "title": "Tonix Pharmaceuticals to Report Third Quarter 2026 Financial Results on November 9, 2026",
@@ -24256,17 +24267,6 @@
    "published": "2026-10-26T11:00:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "99ec5cad20915894",
-   "company": "Idorsia",
-   "title": "Idorsia seeks US label update for QUVIVIQ daytime functioning benefits – first patients enrolled in Dari-Dream - Yahoo Finance UK",
-   "summary": "Idorsia seeks US label update for QUVIVIQ daytime functioning benefits – first patients enrolled in Dari-Dream Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWZYMnZQU2pqM0ZMejltYXpja0lPRDRGdURYRlMtMXZreU94QWtLTW1ibjJSVUdfNlBQZW13ZzByRFkzdWhIR0VZbnJBdkRVMThzOXV5bk5HMUZQQjRaUXU0X0RWMVhZaEVhbXRON0JMNGFraUcwU3U4VXdZMS1QOVllWTQxQQ?oc=5",
-   "published": "2026-10-26T07:00:00Z",
-   "outlet": "Yahoo Finance UK",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -25873,6 +25873,17 @@
    "published": "2026-10-18T07:00:00Z",
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
+   "id": "665f112c18984b56",
+   "company": "Medtronic",
+   "title": "SenSight™ Directional Lead - Medtronic",
+   "summary": "SenSight™ Directional Lead Medtronic",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc2d4ZFZ3emVZNVNrZzRwSXBnc25Mb1BLZlNBRXNLMWMycmplU2M3RmNDclBQd3MxaGx3OWNQNUNLSmp5bXF5NE94dDJhNnd1Y3BwS0trVF9hR19xVV9jT1BGbGQ3cVRyVi1SS3BZQlQwOS0xb05qXy14OUcyRW10M3hVZThIY21OVmFGczE2Zjc3bDJEc21YM0dULVlLckFzcjRPQVZuZDgydWVUM0dmZDdueGI2Nk81S2hDX2RHOHZoQjd1OUFnempNT3poS1RoYWlvSm1FZFdQa2hOMnBDZ3JGQUg?oc=5",
+   "published": "2026-10-17T13:40:47Z",
+   "outlet": "Medtronic",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -40829,7 +40840,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions - Eli Lilly",
    "summary": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92T3ZmNng2MVhya3ZjX1EwZUNDMWlsLWI0Tmd0cEJFU3A4N3FRWjdWTnpoZVpRc3NIWU5ISDNkSzMzSHVKekFxdFNnRktsV0UyanhN?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS280WDZmcXhMU2J5MmdnQ0hKejh0X1prSWN3MDJUTko1NG1lSENxWXlLN1lfUGNVMDUtQktXYzVLd0p1c3A2WjdCUW9jUWw0OWhIek5DdlR2WTBCYmtXYWpOTTFWMnBCZjRDNzduTl9BTDlWWlJPdWc4eUd2emlJNnYzUmc3VUd5NU5OZmwxajlRMXdwTTdpZXNYUDFXeTctMTVmWnBnXzhlMk5yTjBwbFh1SF82b3BSM29tMnVhNTYyeFU?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
@@ -51528,17 +51539,6 @@
    "first_seen": null
   },
   {
-   "id": "665f112c18984b56",
-   "company": "Medtronic",
-   "title": "SenSight™ Directional Lead - Medtronic",
-   "summary": "SenSight™ Directional Lead Medtronic",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM2VNVVF4X2dSa2w1MmpPbU1Bd2ZMV3NDVkFZQlEtQUpQLW9qVHhOSkFlTmxVbzU2TGV3bHRSQUZrZHJmWkV3ZThuQU9wRFJwbGxKX0syZVE2eURteEhtUE9SS0tGc256M0N0T0k2UmtIUEczWnFfM3NSVUk3N0tzNEN6VFNSTGxpX0ZOcURxbVBMcEVXdzM1SHdjMHdMaldJOXp0aU4wRFh1WVFPcVpOSmtOal9ySktReExMY3I4SVdtal9IRHlacnNadGd6VU1YenNIQUxKRXNOZ2NqZnJibXNuYVY?oc=5",
-   "published": "2026-04-13T00:47:50Z",
-   "outlet": "Medtronic",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "9e4bb750ee4cb278",
    "company": "Neumora Therapeutics",
    "title": "Neumora Therapeutics (NMRA) Is Among the Best Penny Stocks Set to Explode - Yahoo Finance",
@@ -59728,7 +59728,7 @@
    "title": "Denali Therapeutics Announces Pricing of Public Offering of Common Stock and Pre-Funded Warrants - Denali Therapeutics",
    "summary": "Denali Therapeutics Announces Pricing of Public Offering of Common Stock and Pre-Funded Warrants Denali Therapeutics",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZmZLX3B0VFpwbGQ3aVhBR1ZKc25fT0x4R1REbmxpNWFCT2wxZjBrQWpMdDVvZXpmZDQ4NnBzdkd1bGsyamp4bjRFb3Y5V1JEOHgtRmdiXzA3SUhyTTJoOV9ZY3A1UXlhSWF4ZjhhNjR5NFJqLV93OEJmTmpMdE5ETWdTMy0wTUowU0dvSkd5dHZ5RFVUeFIzLXoxR2d3YWtuUXIwVHBycWtvcGxncHZLNFJ1TzI3ZEM1cnJfNWdiUkFqbEZRaUNELU5OcXEzYTlBbWFnOQ?oc=5",
-   "published": "2025-12-10T08:00:00Z",
+   "published": "2025-12-10T05:24:01Z",
    "outlet": "Denali Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
