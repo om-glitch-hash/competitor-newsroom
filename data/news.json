@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:19:21Z",
+ "updated": "2026-12-06T17:17:44Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1729,6 +1729,17 @@
    "outlet": "Investing.com India",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-06T00:30:37Z"
+  },
+  {
+   "id": "7902e26ef7357ab1",
+   "company": "Serina Therapeutics",
+   "title": "Form 4 Serina Therapeutics Inc: Edward A. Sturchio Jr (General Counsel) For: 1 December - Investing.com Australia",
+   "summary": "Form 4 Serina Therapeutics Inc: Edward A. Sturchio Jr (General Counsel) For: 1 December Investing.com Australia",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOGZrM0MxV2NxYmVDZGlTa19kV1Y5Yk5NTlhQYTNXTGRqZTRhWXlCQ21mcnRDWTJzVkdfVW9FT2RFTzZ5UlMtUFhDbDkwZ1BRcURxUlFtNDVjODMtbDQ0anR5ZU41VEczS3pOLVU0U21vZndGTEZQLVBhOGpPeHV0bFBwNjljZGRnMnYtTFViSnZnMG9sOUpTNURkVFA4dHhvNWFGQlZTTXVhZHh2RTB3empMZWFVOTBPQTllWlNjSnJiamJ4bVJ1NjR5aGMwbV9RaFAtNU16Y0RFMXc?oc=5",
+   "published": "2026-12-05T23:14:07Z",
+   "outlet": "Investing.com Australia",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-06T17:17:44Z"
   },
   {
    "id": "09c82a56be716011",
@@ -5937,7 +5948,7 @@
    "company": "Novartis",
    "title": "Account Manager, Neuroscience - Novartis",
    "summary": "Account Manager, Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUXo4YmtlTVZfRTI0UXItWlgwU2JlRUFBaHpyV2VFZVJ4SHhzTTE4aWN3U3dlMkUxbEZQT2pqOVR2bEVqUkdsZXZsLWhSTGprNmo2bFItenpEYkhueVFtYUlMY0RoOGpsUzZhSWpWT2pURjVhZEU3TTd2eFA3b2lxRGk0T0hCbUZRWEpnbzZyMnBlMlJfb1I3S0w4LWhjMHVXMDRpbDRkT0Y0UQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVRHaTZTZ3ZXUUZYX2tDV2NNZng4SUthUmJua09KU3F5NW5qXzluMUlHOHRxZ3JBR2l5UWk0WW85ZW5QN0FweUw0VGg1VC1LX0lrcVUxdmt1alo4RVhxY0dJS1NjOHJVMVY3LWFNZlR2dDBMaS1Ccy1aaDVPOERZaWVLWXBuTklDaE9fVmYybG93TzcxSnNid2FYRFBlcW9OOFlwcE5Ob3JsUQ?oc=5",
    "published": "2026-11-29T08:00:00Z",
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
@@ -16075,17 +16086,6 @@
    "first_seen": null
   },
   {
-   "id": "dd359d86190e407a",
-   "company": "Supernus",
-   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
-   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQV0VabVFnU1lJYl9PY2hCakpFZ2Zwb0pwMTZBcHBsc2t5YnFyR0pRa2tObWtyRjZBNzg5Mm41cVozRkRyMGZoQjhNUjMzX01DQ0RRdmJzczBwdHVBc1k4aEJwMHNjNTk4REhtYlBydUw1RW1zSTBvNVdWR1I5bHg2NmRvbTBNUmZUYnBhN1ZRUm96Z2NJWldUYi1VXzhPZDQxeVBQQ05lQVh3MzRtUWpwTElDSFdSamhrNmVxRlM0NU9XWDcyMy1nNEVRcm5rWXMxMVJWMVIySmVjTnRQaTZ1SVlqN2RndE83eFJhNnlHRTBoQ1c5ZlRHZjU4MTNMcmVKWlRmb0wwMmhuVnRyQ2dveE03a2t5UVhGNGZiSmh0Yzc?oc=5",
-   "published": "2026-11-15T07:39:17Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "11a752e8ac11e5ae",
    "company": "TG Therapeutics",
    "title": "Will Revenue Guidance Raise Change TG Therapeutics Stock Narrative - Simply Wall St",
@@ -16160,6 +16160,17 @@
    "published": "2026-11-14T16:32:02Z",
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "dd359d86190e407a",
+   "company": "Supernus",
+   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
+   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNRURYSDJkTzhHTm9HOGVXQVBvY0c3ZVZmdlVqV3lNTHlMY3gxMGpaMWkyZThvbTNxNFZaR3J2MlotY2JSMlU5SzFUTmJRaXJKbTdEMXFhVWU1UkprMlBxa1NzcUF0VnNqWHhxWF9OajJ4SlhmQUh4eHJod01wM3ZZVmpPYlNkdkl4MGVOSEtSWGpXdlB6b3VsaXZoall5ZjRKYTFqQXN2YlRMQUo0SDhwbjFtX2R6ZWc0aVByanBUbEVZNUhDZ0tHaTZiUkV2dktVNlE3MVFQdGk4V2dOZ01aNjNfWkg1TTJxT3U3TEJ1dlUydEJabVVWd3RNcWMxUkp0S3ZSZ1lKUlhPZXBYQ3hUTU9hVV9zWkplVl9DaGRwcDhidw?oc=5",
+   "published": "2026-11-14T12:29:03Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -19908,7 +19919,7 @@
    "title": "BioVie prices USD 4.74m offering after dual Phase II readouts for bezisterim - AllSci",
    "summary": "BioVie prices USD 4.74m offering after dual Phase II readouts for bezisterim AllSci",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORVFYNGRteUJDR214ZmFFNGlmalozbFdVZFRianFyc1dGZHpBd1haVXF0MXZLSTVET2dDTTNfVXV0bnl6Z2VfN2xKZ1ZiRmdtTTVjQnVEZkN2N0FlMGZMWkJfOGtnczhmQ2tpX3pkdEQ4UFVnd1JwaDB2eXJhWlBUUkZ3X2trMmRh?oc=5",
-   "published": "2026-11-05T08:00:00Z",
+   "published": "2026-11-05T08:40:07Z",
    "outlet": "AllSci",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
@@ -20446,7 +20457,7 @@
    "company": "Supernus",
    "title": "SEC Filings - Supernus Pharmaceuticals",
    "summary": "SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNUDNDdTFsdW84SWZQUjRoOVE0SmN5REcxQlJIamdGMkpNU3BFWWYxU2hzOTNGenQzM0hYTGZHenBHOUc2ek41N2VaUzlKOEZ2RTl6ajlsQy1DSHBVNmJlRTl6Rm9fcGd1VDVFNG1EZC0zWENXZnBfYk5zaHppdlZMRnBEUlJWTHp5UWJjWWdsdTU0NEd3OUlPTTV2R1IyR1NGZTNUT2c3NGNaQ0UyT1h5bmdWQWthZkkyNzVWME9RY3ZqQ0ZwS3ZweWhpQU14Vlh3aWxHd0JFdGR3RHJiSnhISzRLV1I2X2Z5Q3hVR241ZlFETy11a2FfTTI3aWNXRld0MVJ6b1N5RnlCb0VBbXFoWXV4cHJjUTY0MVpia3NucjJpaG1fZWhONGtiRTQ1N1pPMXEySi03T0VualllaHN3dTJIMA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQVFlJYnpBLVBuQnp0QWxpYWxWYWZlYWduYlVSNVlSRHE1cEpycXk3bnNDYzkxRk1ZLUExMTNLMGt3TW5hcndjSmVYS1ZodGh4Y3YwZmoyTFJSUzdxeEdmaU04OWQzYmtISGZsNU1NOVZTSW1QLTVQZFI4bFUyb1c3VXVaQUNMUmZ6SWtDMHFBNVJmS1hEVFBjakdRWFhuVUhLQnE2SW5tOWl3MlpnMHRfUlMxY05uWXVBTUswSVE0Qi1xN0dxcjE5ZEJhdE91c01Pa3kyZFpwLUZVRFRfQm5mVHoweUdlYkVoaXE3Q09FbWpCczZaRWE3N2lWeF9xSXhRV0ZSMjliLUtXcEtwQ1k2ZDRTeXcxZ3kzbVU5VDNJOG9ZbXN0Z0pHMHZLbF93Y1VrLVdybE9DZFRBNEJIdFkwcU84RFlycVRrWER1a205MA?oc=5",
    "published": "2026-11-04T08:00:00Z",
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
@@ -45588,6 +45599,17 @@
    "first_seen": null
   },
   {
+   "id": "4684e5ffa4241c65",
+   "company": "AtaiBeckley (Atai Beckley)",
+   "title": "Atai Beckley N.V. (ATAI) A Top Penny Stock to Buy Poised to Build Sustained Clinical and Shareholder Value - Yahoo Finance",
+   "summary": "Atai Beckley N.V. (ATAI) A Top Penny Stock to Buy Poised to Build Sustained Clinical and Shareholder Value Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQemRPWXNqSjBudExHMjZUdVMyeEtuN05VZ3c0QmVjUzFvTGlHTC1FclJZTHVkUEVXb2k5blNDY3VybDJIVWR2MmlsdlNwTVpKM20xRkt1RjZyTVltVGw4YjlTWlU4akN0X3hBOXYwQnRjd3lncFBmYmRaWGJxc2FGcUVaNURQckhLMGktS1Y2UQ?oc=5",
+   "published": "2026-06-07T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "b4d399b77e08b10c",
    "company": "Oryon Cell Therapies",
    "title": "Ron Cohen, M.D. - The Biotech Founder Growing New Neurons - yespress.io",
@@ -59928,17 +59950,6 @@
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kdHBmTi1vSWlmWkNzWFpENURKYkhIb1dUR0QxM0JyV2NpV2xKUHZQQ0lvR1UyYzNlM1ZEMEdEdDZVZGladXBpU3d3SzFNQ1F6Wmtnb3RJYnd5QQ?oc=5",
    "published": "2025-12-07T09:54:35Z",
    "outlet": "Remepy",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "b6a72b53f863b165",
-   "company": "Arvinas",
-   "title": "Congress Presentations - Arvinas",
-   "summary": "Congress Presentations Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14aFEwMmh0MDU1b3YycDJCajg5Mk9UV1RnTzlFTHgzdDRhRGFNRkJuNFBJQlBQcFcxUDYtdzN6Q0ZSaGM1Z0lHMGQwakJFbXN5eU1QVTktVVNyTk5UMVJFSnFrTWxuN1J5d013?oc=5",
-   "published": "2025-12-06T16:56:09Z",
-   "outlet": "Arvinas",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   }
