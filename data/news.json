@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:53:55Z",
+ "updated": "2026-12-07T14:46:37Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -144,6 +144,12 @@
      "list": "List A",
      "priority": 2,
      "assets": "SER-252"
+    },
+    {
+     "program": "Valine",
+     "list": "Valine",
+     "priority": 3,
+     "assets": "SER-290 (POZ-xanomeline, subcutaneous; preclinical)"
     }
    ],
    "keywords": null
@@ -1764,6 +1770,17 @@
    "first_seen": "2026-12-07T08:24:41Z"
   },
   {
+   "id": "cf3613329d42219f",
+   "company": "XellSmart",
+   "title": "XS411 iPSC cell therapy receives FDA RMAT designation for Parkinson’s disease - The Clinical Trial Vanguard",
+   "summary": "XS411 iPSC cell therapy receives FDA RMAT designation for Parkinson’s disease The Clinical Trial Vanguard",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUF8yVDFnSTRlNExUeThycXFmLVdNWko1YS1aSGdaN0NDdUV4dWZDZUUwLVFPUFRJbGdpTkJDeEdicnRQOE1QeTRQUE5Ed2Y2UHBSNk4xaFR6X2NsOVRWMnBjV1RpYm0xd2lBT2dha0NmbFp5UnZJY0VuYUpZQnFHLVdBdWhqTUxtMXdmaExLWmZWV0RuSHBtemNYVzVnWDRWamY4UFRPX3FCb2h2S240b0hhNGdsQllHVV9Nbg?oc=5",
+   "published": "2026-12-07T08:21:43Z",
+   "outlet": "The Clinical Trial Vanguard",
+   "method": "news search (no newsroom found)",
+   "first_seen": "2026-12-07T14:46:37Z"
+  },
+  {
    "id": "42f6c64028b24026",
    "company": "XellSmart",
    "title": "XellSmart's XS411 Receives FDA RMAT Designation, Marking a New Milestone in the Global Clinical Development of iPSC-Derived Cell Therapy for Parkinson's Disease - The Manila Times",
@@ -1773,6 +1790,28 @@
    "outlet": "The Manila Times",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-07T06:36:45Z"
+  },
+  {
+   "id": "8fa8659810705a94",
+   "company": "XellSmart",
+   "title": "XellSmart's XS411 Receives FDA RMAT Designation, Marking a New Milestone in the Global Clinical Development of iPSC-Derived Cell Therapy for Parkinson's Disease - mtairynews.com",
+   "summary": "XellSmart's XS411 Receives FDA RMAT Designation, Marking a New Milestone in the Global Clinical Development of iPSC-Derived Cell Therapy for Parkinson's Disease mtairynews.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNOXdQZ0RsbVlFeUpkOC1YR2ZlN19VVUl0X2lIZEdKQ3YwTzRFbEVBaTU3MzFzNF9pVngxQ0VJVnhSRktCdEhUOHNQc0RUcFE3SUlfZThiRm9xZzdyQVB0RjBWekI5S21HZlRfcVlKTjlJajg3V2F6QWN5VWM3ZHloZ00xWFJFRGRXa2NwOTJDTm5fWVdEZkxScVRud2NRWkRFa0Zpa2JSUXVqRW5pNDhkS1ZOZnBTd3RRSm4xa0t4UkthZDI3V1Bxd1ZuVk5ubEtkUnJJaTlBclVlOXNjVEVENHpQX0hjQkJMT0xNbmdhanBnTzBtOHRHdXRVZXA1dm5Kcl9fWTB2RU1nQ3cxenc0RTNXWW5DN2psendHdEZKVmxJdnM3UVIzVHdXYklqdDh3a0xXdkZvTC0?oc=5",
+   "published": "2026-12-07T05:31:00Z",
+   "outlet": "mtairynews.com",
+   "method": "news search (no newsroom found)",
+   "first_seen": "2026-12-07T14:46:37Z"
+  },
+  {
+   "id": "d6fbce71667fcf44",
+   "company": "Idorsia",
+   "title": "Björn Steiniger-Brach1, Orestis Briasoulis1, Antonio Olivieri1, Scott Pain1, Laura Palagini2, Dieter Kunz3, Pierre- Alexis Geoffroy4-6 - Idorsia",
+   "summary": "Björn Steiniger-Brach1, Orestis Briasoulis1, Antonio Olivieri1, Scott Pain1, Laura Palagini2, Dieter Kunz3, Pierre- Alexis Geoffroy4-6 Idorsia",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWjhRRDcwVXFIR2ZlcFY3YUdLLUdCVXZ2S2RCbVBWblJacmI1TXpscTBWM1VjTWRqRW5NYURFRHRIWk82VkV4bHRUTWxRNHJzcW5zUmhRX2FrWnhFUHFlR1VGcFZWWElFOUdoUDh1VVdmdTlRR2RkOEZBdjJaNkd0SU16WWlzWEhnV2xMQU1JTGFsdS1BTVJUVFN6cVlmRmxvSHc?oc=5",
+   "published": "2026-12-07T04:42:33Z",
+   "outlet": "Idorsia",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-07T14:46:37Z"
   },
   {
    "id": "dbe7f00d53f39616",
@@ -2994,6 +3033,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
+   "id": "572481b53c24bf7d",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Financials & Filings - Xenon Pharmaceuticals Inc.",
+   "summary": "Financials & Filings Xenon Pharmaceuticals Inc.",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOTWc4cGN3Tm1ibm5HdkZJbV9Iby1WOTNReS0tQWhzQk51SUhSUE1GWG1pUnZscXZ6NGRndUJ1Qk12cTlHUGJlR3ZxNjhnamhOckh0Rk92b1VWNm9sREpZMy1qMTB1NFAtT05FZW9LNkV5MUpnS3pUU1YtWE1GeURuVS10OG11TkZzZ055UHR2V1lRRkdfdWNuTC1MLWNZN0V1OHZSMExULWhIanh2R01oeXU0WDhJRnVNSjY5bXVEXzVNeFB1WGZCZ1VvSGVZbGpoZVlGTHpxOTJZaEFqY0F2Q0dZbm9NbTBNQWJpVTJiSzB6eThlVWVoVm14UERjZkxDM2pxSGlvZHhsQjlGRjJiUWRZak1QMDdaclRUakQ0ckdzVkhiekc1a1lRX01jUF9NR0lxaFRiT18xVFhpcXFacmNDUi0?oc=5",
+   "published": "2026-12-02T22:02:59Z",
+   "outlet": "Xenon Pharmaceuticals Inc.",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-02T18:13:21Z"
   },
   {
    "id": "2b9279a3dbed6606",
@@ -4679,17 +4729,6 @@
    "first_seen": "2026-12-03T07:22:01Z"
   },
   {
-   "id": "572481b53c24bf7d",
-   "company": "Xenon Pharmaceuticals",
-   "title": "Financials & Filings - Xenon Pharmaceuticals Inc.",
-   "summary": "Financials & Filings Xenon Pharmaceuticals Inc.",
-   "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPUDVMOUVKeTZhY2xPQW1DN2VVRkk0WGQwWEtfY2RqS1NQT3BhZ1pVOVNJc0VkUTF5YTROUzBUNFduNk1ORE9MY19oWmhUal95TGszblNEMFpKU3NEZVhrSDNMUHQwbDJHN2E2TzU4b3g0MGxOTUdEQTNPYkcxT05VclRiZ1RMZGIwME9yWjUybGFOU0hkS2RoTWk3VFVYbU5kLWtfN3JZNWxlMHBWa2lnR1lCbEF4MHBuS0xQZEIwYW5SRkZJeFZlVjg1SUM2NTRlVUxpQW5NeUpxdHU4MEc2VTFPb0ZYZEJRZ2w5NmtDbm0zcmVpRzNRTHJEM053dzcyakp1eWgwUkdsSE9vaFp5SV96aDBDNnNJR3VvQ1NaT2prUHltMDNYRU92OXdSWHhORE1iejZyaUpadUNuLXcwUUtUc3FhS19NcGJZMQ?oc=5",
-   "published": "2026-12-01T13:27:04Z",
-   "outlet": "Xenon Pharmaceuticals Inc.",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-02T18:13:21Z"
-  },
-  {
    "id": "92e19a0e4cb3ebc0",
    "company": "Annovis Bio",
    "title": "Annovis Announces Peer-Reviewed Publication Showing Combination of Buntanetap and Dulaglutide Restores Memory and Synaptic Function in Alzheimer’s Disease Model - The Manila Times",
@@ -6140,17 +6179,6 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-29T11:21:11Z"
-  },
-  {
-   "id": "7480e82e2c8dde4e",
-   "company": "Novartis",
-   "title": "Account Manager, Neuroscience - Novartis",
-   "summary": "Account Manager, Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVRHaTZTZ3ZXUUZYX2tDV2NNZng4SUthUmJua09KU3F5NW5qXzluMUlHOHRxZ3JBR2l5UWk0WW85ZW5QN0FweUw0VGg1VC1LX0lrcVUxdmt1alo4RVhxY0dJS1NjOHJVMVY3LWFNZlR2dDBMaS1Ccy1aaDVPOERZaWVLWXBuTklDaE9fVmYybG93TzcxSnNid2FYRFBlcW9OOFlwcE5Ob3JsUQ?oc=5",
-   "published": "2026-11-29T08:00:00Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "6ce950cc2f17e5a9",
@@ -11486,6 +11514,17 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T06:24:45Z"
+  },
+  {
+   "id": "7480e82e2c8dde4e",
+   "company": "Novartis",
+   "title": "Account Manager, Neuroscience - Novartis",
+   "summary": "Account Manager, Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZlFKcXYxWWJHbDMwbzZNaEhSVi00dTk5Qnc1TlBBZy14dVppUW9ZLUJRZ3ZWeF83bnJSLVlZMWczMFBNT0FhSWZrU21VZjZocks5X3ZLd19hOTg4dXExU2VzZVpiZk1sdUQ2dDRIWjYzV0s4LWJONkpzMmw4VjRUYUN2VUtJMmludFZhSUZqXzd5cnJ4Z1NyVGt1UzVZODRBeEtmcmZzZUs4QQ?oc=5",
+   "published": "2026-11-19T17:19:45Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "f2e1afca3b448005",
@@ -36509,6 +36548,17 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYzNrSEU4ellSYkpURXBBbTFac0txWHJHZHVfSHlVb0NtSWowcDVxejZzY1o0eXpFYUthVjJQNWlWdGFwX3NvdnJRNE5nOEs5YWluUUVEODBTRDh5LXI1Sks5WkZoLUs2MmNCMFI3LUJQM2t1N185YnVOc25yTmVCTzZqN2locjFmYjc5TURweWh2ZTRBQVdBM3BMenhjT21tS2ZnMW80QUViRlNhNFluT3hBeUVQd3ZTMVB5X3JlNFVvUjl3UXZr?oc=5",
    "published": "2026-08-13T07:00:00Z",
    "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "0455c891b8ba4782",
+   "company": "MapLight Therapeutics",
+   "title": "Zealand’s royalty deal; Khartis raises money for TED drug - Endpoints News",
+   "summary": "Zealand’s royalty deal; Khartis raises money for TED drug Endpoints News",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdVBNcGJUcUJVaGlwMzE2WFNvTkk2a3pYd1BMZnpCR3NZNkxScVV4dHQ5ZE1UZk9taTM5QTVXOVc0T0dmSTZHR2N2RmdUcjg1SGs2Sm5pY3V6bnR3c29yWUEwelRPcnVadHR1bS1nU1dFY3dwT3p4bUNrMWZvbW9tZEV3N2JQdw?oc=5",
+   "published": "2026-08-13T07:00:00Z",
+   "outlet": "Endpoints News",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
