@@ -7,7 +7,9 @@
 #   keywords  (optional) Only keep items that mention one of these words. Use for big,
 #             diversified companies (J&J, Lilly, Medtronic...) so the feed isn't flooded.
 #   verify    true = website not confirmed when the list was built; check data/status.json
-#   trials    ClinicalTrials.gov search: terms (drug names/codes), sponsor, condition
+#   trials    ClinicalTrials.gov search: terms (drug codes / generic names; avoid brand names, which
+#             ClinicalTrials.gov expands to the generic, e.g. Inbrija -> all levodopa trials),
+#             sponsor, condition (narrows the sponsor search, or the terms if there's no sponsor)
 #   lists     Where the company appears: program, list, priority (1 = High, 2 = Medium, 3 = Low), assets
 #
 # To add a company: copy a block, edit it, commit. The next run (within 15 min) picks it up.
@@ -32,7 +34,7 @@ companies:
     - {program: Polyamine, list: List A, priority: 1, assets: "ND0612 / Onerji"}
 - name: Supernus
   site: https://ir.supernus.com/news-releases
-  trials: {terms: ["SPN-830", "Onapgo", "Gocovri", "SPN-820", "SPN-821", "NV-5138", "zuranolone", "brexanolone"]}
+  trials: {terms: ["SPN-830", "SPN-820", "SPN-821", "NV-5138", "zuranolone", "brexanolone"], sponsor: "Supernus", condition: "Parkinson"}
   lists:
     - {program: Polyamine, list: List A, priority: 1, assets: "Onapgo"}
     - {program: Polyamine, list: List B, priority: 1, assets: "Gocovri, Apokyn"}
@@ -49,7 +51,7 @@ companies:
 - name: Amneal
   site: https://investors.amneal.com/news-and-events/press-releases/default.aspx
   keywords: [Crexont, Rytary, Ongentys, Parkinson, carbidopa, levodopa, opicapone]
-  trials: {terms: ["IPX203", "Crexont", "Rytary", "opicapone"]}
+  trials: {terms: ["IPX203", "opicapone"], sponsor: "Amneal", condition: "Parkinson"}
   lists:
     - {program: Polyamine, list: List A, priority: 1, assets: "Crexont"}
     - {program: Polyamine, list: List B, priority: 1, assets: "Rytary, Crexont"}
@@ -57,15 +59,16 @@ companies:
 - name: Zambon
   site: https://www.zambon.com/en/media
   keywords: [Hopledo, Crexont, Parkinson, levodopa, Xadago, safinamide]
-  trials: {terms: ["IPX203", "Hopledo", "safinamide"]}
+  trials: {terms: ["IPX203", "safinamide"]}
   lists:
     - {program: Polyamine, list: List A, priority: 1, assets: "Hopledo"}
 - name: Serina Therapeutics
   site: https://serinatherapeutics.com/
-  search: '"Serina Therapeutics" OR "SER-252"'
-  trials: {terms: ["SER-252"]}
+  search: '"Serina Therapeutics" OR "SER-252" OR "SER-290"'
+  trials: {terms: ["SER-252", "SER-290"]}
   lists:
     - {program: Polyamine, list: List A, priority: 2, assets: "SER-252"}
+    - {program: Valine, list: Valine, priority: 3, assets: "SER-290 (POZ-xanomeline, subcutaneous; preclinical)"}
 - name: Stada
   site: https://www.stada.com/media/press-releases
   keywords: [Parkinson, Bain, NeuroDerm, ND0612, Britannia, apomorphine, APO-go]
@@ -135,7 +138,7 @@ companies:
   site: https://www.merztherapeutics.com/news/
   keywords: [Inbrija, Parkinson, levodopa]
   verify: true
-  trials: {terms: ["Inbrija", "CVT-301"]}
+  trials: {terms: ["CVT-301"], sponsor: "Merz", condition: "Parkinson"}
   lists:
     - {program: Polyamine, list: List B, priority: 1, assets: "Inbrija"}
 - name: IRLAB Therapeutics
@@ -564,13 +567,13 @@ companies:
 # ---------------- Valine ----------------
 - name: Axsome Therapeutics
   site: https://axsometherapeuticsinc.gcs-web.com/news-releases
-  trials: {terms: ["solriamfetol", "AXS-05", "Auvelity"]}
+  trials: {terms: ["solriamfetol", "AXS-05"]}
   lists:
     - {program: Valine, list: Valine, priority: 1, assets: "Solriamfetol, Auvelity"}
 - name: Bristol Myers Squibb (Karuna)
   site: https://news.bms.com/news
   keywords: [KarXT, Cobenfy, xanomeline, schizophrenia, psychiatr, Alzheimer's disease psychosis, bipolar]
-  trials: {terms: ["KarXT", "xanomeline", "Cobenfy"]}
+  trials: {terms: ["KarXT", "xanomeline"]}
   lists:
     - {program: Valine, list: Valine, priority: 1, assets: "KarXT (Cobenfy)"}
 - name: Eli Lilly
@@ -596,7 +599,7 @@ companies:
     - {program: Valine, list: Valine, priority: 2, assets: "Navacaprant"}
 - name: Alkermes
   site: https://investor.alkermes.com/news-releases
-  trials: {terms: ["Lybalvi", "ALKS 7290", "samidorphan"]}
+  trials: {terms: ["samidorphan", "ALKS 7290"]}
   lists:
     - {program: Valine, list: Valine, priority: 2, assets: "Lybalvi, ALKS 7290"}
 - name: Neurocrine Biosciences
@@ -616,7 +619,7 @@ companies:
     - {program: Valine, list: Valine, priority: 2, assets: "Brilaroxazine"}
 - name: Vanda Pharmaceuticals
   site: https://vandapharmaceuticalsinc.gcs-web.com/news-releases
-  trials: {terms: ["milsaperidone", "iloperidone", "Bysanti"]}
+  trials: {terms: ["milsaperidone", "iloperidone"]}
   lists:
     - {program: Valine, list: Valine, priority: 2, assets: "Fanapt, Bysanti (milsaperidone)"}
 - name: Autobahn Therapeutics
@@ -651,7 +654,7 @@ companies:
 - name: Teva
   site: https://www.tevapharm.com/news-and-media/latest-news/
   keywords: [Uzedy, olanzapine, TEV-749, Igalmi, BXCL501, schizophrenia, bipolar, psychiatr]
-  trials: {terms: ["TEV-749", "BXCL501", "TV-46000", "Uzedy"]}
+  trials: {terms: ["TEV-749", "BXCL501", "TV-46000"], sponsor: "Teva", condition: "schizophrenia OR bipolar OR agitation"}
   lists:
     - {program: Valine, list: Valine, priority: 2, assets: "Igalmi; Uzedy; TEV-'749 (olanzapine LAI)"}
 - name: Tortugas Neuroscience
