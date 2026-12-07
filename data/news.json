@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:58:18Z",
+ "updated": "2026-12-07T15:52:51Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -26,7 +26,7 @@
    ]
   },
   "NeuroDerm": {
-   "site": "https://neuroderm.com/",
+   "site": "https://neuroderm.com/our-company/news-and-events/",
    "lists": [
     {
      "program": "Polyamine",
@@ -74,7 +74,7 @@
    "keywords": null
   },
   "Dizlin Pharmaceuticals": {
-   "site": "https://www.dizlin.com/",
+   "site": "https://www.dizlin.se/news/",
    "lists": [
     {
      "program": "Polyamine",
@@ -231,7 +231,7 @@
    ]
   },
   "Newronika": {
-   "site": "https://www.newronika.com/",
+   "site": "https://newronika.com/news",
    "lists": [
     {
      "program": "Polyamine",
@@ -298,8 +298,8 @@
    ],
    "keywords": null
   },
-  "Britannia Pharmaceuticals": {
-   "site": "https://www.britannia-pharm.com/",
+  "Britannia Pharmaceuticals (Stada)": {
+   "site": "https://www.stada.com/media/newsroom",
    "lists": [
     {
      "program": "Polyamine",
@@ -308,7 +308,12 @@
      "assets": "Intraduodenal"
     }
    ],
-   "keywords": null
+   "keywords": [
+    "Britannia",
+    "APO-go",
+    "apomorphine",
+    "Parkinson"
+   ]
   },
   "UCB": {
    "site": "https://www.ucb.com/newsroom",
@@ -330,7 +335,7 @@
    ]
   },
   "Merz Therapeutics (Inbrija, ex-Acorda)": {
-   "site": "https://www.merztherapeutics.com/news/",
+   "site": "https://merztherapeutics.com/news-media/",
    "lists": [
     {
      "program": "Polyamine",
@@ -425,7 +430,7 @@
    ]
   },
   "Pharma Two B": {
-   "site": "https://www.pharma2b.com/",
+   "site": null,
    "lists": [
     {
      "program": "Polyamine",
@@ -511,7 +516,7 @@
    ]
   },
   "Gain Therapeutics": {
-   "site": "https://www.gaintherapeutics.com/news",
+   "site": "https://gaintherapeutics.com/investors-media/news-events/",
    "lists": [
     {
      "program": "Polyamine",
@@ -552,7 +557,7 @@
    "keywords": null
   },
   "Vertero": {
-   "site": null,
+   "site": "https://vertero.com/news",
    "lists": [
     {
      "program": "Polyamine",
@@ -593,7 +598,7 @@
    ]
   },
   "Brenig Therapeutics": {
-   "site": "https://www.brenigtx.com/",
+   "site": "https://www.brenigther.com/news/",
    "lists": [
     {
      "program": "Polyamine",
@@ -605,7 +610,7 @@
    "keywords": null
   },
   "Abli Therapeutics": {
-   "site": null,
+   "site": "https://www.ablitherapeutics.com/news",
    "lists": [
     {
      "program": "Polyamine",
@@ -617,7 +622,7 @@
    "keywords": null
   },
   "NRG Therapeutics": {
-   "site": "https://nrgtherapeutics.com/",
+   "site": "https://www.nrgtherapeutics.com/news-events/",
    "lists": [
     {
      "program": "Polyamine",
@@ -641,7 +646,7 @@
    "keywords": null
   },
   "Remepy": {
-   "site": "https://www.remepy.com/",
+   "site": "https://www.remepy.com/news",
    "lists": [
     {
      "program": "Polyamine",
@@ -653,7 +658,7 @@
    "keywords": null
   },
   "IO Therapeutics": {
-   "site": null,
+   "site": "https://io-therapeutics.com/news-pess/",
    "lists": [
     {
      "program": "Polyamine",
@@ -693,7 +698,7 @@
    ]
   },
   "S.Biomedics": {
-   "site": null,
+   "site": "https://www.sbiomedics.com/eng/",
    "lists": [
     {
      "program": "Polyamine",
@@ -717,7 +722,7 @@
    "keywords": null
   },
   "Unixell": {
-   "site": null,
+   "site": "https://www.unixell.com/en/CompanyNews/index.aspx",
    "lists": [
     {
      "program": "Polyamine",
@@ -729,7 +734,7 @@
    "keywords": null
   },
   "XellSmart": {
-   "site": null,
+   "site": "https://www.xellsmart.com/gsxw.html",
    "lists": [
     {
      "program": "Polyamine",
@@ -753,7 +758,7 @@
    "keywords": null
   },
   "International Stem Cell Corp (ISCO)": {
-   "site": "https://internationalstemcell.com/",
+   "site": "https://investors.internationalstemcell.com/Press_Releases",
    "lists": [
     {
      "program": "Polyamine",
@@ -765,7 +770,7 @@
    "keywords": null
   },
   "Kenai Therapeutics": {
-   "site": "https://www.kenaitx.com/",
+   "site": "https://www.kenaitx.com/news/",
    "lists": [
     {
      "program": "Polyamine",
@@ -801,7 +806,7 @@
    "keywords": null
   },
   "Oryon Cell Therapies": {
-   "site": "https://oryoncell.com/",
+   "site": "https://oryoncelltherapies.com/category/news/",
    "lists": [
     {
      "program": "Polyamine",
@@ -829,7 +834,7 @@
    ]
   },
   "Prevail Therapeutics (Lilly)": {
-   "site": "https://www.prevailtherapeutics.com/",
+   "site": null,
    "lists": [
     {
      "program": "Polyamine",
@@ -869,7 +874,7 @@
    "keywords": null
   },
   "Definium Therapeutics (formerly MindMed)": {
-   "site": "https://ir.mindmed.co/news-events/press-releases",
+   "site": "https://ir.definiumtx.com/news-events/press-releases",
    "lists": [
     {
      "program": "Yoda",
@@ -1004,7 +1009,7 @@
    "keywords": null
   },
   "GABA Therapeutics": {
-   "site": "https://www.gabatx.com/",
+   "site": "https://gabarx.com/media",
    "lists": [
     {
      "program": "Yoda",
@@ -1046,7 +1051,7 @@
    "keywords": null
   },
   "Protagenic Therapeutics": {
-   "site": "https://www.protagenic.com/news",
+   "site": "https://protagenic.com/",
    "lists": [
     {
      "program": "Yoda",
@@ -1063,8 +1068,8 @@
    ],
    "keywords": null
   },
-  "Cynaptec Pharmaceuticals": {
-   "site": null,
+  "Lobe Sciences (acquired Cynaptec, 2025)": {
+   "site": "https://lobesciences.com/investors/press/",
    "lists": [
     {
      "program": "Yoda",
@@ -1076,7 +1081,7 @@
    "keywords": null
   },
   "Sensorium Therapeutics": {
-   "site": "https://www.sensoriumtx.com/",
+   "site": "https://www.sensorium.bio/news",
    "lists": [
     {
      "program": "Yoda",
@@ -1088,7 +1093,7 @@
    "keywords": null
   },
   "Arcadia Medicine": {
-   "site": null,
+   "site": "https://arcadiamedicine.com/news/",
    "lists": [
     {
      "program": "Yoda",
@@ -1100,7 +1105,7 @@
    "keywords": null
   },
   "Usona Institute": {
-   "site": "https://www.usona.org/news/",
+   "site": "https://www.usonainstitute.org/publications",
    "lists": [
     {
      "program": "Yoda",
@@ -1124,7 +1129,7 @@
    "keywords": null
   },
   "Transcend Therapeutics": {
-   "site": "https://www.transcendtherapeutics.com/",
+   "site": "https://transcendtherapeutics.com/news/",
    "lists": [
     {
      "program": "Yoda",
@@ -1184,7 +1189,7 @@
    "keywords": null
   },
   "Neuphoria Therapeutics": {
-   "site": "https://neuphoriatx.com/",
+   "site": "https://ir.neuphoriatx.com/news-events/news-releases",
    "lists": [
     {
      "program": "Yoda",
@@ -1196,7 +1201,7 @@
    "keywords": null
   },
   "Palisades Therapeutics": {
-   "site": null,
+   "site": "https://poptestllc.com/",
    "lists": [
     {
      "program": "Yoda",
@@ -1208,7 +1213,7 @@
    "keywords": null
   },
   "Idorsia": {
-   "site": "https://www.idorsia.com/media/news-details",
+   "site": "https://www.idorsia.com/media/news/news-archive?page=1&limit=20",
    "lists": [
     {
      "program": "Yoda",
@@ -1264,7 +1269,7 @@
    ]
   },
   "Ananda Scientific": {
-   "site": "https://anandascientific.com/",
+   "site": "https://anandascientific.com/press-releases/",
    "lists": [
     {
      "program": "Yoda",
@@ -1293,7 +1298,7 @@
    ]
   },
   "Neurala Biosciences": {
-   "site": null,
+   "site": "https://www.neurala.co/news",
    "lists": [
     {
      "program": "Yoda",
@@ -1305,7 +1310,7 @@
    "keywords": null
   },
   "Filament Health": {
-   "site": "https://filament.health/news/",
+   "site": "https://www.filament.health/news",
    "lists": [
     {
      "program": "Yoda",
@@ -1469,7 +1474,7 @@
    "keywords": null
   },
   "Autobahn Therapeutics": {
-   "site": "https://www.autobahntx.com/news",
+   "site": "https://autobahntx.com/news/",
    "lists": [
     {
      "program": "Valine",
@@ -1505,7 +1510,7 @@
    "keywords": null
   },
   "LB Pharmaceuticals": {
-   "site": "https://www.lbpharma.us/",
+   "site": "https://ir.lbpharma.com/investors/news/",
    "lists": [
     {
      "program": "Valine",
@@ -1598,7 +1603,7 @@
    "keywords": null
   },
   "Spinogenix": {
-   "site": "https://www.spinogenix.com/news",
+   "site": "https://spinogenix.com/media/in-the-news/",
    "lists": [
     {
      "program": "Valine",
@@ -1610,7 +1615,7 @@
    "keywords": null
   },
   "Suven Pharmaceuticals": {
-   "site": "https://www.suven.com/",
+   "site": "https://www.suven.com/newsandevents.aspx",
    "lists": [
     {
      "program": "Valine",
@@ -1646,7 +1651,7 @@
    ]
   },
   "Seaport Therapeutics": {
-   "site": "https://www.seaporttx.com/news",
+   "site": "https://investors.seaporttx.com/news-events/news-releases",
    "lists": [
     {
      "program": "Valine",
@@ -1659,6 +1664,17 @@
   }
  },
  "items": [
+  {
+   "id": "5b86393ffb493b9d",
+   "company": "BioVie",
+   "title": "BioVie authorizes up to $2 million share repurchase program - Proactive financial news",
+   "summary": "BioVie authorizes up to $2 million share repurchase program Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOck9udG16eDU2WHZmRWdMYjlzNFdMbnFrOTlRWkZjbnlLU3JQQldhS2daMEp5VTBsRlIyLXdrVnlDbG9qb3B4ZVJaRERTQmtYbkR5NHpVYWZkWXp2VEk0cnQ4MWVXQThkVHRLQjVSTUd4cG1ERGdRZDNpQXVCdTBvY1VtLXZDdkJVaUJyX1pWazFXaFNaTFVIbUxHUkxTZlVXU1k3YlNmVHlrNm5KVXIzWXFXTy1BZl9YSVk2SmFyZGpZRHdQRkNpSQ?oc=5",
+   "published": "2026-12-07T14:57:00Z",
+   "outlet": "Proactive financial news",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-07T15:52:51Z"
+  },
   {
    "id": "e6a9293714c3fdcf",
    "company": "TG Therapeutics",
@@ -1730,7 +1746,7 @@
    "company": "BioVie",
    "title": "BioVie Authorizes Stock Repurchase Program - The Manila Times",
    "summary": "BioVie Authorizes Stock Repurchase Program The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGxuQkNFUjdidXVDVktoZVhNMHZ1QmF4QjNHczcyYzJhb09MTGpSMTVHTllwLW45ZFJrVGZudDNFRUQzX0dRNlpIcFlPaTRqbG9neVYwcl9hS2wtM2tQdldGZTlVU3FZSkFxWjBRdjdHOUlkOGFEUkY5dHVIbnpSNDJwTTJTX2h5M3NmbUlMaDlJb0FNdk5fRGdvd0dzbVllclRUNGJPZ2Qtb2FYQUJmRkd0ckhXVWvSAbwBQVVfeXFMTkpja3VPazJQN1dOZkI5cUc0akZVWnN3b3A1S3c3bUlTOHFBbG5oalRQMWZZUXVpd3ZQamZSOUxEM1dabHNla1dNQWJQMHJsR0dfMWhIR0haT2xNbzh1Y3l1MU1xREgwYzZUMWc3NFdfX2RYTm1xbFQ0X29fbThIS3JPOU42SFc5d2FUVzVMYjdRV243OWlueG1ZUkFVaktPd2I0M2RMeFFtMTZLWEdCSUJVZkJBbl9SYWhTblo?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSmNrdU9rMlA3V05mQjlxRzRqRlVac3dvcDVLdzdtSVM4cUFsbmhqVFAxZllRdWl3dlBqZlI5TEQzV1psc2VrV01BYlAwcmxHR18xaEhHSFpPbE1vOHVjeXUxTXFESDBjNlQxZzc0V19fZFhObXFsVDRfb19tOEhLck85TjZIVzl3YVRXNUxiN1FXbjc5aW54bVlSQVVqS093YjQzZEx4UW0xNktYR0JJQlVmQkFuX1JhaFNuWtIBvAFBVV95cUxOSmNrdU9rMlA3V05mQjlxRzRqRlVac3dvcDVLdzdtSVM4cUFsbmhqVFAxZllRdWl3dlBqZlI5TEQzV1psc2VrV01BYlAwcmxHR18xaEhHSFpPbE1vOHVjeXUxTXFESDBjNlQxZzc0V19fZFhObXFsVDRfb19tOEhLck85TjZIVzl3YVRXNUxiN1FXbjc5aW54bVlSQVVqS093YjQzZEx4UW0xNktYR0JJQlVmQkFuX1JhaFNuWg?oc=5",
    "published": "2026-12-07T13:02:46Z",
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
@@ -1968,6 +1984,17 @@
    "first_seen": "2026-12-06T05:56:01Z"
   },
   {
+   "id": "dd65a5067eee32f6",
+   "company": "Prevail Therapeutics (Lilly)",
+   "title": "Video - FBI-UAP-PR001_Triangle-Orbs_2021 - DVIDS",
+   "summary": "Video - FBI-UAP-PR001_Triangle-Orbs_2021 DVIDS",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55RDdjdnFNblloZ1hEb1dDSS1MSUIzcHBDcnFmU2lORzYtZk1CM3RRQWhRNktnc19uZ0R2VnotdEJtY3pDMk5iZDRyZ21kcENHUFdJSVRUTngtQldNT2tuTEc2LWg5SmRxZm81YVVrMnZEZ2dwdUJ6SGNHYw?oc=5",
+   "published": "2026-12-05T20:38:43Z",
+   "outlet": "DVIDS",
+   "method": "news search (no newsroom found)",
+   "first_seen": "2026-12-07T15:52:51Z"
+  },
+  {
    "id": "ae7e95079d64898e",
    "company": "Supernus",
    "title": "0001625297-26-000030 | 8-K | XBRL Viewer | Supernus INC - Supernus Pharmaceuticals",
@@ -2010,6 +2037,28 @@
    "outlet": "Traders Union",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-05T16:06:03Z"
+  },
+  {
+   "id": "c86408ce8c665e2d",
+   "company": "Seaport Therapeutics",
+   "title": "Prediction of Human Pharmacokinetic Profiles of Glyph Platform Prodrugs Using Animal and Human Data via a Semi-mechanistic Pharmacokinetic Model - Seaport Therapeutics",
+   "summary": "Prediction of Human Pharmacokinetic Profiles of Glyph Platform Prodrugs Using Animal and Human Data via a Semi-mechanistic Pharmacokinetic Model Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSmc1NTg5M2ZTakh5NTlzY0ZRcXNDZDU0Ym9JeTI2Q2NteGdWcTladnBBOTBPQURxOFVMX2JVck1KR3VVazBnZjBKTHpXb2xOTTViV2F1Z1VKcG9lWElIdnRVc0tjTXF1MDhFeHAtTDFqbWNyRDd4d1NrR1hyQ3VqUnVrTG9SdUZIbU5GTVB1UjdoclBQRkdGM2xKMWZMaDlCbXRJcUozcVJWQWoyMzR4c3FZb0Q0NHZSaERGZWtoMENzbnBmUnQ1UGpXUUVXdXV5RXdIR3JneFZiaDhKRG1HN2RVS3d0X3l2a2M2VXFfQ042cmJ6eWhNSElnOTk2MTJGT0pJci1B?oc=5",
+   "published": "2026-12-05T13:12:08Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-07T15:52:51Z"
+  },
+  {
+   "id": "fc720f11b9311f33",
+   "company": "Seaport Therapeutics",
+   "title": "Population Pharmacokinetic Modeling of Oral GlyphAllo in Healthy Volunteers Strengthens Evidence for Lymphatic Absorption of Glyph Prodrugs – Seaport Therapeutics - Seaport Therapeutics",
+   "summary": "Population Pharmacokinetic Modeling of Oral GlyphAllo in Healthy Volunteers Strengthens Evidence for Lymphatic Absorption of Glyph Prodrugs – Seaport Therapeutics Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQ2pjUEdaOW5Hc0R5ZE54T1hLb1dyeDY4ai1XdWVTc1A5b1RidTJwcnJtSzdqZ0hJT1JnSUt3YjBzcWY5MjMwWnJiX1l6ODRNSk1QUHoyeE02Vm1OWVNhdDA0ZU9lR2NEN3pZSGNWYU9sM3lfTDZlT1hnMTZQLXYyR21ReTl4WUhZTDBBOEs4RFlKbjMwaXNKM2xrdU9LWXlfTmNKUlg3VkliTGZVdG92MFBfNHQ1bUFTZTkxd1FLbmhGVUVVOTY5eldUWkpQN0l0X1d1Ni1IVmNpUzNFV1JCb1daeU9BOHN2MUtQbEZyS0ZYcHRxcDhPdUpmTG1uN3c?oc=5",
+   "published": "2026-12-05T11:36:01Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-07T15:52:51Z"
   },
   {
    "id": "1b5a932b92a7b138",
@@ -2210,6 +2259,17 @@
    "first_seen": "2026-12-05T00:25:53Z"
   },
   {
+   "id": "1a7c332526b719ce",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics, Inc. (SER) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "Serina Therapeutics, Inc. (SER) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wRE5HY0hob2VtbC1ZbDhRc3ZFcFZVbEo0LURQQ2hXYnRpbG5IaFR4WHo5VFVkeWxBT0dlUDdJWUI0SGk4XzBrSWJ3Znl0cVE0?oc=5",
+   "published": "2026-12-04T21:00:00Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-04T17:30:49Z"
+  },
+  {
    "id": "c82f6d37633a6f6f",
    "company": "Boston Scientific",
    "title": "Associate Therapy Consultant, DBS - St. Louis, MO - Boston Scientific",
@@ -2285,17 +2345,6 @@
    "outlet": "Xenon Pharmaceuticals Inc.",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-05T00:25:53Z"
-  },
-  {
-   "id": "1a7c332526b719ce",
-   "company": "Serina Therapeutics",
-   "title": "Serina Therapeutics, Inc. (SER) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "Serina Therapeutics, Inc. (SER) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wRE5HY0hob2VtbC1ZbDhRc3ZFcFZVbEo0LURQQ2hXYnRpbG5IaFR4WHo5VFVkeWxBT0dlUDdJWUI0SGk4XzBrSWJ3Znl0cVE0?oc=5",
-   "published": "2026-12-04T13:15:37Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-04T17:30:49Z"
   },
   {
    "id": "74bdd3b3d4bad10c",
@@ -12891,6 +12940,50 @@
    "first_seen": null
   },
   {
+   "id": "47dc6a50dacd9f8d",
+   "company": "Prevail Therapeutics (Lilly)",
+   "title": "LOOK: The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.'s flight to Shenzhen, China. | via Jervis Manahan, ABS-CBN News (📷: MPC Pool) - Facebook",
+   "summary": "LOOK: The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.'s flight to Shenzhen, China. | via Jervis Manahan, ABS-CBN News (📷: MPC Pool) Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNU3hnU19FSlg1OXNjcU10alRiYl9nQmd6cmFZeE5tN3B2UWRvNWJvYkpRRk91eXB2eG9aZGRoU3Y1cFBrSjhVaG9qR0FHYlEzcGhmM3pSRERsaTEwdnZJUm8zdGFuVllkS3hMQXhadVAxS0dhakl3UUdrSVdtaU5aaUdaRGh4ejA1UFFGUUFCQVktTGNpSzZrU0tORTFUNktJV2pHTHlNV0dVR1Jyc0dhM1BFX3ZmRkNmdHZmRERXUGpLb1lTb2RxNXdFMmlZY3EzWWZ2UmNn?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "outlet": "Facebook",
+   "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
+   "id": "946e9363df69f836",
+   "company": "Prevail Therapeutics (Lilly)",
+   "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
+   "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "outlet": "Facebook",
+   "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
+   "id": "fe67ada6bab5287e",
+   "company": "Prevail Therapeutics (Lilly)",
+   "title": "LOOK: Philippine Air Force (PAF) fighter jets escort President Ferdinand Marcos Jr. aboard Philippine Airlines flight PR001 as he departs for Shenzhen, China on Wednesday (Nov. 18, 2026) for the 33rd Asia-Pacific Economic Cooperation (APEC) Economic Leaders' Meeting. | Darryl John Esguerra - Faceboo…",
+   "summary": "LOOK: Philippine Air Force (PAF) fighter jets escort President Ferdinand Marcos Jr. aboard Philippine Airlines flight PR001 as he departs for Shenzhen, China on Wednesday (Nov. 18, 2026) for the 33rd Asia-Pacific Economic Cooperation (APEC) Economic Leaders' Meeting. | Darryl John Esguerra Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZzBwcHkyZzVUVW40Z2hlaVQ4WlJFMWNxbjNNcUF6Z09JVDNEY3ZKWHR3VTJ4aE5aZ000ZzBHemdheUtDVVpfS3FhbFlrSUl6ekpsNUZ5TVpHSnlZWFdKOXFrWTVva2lBd2lKYXExVHRYVWhxbERpMDVOcWhPbGYxR3p3YzJxSDJQN19TU3JndWZ4aHNyWUpKc1lqeWt3ZjQyRkFiUlNDLU9FVWUyUjRsVkFMWnMzWWlMa0NvSXM0bEx3V1VodVNsUzhCVTYtc3V5NnJB?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "outlet": "Facebook",
+   "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
+   "id": "e3944201b4074d04",
+   "company": "Prevail Therapeutics (Lilly)",
+   "title": "NEWS UPDATE: President Ferdinand \"Bongbong\" Marcos Jr. arrives in China to participate in the 33rd Asia-Pacific Economic Cooperation (APEC) Economic Leaders' Meeting. The PR001 carrying the President and his delegation landed in Shenzhen at 5:30 PM | via Giselle Ombay/GMA News Online READ: https://w…",
+   "summary": "NEWS UPDATE: President Ferdinand \"Bongbong\" Marcos Jr. arrives in China to participate in the 33rd Asia-Pacific Economic Cooperation (APEC) Economic Leaders' Meeting. The PR001 carrying the President and his delegation landed in Shenzhen at 5:30 PM | via Giselle Ombay/GMA News Online READ: https://www.gmanetwork.com/ne…",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaVpZNklCYlpjSHhfRFdwNGlyaHp2R00wOUhGcEM5RmxZVUdxMmN3TDRyRUV6NUM2eGR5Y0dFWUxGb09PVXhqZTZBclNXSWtLTUd3SXdLQmJRelRMM1YyM2cyODI3Smd2d0h5UUU4dHNfVFlxb1N5a0p1VzFDRC1HeFVXXzN5c1B2VnZTOEVwb2FRWUdfX0VsVVowam5jeGRNOENITDlxMHFmaEJJbDZ3MHVUTjFLX3pMQ21ISFJ3VUNFRFFCM1hkY3RwNlZrbWVydS00?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "outlet": "Facebook",
+   "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
    "id": "ebbe1cb3a86c04a2",
    "company": "Alterity Therapeutics",
    "title": "Alterity Therapeutics Limited (ATH.AX) Seasonal returns chart - Yahoo Finance UK",
@@ -15957,6 +16050,17 @@
    "published": "2026-11-16T05:08:04Z",
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "4a6a4d1732a17add",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Appoints Susan G. Kozauer, M.D. as Chief Medical Officer - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Appoints Susan G. Kozauer, M.D. as Chief Medical Officer LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXI5dk5YRDZHY3dDOXFPZGhrelpfMjJxUnJZQXdnWmRJU2VTandDcFhxSWNzSFdneUhKVXdhMkVVOTVnWnJpZ3VtZ052MFFHMVUxYlFBWDBDMnRxT0pHd2JfNlk1dU9IRUZKVzFCWTZQNHpxVkh2ZW5MVTk0bG5EVGNNdm1xNi1GU3JScXdac0lnUUJyZXBoaVVwU2owV3QxNzdncnBTRzZFRWcyWVZQdVZB?oc=5",
+   "published": "2026-11-16T04:36:18Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -19678,6 +19782,17 @@
    "first_seen": null
   },
   {
+   "id": "1f84488ddc115258",
+   "company": "LB Pharmaceuticals",
+   "title": "LB-102 displays superior dopamine receptor occupancy compared to amisulpride in mouse and human PET studies (P.0830 ) - LB Pharmaceuticals",
+   "summary": "LB-102 displays superior dopamine receptor occupancy compared to amisulpride in mouse and human PET studies (P.0830 ) LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONkRiUjc0NmxRMlVpQWhCa1NDQ2FYYmdkR2hWMW1PUExHMU9qTnRHRGZLSFZNWE4tN0pYWF9BS1Q2NWRKNlpKZDJoNllUQk9HNTZKRWRkdmxYaExSUDgwTVhLVVJuNV9KQzZlRDB5WlpocEd0VmxkdndldC1UMFhSdQ?oc=5",
+   "published": "2026-11-06T15:39:39Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "0967ecb2ed29833f",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda Pharmaceuticals Inc (VM4.DU) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
@@ -19730,6 +19845,17 @@
    "published": "2026-11-06T14:30:45Z",
    "outlet": "Investing.com India",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "6deb28374804628e",
+   "company": "LB Pharmaceuticals",
+   "title": "Untitled - LB Pharmaceuticals",
+   "summary": "Untitled LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMzc3MHc5SjVkSnAydEtVTGp4R3VCdzFQZzljOXY0d0FmNWxMeHJiWTVCbDVEbHZGQjh6YWJ6bm5lSHEtQzVWQndSb0dHRlRzV2tyc1h1ZV96STlVd1U3ZHZqMnllTkExSmhjTVpvYjROX3U1ZXJmU2VZdDVXV3plUjh3?oc=5",
+   "published": "2026-11-06T13:34:32Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -22450,6 +22576,17 @@
    "first_seen": null
   },
   {
+   "id": "28c66d9dfb36f847",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Reports Third Quarter 2026 Financial Results and Highlights Recent Corporate and Clinical Progress – Mon, 11/02/2026 - 07:00 - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Reports Third Quarter 2026 Financial Results and Highlights Recent Corporate and Clinical Progress – Mon, 11/02/2026 - 07:00 Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeThxX3I0MmRmem9pTjBnQ1dLWmNhLXRjekRYVnJlMVVydEQ2RW9GdWlPa2JXWVdCRFdXOFEyT3JvWHlUd2NmWXZobW91TUlFVFVuX3Juc2F6Tm1rZklOTGNwaWFVZngyN3hvUWw1TjRRbmZEaWdLUGwybHVKY19PRl9vRUFHMTFobVhld2tUUjV0UTU0UlhfVzF5eThWbm9BOFNOcmhIOFNsRFBtQzVFSWFlTzVrek8zVWFBWm5zbG1JUQ?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "d7d54b4b912ae298",
    "company": "Alkermes",
    "title": "Alkermes starts Phase 2 trial of ALKS 7290 in major depressive disorder - Dealroom",
@@ -22502,6 +22639,28 @@
    "published": "2026-11-01T07:00:00Z",
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "44c1acf0349ebe56",
+   "company": "LB Pharmaceuticals",
+   "title": "Anna Eramo,1 Leslie Callahan,1 Niccolo Bassani,2 Baker P. Lee,1 Zachary Prensky,1 Andrew R. Vaino,1 John M. Kane3 - LB Pharmaceuticals",
+   "summary": "Anna Eramo,1 Leslie Callahan,1 Niccolo Bassani,2 Baker P. Lee,1 Zachary Prensky,1 Andrew R. Vaino,1 John M. Kane3 LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc2JVcGZYV0Y0aGdqVk1ZZ3FucjRZTTVmNEtWNXdzekZDMFQxVmZ2VnZzSHZUZ2h6ZFhja1FOeUJlT2E2c25HS2pNaExyUFd6WlVOWEZHUVdpYXU2VDBWYXN5TzlNNlFVaXZFcUxLd0d4bkVHdE5ITFRuR3lJZFV6NkQ1QzdpMWFXbFRCWUt5NFRSZGhPRWNaLUlGWUtqQlRPeUJBbQ?oc=5",
+   "published": "2026-10-31T12:07:31Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "72c762b6d5c9ae91",
+   "company": "LB Pharmaceuticals",
+   "title": "pharmacokinetics as a secondary endpoint. - LB Pharmaceuticals",
+   "summary": "pharmacokinetics as a secondary endpoint. LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbXJSOWlCT0lDcnhnMnRyRGJCeEJJc2RLWXpLQXd2Q2lEUXpVWGNYWC1iLTZyMHRjTlotdFF4RGRKOW1MNjJfeWEzaW51S3BleGJhUDhqTDlIcU1qdmN0U1ZLTWhSYlIza24zdzlDTFJVSFVPX0FpQzJzMkVlVzNjOWVPbkxnVFViUnY2X1YwQQ?oc=5",
+   "published": "2026-10-31T07:37:31Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -22568,6 +22727,28 @@
    "published": "2026-10-30T21:09:45Z",
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "6dd891eca581984f",
+   "company": "LB Pharmaceuticals",
+   "title": "Privacy Policy - LB Pharmaceuticals",
+   "summary": "Privacy Policy LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5jYlpuaEFMUDJYMEZlREZVVjhfVXZZVFM4SUNNVUVPd1F4Umw0Y1VRMldES1BwNlZSMVJIMlF5QmJ0YXd5aGwtUDd3V3A?oc=5",
+   "published": "2026-10-30T14:15:43Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "e7bb6180460173ae",
+   "company": "LB Pharmaceuticals",
+   "title": "Investors | LB Pharmaceuticals - LB Pharmaceuticals",
+   "summary": "Investors | LB Pharmaceuticals LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE0tTjQtaFR1TE1fZ2lWem1maWIxeEpLWFBuSzFPQjZfR1Z4UzV4ZkI4UVhkd3VRZTlIeWdndA?oc=5",
+   "published": "2026-10-30T10:16:30Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -23374,6 +23555,17 @@
    "first_seen": null
   },
   {
+   "id": "200507ca492eb5e6",
+   "company": "Britannia Pharmaceuticals (Stada)",
+   "title": "Press Release: FDA approves Lucamzi biosimilar to Lucentis - STADA",
+   "summary": "Press Release: FDA approves Lucamzi biosimilar to Lucentis STADA",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMndSbmp4RmtqYk5kU1NPOC16QTNhVUgxbjZSSjdQbG5tYWJwaUdCa2U5anh6UTlQZFN6cUpONFNuNmlwX0cxVm1jQ2VjOGhXRllUSGxxTzVwNXRPRjFtb0F0MWxyLTFua3lHdTVRNXR0c0Q1dnZMbVRmRUtKMHJSZXotYU14cFNHdEdUOE9qbXVhOWc?oc=5",
+   "published": "2026-10-29T07:00:00Z",
+   "outlet": "STADA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "6f0c965764112d8e",
    "company": "Idorsia",
    "title": "Idorsia Q3FY26 Results: QUVIVIQ sales up 54% YoY, loss narrows - scanx.trade",
@@ -23946,6 +24138,17 @@
    "first_seen": null
   },
   {
+   "id": "a69314a64d5dd2f7",
+   "company": "LB Pharmaceuticals",
+   "title": "2026 Annual Congress of the Schizophrenia International Research Society (SIRS) - LB Pharmaceuticals",
+   "summary": "2026 Annual Congress of the Schizophrenia International Research Society (SIRS) LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjRpb3BBcDVuc0pSQjhCMlRkMW8tNGZnNTdtamhoeUM1amo1WHh0cmNXOEhhREJadC1vSXN0dzlsTTJuQllDR3BoeXhrVXVZZDdkZG5CU1M0TF9DcFF0aXhuenF1Y05WbTJUTUhuVms0Y042bExwTWFzODFSNEwydi03ZTNWbmVwbHFXV2JaVWgwLTl6WXU3bjBjajkxaWdUMjFsOU5JdGlxVFF1N2c?oc=5",
+   "published": "2026-10-27T16:09:18Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "a9d5f55148cac6e6",
    "company": "Tonix Pharmaceuticals",
    "title": "Tonix Pharmaceuticals Presented an Analysis of Phase 3 Data Demonstrating TONMYA® Improved Physical Symptoms and Functional Ability of Patients with Fibromyalgia at the IASP 2026 World Congress on Pain",
@@ -24485,6 +24688,28 @@
    "first_seen": null
   },
   {
+   "id": "1d00a430a31b6f2d",
+   "company": "Vertero",
+   "title": "Vertero | Vertero Completes Patient Enrollment in Phase 1b Clinical Study of VT-5006 – an Investigational Treatment for Parkinson’s Disease - Vertero Therapeutics",
+   "summary": "Vertero | Vertero Completes Patient Enrollment in Phase 1b Clinical Study of VT-5006 – an Investigational Treatment for Parkinson’s Disease Vertero Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWVVZRXlLY1drTE91a0FiTGdtN0hydkw0MWE3Vnl0bFE4bjdKalBCT21Xem9qUk9LMS1JNzFJSFdGcWkzeUpsRjMyMER0UkN4RDRMR3lWbkFSUzZfa3FXZTRXQ3ZaUWxKWHh5YXFYaU1KQ1VvQnBJemZPME42bkV2dnktb0U5V2c5Ni1pN1VnMlRCcXhVT3ZZemR5TWFMeUttdnZsNnlfRkh6dll3TVFzbEJibWcyRFY2cE95QVotdkMwcDNocHBBcjZHU0l3Nm9FNDFlOXpUckNjNXA0a2NWYnY4WTRCdw?oc=5",
+   "published": "2026-10-27T07:00:00Z",
+   "outlet": "Vertero Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "0c70a42e6538d0fe",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals to Host In-Person and Virtual R&D Day on October 27, 2026: Advancing LB‑102 with a Focus on Schizophrenia Treatment - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals to Host In-Person and Virtual R&D Day on October 27, 2026: Advancing LB‑102 with a Focus on Schizophrenia Treatment LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxObGs2UW5JVjA4ZlFHWVJlREE2LTYwLU5Ebmc2SGFQb2VFZnUxMndzaVBxOFNaaU51b3JTQkxPODdrdVVXQVhTSkk4WUZKYTNDa3ZPVGJob2pCcldiV3hkSENxcDBSWUtpaGtyQkZDMEN6MFdBS2d0VXlPR2tpdEVzMFpEc2ZzU3F6UHlGUFJBaHhsVTRTeVlaVHJYTUROWGxORHUxaVZFclJfS2kyakVLblBxUUVDWWgtYmpxYm9iUnV3T0tGaUtVb0RnQXNNNm1kd3l2VnVqVzhtZXR6VHBWODJJOGZRcnJmN3hZdUF3MmM3MDQzdkNycExpME1EbFJS?oc=5",
+   "published": "2026-10-27T07:00:00Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "7f878831bd4bb9de",
    "company": "Tonix Pharmaceuticals",
    "title": "Tonix Pharmaceuticals to Report Third Quarter 2026 Financial Results on November 9, 2026",
@@ -24833,6 +25058,17 @@
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeGRsN04xMDY3SGlMaDd0THdGMW1BT0xHajQwbmI3dUczampmT2FkZnFrLUlfVXRjMEZEQ3BGVjNBWC10bGtrZ21uRWpXS3kzT2UyQzJmeEtWdlFNbHRlUkNuQl96dERIWXdEOEZEeFFmWkVaeld6UzhzZmVaUXFwaEEtek0xWG9sSkZBT1R3?oc=5",
    "published": "2026-10-23T10:48:58Z",
    "outlet": "TG Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "630b6650ae81822f",
+   "company": "Sensorium Therapeutics",
+   "title": "SNTX-2643 Discussion - Sensorium Therapeutics",
+   "summary": "SNTX-2643 Discussion Sensorium Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XSXF4SkdNdGFFb1FveE9ENklfdUhnN3FsOWJVdDY2dFp3ZEVHNW93YmpRTndhclhRXzU4aGI2WmhYRjJOTHEtUURXS2VrSWxTYmlFVXpLTlZNUQ?oc=5",
+   "published": "2026-10-23T07:06:36Z",
+   "outlet": "Sensorium Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -25332,6 +25568,28 @@
    "first_seen": null
   },
   {
+   "id": "d08a7387dd976796",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Appoints Joseph Miller as Chief Financial Officer - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Appoints Joseph Miller as Chief Financial Officer LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMElTUG41MC12N1FWWFJmd3RDOFZYWkswelByb0IyckRvaThpNEwzSEtQRGpyVHFGSmVxVHZWUlRLbW9vUjcxNzk3Q0tmZllwbXRNdm4tOHZKLWx5U1h2TGpvVWtmdEJweUM5N0RPRlVxRXJzcVBBeHBqRkJYdXYyUmhKWkFoM2IySm1rdjFRN3VrUVM5S0V1eVdEMFc0QWJtakgteXBPMmR5VHVK?oc=5",
+   "published": "2026-10-21T18:34:02Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "3b091e127d38df2c",
+   "company": "LB Pharmaceuticals",
+   "title": "LB 102 Overview - LB Pharmaceuticals",
+   "summary": "LB 102 Overview LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxZFFWZVAwWFFJLWFuVmJxUUt1OFVIWWFxdUhLLVBLQlZ6NkdHT1R4aG9rYVdkd2dSMTBMOGlKQ19HbHZxVGRGMnZsMWRzUQ?oc=5",
+   "published": "2026-10-21T16:21:47Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "5b8376628379849c",
    "company": "Remepy",
    "title": "Senior Director of Therapeutics - Remepy",
@@ -25493,6 +25751,17 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPczdVSF8wVmpra0UyWTdEdkZsQk9hMmRGenQ3SUw2TEhQZFhBczVOMktJa2liaF8yckdfRkhLdlh1b05UZmwycFJKOW9YdjhYWmZlMnU2QU9sR1JwU05vaHJkSnh6QWl4ZkhSbloyMVNVZ3NvaVVGSmFvM25SdlNXSzkya3E?oc=5",
    "published": "2026-10-21T06:57:40Z",
    "outlet": "Rapport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "f1d71c999536cafa",
+   "company": "LB Pharmaceuticals",
+   "title": "Contact Us - LB Pharmaceuticals",
+   "summary": "Contact Us LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1VLUdvN2NiRnlveTJyM0gtZXg5TlBrZ0I4ZmZCbF9WdDZORC1LSU92dkdPZG1BdWdrMmM3MzYwejJ6Z2poMGJV?oc=5",
+   "published": "2026-10-20T23:36:08Z",
+   "outlet": "LB Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -25915,6 +26184,17 @@
    "first_seen": null
   },
   {
+   "id": "e415d8189a998e20",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals to Participate in Upcoming September Investor Events - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals to Participate in Upcoming September Investor Events LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ2ExNXJYZ3hqOHdzZFI3X05BdFZNR3FSQ0RudFZkcVRCaS1aUVU3emtqakRqbm9sNFR3T1B3OEN6N1Z3V3paS0w5Q3U1ZkhQN3BuRHJSemxGck1ZWThWMVlOamZTVzYtcWVyWlZQbXZ5TmgtTUhZdzVURE81R1JOZ05yYVNGb1lueVltMElEZjd2THJHYUdYdW00RS1uUTRXUHhoR3hlcy1KNUdHTUYxWA?oc=5",
+   "published": "2026-10-19T09:41:46Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "4a2f6d6b8610c2eb",
    "company": "Palisades Therapeutics",
    "title": "Palisades Therapeutics Highlights a Shared Inflammatory Mechanism Across Chronic Diseases in Frontiers in Pharmacology - The Tennessean",
@@ -26080,6 +26360,39 @@
    "first_seen": null
   },
   {
+   "id": "33bf99c0a1b63cfd",
+   "company": "LB Pharmaceuticals",
+   "title": "Building an Amisulpride PK-‐RO-‐E model from rat studies2 Translating the rodent PK- - LB Pharmaceuticals",
+   "summary": "Building an Amisulpride PK-‐RO-‐E model from rat studies2 Translating the rodent PK- LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYXNXSUJMOW0yQmtCcW5xV0VhZG1OUEZqenJwaDhCN2t4dERucUdhc0V0QUs0R0hQVXRkeXZWV0xES05CRG9JdFBJaWpKOUMzVVc3NUZKX1BkZEJnZHFJRnAybFVuNldhNzhXYmllUk1sOHJFYlJvMmJZS3dfM25GaTF5WVRJODctYllFY0dEdnM3TXhrU3NUYVFndHZuYWFvSHVMRDIwRQ?oc=5",
+   "published": "2026-10-19T06:51:30Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "dd203285225a6855",
+   "company": "LB Pharmaceuticals",
+   "title": "Pre-clinical evaluation of two novel benzamides LB–102 and 103 for the treatment of schizophrenia - LB Pharmaceuticals",
+   "summary": "Pre-clinical evaluation of two novel benzamides LB–102 and 103 for the treatment of schizophrenia LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZTZ5UUZvRTJsaHJHZko4Z0xnRFVkcnhNb3pNTDI4anc3RkpkdXVteW84TlMxSU9Ka3lLZW1ENzhwOXV0aF9GSGEzUTg5azhoYmdGZ0UtRDFHZlJlcHAtZUs0c2JDeVMwUjBxZ1ZQa0Z3dzR6VFRVT19XaG1RQmNaVG5YTDRTWDRBSUlN?oc=5",
+   "published": "2026-10-19T04:37:51Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "b22453f6d0dc375f",
+   "company": "LB Pharmaceuticals",
+   "title": "Expanded Access Policy “Expanded Access” refers to the use of an investigational product outside of a clinical trial for pot - LB Pharmaceuticals",
+   "summary": "Expanded Access Policy “Expanded Access” refers to the use of an investigational product outside of a clinical trial for pot LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4Yl9MM3h0OFNadHRCZ3ZYRmhOdUFtLS05anh0R3luMDl5bnZ0Qlo0bGRXZmtGbWM3Rm01UUdiZm1QUHZkZmZleE5TRUJxT0RicG5FYUVpcXBXdXZCa25kWkdqOUFCUkRuRVRJWE5YSlFDbTYwZHlHdFA4b215dnM?oc=5",
+   "published": "2026-10-18T11:57:46Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "cec8dc6614ee73f2",
    "company": "XellSmart",
    "title": "New Progress -- XellSmart Unveiled Phase I Results of Off-the-Shelf Parkinson's Disease Cell Therapy at MDS & Completed Blinded Phase II Enrollment - PR Newswire",
@@ -26102,6 +26415,50 @@
    "first_seen": null
   },
   {
+   "id": "46d148bf1e8253dc",
+   "company": "LB Pharmaceuticals",
+   "title": "Our Leadership - LB Pharmaceuticals",
+   "summary": "Our Leadership LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5tN29pTHljV3VCNWo1NXVWWElQTjZmUnd6WGFGcTFxQXhZelVBZlJ4aEFxLWw1OHZwVk96LTFWN2RtU2I0dU1MWl9vWGo?oc=5",
+   "published": "2026-10-18T06:36:14Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "1ff3f577b4e28453",
+   "company": "LB Pharmaceuticals",
+   "title": "Life at LB - LB Pharmaceuticals",
+   "summary": "Life at LB LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NX1Y3RWp0anZTbDFwZ2ZzQXBNRENXblppRWN2RURqSWRyNzE1aWg4aVRPNFZfOHAyWWY1MmhrZEYxUVNUZU5J?oc=5",
+   "published": "2026-10-18T05:42:46Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "5a232caab43ec909",
+   "company": "LB Pharmaceuticals",
+   "title": "Past Events - LB Pharmaceuticals",
+   "summary": "Past Events LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wcjFRRzQ4akllUW4tdGZDWUMxYkhUXzBnSFBJTWMycDBvN1czNVNuT3AwMHUyYWpOWUxoS01od2dQWnJnLVdkZWtxalc0aHdoRElz?oc=5",
+   "published": "2026-10-17T15:40:41Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "895cd84528c65749",
+   "company": "LB Pharmaceuticals",
+   "title": "Our Commitment - LB Pharmaceuticals",
+   "summary": "Our Commitment LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hZ1Q4WmlOeTFYU2JjMUZybm9Ha1U5SXYwR2ZoOElPVDViTTR2T3lrSVVLNGdsWGNqT190SEFvWkE2U185bGo4YUtxMzk?oc=5",
+   "published": "2026-10-17T15:23:32Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "5e0872bdcdf289ea",
    "company": "Medtronic",
    "title": "Percept™ PC Neurostimulator - Medtronic",
@@ -26113,8 +26470,30 @@
    "first_seen": null
   },
   {
+   "id": "7a71cecc62b09540",
+   "company": "LB Pharmaceuticals",
+   "title": "Our Pipeline - LB Pharmaceuticals - lbpharma.com",
+   "summary": "Our Pipeline - LB Pharmaceuticals lbpharma.com",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9LOU4wbTc4RnNsSmhqS0tlZC14VV85c3BKVThCSGNuVEFsN1p4aGJBQ0xuZG5xMFFobWxWaEhsdUFOVHk4ZmVhWQ?oc=5",
+   "published": "2026-10-17T10:03:07Z",
+   "outlet": "lbpharma.com",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "ad62491b7beb622e",
    "company": "Stada",
+   "title": "Compliance Reporting Portal - STADA",
+   "summary": "Compliance Reporting Portal STADA",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HWEh1RVVMUzNxNkx5aHlNSXI3TV9Ia1dEQUFGZFdkdk90REpCU1E0aTB2ZEJFM0Y0bWNsQXdHYS1haUtCVHFuNzh3Q2VOWGJBMms5cy1ueHBuVEt4MGxJb0lsUUx3NnNEbHpNRW9zU0tITDNwWjZ5MUVWYzk2QQ?oc=5",
+   "published": "2026-10-17T09:56:54Z",
+   "outlet": "STADA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "c9d6f32f3a911cbe",
+   "company": "Britannia Pharmaceuticals (Stada)",
    "title": "Compliance Reporting Portal - STADA",
    "summary": "Compliance Reporting Portal STADA",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HWEh1RVVMUzNxNkx5aHlNSXI3TV9Ia1dEQUFGZFdkdk90REpCU1E0aTB2ZEJFM0Y0bWNsQXdHYS1haUtCVHFuNzh3Q2VOWGJBMms5cy1ueHBuVEt4MGxJb0lsUUx3NnNEbHpNRW9zU0tITDNwWjZ5MUVWYzk2QQ?oc=5",
@@ -26154,6 +26533,28 @@
    "published": "2026-10-17T07:00:00Z",
    "outlet": "Traders Union",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "a39fd84404e61ca0",
+   "company": "LB Pharmaceuticals",
+   "title": "SEC Filings - LB Pharmaceuticals",
+   "summary": "SEC Filings LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiRDV4Tmx2ODRFV2dJU3UwYkFOamhWRWZMeWN1by1hc0xQem9SazBaMG9tcno3eXN0emRUaDFYR3I3SVlCdzVrOWZKYXo1REttblh4eDRCR1gxdw?oc=5",
+   "published": "2026-10-17T03:54:20Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "f328def212085fc7",
+   "company": "LB Pharmaceuticals",
+   "title": "Scientific Resources - LB Pharmaceuticals",
+   "summary": "Scientific Resources LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6dktEUVA5OWx5eWhQZXRXQy1zTjJ3cHE5Tm80RzJyUzdZd08tbzVMRmoySTVaN0xERFB2ODczYjFPM1g5NVFjYWZDcHJFVjNwT19fYQ?oc=5",
+   "published": "2026-10-16T22:16:18Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -26476,17 +26877,6 @@
    "first_seen": null
   },
   {
-   "id": "ee4fab2d723a2b90",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Adds Veteran Life Sciences Banker Annette Grimaldi to Board - The Globe and Mail",
-   "summary": "Lobe Sciences Adds Veteran Life Sciences Banker Annette Grimaldi to Board The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWlk0aTYzYmxtZU5qZEI5VFRQc3NrcS1uT0VGMngxQjdBMFBuak5Dblh5WTkyQ2VVTEQ5UTVuSEk0NEJHMTdKV05XYXhJR250NU1QeXhTa2Z6SXlCZWhqVWJUWlA3RDdaem5XeEh4eWFBVHJVMmlNcXB6ZUJkX3RSb2V1MmxNaDVCdEpiOWxfZEdMY2Q1Z3hyVnJCMEhLenZKR3hkZFpGVjk2M1kwYWlLOXZFV01YNmJqM1VWblZfX2ZwcnBTUGo4SVJxdk81UDd2QlREUk8yazJqb2ZNSG5yRHZkMFdKM25ZMXotQjM2MmI?oc=5",
-   "published": "2026-10-15T07:00:00Z",
-   "outlet": "The Globe and Mail",
-   "method": "news search (no newsroom found)",
-   "first_seen": null
-  },
-  {
    "id": "da26f314ec7034eb",
    "company": "XellSmart",
    "title": "Scientists spot cosmic waves in shape of a treble clef - News-Graphic.com",
@@ -26707,17 +27097,6 @@
    "first_seen": null
   },
   {
-   "id": "1a23e286c3ef63e6",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Appoints Annette Grimaldi, Former Head of Life Sciences Investment Banking at BMO Capital Markets, to Board of Directors - Newswire",
-   "summary": "Lobe Sciences Appoints Annette Grimaldi, Former Head of Life Sciences Investment Banking at BMO Capital Markets, to Board of Directors Newswire",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON2VMcENwRGRpcXhsTEJpTzNNZUh2STJ2WGRiX2ROamFMZzl4X0VYRUNwWUlPWHk5cS1DRnlBeDZmQ1l5TUgwUXcyclNsY25wQTc0R0RkSzhub3FteEs1YjdXQzBOQU1XYU5wSjZZLTZESEVpeHpjdlFEYnR3bnRidjZkTUVnYmZJVC1HMVdFOTZXamM3TUNvTU1CX2I1MnpiWWdUeGhDN2FlV1Njem42bDFGWjl3R3FjUWswZGI2bHRZVWxwc2swY05qYW9jblZKY0NBbC1iR2o3U2d5N280SWs0bw?oc=5",
-   "published": "2026-10-14T07:00:00Z",
-   "outlet": "Newswire",
-   "method": "news search (no newsroom found)",
-   "first_seen": null
-  },
-  {
    "id": "7bb3beedf9d876a7",
    "company": "Seaport Therapeutics",
    "title": "Population Pharmacokinetic Modeling of Oral GlyphAllo in Healthy Volunteers Strengthens Evidence for Lymphatic Absorption of Glyph Prodrugs",
@@ -26858,6 +27237,17 @@
    "published": "2026-10-13T07:00:00Z",
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "ed478bcdee8590dc",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics to Participate in September Investor Conferences – Mon, 09/14/2026 - 07:00 - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics to Participate in September Investor Conferences – Mon, 09/14/2026 - 07:00 Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaktyUThodTZuMG9pUlZwLU13Xzh0ZHFiUTBHUnpZVC1Ba0N0ZE53MUpyamtvTEFHZ3lLZUZHaHBscWM4bHdRUWRmYXZlOFdvcXlhdUJ0NFdydkxna1g0NV9JamhUZmRTb1lRcjJub0lYOXlicG9veTNjeUpWak02a3UwUEFRMzUzX216Ny1URUJLSDFaTXViVlV6dnYwNnItVUJXazBFczZnYS1nZDU4U3hFYXp3a0JiWFhmNzJvYzNlYjRSbndzS2pR?oc=5",
+   "published": "2026-10-12T08:09:56Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -27177,6 +27567,17 @@
    "published": "2026-10-10T07:00:00Z",
    "outlet": "The Globe and Mail",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "55d9adfe291c14fb",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Presents New Preclinical Data Supporting LB-102’s Bimodal Mechanism of Action and Highlights Ongoing Late-Stage Clinical Development Programs at the 39th ECNP Congress - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Presents New Preclinical Data Supporting LB-102’s Bimodal Mechanism of Action and Highlights Ongoing Late-Stage Clinical Development Programs at the 39th ECNP Congress LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQRkROWjNDTmxkSktvZ1VzWFhqUDVQaHhiY3o3Z1NqV3F1bDA2NC1ZelVFRWEyUVRXQWRsOTA3X2lCdi1hM1JIVUp3RURRZHFGOUw2YmlULVBMcG1VeVUwbEZSUnNBbWdIV0t6Ym5Pb2hkWVU0TXFoTXlPYXJ0T25oYjFhM1hMLW1jU2l4eDdtWXVMU1JTOVhzbUFSVGlIMnlWOG1JanlqYi15by1EX1hvZDVUSGZnOWlLTE5ubnhTc2cyeC05elJqLWVBUnJERDlQT3pnbEUtQkdSb2xWWnJpTXhtRGpjRGMySFN6UF9ja2lGY3JUbnZtTVQ4YUV6T0l5ZXN0TGI4OW9QRTZvUS1sYVIxNWVLNUJGUjBuUFJiRU9rcVA1emxqRTdrRkRoOVF3RDRiTUdaUmhzV2RnUDlxbjJ4SVdxbFVk?oc=5",
+   "published": "2026-10-10T07:00:00Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -27539,6 +27940,39 @@
    "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxQV1NMcTdkbFZwcVpKRWphcWw0WW5yZVlqRU51emd1RmFNdGZURkZ2dW5hZldTanJRVW1lVzVlM2xncEFJRFlPd2RVQVBTWVlWVGhyUDVScXlmT3lUTVc0a2ptN0tFcS1iZFViSUt4VV91R0J4RWp0bkNFMzhWUDVsaWdYUzZ6M3h6ajlGYkhRRjBIQm5DVkJzcGZQODJ3eTEyOTI1ajhNXzVnSzh0WWhJRmZnNkZ4eTNEamhRZndGMHlFOTdTQkt6Y3FKLU9VSExfX25LN0h5VTZpYjlIRDJnaFkxX3VNc1JISXVOWWFER3Z0b2szXzV5ekpCcm5vb2R2THBUMjdLNDFmVFBtYWVNVDVzRUtNenI2bFU5MThMRWhVSl9SWTJqdkQ3SFhuMGpnQkQxODlWRGdRdmdQVkhJU2dGaFI0Q1hEQ2lQRkViQVd2el9JaGluTWp0ZE4xajFuTUxYTHNOYllfQjJHR0h0UXJ3ZE1vby1YWTYxSk9HU1dScC1reGZvYUYzZnRZaDJXRjZUNmxEMURER0tZbjloekFEdUo0U3NTQ3VodXJzOE01T3JyblNqWjNRdHM2WjM4LV9NcDVkZXdxQm8?oc=5",
    "published": "2026-10-09T07:00:00Z",
    "outlet": "Teva Pharmaceutical Industries Ltd Investor Relations",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "382fdeb2586f18cb",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Reports Inducement Grants to New Employee Under Nasdaq Listing Rule 5635(c)(4) - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Reports Inducement Grants to New Employee Under Nasdaq Listing Rule 5635(c)(4) LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNY280WDZhU2dSVzVnMk5WV1BteVFQajlBRWdfSVdZSU9Dc1R1MFBBdi1meXA5bzB0eFlzVDV6dFlqMmE4NkJCV2xsSnZnS29DTXp0b01CaW1FdHhxcFhyWmRzUG9EMjBwc3FnQWRObU96NUxfZmlhNkZmYlJvdm16d01Sc2JmU0RYaXV6Q0J1Um1ab0Q3Z1lrVVY0YzliVlZNaEFVUnNOSGNQWURtWUszOThkRWVUZVRXcG53eEt5VFFBNmZTbVhJVTEyNTdHZw?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "17224a92a44a6be7",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Presents Additional Pharmacokinetic Data from Phase 1 Clinical Trial of GlyphAgo™ at the 39th European Co - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Presents Additional Pharmacokinetic Data from Phase 1 Clinical Trial of GlyphAgo™ at the 39th European Co Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yNi0wSGF5WkY1LXh2MnB0c0UzeFhLVXhlOHo0N0Frb00zUlRmTlNVeVQ0MUkxcUdxZ3pYZzBsZXZSNHNXSHdTbVRsUnlMMXhEN1FpR1hPNFY?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "a2bc0292c8cef923",
+   "company": "Sensorium Therapeutics",
+   "title": "Steve Brannan joins as advisor - Sensorium Therapeutics",
+   "summary": "Steve Brannan joins as advisor Sensorium Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NbVVmVW05SS13cDdmeHdMTnNLQVFPN1gzMnJSTlc1d2NMQm1nSFVvMk1KRFI0MmRrdGlVX2hMZXdzdVNyWERYV1gwX0lhckZxR25fRksxU01LeWdEOVlOckx5U0hyWjFrSDVFV3RB?oc=5",
+   "published": "2026-10-09T05:59:58Z",
+   "outlet": "Sensorium Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -28189,6 +28623,17 @@
    "published": "2026-10-07T07:00:00Z",
    "outlet": "ETPharma",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "9b787d4cba490474",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Announces First Patient Dosed in Phase 2a Clinical Trial Evaluating GlyphAgo™ in Patients with Generalized Anxiety Disorder and Sleep Disturbance - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Announces First Patient Dosed in Phase 2a Clinical Trial Evaluating GlyphAgo™ in Patients with Generalized Anxiety Disorder and Sleep Disturbance Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14dEphcXBVdEhGRGN5U1hxUGJNekJ1Yk1FRHBTV2VQVXBBV3FMazlfcG03V2ZjbnpjX3BqUWJtZnY4QkpwQUsxWlFFRDcyMjFiak1oLUVDa2c?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -29622,6 +30067,17 @@
    "first_seen": null
   },
   {
+   "id": "98f4787b070880da",
+   "company": "Sensorium Therapeutics",
+   "title": "Publications - Sensorium Therapeutics",
+   "summary": "Publications Sensorium Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVYnIzNWRzNnJCNTZUU2VBbTc5V1FUVnRfQ3R4Nmx6M0d3LXdWRWNSTUtPSDg5ZTJjNEpob3BCWUQ0OXo4RXR2XzRmbmRiRFU?oc=5",
+   "published": "2026-09-26T13:48:02Z",
+   "outlet": "Sensorium Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "4cb8bf69197b6d99",
    "company": "MapLight Therapeutics",
    "title": "MapLight stock falls 46% as InvestingPro Fair Value flagged overvaluation By Investing.com - Investing.com",
@@ -29662,6 +30118,17 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQjdmY2JNZXN1WmFKblFTNlJyNjNZT2lPRFJ0VTBtMkpiYjlnekJTREt1LWl0aGM5OVV2bFhxa0lKaDl4RGlxWGxEUVdKS3JNNmpveVgwUjdsLU0yY3p5UmtQZk1zY25LZVFYOEpMRFJETlZTZlRhZ2hxcktXLWJVUVlZZXZPS0lqNUd1bA?oc=5",
    "published": "2026-09-25T20:11:22Z",
    "outlet": "Regeneron",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "11f491304ccb7908",
+   "company": "Sensorium Therapeutics",
+   "title": "Careers - Sensorium Therapeutics",
+   "summary": "Careers Sensorium Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zc2pGMkVFMGFSTm1Oczk1R0dZTkdlTGQ5WHBLZTQ3RmFscUV3bUFZX1dJS1laN2ZtM3F1RGlqYUl1WU56THlwYg?oc=5",
+   "published": "2026-09-25T19:06:14Z",
+   "outlet": "Sensorium Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -30163,6 +30630,17 @@
   {
    "id": "6aac9c1b8cbdc8f8",
    "company": "Stada",
+   "title": "Sustainability at STADA - STADA",
+   "summary": "Sustainability at STADA STADA",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMjdjYmdEdE1lNEVoNHg4MUhTRUozd1FNQ0o0Y3dITVR6ZkdDY0tPejEweGlIeThZb3h6dmdGWjV0Z2NyQmF4dFM1LUFuNDh6MjNFcDhPTVlBR1NUMXVaUUl6UUg1QjUzaGY4bGVMNnVueWFBTnpUTm9oM3dfVktqOVVpRGdyTEE?oc=5",
+   "published": "2026-09-23T17:08:28Z",
+   "outlet": "STADA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "77a1e6c7f328aefc",
+   "company": "Britannia Pharmaceuticals (Stada)",
    "title": "Sustainability at STADA - STADA",
    "summary": "Sustainability at STADA STADA",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMjdjYmdEdE1lNEVoNHg4MUhTRUozd1FNQ0o0Y3dITVR6ZkdDY0tPejEweGlIeThZb3h6dmdGWjV0Z2NyQmF4dFM1LUFuNDh6MjNFcDhPTVlBR1NUMXVaUUl6UUg1QjUzaGY4bGVMNnVueWFBTnpUTm9oM3dfVktqOVVpRGdyTEE?oc=5",
@@ -30763,6 +31241,17 @@
    "published": "2026-09-21T17:04:41Z",
    "outlet": "Northern Transmissions",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "9d8cbdbd01d7e700",
+   "company": "Sensorium Therapeutics",
+   "title": "Sensorium Therapeutics Announces Positive Phase 1a Data for SNTX-2643 Showing Rapid and Sustained CNS Pharmacodynamic Activity - Sensorium Therapeutics",
+   "summary": "Sensorium Therapeutics Announces Positive Phase 1a Data for SNTX-2643 Showing Rapid and Sustained CNS Pharmacodynamic Activity Sensorium Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQSFdQeDlhQnlaa2FOT2NOOXVmUld1czVGOHdzaDVLZW55Ym1MQkRiZXowYXFQbHY5b2sxTGwtS0Y4cEUtOXZlM3VSZHoyRjRuZzVsMjNOdTVOYVlVUGlkV21GZFdyU3lpeFBGc1I5MVdCcWt4dmx5eG8zQllNYjBCZWc0c1Q5ck5uX0YwLXlKS0lac21qRmZPdDltN3g2WVNHX1dVOVlIQ2RqUG1lZlpDSVpCRmp3YjFfR0wwYWlpYjV0MVJvUVhrQnc2X3FKNWJoZ3pKOXFUcTEtQ2g3VVpxd2xFRVphdEF1a1lQU0RB?oc=5",
+   "published": "2026-09-21T15:59:07Z",
+   "outlet": "Sensorium Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -31830,6 +32319,17 @@
    "published": "2026-09-18T07:00:00Z",
    "outlet": "Teva Pharmaceutical Industries Ltd Investor Relations",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "5ac80f2ff71b6b6b",
+   "company": "Prevail Therapeutics (Lilly)",
+   "title": "Video - LLE-UAP-PR001, Unresolved UAP Report, Colorado, 2023 - DVIDS",
+   "summary": "Video - LLE-UAP-PR001, Unresolved UAP Report, Colorado, 2023 DVIDS",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdi1ad3NxSzNPVDY0MWJ5aTNHQVYtb09vUXNWeHFlamRDSlk0Qk5TYUlqRzFkZGc5ZWtuQVNxQklSb2xoelMtRlpnRUJvcGljMERvYUJDLUxFanRxWWF1UjFGbk9reUJGS21vUFdnSEdFM1pFeWU5MUtFeEJSWWI3ZVhJYjIyd09yWVdPUXoyOVpWdw?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "DVIDS",
+   "method": "news search (no newsroom found)",
    "first_seen": null
   },
   {
@@ -33241,6 +33741,17 @@
    "first_seen": null
   },
   {
+   "id": "e9f01e900990d793",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Reports Positive Topline Results from Phase 1 Driving Simulation Trial of GlyphAllo™ in Healthy Volunteers – Wed, 09/09/2026 - 07:00 - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Reports Positive Topline Results from Phase 1 Driving Simulation Trial of GlyphAllo™ in Healthy Volunteers – Wed, 09/09/2026 - 07:00 Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORXpPRDJyN1ZTb1RnZTFCdk43WTRDVkNNcFFvN3ZyZXlleGQ1WVFzandlLVRVS0NaWXJ5R2tzV01ibnVGLWwtRHJrTkMwV0FnWWNoT0hyUUVjejV2MlB2TFNJTndNbTRMMWl3Znl5NHd0ckFndFFrRWs2VmFsNDF3RzktOG9YTzZuSE85QnRlUTBOZ3R5Rk1WZFNHWWtJWDBaWndWM2VVUDZuOU9NaXdfQ3YtWkFFTXNsT0dsZHhRSkJLaGk0Uko4?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "7187bb10238938bc",
    "company": "Tonix Pharmaceuticals",
    "title": "Tonix Pharmaceuticals Promotes Thomas Englese, MBA, to Chief Commercial Officer",
@@ -34308,25 +34819,14 @@
    "first_seen": null
   },
   {
-   "id": "ba37379403a111c3",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Ltd. Announces Closing of Upsize to Non-Brokered Private Placement - www.newswire.com",
-   "summary": "Lobe Sciences Ltd. Announces Closing of Upsize to Non-Brokered Private Placement www.newswire.com",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOU5WdG1STzk1VWczWVdVRTFCQkZ1X0F6YmxGcWxyV091YWQ4QXZTS3kwV21NbDlUQlptaU1LaFBPemt2ZEgyN1czM25pdENLa2F0a3pWSkFNazdVT0JKNWpNNHMtNGlQSDdaVWFvSF81ZWh2dkw1YkN5NTQtVHQ5M3U3bDViQm9YMkJEN2F5OXM1LXhRQlBiY3BvSEtncXJxY0p1OE51ZHF2cWs0QzhQZGl2NTAtZVowTHdQY3dtYjNEbm1LaEJuaGc0SUlhOWpQNGZHLUZR?oc=5",
+   "id": "f50df0018cb2e374",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics to Present at Citi’s 2026 Biopharma Back to School Conference and Participate in 21st Annual Wells Fargo Healthcare Conference – Mon, 08/31/2026 - 07:00 - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics to Present at Citi’s 2026 Biopharma Back to School Conference and Participate in 21st Annual Wells Fargo Healthcare Conference – Mon, 08/31/2026 - 07:00 Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcHR0MnJ6SXNTcjh6LWozWmY4RGc2Ni0wNTJVaHJDaEctQlZocGdybUQyUGJSbHNBWE1aUHNGX0NQUEdRektBamg4VzZEa1FCc1dIUXowbHBaZXNDMERfNjJaazhUbFoyZFYzbDdsb0xBc0d6X2I1eHN4YVJPenczMnlweXUxUVJKWFBpYTRMczdpSnk4NzlKazFMZmpoN1JlVlFTck54ZERadTJtR0QwLUxHcTgwZ1lMNnc3SjVNSTlkTC0tMU04?oc=5",
    "published": "2026-08-31T07:00:00Z",
-   "outlet": "www.newswire.com",
-   "method": "news search (no newsroom found)",
-   "first_seen": null
-  },
-  {
-   "id": "2988be53b2f6f35e",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Ltd. Announces Closing of Upsize to Non-Brokered Private Placement - newswire.com",
-   "summary": "Lobe Sciences Ltd. Announces Closing of Upsize to Non-Brokered Private Placement newswire.com",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOU5WdG1STzk1VWczWVdVRTFCQkZ1X0F6YmxGcWxyV091YWQ4QXZTS3kwV21NbDlUQlptaU1LaFBPemt2ZEgyN1czM25pdENLa2F0a3pWSkFNazdVT0JKNWpNNHMtNGlQSDdaVWFvSF81ZWh2dkw1YkN5NTQtVHQ5M3U3bDViQm9YMkJEN2F5OXM1LXhRQlBiY3BvSEtncXJxY0p1OE51ZHF2cWs0QzhQZGl2NTAtZVowTHdQY3dtYjNEbm1LaEJuaGc0SUlhOWpQNGZHLUZR?oc=5",
-   "published": "2026-08-31T07:00:00Z",
-   "outlet": "newswire.com",
-   "method": "news search (no newsroom found)",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -34550,17 +35050,6 @@
    "first_seen": null
   },
   {
-   "id": "3765201edc06aeb0",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Ltd. Announces Upsize to Non-Brokered Private Placement - newswire.com",
-   "summary": "Lobe Sciences Ltd. Announces Upsize to Non-Brokered Private Placement newswire.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNclViVnBqTEtjNXFpdlZ3cENRdjl6bVFvenZ4eTM2aHIzMnlOVkNQZXFzZFhBcXluRTgzbWJHb1RuZXdIZV9qOEo0aUpKd3JNVTRJalRJYmdIa3BLOFdXZGhsaXp2bE41UjZ6bFAyWUN6R09IbC0zcUE1YUtlRGhqRGZqQWJHWC02eEJPMDNHWGlFSDBvWFZqRG92ZzM1VmJueWVyT2UyMlpGQnoxa1J0UVI3WXBNSnVsWHpteEhVem5JTkg2OTYw?oc=5",
-   "published": "2026-08-28T07:00:00Z",
-   "outlet": "newswire.com",
-   "method": "news search (no newsroom found)",
-   "first_seen": null
-  },
-  {
    "id": "76cfe079abe5bab4",
    "company": "Zambon",
    "title": "Zambon Announces European Commission Approval of Hopledo® for Adults with Parkinson's Disease and Moderate to Severe Motor Fluctuations - Business Wire",
@@ -34569,17 +35058,6 @@
    "published": "2026-08-28T07:00:00Z",
    "outlet": "Business Wire",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "060ed122f9cc9fba",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Ltd. Announces Upsize to Non-Brokered Private Placement - Newswire",
-   "summary": "Lobe Sciences Ltd. Announces Upsize to Non-Brokered Private Placement Newswire",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNclViVnBqTEtjNXFpdlZ3cENRdjl6bVFvenZ4eTM2aHIzMnlOVkNQZXFzZFhBcXluRTgzbWJHb1RuZXdIZV9qOEo0aUpKd3JNVTRJalRJYmdIa3BLOFdXZGhsaXp2bE41UjZ6bFAyWUN6R09IbC0zcUE1YUtlRGhqRGZqQWJHWC02eEJPMDNHWGlFSDBvWFZqRG92ZzM1VmJueWVyT2UyMlpGQnoxa1J0UVI3WXBNSnVsWHpteEhVem5JTkg2OTYw?oc=5",
-   "published": "2026-08-28T07:00:00Z",
-   "outlet": "Newswire",
-   "method": "news search (no newsroom found)",
    "first_seen": null
   },
   {
@@ -35452,14 +35930,14 @@
    "first_seen": null
   },
   {
-   "id": "496f138548570369",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Ltd. Announces Closing of Non-Brokered Private Placement - newswire.com",
-   "summary": "Lobe Sciences Ltd. Announces Closing of Non-Brokered Private Placement newswire.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYmRVUE9oZ3BiajI0YU5xSlhDU3U5MFZ5WHJfemlvbDNfMGJ1RDl4QzBFU2hCbUNnVl9WbGZEaWNSandjS2c5b3I4VXhuNjRUVDRfUHRtYXVsSHIwZFpZZV9ranRfdEU2TWJXQVVMQ0lQNDcxb1dHVFRDRVpXRGlzWDVYMzloSm11ZjRoUm5RQUpJbWdyOURTN3ZmUFJ4MFRrZ2ZaNG1sOUl4Xzl5QzA4NmdRSXNNb28wbkE2MHE1ODNGMV9QU296Vw?oc=5",
-   "published": "2026-08-20T07:00:00Z",
-   "outlet": "newswire.com",
-   "method": "news search (no newsroom found)",
+   "id": "cf2034d487bb81af",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Investor Presentation - Lobe Science",
+   "summary": "Investor Presentation Lobe Science",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BMHNlVEFPcnp2eVZHWDJNM2NoNlhiUzB4NVF4V0stOFV4bUJMbVN4NkVQRlExVjZGQTRkeWpUX2R5QkdrekZkWHVpVXZVS1BOUEROMGlYNkV5eWM2?oc=5",
+   "published": "2026-08-19T10:35:56Z",
+   "outlet": "Lobe Science",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -35606,6 +36084,17 @@
    "first_seen": null
   },
   {
+   "id": "a9b4e7e800b23764",
+   "company": "Sensorium Therapeutics",
+   "title": "Sensorium Therapeutics Announces SNTX-2643 Phase 1a Data to Be Presented at Psych Congress 2026 - Sensorium Therapeutics",
+   "summary": "Sensorium Therapeutics Announces SNTX-2643 Phase 1a Data to Be Presented at Psych Congress 2026 Sensorium Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMDF0T1BlUmJNS2tGTS1teHNiT0c3V05LSVpjVkdVN0tlUTdpUHV0NVBfNDJSVDJJbkM3Y291TDhGWXNNWVhRNHNVLWtIaUhkbXVoR1VQVXExdmFVbTFXRGFqQUpyc1VOR3pXWWNIN1djeDgxUWREMnFSV3E1dmNxdU1oQmVaZVppY0FjazVNMjR4QTNMWk84Tk1idmFhOHBoLUF1UlFRU1lHU0p2TlJRdjc0VHhsT2ZyRlAwV2VlUGJCeXd3?oc=5",
+   "published": "2026-08-19T07:00:00Z",
+   "outlet": "Sensorium Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "b83d976c49d0cb1d",
    "company": "Novartis",
    "title": "Analyst – Competitive Intelligence - Novartis",
@@ -35713,28 +36202,6 @@
    "published": "2026-08-18T07:00:00Z",
    "outlet": "Bloomberg Law News",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "464cb38342c86dc2",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Reports Third Quarter 2026 Financial Results - www.newswire.com",
-   "summary": "Lobe Sciences Reports Third Quarter 2026 Financial Results www.newswire.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTzNfSVJEUC1nV01idVhKUFB0Z3NaU1U5bjV0c01EVzBQcFViNFNvMW9ZRlJvc1NkNUlSY3lqcXFiZHRoWGl6TG9WRWRNblNLdlpmNU5aR0ptc3F6a2pDdlhuUHZxN1VlOGhrT2w0WXlTdlJiSWlRcC1GRHE2ZGhoeEZMTDdERHdwVExldzVlWXo1YmZVbDd3ZnRZSDVQWkR3dVJGVXBPTHBXTy1oNzNubzdVSWNjVVFp?oc=5",
-   "published": "2026-08-18T07:00:00Z",
-   "outlet": "www.newswire.com",
-   "method": "news search (no newsroom found)",
-   "first_seen": null
-  },
-  {
-   "id": "04eaea1bda3f38bf",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Reports Third Quarter 2026 Financial Results - newswire.com",
-   "summary": "Lobe Sciences Reports Third Quarter 2026 Financial Results newswire.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTzNfSVJEUC1nV01idVhKUFB0Z3NaU1U5bjV0c01EVzBQcFViNFNvMW9ZRlJvc1NkNUlSY3lqcXFiZHRoWGl6TG9WRWRNblNLdlpmNU5aR0ptc3F6a2pDdlhuUHZxN1VlOGhrT2w0WXlTdlJiSWlRcC1GRHE2ZGhoeEZMTDdERHdwVExldzVlWXo1YmZVbDd3ZnRZSDVQWkR3dVJGVXBPTHBXTy1oNzNubzdVSWNjVVFp?oc=5",
-   "published": "2026-08-18T07:00:00Z",
-   "outlet": "newswire.com",
-   "method": "news search (no newsroom found)",
    "first_seen": null
   },
   {
@@ -36882,28 +37349,6 @@
    "first_seen": null
   },
   {
-   "id": "99bbabda0de8c782",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Ltd. Announces Non-Brokered Private Placement - www.newswire.com",
-   "summary": "Lobe Sciences Ltd. Announces Non-Brokered Private Placement www.newswire.com",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTjlQSDB1ZC1udTA0bGNUZ1NXZjFyZ0lNMzJlUnhSYmh1UkM5Tkp0bFZYdjgxQjI0dDhjM3RBWkJhVm1mMndic1FLMkMxMTRueG91ZENsNVFnMDBuN0Y4emQzV0xpWEdSMk9BY1JTX1dtUUhHdkdkdGgzb1hMbnhXazdnTnNXWHJrOWppUHVIVGlhYTlsS2lOUmY1ZC1NdmNMa3hkWUhXazhNZW0xeFNhM2d6VGd1UXZHZXc?oc=5",
-   "published": "2026-08-12T07:00:00Z",
-   "outlet": "www.newswire.com",
-   "method": "news search (no newsroom found)",
-   "first_seen": null
-  },
-  {
-   "id": "e43712d2097bfe39",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Ltd. Announces Non-Brokered Private Placement - Newswire",
-   "summary": "Lobe Sciences Ltd. Announces Non-Brokered Private Placement Newswire",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTjlQSDB1ZC1udTA0bGNUZ1NXZjFyZ0lNMzJlUnhSYmh1UkM5Tkp0bFZYdjgxQjI0dDhjM3RBWkJhVm1mMndic1FLMkMxMTRueG91ZENsNVFnMDBuN0Y4emQzV0xpWEdSMk9BY1JTX1dtUUhHdkdkdGgzb1hMbnhXazdnTnNXWHJrOWppUHVIVGlhYTlsS2lOUmY1ZC1NdmNMa3hkWUhXazhNZW0xeFNhM2d6VGd1UXZHZXc?oc=5",
-   "published": "2026-08-12T07:00:00Z",
-   "outlet": "Newswire",
-   "method": "news search (no newsroom found)",
-   "first_seen": null
-  },
-  {
    "id": "fc156083b8b47f20",
    "company": "Alterity Therapeutics",
    "title": "Alterity’s ATH434 patent covers MSA treatment methods; Parkinson’s work remains future - Stock Titan",
@@ -37252,6 +37697,17 @@
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOUlEekplMmRxblNCczR3QzdoX0lJZHZLUEFDYl9IWUNrV3NlNVlpUHljSkZ4aElYQ1B3ZkVtZy1vMGNVTkZPMFA5T2Flc0ZVU2lkQ1A5TnA4MVREaXZuel9tb1JOaVprVUFDTzFYQVF0VnhqYzRESkNPSUlKNVpxSjNBVEhKRFd2NllEV2xCdEZpNHdfNWJKaWFobDdqYWFYd3V6RkVYanZobko3M3BaLVIydThlUQ?oc=5",
    "published": "2026-08-11T07:00:00Z",
    "outlet": "AC Immune SA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "bb26f5b278abf8ac",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Reports Second Quarter 2026 Financial Results and Provides Corporate Update - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Reports Second Quarter 2026 Financial Results and Provides Corporate Update LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTnRpYnAtb25qbnJSa2pRd2tUMDB4aWJka3F6VmtNQzZpaUhDXzBQOE1QN3oyN2NlVHg0ZUJoN3l3ZzhZWE5TMVBMSUNkZndvWExmdVRpZXpKc1J6U2dXNmlrNmZPaUkwX2pMaFE3OHRjcjdud2lnWEQyckJqVXFBZl85a1kxdTZmdEljOU82MmJpR0FYMG1vc1Qtd29sd096WmR1c3hRcjc3WDl3bWRkNzhLbnJHY2tTMV81VEpnRlVFMEQtRDFIWlBRNVNhUmM?oc=5",
+   "published": "2026-08-11T07:00:00Z",
+   "outlet": "LB Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -38147,13 +38603,13 @@
    "first_seen": null
   },
   {
-   "id": "777b89bde8611fd0",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Announces Results of Annual General and Special Meeting of Shareholders - newswire.com",
-   "summary": "Lobe Sciences Announces Results of Annual General and Special Meeting of Shareholders newswire.com",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa1p1bTlGdVlRZVFYNGZacnROT29yR2tZQzZQaDJxYVA0WEFPU21XVGFsT1ZXWXpJM1kxWTRoSHhwSmI0MDk1LWVma1I0cWRxZ1hXaXpSeGkxT1hyQ0tzU0hTNjNUMGx5U0I5NWNRYkhhVDRaYkttRXVNRGEtMENYNjVUamxhM3VJLWQxQXlBcVM2eU5za3lFUUxvVF9aNTZ4c21RbHdNakVvNXpLcWFPSU9yMzhUVWRlOElGY2cxZDFSMEhQQVVsZVphRkdZQmFRRTRHM3lJOWxGam9Q?oc=5",
+   "id": "4ad3e8cbb4050d53",
+   "company": "Prevail Therapeutics (Lilly)",
+   "title": "Eli Lilly Cuts Gaucher Disease Gene Therapy From Pipeline - GenomeWeb",
+   "summary": "Eli Lilly Cuts Gaucher Disease Gene Therapy From Pipeline GenomeWeb",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYmlqdjRSVFdXT0hmb2YtWTc3aXJIbHBPRXM2S0lrVDExbElXTEJqY3hjTlVYcG1MSU01eGRieDNiNnF1a1Y4ZTBHYnQxRDJHWjNpM09kQmVtRkhBZ1ZFR3RYTS0tcmMyRjR0VTZ6X3FvZkdwdFNaY0htR293dnhWcXF5ZENlLTI4TTZULVhESVUwT0tSSXRncw?oc=5",
    "published": "2026-08-05T07:00:00Z",
-   "outlet": "newswire.com",
+   "outlet": "GenomeWeb",
    "method": "news search (no newsroom found)",
    "first_seen": null
   },
@@ -38309,6 +38765,17 @@
    "published": "2026-08-04T07:00:00Z",
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "a10b8b915b4f0de6",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Reports Second Quarter 2026 Financial Results and Highlights Recent Corporate and Clinical Progress – Mon, 08/03/2026 - 07:00 - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Reports Second Quarter 2026 Financial Results and Highlights Recent Corporate and Clinical Progress – Mon, 08/03/2026 - 07:00 Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZ0pHc295ZGY5bDJpV1otX29HYlpGUWZISFBDc3VEX1dsb2dSR3B6bHUtZl8xNmJZNy0zUDduNjRiZ1V3TDZmRWRWNUdULXFxdENWcFJ1OTRZZWI5TU9Sck9CSmVsN0NxZ3lJa0lsRVNkcWVsYzkwdG9XLUtxSnFmc0FQN2txU0xYekE4OUo1cTl3NXc5NHdzMFdUMXQxRTljVmRVSTd4cU1ZOXVwd09jNGo1Y1V1V1oxZk1HU1ZZd0tEcDg?oc=5",
+   "published": "2026-08-04T00:56:33Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -39288,6 +39755,17 @@
    "published": "2026-07-29T07:00:00Z",
    "outlet": "Investing.com Nigeria",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "864d74af47f82bc0",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Announces $150 Million Private Placement - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Announces $150 Million Private Placement LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObGp0TUtpSmhwMlI4ZURPOGk5SnJlTHFMRjBVY0dTNWJQeE5iSGZ3RzJGVVpKQS1BUzl4dVRKYU5NaTRnR1J4OVZBRVBya01ld1RyZ2tjWmhDaHZFTzNMTGdES2RRTW9QZmQ3OTBiMEVITUJSS2kxZ3N3bGZ5ekEyY3ZzandHU214X0pmSlc4YWVINGVBX3ZBWUxzNDFHODA?oc=5",
+   "published": "2026-07-29T07:00:00Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -40608,6 +41086,17 @@
    "published": "2026-07-22T07:00:00Z",
    "outlet": "NeurologyLive",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "b7b3191665c81ece",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Announces Accelerated Timing of Topline Results from the Phase 3 NOVA-2 Trial of LB-102 in Schizophrenia - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Announces Accelerated Timing of Topline Results from the Phase 3 NOVA-2 Trial of LB-102 in Schizophrenia LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTnIwbUsybzljUWdPVUZrLVhyejRaZzBjY3RfazRWQTZqdy1DWFh6UWM5LUN3OERDbFhJWFRCWnprQzFpbFV1dDM2R2RmeGRCZU4xTVBSMWl5WWotUlFXeUVVZzJvSHlmeVlVYXZNZU9MQVhZQkhXdThHYUNPQ2M1MVRoc2t3bEtKelRxUDdLQ3ZpQTl2Tjd1RHVKZE1Gam05dnNLVzBIVzg3RU16bEhvV0JjQWI4T01HdE01NUNFUkpCQ2hWdGFiam95WllieDJOaXFTOG9UZFROS1BWS1NlM1hHMGhKVVN3N2x1cWFKLUlscVZUSVE?oc=5",
+   "published": "2026-07-22T07:00:00Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -42349,6 +42838,17 @@
    "first_seen": null
   },
   {
+   "id": "6c3377f25affb292",
+   "company": "Seaport Therapeutics",
+   "title": "SEAPORT THERAPEUTICS, INC. Amended and Restated Code of Business Conduct and Ethics - Seaport Therapeutics",
+   "summary": "SEAPORT THERAPEUTICS, INC. Amended and Restated Code of Business Conduct and Ethics Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTHlaZjNrdGJudGE5UFN5VVVMSWhCaDJuVzV5VWo3UXJ2eExmLXM2dEIxb2lGWFB0bjNDLXNxaThwYkhBcVJ6SENqVnlvVGV3di1ZWGNOZVI0NzRONXg5Q2YtY0pzYVNtOUl0UHNmYkx4c0hhNEJnSmpIbWxMSmJTeFRFb1lTQkw5?oc=5",
+   "published": "2026-07-14T11:50:06Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "ab87bc84257b6f72",
    "company": "Supernus",
    "title": "Supernus Celebrates Five-Year Anniversary of Qelbree® FDA Approval, Continuing to Deliver on Real-World Experience in ADHD - Supernus Pharmaceuticals",
@@ -42632,6 +43132,17 @@
    "published": "2026-07-10T07:00:00Z",
    "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "8d56d75b8ad13583",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Reports Inducement Grant to New Employee Under Nasdaq Listing Rule 5635(c)(4) - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Reports Inducement Grant to New Employee Under Nasdaq Listing Rule 5635(c)(4) LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQclRNNTE3TXh6eGFSQ29QVUczd3p0cTZPbmNQaTN2blA5WDBVQWoyWlBQRkxleUZLMnpWZzBTSEFJQjVvcVpQM3pFcGs1NnBtcWdWRzZ3R0lDNlp2NVV5U2NwSUM3VjVqaVdoNzhTX09Hd3o3OEtqVHM3R1JaZzAxOENIejQ5UDZ4bHowX1U4ZjdLWktxNi1hQ240bkk1Nnl4cVZsWTBNb0hFUTk2OFVVMm1EWmhtNmZRcVN4TVlJczhNLUxQX1JZM2VLeTdSM1U?oc=5",
+   "published": "2026-07-10T07:00:00Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -43534,6 +44045,17 @@
    "published": "2026-06-30T07:00:00Z",
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "7b41de7bc2b74786",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Appoints Christopher Zergebel as Senior Vice President, Clinical Operations - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Appoints Christopher Zergebel as Senior Vice President, Clinical Operations LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcVRxTFRYdmQyT3pYZ282bnFWWEh3TERsYjNKT1FzVXZVMUExWXVLYmEwalNzYl9SSEE4cTZkMGZMakM0a1JJQmZyYmdUWFM0NmhqNzlxUExsU1ZKbkNRQWhMb2xvdTNQQThpNkg4V2FJaXNHaUhGLWtQajlDd0JCT1hrYmFaOXdnVVNyUFhTZUNCVzh1RGFWWko2cExKNjJpLXc1ckN2emxKOUh1aUhWcVA4U0dEQXNLOTRZMXZ6bHBsTmYwYlpiWEdzWlBPZw?oc=5",
+   "published": "2026-06-30T07:00:00Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -44901,6 +45423,17 @@
    "first_seen": null
   },
   {
+   "id": "1cf7c0197b288f5f",
+   "company": "Seaport Therapeutics",
+   "title": "Analyst Coverage - Seaport Therapeutics",
+   "summary": "Analyst Coverage Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBoWGNPMTlxZEpSVzFQVVlkSXhyRU1ScE9WZkZzZk9yVFFrQW5lSTV0ZUZBQldKbjBIZXhwZWlsMXlzczdzV0RkdmlBMzZKTTZfRklFbUJKUGF0dWlxVmFMTDRBdDJYWDJXc1EySU4xRmhRMzVs?oc=5",
+   "published": "2026-06-16T16:45:01Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "fa22fed13dab5ce3",
    "company": "Seaport Therapeutics",
    "title": "Prediction of Human Pharmacokinetic Profiles of Glyph Platform Prodrugs Using Animal and Human Data via a Semi-mechanistic Pharmacokinetic Model",
@@ -45858,6 +46391,28 @@
    "first_seen": null
   },
   {
+   "id": "73b0127a7e1ebaaf",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Reports Positive Multiple-Ascending Dose Data from Phase 1 Proof-of-Concept Trial of GlyphAgo™ in Healthy Volunteers – Mon, 06/08/2026 - 07:00 - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Reports Positive Multiple-Ascending Dose Data from Phase 1 Proof-of-Concept Trial of GlyphAgo™ in Healthy Volunteers – Mon, 06/08/2026 - 07:00 Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWHlLN0RvLTZRUEUyV1JlSGFlcHNlTVhfeEt2U1J3SDA2X2Z4RDV3OERqMXExMEUzaXhnZFg5SWZORnNsc1JMNU5DSHp5cGhqVUVpTmRoWmJteWtCNlJkYlRZQ2M2Q25SWTM1Y0N6QWhhWDhuU2c0c1VnOWdFUFlfWFRUTzVkMmNOOTgxLTdVU1MyRzBsa2RRZXdMM2J3ckZmLXVzdVQyRWFYeUR4UW1KTGJGQW1jWFhNXzlSWjBJLWJ3YWt1aVpF?oc=5",
+   "published": "2026-06-08T07:00:00Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "aaab90760edc529a",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Reports First Quarter 2026 Financial Results and Highlights Recent Corporate and Clinical Progress - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Reports First Quarter 2026 Financial Results and Highlights Recent Corporate and Clinical Progress Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sVElRSUJnTDNKa25yZ0c1N3ljNkxfc1RBdVQ5QWotNnNVQ2szZDMxc2JwamtaVXA0T2RFRHM2WWFwdnROS0VhYkRWeEtqRnJNTF95RVJJVnE?oc=5",
+   "published": "2026-06-08T07:00:00Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "c412f42b876c2a3f",
    "company": "Rapport Therapeutics",
    "title": "Is Rapport Therapeutics (RAPP) Using RAP-219 To Redefine Its Broader Neuroscience Investment Narrative? - Yahoo Finance",
@@ -46223,6 +46778,17 @@
   {
    "id": "fa06e3b8f91dd782",
    "company": "Stada",
+   "title": "w w w . s t a d a . c o m - STADA",
+   "summary": "w w w . s t a d a . c o m STADA",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbG1JbmhWZzQtV281WlA5dnQzeTdER2ExOFdxSmhRYUppejNtdVUxVkwxY1dBNjVtdnY5UVVYSEhORV9ZcjMzcmx6MlJKM3c4RWZ2YW4zVUJac3diRnBUUjEzTU9RaGd2NEdQbmxDY0xtcXdBQjJRNkc5SXlWNnVUMXVQS3AtQ0Z2c2RybA?oc=5",
+   "published": "2026-06-02T13:30:24Z",
+   "outlet": "STADA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "2a3a85ccfdfb3a08",
+   "company": "Britannia Pharmaceuticals (Stada)",
    "title": "w w w . s t a d a . c o m - STADA",
    "summary": "w w w . s t a d a . c o m STADA",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbG1JbmhWZzQtV281WlA5dnQzeTdER2ExOFdxSmhRYUppejNtdVUxVkwxY1dBNjVtdnY5UVVYSEhORV9ZcjMzcmx6MlJKM3c4RWZ2YW4zVUJac3diRnBUUjEzTU9RaGd2NEdQbmxDY0xtcXdBQjJRNkc5SXlWNnVUMXVQS3AtQ0Z2c2RybA?oc=5",
@@ -46822,6 +47388,17 @@
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYNDFySEZubnlYVy1fRjBSUlI1UFktTmZvMmpDQ0xkdkFBUmp6WlhVdENjbkM3bWFXSkg0OXktWjY1dU5CVmx6aDNGZTRicDg?oc=5",
    "published": "2026-05-28T07:00:00Z",
    "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "a778e8abc96fa9c0",
+   "company": "Sensorium Therapeutics",
+   "title": "Sensorium Therapeutics to Present SNTX-2643 Mechanistic Data and Phase 1a Study Design at ASCP 2026 - Sensorium Therapeutics",
+   "summary": "Sensorium Therapeutics to Present SNTX-2643 Mechanistic Data and Phase 1a Study Design at ASCP 2026 Sensorium Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hVEhVaFFRTkNQSnF5REdXZVQyY2VyNURScWlWTVFVU1dfdHpOMHZEcER6V3VZTFl5TkZCbTNpVGZkY0tVRFhRN25mUWxqRzBXMGc?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Sensorium Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -47926,6 +48503,17 @@
    "first_seen": null
   },
   {
+   "id": "314f79981b1b61a7",
+   "company": "Seaport Therapeutics",
+   "title": "Expanded Access Policy - Seaport Therapeutics",
+   "summary": "Expanded Access Policy Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ncmRQbWRKci0zNndKWjZRaFAwNnkydTBzbzRxOVhFOUllWHlaRnRxRHlISDExN1ZFR21kQnpUd2d3eHlIQjhPVG96R0J1NGg4V2N0WW9iQTQ?oc=5",
+   "published": "2026-05-20T15:26:08Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "2ff82755bdb80bfb",
    "company": "Annovis Bio",
    "title": "Annovis Announces Pricing of $15.0 Million Public Offering of Common Stock and Accompanying Warrants - Annovis Bio",
@@ -48088,6 +48676,17 @@
    "published": "2026-05-19T07:00:00Z",
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "68bede66a400b6ad",
+   "company": "Vertero",
+   "title": "Vertero Advances into Phase 1b Study with VT-5006 for the Treatment of Parkinson’s Disease - Vertero Therapeutics",
+   "summary": "Vertero Advances into Phase 1b Study with VT-5006 for the Treatment of Parkinson’s Disease Vertero Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZG9GRnNJVWtIbzFFaWw0eXJOS0ZrMENHbmlkbFE4VVFLWjlSREFEa2RHODIzVVZwQy02Y3pxV0RETHNXdjFYUzBNTzNqbGVOa1NmbUdZb0ZXREI1WFNVNHFDQ3hjS3Fla29GTUpsWHI5MDl1T29TZ29PT2ZvWUYwWEU4aDFNYUVOZFR2SVgxczdRRVdKRDRyeURBNWVtZUFZZFljd0VtaGtpemRmVVVfWm5CdEI?oc=5",
+   "published": "2026-05-19T07:00:00Z",
+   "outlet": "Vertero Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -48385,6 +48984,17 @@
    "published": "2026-05-15T06:47:07Z",
    "outlet": "Being Patient",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "2966431c6eb22c69",
+   "company": "Seaport Therapeutics",
+   "title": "0001193125-26-178716 - Seaport Therapeutics",
+   "summary": "0001193125-26-178716 Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMU1fcXQ2UmxqaW5GVU9pdnUza3lkREJ5Q3lQVXBlTm9nc0hCYy16Xy1kei1jSnNMcWJjNXp4czBqVHpBdGpiRWtYNXZfdndGUlJHVV8yc0hlbFpjN1RORktpNDZqR3VqQTRqTjN4Q2VtUTBiTFZtNGFuQlE3bzdjQUR2a0NreFk?oc=5",
+   "published": "2026-05-15T04:47:30Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -49400,6 +50010,28 @@
    "first_seen": null
   },
   {
+   "id": "769485e9652d860c",
+   "company": "Seaport Therapeutics",
+   "title": "Form 3 for General Atlantic LP filed 05/06/2026 - Seaport Therapeutics",
+   "summary": "Form 3 for General Atlantic LP filed 05/06/2026 Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZVdYZXdjR0hUMEVQN0UtaE1XdW43c0JySVJDNzZDVGdIYk9Ub1pBTEFrN0FIZ29iR0lTXzJacE56VHJfZi1qenZvMGttTHhVZndnbjh0ZjRZWDZhcFpieVdUWFdiZjlZTGZRaG5YQmVHTGQ1UnlVQWxxU0hsWEh1bDZfc3VSVGtG?oc=5",
+   "published": "2026-05-06T07:00:00Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "b4226883415b00f9",
+   "company": "Seaport Therapeutics",
+   "title": "Form 3 for GAP Coinvestments CDA LP filed 05/06/2026 - Seaport Therapeutics",
+   "summary": "Form 3 for GAP Coinvestments CDA LP filed 05/06/2026 Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYVp6a1BkRzhjalEtR1MtT2hCT09wOHZfVkxoenRPUVVHeV9wdktIbEM0SGNqTjNlV01SSzAwMTZZTnlVRHdKdUNyVGpEam5GbkIyekd1QXJGakswUjRERXhaX2RaTVg3akRtZ3ZLUC1OejVPcW5RRDZ0MGZDYnhEclRaUjBIRER3?oc=5",
+   "published": "2026-05-06T07:00:00Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "c23601667e78561e",
    "company": "Supernus",
    "title": "Supernus Announces First Quarter 2026 Financial Results - Supernus Pharmaceuticals",
@@ -49807,6 +50439,17 @@
    "first_seen": null
   },
   {
+   "id": "8103d322081d4851",
+   "company": "Seaport Therapeutics",
+   "title": "Contact Us - Seaport Therapeutics",
+   "summary": "Contact Us Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBtUWFtdXRPcGc2TXc3OGVZNWI3LVlpUU9XWEwyalI2Q2xfWjBUcnVaUEdNOFFnNW1SVktIQl9RNGNJcEFxaXhObHZIbXItSnQ0XzFyRUU2eTBwS0ZFdDR4dzhJeW1pUQ?oc=5",
+   "published": "2026-05-04T02:07:48Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "ea1f1ead53c98f20",
    "company": "Arvinas",
    "title": "How The Arvinas (ARVN) Story Is Shifting With Vepdeg And ARV-102 Milestones - Yahoo Finance",
@@ -49825,6 +50468,127 @@
    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNRGFZUjBScS1wMDlOdHVERWpLX3ZJczRlQWxlaHhoaERxQXdHV0dRYk1xTUFxOFh1cm1PTko1Z3AxbXpjOWpQaldxOUw3TGk2enIxMklPNXROaGZVNzE4Sk4yZHJjcVZmcXBDNUowSVA1NzRKNjVjck1hd3ctdjdXRFA0QWRJaG91UkNIckVFMFdDeWVpZWxqbmhremhBdUNoZENvdk5rcWlFMDdoQ3MtWGt6TllzR1F5bTRKeFJrRGNKck5lSDBsTm9LS2xfd0Z0UnowVTVGN21WVGFYX19Od01hZThKSEdKVjZMdjQwMVFGenh0S1V5T19LQkJpR25TcjBYeThPWTU3a1lwMDRtMnZpcEhQbkZO?oc=5",
    "published": "2026-05-03T07:00:00Z",
    "outlet": "Spinogenix",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "77de483a7dd1092d",
+   "company": "Seaport Therapeutics",
+   "title": "News - Seaport Therapeutics",
+   "summary": "News Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5KR3BnTG1xalpFdTdSSjJtYUVNV0pvbWVvcW5Wd3BSZGVzT0ROLTd2OHpnNlhjcDVsYV9xM2V6algzTkh2WTJqNzM1blQ?oc=5",
+   "published": "2026-05-03T03:54:24Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "4d0170329467e49d",
+   "company": "Seaport Therapeutics",
+   "title": "Committee Composition - Seaport Therapeutics",
+   "summary": "Committee Composition Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZNFF6RGkxYmFwN0d5QlBmdXZCV3VmRDk1QWxSOUdIN1Q0STN1Z0Y0NVFBQmxXV3NqUk5vcE9uZ0hSeXVmSnZ0VXRRbnZIRkhET3MyenZWSm5FWTZfRXhtWVdRaGhsQ0QyZDMtRU1vQlNac3dZT3Z1RWNiem9Ydmc?oc=5",
+   "published": "2026-05-01T18:24:28Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "48d4c6e44bd5c522",
+   "company": "Seaport Therapeutics",
+   "title": "Stock Quote & Chart - Seaport Therapeutics",
+   "summary": "Stock Quote & Chart Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wSlAwVjEzMEZPRTl6V1VjN1pXZEp2RkVqdWhqRC16X3BVZW1BYi1MRzZ2WDA4WWxrYkk5RzVaZGNSbGtWOXVDd0F2RXJhd3FQbjgxdVptMThuVDdweXBXcWVqNm0xMk5ZU2tMdTBfaklsYWdPTEE?oc=5",
+   "published": "2026-05-01T18:04:24Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "f4defbc0d5113644",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics presents at Oppenheimer Private Life Sciences Company Showcase 2025 - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics presents at Oppenheimer Private Life Sciences Company Showcase 2025 Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOaXJpenVVRW1NNC0xWVlEbTJRWlN5bjFiaFFLNFZoRXdUcDlvZDlFUzREMFJ6eHRsRFQ1V3lTRHdYY1k2dGZ2aGdXZ044Yk5RRE45NmlxS1dLSzd5TG8xaHRualk5cGJPQjUwSm5uc1c5MlJWOWNLSWotN3FaOV9FaXBOWFVscTRxekd5LTJrRHpQM2dBWl84ZWpVNTVMTTBySktKZEFOTEtodFAzMDZDeE1lcEE2dVUtRFBtRFdGbUpJZw?oc=5",
+   "published": "2026-05-01T17:34:27Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "d3c5047cbed61e6d",
+   "company": "Seaport Therapeutics",
+   "title": "Corporate Governance - Seaport Therapeutics",
+   "summary": "Corporate Governance Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5Z0RjbnVzYXU4ODJvZHVOQ1FJWGxER01xNG0xdi1mZG5zYzlfZ055aGlacG9LWDhackY3MkxKREJPVVQ1VWtzSU55MWM3U1h3Q0drVjAwVWg3ZmJnRzVxd2wtdWR6eW1hZUtiY3EtdjR6UW1PX3AxZDN2cw?oc=5",
+   "published": "2026-05-01T17:28:52Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "8a8ca850969610f0",
+   "company": "Seaport Therapeutics",
+   "title": "Investor Relations - Seaport Therapeutics",
+   "summary": "Investor Relations Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA5akU5VFhaVUUtQTU4R3VTRWR6Q04yVHZjVGdBdlVSR1M4OHBsMng5aXh2RXlBOWh3MVlMY252UDJBaDRfa01R?oc=5",
+   "published": "2026-05-01T16:12:46Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "24846574e8da7fc2",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Announces Positive Proof of Concept Topline Results from Ongoing Phase 1 Trial of GlyphAgo™ in Healthy Volunteers – Thu, 04/02/2026 - 08:00 - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Announces Positive Proof of Concept Topline Results from Ongoing Phase 1 Trial of GlyphAgo™ in Healthy Volunteers – Thu, 04/02/2026 - 08:00 Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRUdvSlhvSUZ6REFYSm9RUU5lNGFKNWF6cjBhOE5Rc1V0NVZjQjR0MWFCSnhSYTNfaFBRc3VNdnBnVV92cFJyUVpPLW1BLUk2QUgxRVBaMnhrZDBCbi1XanFSQWJTdWxXbUF3R3REeTNtWVdTeHhMcjZOTzRyRDZtQWFkc2ZPaW9XQ0N6OXNndGFXS1ZTZ1pQT2RBOHg3ZGV1Rm5QSXBxcDNUdUtYSGxGQVQtSmk3LXZqTE5HdHRQNko5UUwxX09v?oc=5",
+   "published": "2026-05-01T16:06:43Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "61daf301f21f4128",
+   "company": "Seaport Therapeutics",
+   "title": "Presentations - Seaport Therapeutics",
+   "summary": "Presentations Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qMWUzZDBtcnZEMUhYS2NSUWNFQktxNTFLYXg2MG5jMWJUX21MSFZ2ZzFnSnBsbGY2dmpwQVk3dVFWUW9YdHEzSnNWRHU2dlg5ai1UQVRvSVZ5cGhrNnd0dG5Wb0RETUpD?oc=5",
+   "published": "2026-05-01T12:03:11Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "1786f2d47dfc7cda",
+   "company": "Seaport Therapeutics",
+   "title": "SEC Filings - Seaport Therapeutics",
+   "summary": "SEC Filings Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1wOXRHZHBJSWVGX0J5clQ5cnhxbVEyZVNMUmVWTWZKQS16bFBGU2k2SWNLNnJxcWRxcW1wOXg0OTM4cFVoRDhhc1VNcTVfRy1jNXctZHphVjhCT2hxMFlTWVNXdlFqZFpreTRwZzJDc0dQU2M?oc=5",
+   "published": "2026-05-01T12:03:11Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "44275aac0b244c32",
+   "company": "Seaport Therapeutics",
+   "title": "Research - Seaport Therapeutics",
+   "summary": "Research Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9NMjJBdUZhOGVLclN4blRfd1Q0UmFzNFp6dEZWSUdpeWlzeGw4R0ZoTzdsMmN4My1TUnYtd3NiTjkwbDRzRmc?oc=5",
+   "published": "2026-05-01T10:10:03Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "9d96d0c82089b7d7",
+   "company": "Seaport Therapeutics",
+   "title": "News Releases - Seaport Therapeutics",
+   "summary": "News Releases Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DWGxxWWdzaUdHVjRaeGFienpnV1pUTjl5TDhjVXZBbWZ4c3VYRHoyQk1aLUJ2YTZ4UXA2TzZqWFZnNFpVdF9BbC1jZERjRmxmdXlEN0tzdmRmZUREY21xYlF1MTkzZy1s?oc=5",
+   "published": "2026-05-01T09:33:11Z",
+   "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -50144,6 +50908,28 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTW9TYVFXN05hSjV0WEdEV3ktd3h2MUJQTU1WZ2RySTV5dGY2LUZyT3gyRWJ3NXhtNjJla3RPSFpWUkVtdF9EczVmdGR0Y1hGY0FtS3dZRGRmamlualBDVVdsQUlPaEpzT3gxbFlBV3E2bGhFTWNELWVjZ0ZqMndMbmhvSVRmclNPWHVMcWxNaVozUQ?oc=5",
    "published": "2026-04-30T07:00:00Z",
    "outlet": "NeuroDerm Ltd.",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "b419eb9650f855e7",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Announces Pricing of Upsized Initial Public Offering - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Announces Pricing of Upsized Initial Public Offering Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRGl0X1c0RkxJd0dobFh2Qm52Q3h4UTJHX0JJbWJxMXJaU1ZwN1pKdFRDaXFES3lnSHczUlREY2xEMzdMNVVDQk1hODBmcjZXZV9kOEZHU3RJS1J1emMtNFNtTHR4Zm1BZHQ2Q3k1eVUzNE5odk05SERfQTR6NXBYVGNIVlFONXNPaGI4dzJvTEdZRzA4N1MwWGctSlUtTDdQdzJFdEJNdDNqQlJsTkl3?oc=5",
+   "published": "2026-04-30T07:00:00Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "e3021ccd741c8cfa",
+   "company": "Seaport Therapeutics",
+   "title": "Terms of Use - Seaport Therapeutics",
+   "summary": "Terms of Use Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1paVlVUnBKbS1ZRkgxMm9LeWZsVUVjbVozWFVnVTZoVjhYeVoyR0oyc2N4b0RyaTlHWGx0eXl6SVhrR2FiNmlSTWVldw?oc=5",
+   "published": "2026-04-30T07:00:00Z",
+   "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -50698,6 +51484,17 @@
    "first_seen": null
   },
   {
+   "id": "62953424addbc841",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Adds Intra-Cellular Therapies Founder and CEO, Dr. Sharon Mates, to its Board of Directors - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Adds Intra-Cellular Therapies Founder and CEO, Dr. Sharon Mates, to its Board of Directors Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVmdWTXdwV2xhdDlYSXlCSWlPVjNRZm1hRTk5eFQyN1d1dVBXekk3QzBaNGkwVkVWN0Y1VG5ObW5la0xsS0NFcmZBMkdLbFptQmNLT05Ic3J1WXo3c3FJYmE5SFJyZGpjblc5QmZramoxSVhVWDhvVEw5VWZVdmV6UjdaZkZsTEQ3TTJKSVMxRFdQODJrWG5RM1RpcFg2dk9uUFNucmwxb05XM1NBc013b3FlY0xUNGpHd0R0X25HQzA2c2VtVVhUTVhoWEhfQzU5MXVFYUp4d2tsd0FpVXc?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "4ac3732fb2a0cdad",
    "company": "S.Biomedics",
    "title": "S.Biomedics Partners with Parexel for Simultaneous U.S.-Japan Clinical Trials of Parkinson's Cell Therapy - finance.biggo.com",
@@ -50962,17 +51759,6 @@
    "first_seen": null
   },
   {
-   "id": "52dda8acdb1b1857",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Ltd. Comments on White House Executive Order Supporting Drug Development for Neurological and Mental Health Disorders - Newswire",
-   "summary": "Lobe Sciences Ltd. Comments on White House Executive Order Supporting Drug Development for Neurological and Mental Health Disorders Newswire",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUXlTWGo3X0hsVy1PdFZ5d2xqMEFybW0zQXRMdHFlZFBpRldUMkpGeklnSE1SeWxHVndBYnFsRzI2MVhLWVZjVHhVbi1kT1FJckVjRmFzMWV4N1ZGWXhQbXNEaDJkczhlWEtHemMwWGRKNGlJbFpmZXF1MU1HN2t0Rl9yOHlOYkhUY0JNWVlsRWtLUGpvRzVQYVVXaWwwQXZ1dHo4a1EtM1pENkxfVFNqNkUzRm4wXzVOZjRSa3ZBVlMzM1JYWTR5RDhJUFhEQzd3d2N2clBYMGJKWjdTcEY5Qzgxdw?oc=5",
-   "published": "2026-04-23T07:00:00Z",
-   "outlet": "Newswire",
-   "method": "news search (no newsroom found)",
-   "first_seen": null
-  },
-  {
    "id": "ef6e3d5a3d27d613",
    "company": "Arvinas",
    "title": "Safety, Pharmacokinetics, and Pharmacodynamics of Multiple Doses of ARV-102, a PROTAC LRRK2 Degrader, in Participants With Parkinson's Disease - Arvinas",
@@ -51171,6 +51957,17 @@
    "first_seen": null
   },
   {
+   "id": "8fe597d4483fd079",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Announces Publication in JAMA Psychiatry of Results from Phase 2 NOVA-1 Trial of LB-102 in Schizophrenia - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Announces Publication in JAMA Psychiatry of Results from Phase 2 NOVA-1 Trial of LB-102 in Schizophrenia LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOQkp0OWtUcnNJQkE3dXpkNGJFSUZIcHhuN1BWQ1FiVmZsa1JhT3ZOT0Y4SmFwZlQyeTVSVldvWWxRYjdjTjlEWHZRT3BZaWZWU2JsVmt0T3pYeG90SXN6em9ZN0h2TW5XVWxtSmZuc3kwOGl2d0g0TzBSM05FbFhtUzhmel9GSW5seW1PSHVFblhRYlNreGVrNjRJY1ZYOHB2bHRqUGYtX3V6SW1GV1NJVmFzZFdIX19IdUxYV213OFZGdTBCY2VWNmhNSWFZZ3ZjR3pEZWRVOTQ1T2k1SVcxNG81LV9UejlTcFU4YWlyeHdONlBiMnc?oc=5",
+   "published": "2026-04-22T07:00:00Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "ce236e9902104d2d",
    "company": "Protagenic Therapeutics",
    "title": "The Science Behind TCAP - Protagenic Therapeutics",
@@ -51267,17 +52064,6 @@
    "published": "2026-04-21T07:00:00Z",
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "0e0ccf7a8658ebe6",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Ltd. Engages Massive Intelligence Pty Ltd for Investor Relations and Corporate Communications Services - Newswire",
-   "summary": "Lobe Sciences Ltd. Engages Massive Intelligence Pty Ltd for Investor Relations and Corporate Communications Services Newswire",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc3NFcy1qaEFLaEpWMnNncWpKd0d5bWhDX0Y5VlphVXVhS3hTaGp4TXp3U3B0bXdraHBKQ1BPRDh2ZEZnODJ0NHZRNXFCLWlxbnpjUmFqWE4tQjIwWUVXUGMwVXFONG1lVDkxUFBDZTJDaHJkM3RxNHNtTGpWY09RNDJTeV9nLVFSbUtyOG9rMTdXYjdLbEZpYzZiNURrVnhERGpGT291cUQ3NkNVLWlOWjl5MXpVQXdTcUE1T0ZCZmtIQW1SNE1aMjhteU13aWZmU1JxMVNOeWMzX2lnQ0V2cVpJU0Y?oc=5",
-   "published": "2026-04-21T07:00:00Z",
-   "outlet": "Newswire",
-   "method": "news search (no newsroom found)",
    "first_seen": null
   },
   {
@@ -51413,6 +52199,17 @@
    "first_seen": null
   },
   {
+   "id": "c13c71afa2797c53",
+   "company": "Unixell",
+   "title": "上海跃赛生物科技有限公司 - 跃赛生物",
+   "summary": "上海跃赛生物科技有限公司 跃赛生物",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCYWNJVFlXWjFfUTdJaEVUemd0N2VQSHF2MVZsT1BLUFBRR2Z5NHB3RmFtZTRITDN1Z1ZlbFFZVnBpeXBuaUpWd0NSRUFEcW9GellvU1JtcGJDb0MyRHFmRXFScks4UmNia3RF?oc=5",
+   "published": "2026-04-20T07:00:00Z",
+   "outlet": "跃赛生物",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "7f3bdc519b262117",
    "company": "Unixell",
    "title": "Chinese drug makers take on Western dominance in US$16 billion Parkinson’s race - South China Morning Post",
@@ -51542,6 +52339,17 @@
    "published": "2026-04-16T07:00:00Z",
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "008997625dbaaed5",
+   "company": "Oryon Cell Therapies",
+   "title": "Oryon Cell Therapies Appoints Burkhard Blank, M.D., as Chief Medical Officer",
+   "summary": "",
+   "link": "https://oryoncelltherapies.com/oryon-cell-therapies-appoints-burkhard-blank-m-d-as-chief-medical-officer/",
+   "published": "2026-04-15T12:00:47Z",
+   "outlet": "",
+   "method": "rss (configured)",
    "first_seen": null
   },
   {
@@ -51685,6 +52493,17 @@
    "published": "2026-04-14T16:55:18Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "a29310932c291d18",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Press Releases - Lobe Science",
+   "summary": "Press Releases Lobe Science",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LdmJHRUtrb2Njb3FlR0NsenlCOUE0LVdlUjdvWDMyVWVENzMyam04YVE5dTB5eDBDRW9LUnNDQnRZSk1nUkZuWHc2NERtcUtsdGNV?oc=5",
+   "published": "2026-04-14T07:18:55Z",
+   "outlet": "Lobe Science",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -51853,6 +52672,17 @@
    "first_seen": null
   },
   {
+   "id": "bdd551a363ae4e49",
+   "company": "Britannia Pharmaceuticals (Stada)",
+   "title": "World Parkinson's Day 2026 - STADA",
+   "summary": "World Parkinson's Day 2026 STADA",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1YV0pKM09xWF9wbEw4ZzdCcmZHYTFhci1ORzlyWUhMaFhOWndsa0tYY2pGdEl2QzlvMjVRMnRVQlpQNDU3U0E2T0hwV293UmhGemFWbjhpdFo5Yms4UnFyR2ZHSl82UQ?oc=5",
+   "published": "2026-04-11T16:55:19Z",
+   "outlet": "STADA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "00766fa192d25db9",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Eric So | Board Member - Helus Pharma",
@@ -51866,6 +52696,17 @@
   {
    "id": "649f8052ddcedecb",
    "company": "Stada",
+   "title": "Understanding Parkinson's disease - STADA",
+   "summary": "Understanding Parkinson's disease STADA",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CSXNoSy1WQmk3QWg0VUoydjNnSE94TVJ0dXdESktCVUc0M0FZSVhMekN4UlZ6UXRGZXhEOGtRRkJDOE1XNVhONm5zdzRhV19oSFR0VnFXdzRTbFJPTTBMV0RpcjZtZlpqaG83WFRqYw?oc=5",
+   "published": "2026-04-11T07:00:00Z",
+   "outlet": "STADA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "8ba534638fd520c3",
+   "company": "Britannia Pharmaceuticals (Stada)",
    "title": "Understanding Parkinson's disease - STADA",
    "summary": "Understanding Parkinson's disease STADA",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9CSXNoSy1WQmk3QWg0VUoydjNnSE94TVJ0dXdESktCVUc0M0FZSVhMekN4UlZ6UXRGZXhEOGtRRkJDOE1XNVhONm5zdzRhV19oSFR0VnFXdzRTbFJPTTBMV0RpcjZtZlpqaG83WFRqYw?oc=5",
@@ -52015,6 +52856,17 @@
    "published": "2026-04-10T07:00:00Z",
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "947faa421b5ca29d",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics and Monash Institute of Pharmaceutical Sciences Awarded up to $15 Million from ARPA‑H to Advance Seaport’s GlyphCele, the First Oral Therapeutic Designed to Restore Gut Lymphatic Function – Seaport Therapeutics - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics and Monash Institute of Pharmaceutical Sciences Awarded up to $15 Million from ARPA‑H to Advance Seaport’s GlyphCele, the First Oral Therapeutic Designed to Restore Gut Lymphatic Function – Seaport Therapeutics Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPblFaclA5VXFmLUpQRW8yUm9ncE9rTHA5eFdPSXc2VTh5dnN1X1EzSTNGQURfYXhoVm9MMWlVbjBXa3I5eXFvV1B4X0FMWGVBYS02TzZWS2M5YmdEYXBFaHZfOUV0RjlUakhlWGtfZmd2S1ExZXlqSzBOUmhUaXVqSWxPYS1JdDRrb2V0cy1BdFlRYVNEZWdhUjNKT3BlS0h4WGZBQUdMLW9PUWdzOFlIeWRfZ3hTWFhKajg1a09rT0JQM2NYMGtaeHJrWmVMRk50N015TTdWVnRjVVVXTjNNS0c3VV92VE1DTnMzNUxjT0QzRTctX0stQ1dlM2NObmk2THlYcmd6Q1Jzc3ZPanJaU1Y5NlZ3TThXYXRUbkR3YlNEWkdsQWdfaW0xYWtackV2amU3SlI0Nnc0Y1NyLUI4?oc=5",
+   "published": "2026-04-10T05:40:10Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -52180,6 +53032,17 @@
    "published": "2026-04-07T12:00:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "50ab5dfb8ee45674",
+   "company": "LB Pharmaceuticals",
+   "title": "Homepage - LB Pharmaceuticals - LB Pharmaceuticals",
+   "summary": "Homepage - LB Pharmaceuticals LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiOEFVX3lxTFBKYnJGT2tmcklNdjcybGdCejEzQzNhU2pxUnZFeVBQQWxLM2xSbk1wOEhobTZRMjFi?oc=5",
+   "published": "2026-04-07T11:02:58Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -52488,6 +53351,17 @@
    "published": "2026-04-02T07:00:00Z",
    "outlet": "citybiz",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "43eeeaf201c9cd74",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Announces Positive Proof of Concept Topline Results from Ongoing Phase 1 Trial of GlyphAgo™ in Healthy Volunteers – Seaport Therapeutics - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Announces Positive Proof of Concept Topline Results from Ongoing Phase 1 Trial of GlyphAgo™ in Healthy Volunteers – Seaport Therapeutics Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYXpHWGNPWXJ0dnh3OThBMHlVbGg4NkpxRm5FblVyWklBVHV3VUhwdm1YWXg1eXo0SlZoVWZvNlR1TmNJY3BDV3ZNTkZZZUxBUDZrM3Jzd3BmRFNzczlMZHdYQTBwNDM0SE5qS2Fyakd5ckZ3ZWZudUJzLVRuVWY4UU52NHZKSGJOQVVaa0ZyR2FxYTc3bkFfMGs1R09HRXZnQzNXMHRkOHNQS3pvT2szS3daLUt4YmpwTGZKTl9KZjRjX0UwZmZUVVh0M18yTGJ2ZEtzM1c3d2JSQmxHWlU2WUphQThnS19nRVBlalhRQzkxcHM5N0VuRTRqZTlIWk0?oc=5",
+   "published": "2026-04-02T07:00:00Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -53503,6 +54377,17 @@
    "first_seen": null
   },
   {
+   "id": "893d5bda72205a1c",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Reports Fourth Quarter and Full Year 2025 Financial Results and Provides Corporate Update - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Reports Fourth Quarter and Full Year 2025 Financial Results and Provides Corporate Update LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORmNXMUZKM3BFMHRpWWw0eTdvSEQzdVpIaXBIV21LeEwzY3pQMDFJUzJyUnNNNXJkQkZfUEZpQWVXVEVUWGluWUpmVXpXMnRCZU12ejB3Tlh3VHA5Vk82SmdtajY1TmtDZTRiLTN5NE9MREZmdmVGRG14WkRHRHBPSy1sRi1uVTZrU3F5NTdvbndTVmRUNlJWQlhtSkloTjY4NnZ3bHl3Y25laURpWW5SVHMzVDg2V1Y0R1c3ZUZLeUtBSGs3YWFGWGFjZHJaUnFQenlYcnlfZ2dPRS1EOVlXQkdn?oc=5",
+   "published": "2026-03-26T07:00:00Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "eb64715d57fd0406",
    "company": "Denali Therapeutics",
    "title": "Product & Pipeline - Denali Therapeutics",
@@ -53610,6 +54495,28 @@
    "published": "2026-03-25T07:00:00Z",
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "aa823ff90db74e0a",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Initiates Pivotal Phase 3 Trial (NOVA-2) for LB-102 in Patients with Schizophrenia - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Initiates Pivotal Phase 3 Trial (NOVA-2) for LB-102 in Patients with Schizophrenia LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQ0lQT2F0MU83SE43dk9RMXNuMEc3UkdyWVBZYlAwTTcwLUgyaVpHSloxR2Y2WTc0YzZrYktKUDdvdVNTNWJRcjZxUHVjV0syY2hYc2pxV0FYbjZkcEJGcVg2YnFTQkEyUHFUYlhKMFRGNk1NaGlkYTIxcUhXUEFSR0J1NHJleXNTUUFxdE9GRURPLXdJb292eHlzcWY3dDFtR3YxSkh2aXNCNk5MR2FiMFNoTHB6U05oM0FFMnpPNG5ldkJ0TFN6SXNZSVp0ZnJydzE1b2NB?oc=5",
+   "published": "2026-03-25T07:00:00Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "6cdcddeeb9c5cd21",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Announces Science Translational Medicine Peer-Reviewed Publication Featuring GlyphAllo (SPT-300) as the First Triglyceride-Mimetic Prodrug to Achieve Therapeutically Relevant Drug Levels in Humans – Seaport Therapeutics - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Announces Science Translational Medicine Peer-Reviewed Publication Featuring GlyphAllo (SPT-300) as the First Triglyceride-Mimetic Prodrug to Achieve Therapeutically Relevant Drug Levels in Humans – Seaport Therapeutics Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPQlZSQXYwV2pzQXJwdzVpV2hTbHJ6Z0U5MHZ4N0tTRi1rUFdPOWs1TXNUYVR6NkZKX09JVVlUNVJacTg2LU9rUGJQU3VRdHZyeVdWNmVPbXVnUlF1eGl1eGc4dlAyMzVQaWh5OG1sNVFMSTU3VTRzVGJPY0RxZ0lwc1Y3N0d5N3MtUGRpV0dqLTd0NnNJU0ptZXB2S1BTS096MnRlODdsNUJaeVpIb2RBWjBPNnYycVJUanZlaGlKSnFDVnFaUXR6cHlIWHVqN2ljX29MYVVrdC04OFBYOUd2eWdYMVlhaTBueTJWZFBDY19uTFZHWVExUWVlV0YxbUdiaGo1bXk5NGJ3bncwbmxLWGc3ekdWWTMzOWFMc0hHV2hDQmlMXzhzR0ZEVWdyVUgzX1lpdUhLcURwbXl6MGlueWxhcVNJaXNybGJYaldEdkhZaDdVTXc?oc=5",
+   "published": "2026-03-25T07:00:00Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -53786,6 +54693,28 @@
    "published": "2026-03-23T12:00:31Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "6ab873b5b561265f",
+   "company": "Oryon Cell Therapies",
+   "title": "Oryon Cell Therapies Reports Phase 1b/2a Data Showing Sustained Motor Improvements in People with Parkinson’s Disease",
+   "summary": "",
+   "link": "https://oryoncelltherapies.com/oryon-cell-therapies-reports-phase-1b-2a-data/",
+   "published": "2026-03-23T09:01:11Z",
+   "outlet": "",
+   "method": "rss (configured)",
+   "first_seen": null
+  },
+  {
+   "id": "d5cc9cbf02e27b6e",
+   "company": "Oryon Cell Therapies",
+   "title": "Oryon Cell Therapies Emerges From Stealth Focusing on Autologous Neuron Replacement Therapies for Parkinson’s Disease and Other Neurodegenerative Disorders",
+   "summary": "",
+   "link": "https://oryoncelltherapies.com/oryon-cell-therapies-emerges-from-stealth/",
+   "published": "2026-03-23T09:00:09Z",
+   "outlet": "",
+   "method": "rss (configured)",
    "first_seen": null
   },
   {
@@ -54181,6 +55110,17 @@
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VXzFHcjlMQXVTWGo0OHRSNVBmcTFxQW5TdmpYSWhGVGhjaEh0WUpwLUttY2RYRnJQWGVWbWdhYWVQUjIwNjlBTy1lQTAxekR6enZQQnRJdW9KUmUzbVdDMDVldG1MeDBMSGh1LS1DZ211dw?oc=5",
    "published": "2026-03-18T07:00:00Z",
    "outlet": "AC Immune SA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "9384702ecb76d4e8",
+   "company": "Britannia Pharmaceuticals (Stada)",
+   "title": "Press Release: STADA’s Strong Growth Journey Continues in 2025 - STADA",
+   "summary": "Press Release: STADA’s Strong Growth Journey Continues in 2025 STADA",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU0Z3WnBVdDRqcEZKQkpRNXh0bkRwRGRvVEhlNHpHSDloOFNGMjlZdUxzS3J0NGRucnZpWHpkaG1xS2owOF9kT3hNeG4yWHlxaU51UnU4VXFLTHZ5RGtkTDFaaFhGSHhIcnk2R1RQRG9Hem56QmFFTjVNNGJTd1hnTy1OcTRieEEyaWlucDcwcnVEYWYzYmc?oc=5",
+   "published": "2026-03-18T07:00:00Z",
+   "outlet": "STADA",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -55197,6 +56137,17 @@
    "first_seen": null
   },
   {
+   "id": "e5d282c50010fd62",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Cynaptec Pharmaceuticals - Lobe Science",
+   "summary": "Cynaptec Pharmaceuticals Lobe Science",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE43d2YwUms5aVJNLWM5bktZeWxfZHgyTDBic0dfSUswRTJLbmpteGIyeDFfQUxhWWRkM0lodnlPSHl5YXp0YVE2OG45NGwyNGtDc2pKU213Y1FsZTM2MndzS2VZZmNjV0dhR1BOVl9mbnBxQQ?oc=5",
+   "published": "2026-03-03T02:51:48Z",
+   "outlet": "Lobe Science",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "1e7ada6e79375f92",
    "company": "Spinogenix",
    "title": "Justin Ichida, PhD - Spinogenix",
@@ -55670,6 +56621,17 @@
    "first_seen": null
   },
   {
+   "id": "3a85bceab3fa1ac8",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Investors - Lobe Science",
+   "summary": "Investors Lobe Science",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rQ0M0cmRTSW9SUTQydmtjRE9UYm1uOURJbFl0Q3BIZ1BKREpXaVZJWkhKTlNtM3VscTh3TDJnQzM3ZGlfQktEYjA4MA?oc=5",
+   "published": "2026-02-24T06:25:57Z",
+   "outlet": "Lobe Science",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "ea435278ac2f75c4",
    "company": "Reunion Neuroscience",
    "title": "U.S. FDA Grants Reunion Neuroscience’s Luvesilocin (RE104) Breakthrough Therapy Designation Status",
@@ -55901,6 +56863,17 @@
    "first_seen": null
   },
   {
+   "id": "8c7ca35f05526080",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Presents New Meta-Analysis Examining the Impact of Clinical Trial Design Factors on Placebo Response in Generalized Anxiety Disorder Trials – Seaport Therapeutics - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Presents New Meta-Analysis Examining the Impact of Clinical Trial Design Factors on Placebo Response in Generalized Anxiety Disorder Trials – Seaport Therapeutics Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNOEVMbkJfT3pock5Fd25ubkFKQVJiRDByQWNJWDh4UlBGWmJlV3p1UmhSSUY0cENRX0U5RVdkNGhfMFJrWkxGSjNXdXpRTzVlWkYyUUNZWUFnRXhmUzdGSFF2dzJtZ1JVT3FWRjRlTVh5ZzRkYy1HSEZqdklfTmlTTmMzRmlZTndlQ3UtUUhjaVZia29Pd3FKUmp3WnFOQXQ5Y1NEeVJHZkRlQTMwT3ZZRjRjNHc4UXJnUndDNXVJWmJuaXdiYklHRk02dzY5UUk2Y2U2OW5zSklQNnppRXp5VFRuZnBXYXljQkNFekRYTHVSeHU4bWluUkh4SnFjMjlGdVU2S0V1aGd0eUZNckJnOHI0dkFSaE9mLXVJeTN4aXd3Rkk?oc=5",
+   "published": "2026-02-20T08:00:00Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "78fc811fb478ee12",
    "company": "Spinogenix",
    "title": "Robert Weinreb, MD - Spinogenix",
@@ -55931,6 +56904,94 @@
    "published": "2026-02-19T11:00:39Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "ad32ff077ea392de",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Applied Lipid Technologies - Lobe Science",
+   "summary": "Applied Lipid Technologies Lobe Science",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBham5ILUs4ODhLbWY1dkRkZFhQbWw4X1d1S0k3bHJKbzVHcVkzT1JPMlQ3UFR1azlFWE91SmN1Z2ZqemxyVjh0dGliWktQYko2VWFfT05MZDZKbDdfRS1DVlZhTTUzLWtmNzJEczF2Q1B1VnZ6?oc=5",
+   "published": "2026-02-19T05:36:05Z",
+   "outlet": "Lobe Science",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "bfee4c7ddd264d0d",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Governance - Lobe Science",
+   "summary": "Governance Lobe Science",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lLVVIUXFOX1doTUVlUmpPeXFFa0g5QUNSQjQxaXJvQlhTblRhWVcwRjJhUm9NR0xYMXF6ZFJsS0x1cmlTSHdIUmszMng2dXM0TE9CMGVsaHEtQQ?oc=5",
+   "published": "2026-02-19T04:12:36Z",
+   "outlet": "Lobe Science",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "5af71795c2f7b0c2",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Our Pipeline - Lobe Science",
+   "summary": "Our Pipeline Lobe Science",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lbXlzWEViU3dtYzVFU2VOUktlMlF0QVZrUGplX2hQaGpoRzhZZnNHQ0g0T19rM2FGN0kybHl1aGp3ekk3VGd1elA1UXRjLVJNUmZVZWNR?oc=5",
+   "published": "2026-02-19T03:40:14Z",
+   "outlet": "Lobe Science",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "eb2e8cc3b9a63eb3",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Contact Us - Lobe Science",
+   "summary": "Contact Us Lobe Science",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE15cDY5U281VHVvMXZzTW82QTN3OVFrSlA3Wm1TdWo4b0VNMU5IQXRsOG03eWJyOFYxWEk2bGl4WXFOUjladk4zbA?oc=5",
+   "published": "2026-02-19T03:34:53Z",
+   "outlet": "Lobe Science",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "d8c8c106f2d6618d",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "About Us - Lobe Science",
+   "summary": "About Us Lobe Science",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE84SmNpQTZwNGFRM2V1ZG9iWE5lWUZyekxBV1FzNUs4bF9Na2tWTDR3Umt0TlhwTG9ZVTNNektqd2dSYy11Uk1oODFB?oc=5",
+   "published": "2026-02-19T03:16:39Z",
+   "outlet": "Lobe Science",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "8fbd41041770c6c3",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Our Development Platform - Lobe Science",
+   "summary": "Our Development Platform Lobe Science",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14SEd0bjFCSUU4VDZYSXdZZDFscE9odFJIS09jRGRPYzBFZm90VkZaTW1PRjV0bURDaU9uQUszT1RuLWRnYWh0aUpUTDA5YXp1akdoT09sMlA3WVMtT1RqZkF1Q0lCLVV6b2s0?oc=5",
+   "published": "2026-02-19T03:12:24Z",
+   "outlet": "Lobe Science",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "44a961fe3aa75cfa",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Our Companies - Lobe Science",
+   "summary": "Our Companies Lobe Science",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xLWpuRGZGdHBrQVVDZW04cXZvWGNnMEdtQXZrMVU4YzJnYmt6UVZHVmFOMkd4NHAwUC1WNzZ6Z013czZjS1pjSnlfUnA2UV8t?oc=5",
+   "published": "2026-02-19T03:06:19Z",
+   "outlet": "Lobe Science",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "e122d6da05d74b19",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Leadership - Lobe Science",
+   "summary": "Leadership Lobe Science",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2R0M3bURFSUNrc2NucXRWLTdWZmVYdlNiMTJHQWc5NHF6YXMybGtFMy0tSE52cGphU0ZldGxCNTQ5eDBkaW5jNVJZbG8tYjdqcEQwYVFsMU0?oc=5",
+   "published": "2026-02-19T03:02:28Z",
+   "outlet": "Lobe Science",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -56726,6 +57787,17 @@
    "first_seen": null
   },
   {
+   "id": "5d0b34cd2363ad0d",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Announces $100.0 Million Private Placement - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Announces $100.0 Million Private Placement LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVHFSWWRyNUJ0blJZb09TSjRSLTdvcUFDMXZuM1BFUzJZV2ViVU5teHNMSXVGSU1rV3dGel9ZVW1oMmdjNTJWVmY5YzVzZzQ5THc1VEE5M2NsT3JCTzlPNlFFTGNLQXlCTnJzTVBOdE5ZSDNqdERabHg5akJERmQzRDlpcHpGNDdQRVY0MllaZ2Z1TVVlV05CVUkyUFNSNGNSWmc?oc=5",
+   "published": "2026-02-05T08:00:00Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "210640d6bbe0e74b",
    "company": "Rapport Therapeutics",
    "title": "Expanded Access Policy - Rapport Therapeutics",
@@ -57100,6 +58172,17 @@
    "first_seen": null
   },
   {
+   "id": "677ec7a15850deff",
+   "company": "Britannia Pharmaceuticals (Stada)",
+   "title": "welcome to stada uk - STADA",
+   "summary": "welcome to stada uk STADA",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBYS0l3R2dOWGxGelpZcG9MeTR1cFhHNDRjRXBMNkZlQXpCdTVlamtrZlRCQlZFUGhkeG9PU3JIR3FpTFZmN1l5TVF3cXl2UG9ZUi1EQlRLQVFNMjRHYk9EdU5B?oc=5",
+   "published": "2026-01-28T22:30:59Z",
+   "outlet": "STADA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "18a2dcb01ca3f84f",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "HELP News Today | Why did Cybin stock go up today? $HELP - MarketBeat",
@@ -57265,6 +58348,17 @@
    "first_seen": null
   },
   {
+   "id": "2c1f0257380e76c7",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Initiates Phase 2 ILLUMINATE-1 Trial in Bipolar Depression, Expanding LB-102 Development Program - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Initiates Phase 2 ILLUMINATE-1 Trial in Bipolar Depression, Expanding LB-102 Development Program LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbDRkMmR1VzJBUElOR1NScnA2Q0RTNWszSXRXM29YblNSMkQ1aVgwWGRqRjNFYmJJYmppVkJOalk0cE5oWG96RUF4UjM0M3pFNUVLZUpHSGpSVHpwRU9td0JCeHFQeHZsTTdEbHJGbHRBTG1CdnlqNWVydEs5Y0RmX3ZHdU9QOUtfaUpGbmcyZ1BpZGMxc2N2UGJSNXpNTUtQMjkyd1hWMEJkMndHVXdMR2tJNVNPVHo2bTFVMWVNaGEzUW5IZlVQWGlkTUVtU3I4dXg4SW5uWWwyUENRUmlFQzljdndUaE1yTVE?oc=5",
+   "published": "2026-01-26T08:00:00Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "3e91c58219a28782",
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Assessing Ventyx Biosciences (VTYX) Valuation After Sharp Share Price Momentum And A High P/B Multiple - Yahoo Finance",
@@ -57383,6 +58477,17 @@
    "published": "2026-01-21T08:00:00Z",
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "2a02326049cca08c",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Appoints Minako Pazdera, J.D., Ph.D. as General Counsel - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Appoints Minako Pazdera, J.D., Ph.D. as General Counsel LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSkxua0RZMGFjblBYUWxWRVRETjNUVlZJY1lsZlhtd0FjVTJlOVNPWTBqdURLYlNPLTljVnNTQTBHRUhNZEhLUURxS1N2WTdlZnQ3NGp3Nkh2bjdBN0JUUHhWM3Rab2ZHay05RTVYNVdwVDNLR3N1SEYxVy1pN3hFRlNjYW9yODZZN3lWWWxMeXJIMjExX2RFMnRZWDlmZUs3c1p4WDZUT0JOWjJoMWJv?oc=5",
+   "published": "2026-01-21T08:00:00Z",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -57669,17 +58774,6 @@
    "published": "2026-01-14T08:00:00Z",
    "outlet": "Parkinson's News Today",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "b186576dfae0ef60",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Advances Governance and Capital Markets Expertise with Appointment of Mr. Nick Karakochuk to the Board of Directors - Investing News Network",
-   "summary": "Lobe Sciences Advances Governance and Capital Markets Expertise with Appointment of Mr. Nick Karakochuk to the Board of Directors Investing News Network",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZDFCVWRYUzVQWm83TFlkQVFrbmFSUWdiMjVhTzh1ZV9ad1VfLXB2TVlLbm5xdDVUZUZURER5Mnlfb0FPMDczUEYyLVBicmJ6bGFyM0xyUGNfbWZGS3E3RUplUnBldS1JcGptWm5RUkJqVmlFcXFzdmREM0xMQ2xoM3Rrbk1LVjRJSDVoYlRqS0J5Ykc2Q0JnaEpPeTd2bXVfOW9PMnJjMzBVTHBtMUZUclVsOG1NU3ZVdnc4WG1KV19HVlVSbmNLNWJJMkJ3T3NsT2o3ZG5VNWN1NnZLNnljczh5UEx3VkxuejVB?oc=5",
-   "published": "2026-01-13T08:00:00Z",
-   "outlet": "Investing News Network",
-   "method": "news search (no newsroom found)",
    "first_seen": null
   },
   {
@@ -58816,14 +59910,14 @@
    "first_seen": null
   },
   {
-   "id": "96dbcf381198ab79",
-   "company": "Cynaptec Pharmaceuticals",
-   "title": "Lobe Sciences Reports Fiscal 2025 Results and Highlights Strategic Transformation Following Leadership Transition - Investing News Network",
-   "summary": "Lobe Sciences Reports Fiscal 2025 Results and Highlights Strategic Transformation Following Leadership Transition Investing News Network",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRHgzeTc2R1dFSnhSeW85STZrWmdnbEhEaXpWWGZyaDdVU084Yk9ZY0R5dmRDTGgzeTZmZUdFajYyeGN5RWxuZHo5X1I1UURLM2pNRG5FdXV0S1lCcmlIZEw2aDhubnNnQ2dpRnRSQ1pqb3VlbmxBSm5VOXhSVGR4VUlsN3dWNG1oWlVNSzNnYlVLdmcxeXA4NnlWWGk2dWoyQ3BTNlVJblhlTTNGZlhKVmc3SHpqdU81RWwtcnNnYXNZLTJncTBiV2R2TWRja0lVUzNCUjhpVQ?oc=5",
+   "id": "318708100062efa0",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Strengthens Leadership Team with Key Appointments in Corporate Affairs and People & Culture - LB Pharmaceuticals",
+   "summary": "LB Pharmaceuticals Strengthens Leadership Team with Key Appointments in Corporate Affairs and People & Culture LB Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYkJabDZJSU9qQWFid2VobGJkeWlndWhHMkxFTng4akhsQXJRbnFHZUt6MzAwSXlicmtMYW1tRFZodjVCelFGaHREcEV2UUZIVG9YTzU3NW9HM2xhaDZ3QjZoWDdyR0s0RTNJb0VRRlR2ai11MVhFalkzN2RfZDNEVFhob2NoZ0xtMVF5V3NuRG1DNTh2WlRoWXpZX1ZQeDdaOHFGSks0VjFXRDNoMlY2bFVxTkxFU0toVFhiQ29KeXgtVHB4MXBPQU5oVkJDeEdtNklWOWVCSVh2S0RKVU1iOURB?oc=5",
    "published": "2026-01-06T08:00:00Z",
-   "outlet": "Investing News Network",
-   "method": "news search (no newsroom found)",
+   "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -59153,6 +60247,17 @@
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pVHlDRTFaM1VITExZUThGa29zRlZCVWtUNWp2blp2TkpkdHFCalEyWHhyeWlPSUpFeDFFeWU0aXB2aU1KZzBCcnBHc0hBMmpJZUx0SWVn?oc=5",
    "published": "2026-01-04T16:43:06Z",
    "outlet": "Lilly Trials",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "de5032bac8f23582",
+   "company": "Vertero",
+   "title": "info@vertero.com - Vertero Therapeutics",
+   "summary": "info@vertero.com Vertero Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1ZejFWdkhOMUVBdkUyQ2hRaDlZQm42c1dLd3FJTWZLcUU1RXBMZ1pGVmpkNDdXR0dHQ1c1MEoxSDM?oc=5",
+   "published": "2026-01-04T12:07:55Z",
+   "outlet": "Vertero Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -59795,6 +60900,17 @@
    "first_seen": null
   },
   {
+   "id": "ca884278e6406820",
+   "company": "Vertero",
+   "title": "Vertero Strengthens Board of Directors with Appointment of Independent Chair R. Scott Greer - Vertero Therapeutics",
+   "summary": "Vertero Strengthens Board of Directors with Appointment of Independent Chair R. Scott Greer Vertero Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0ducldmZjdJbVhUTEI1TEZUcWtMZXd3a2k0WlhQRFh1VkhxcmV6NXVLeWVSZTMxdVltZ1hucEtnMWF1VTRCSGdvUGRDYS1QbjRkODc1OGE0dGwzRnNEaHo0SVV6dXUyNjlmanFqWDhnU3NQdmpPdlNHU2ZLUC1Yc1dBbmdPWERaS3BEUXA3ZU1wbHR2TEtBLWtIUFlCVEtFTDlmTGJPU28tVlVkZDBiQVRNTVplUQ?oc=5",
+   "published": "2025-12-16T08:00:00Z",
+   "outlet": "Vertero Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "e10d89268c74e10e",
    "company": "Kenai Therapeutics",
    "title": "Kenai Therapeutics Announces First Patient Dosed in Phase 1 REPLACE™ Clinical Trial of Neuron Replacement Cell Therapy RNDP-001 for Idiopathic Parkinson’s Disease",
@@ -60004,6 +61120,17 @@
    "first_seen": null
   },
   {
+   "id": "ae26aa69b737435b",
+   "company": "Vertero",
+   "title": "Contact us - Vertero Therapeutics",
+   "summary": "Contact us Vertero Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1iQlpscjVYN1FRUi10ODdFM0Vpd1JoazJBZW9oS183bmFqc1hoVDlnR3dEUjNKVlBxX09jQ09TR0Q?oc=5",
+   "published": "2025-12-10T13:11:02Z",
+   "outlet": "Vertero Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "c2caf8077b79cb3e",
    "company": "Idorsia",
    "title": "Idorsia Insomnia Treatment Wins Prix Galien Bridges Award - Sleep Review",
@@ -60012,6 +61139,17 @@
    "published": "2025-12-10T08:00:00Z",
    "outlet": "Sleep Review",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "e32ef6e4b36579e5",
+   "company": "Vertero",
+   "title": "Vertero Establishes Scientific Advisory Board to Advance Innovation in Neurodegenerative Diseases - Vertero Therapeutics",
+   "summary": "Vertero Establishes Scientific Advisory Board to Advance Innovation in Neurodegenerative Diseases Vertero Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZm1NT09uN2R0TlhIUnlDcU5oc3U2d1l4X2ZZWmxsZm1Ya3B1dEVlV0pfNTVvbUx3SnRmclphNHNGZ091c1JtTEhadFpRSXZNZE1MNklUb090ZTd3d3JkSGF5YkNmaTNsNG9vaGUyNFplU2xoRGhOZTVhZWlEbXRSN3oyRDF6RzhkR3g3aVdFWUlxaGlzUXlPeG01Z205STd0TVhPU0pYTms3dnlvSGsxSG5CTXQwNFc0U2lfMTlGOA?oc=5",
+   "published": "2025-12-10T08:00:00Z",
+   "outlet": "Vertero Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -60210,6 +61348,17 @@
    "published": "2025-12-08T08:00:00Z",
    "outlet": "Longevity.Technology",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "70adf52994bb3336",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Presents Data Further Validating GlyphTM Platform’s Ability to Enhance Oral Bioavailability and Expand Therapeutic Reach – Seaport Therapeutics - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Presents Data Further Validating GlyphTM Platform’s Ability to Enhance Oral Bioavailability and Expand Therapeutic Reach – Seaport Therapeutics Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNcC1UNWdtV0s2X2VWcnRzNTFnUVJSemFHTG5LdnBhQ2tLWW1JZlh0aVllcUw1enQyel9pN2ZwcXFUNU1lQUw0U0xoN0tMNHFsWUtsMlRsdW56MTg2V3BUQVpYT3IyMlBRMjVvYzJMQW1JMW4zUjdjUEdYcUpkUzVwYVphS0tscFRlNkhLSlMyU3BoRFZrZ2U4cWFqbFVBbzJuN0k1LXJGX1N2MHVmNG1aWG1JUUIxQzZJX1hIdWN3ZWM4aS00QVJZQnB5OUpGUlNHTkxSVlVKdVdHbG8yZXhlTGw3RFJCbjVWU1lRZlYzMGxCQlp6YjRMeWs2bm51OW9XdkNPcl9Fbm8?oc=5",
+   "published": "2025-12-08T08:00:00Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   }
  ]

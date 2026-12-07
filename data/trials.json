@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T14:46:37Z",
- "sig": "e3c802458ca3636b2462a69fecd3d83304e50c6d",
+ "updated": "2026-12-07T15:52:51Z",
+ "sig": "597a8cee0fbe2aaa55a54d2e095da2dbfce540b9",
  "since": "2024-01-01",
  "trials": {
   "NCT02096601": {
@@ -2349,7 +2349,7 @@
    "last_update": "2026-10-06",
    "url": "https://clinicaltrials.gov/study/NCT05043103",
    "companies": [
-    "Britannia Pharmaceuticals"
+    "Britannia Pharmaceuticals (Stada)"
    ],
    "matched": [
     "sponsor: Britannia Pharmaceuticals"
@@ -2376,7 +2376,7 @@
    "last_update": "2026-10-02",
    "url": "https://clinicaltrials.gov/study/NCT07313176",
    "companies": [
-    "Britannia Pharmaceuticals"
+    "Britannia Pharmaceuticals (Stada)"
    ],
    "matched": [
     "sponsor: Britannia Pharmaceuticals"
@@ -25544,7 +25544,7 @@
    "ok": 2,
    "trials": 2
   },
-  "Britannia Pharmaceuticals": {
+  "Britannia Pharmaceuticals (Stada)": {
    "queries": 1,
    "ok": 1,
    "trials": 2
@@ -25794,7 +25794,7 @@
    "ok": 2,
    "trials": 0
   },
-  "Cynaptec Pharmaceuticals": {
+  "Lobe Sciences (acquired Cynaptec, 2025)": {
    "queries": 1,
    "ok": 1,
    "trials": 0
