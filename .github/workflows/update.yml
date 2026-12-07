@@ -2,8 +2,8 @@ name: Update competitor news
 
 on:
   schedule:
-    - cron: "2-59/15 * * * *"
-  workflow_dispatch:           # "Run workflow" button for an immediate refresh
+    - cron: "7 * * * *"        # hourly backup only; the 15-minute runs are triggered by cron-job.org
+  workflow_dispatch:           # used by cron-job.org every 15 min, and the "Run workflow" button
   push:
     branches: [main]
     paths: ["companies.yaml", "scripts/**", "index.html", ".github/workflows/**"]
@@ -20,7 +20,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
