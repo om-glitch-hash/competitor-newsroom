@@ -184,7 +184,7 @@
   "feed": "https://news.google.com/rss/search?q=Unixell+Parkinson&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Unixell Parkinson\", null]",
-  "checked": "2026-12-05T23:02:01Z"
+  "checked": "2026-12-07T00:16:22Z"
  },
  "XellSmart": {
   "feed": "https://news.google.com/rss/search?q=XellSmart+Parkinson&hl=en-US&gl=US&ceid=US:en",
@@ -226,7 +226,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Xinzhi%22+Parkinson&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"Xinzhi\\\" Parkinson\", null]",
-  "checked": "2026-12-06T23:27:04Z"
+  "checked": "2026-12-07T00:16:22Z"
  },
  "Zambon": {
   "feed": "https://news.google.com/rss/search?q=site%3Azambon.com+%28%22Hopledo%22+OR+%22Crexont%22+OR+%22Parkinson%22+OR+%22levodopa%22+OR+%22Xadago%22+OR+%22safinamide%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -280,13 +280,13 @@
   "feed": "https://news.google.com/rss/search?q=Aprix+PSX-001&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Aprix PSX-001\", null]",
-  "checked": "2026-12-06T23:27:04Z"
+  "checked": "2026-12-07T00:16:22Z"
  },
  "NeuroDerm": {
   "feed": "https://news.google.com/rss/search?q=site%3Aneuroderm.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://neuroderm.com/\", null, null, null]",
-  "checked": "2026-12-06T11:21:08Z"
+  "checked": "2026-12-07T00:16:22Z"
  },
  "Otsuka": {
   "feed": "https://www.otsuka.co.jp/en/company/newsreleases/release.xml",
@@ -383,7 +383,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Honeybrains%22+OR+%22HB-1+PTSD%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"Honeybrains\\\" OR \\\"HB-1 PTSD\\\"\", null]",
-  "checked": "2026-12-05T23:45:20Z"
+  "checked": "2026-12-07T00:16:22Z"
  },
  "Insightec": {
   "feed": "https://news.google.com/rss/search?q=site%3Ainsightec.com&hl=en-US&gl=US&ceid=US:en",
@@ -425,7 +425,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Corcept+Therapeutics%22+%28%22CORT-108297%22+OR+%22CORT108297%22+OR+%22PTSD%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://ir.corcept.com/news-releases\", null, null, [\"CORT-108297\", \"CORT108297\", \"PTSD\", \"psychiatr\"]]",
-  "checked": "2026-12-06T21:01:58Z"
+  "checked": "2026-12-07T00:16:22Z"
  },
  "Axsome Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=site%3Aaxsometherapeuticsinc.gcs-web.com&hl=en-US&gl=US&ceid=US:en",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:27:04Z",
+ "updated": "2026-12-07T00:16:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5942,6 +5942,17 @@
    "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-01T07:11:59Z"
+  },
+  {
+   "id": "7480e82e2c8dde4e",
+   "company": "Novartis",
+   "title": "Account Manager, Neuroscience - Novartis",
+   "summary": "Account Manager, Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVRHaTZTZ3ZXUUZYX2tDV2NNZng4SUthUmJua09KU3F5NW5qXzluMUlHOHRxZ3JBR2l5UWk0WW85ZW5QN0FweUw0VGg1VC1LX0lrcVUxdmt1alo4RVhxY0dJS1NjOHJVMVY3LWFNZlR2dDBMaS1Ccy1aaDVPOERZaWVLWXBuTklDaE9fVmYybG93TzcxSnNid2FYRFBlcW9OOFlwcE5Ob3JsUQ?oc=5",
+   "published": "2026-11-29T08:00:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "6ce950cc2f17e5a9",
@@ -19811,17 +19822,6 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTGZWV1VmMzlON0dVRV9YX2RVTEFHejdFQW1FYTlZdU1hNzJJWG9UY3U1Zjh6NjVpRXBMYVZqYnlJeHlMUks1bVZNdDNSRXhyc1Y4ZlExUkVUdkl0LVQyLXpqRG51YXFaRTBmU3RsWFNvNkg3bk52b2Y4WkxrcTdCS0g1WQ?oc=5",
    "published": "2026-11-06T08:00:00Z",
    "outlet": "Alkermes",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "7480e82e2c8dde4e",
-   "company": "Novartis",
-   "title": "Account Manager, Neuroscience - Novartis",
-   "summary": "Account Manager, Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc2VlZGFCd3hCN0w5MzByQUYybHl0eDZWSzVlM0RjdjhVblhwSTBmQXBFTldvSUpsRS13S1hkS2R0bUEzSUhZYkZOdDUzRGQ3SWV4STQyaENaM3hlVGhnTFpBRTJHZHVUd1gzcGt0N1g0b3ZWQ0tQWldiNDJkNlhuRVlCLTRQU1VxTGMwT3RJOVlFMi1YVkhlMGtucjZsaHJKcnBubGhUUzh0UQ?oc=5",
-   "published": "2026-11-06T04:40:21Z",
-   "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -40000,6 +40000,17 @@
    "first_seen": null
   },
   {
+   "id": "24842ab76f03bac2",
+   "company": "Roche",
+   "title": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm - Roche",
+   "summary": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm Roche",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14Q2ZDMlZTay1MRzA4MlZRMEtwU2hTbk5Bbk9oZ3ltaEVlZGREMnE2NTJ4akFiY0hZS2tTWmN3TVdjX3FMMks2MzdsM2t0aFpzU3VBS2ZvQjhRNm1WTHBoMGJLN2tNazJhWEI1SjlR?oc=5",
+   "published": "2026-07-23T09:38:46Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "cbddd078a7b989f3",
    "company": "Neurocrine Biosciences",
    "title": "Neurocrine Biosciences Announces Key Leadership Hiring, Promotions - neurocrine.gcs-web.com",
@@ -56761,17 +56772,6 @@
    "published": "2026-01-30T08:00:00Z",
    "outlet": "MedWatch",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "24842ab76f03bac2",
-   "company": "Roche",
-   "title": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm - Roche",
-   "summary": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm Roche",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0SEl0WWpXbEdtbnZ5R2JpVnBXNHNqOVFnaVA1ajNNWGZjaWNnZ04xcFRReFc1WUhrOFhCbWQ3RHU0YWFGcEwzak5Zd2xsUnUzQ19qZTliT1o0OEQyRWJGSUtvZnF3N0M3RzdoTWJn?oc=5",
-   "published": "2026-01-29T10:15:29Z",
-   "outlet": "Roche",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
