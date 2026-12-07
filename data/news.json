@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:00:29Z",
+ "updated": "2026-12-07T17:15:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1746,7 +1746,7 @@
    "company": "BioVie",
    "title": "BioVie Authorizes Stock Repurchase Program - The Manila Times",
    "summary": "BioVie Authorizes Stock Repurchase Program The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSmNrdU9rMlA3V05mQjlxRzRqRlVac3dvcDVLdzdtSVM4cUFsbmhqVFAxZllRdWl3dlBqZlI5TEQzV1psc2VrV01BYlAwcmxHR18xaEhHSFpPbE1vOHVjeXUxTXFESDBjNlQxZzc0V19fZFhObXFsVDRfb19tOEhLck85TjZIVzl3YVRXNUxiN1FXbjc5aW54bVlSQVVqS093YjQzZEx4UW0xNktYR0JJQlVmQkFuX1JhaFNuWtIBvAFBVV95cUxOSmNrdU9rMlA3V05mQjlxRzRqRlVac3dvcDVLdzdtSVM4cUFsbmhqVFAxZllRdWl3dlBqZlI5TEQzV1psc2VrV01BYlAwcmxHR18xaEhHSFpPbE1vOHVjeXUxTXFESDBjNlQxZzc0V19fZFhObXFsVDRfb19tOEhLck85TjZIVzl3YVRXNUxiN1FXbjc5aW54bVlSQVVqS093YjQzZEx4UW0xNktYR0JJQlVmQkFuX1JhaFNuWg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGxuQkNFUjdidXVDVktoZVhNMHZ1QmF4QjNHczcyYzJhb09MTGpSMTVHTllwLW45ZFJrVGZudDNFRUQzX0dRNlpIcFlPaTRqbG9neVYwcl9hS2wtM2tQdldGZTlVU3FZSkFxWjBRdjdHOUlkOGFEUkY5dHVIbnpSNDJwTTJTX2h5M3NmbUlMaDlJb0FNdk5fRGdvd0dzbVllclRUNGJPZ2Qtb2FYQUJmRkd0ckhXVWvSAbwBQVVfeXFMTkpja3VPazJQN1dOZkI5cUc0akZVWnN3b3A1S3c3bUlTOHFBbG5oalRQMWZZUXVpd3ZQamZSOUxEM1dabHNla1dNQWJQMHJsR0dfMWhIR0haT2xNbzh1Y3l1MU1xREgwYzZUMWc3NFdfX2RYTm1xbFQ0X29fbThIS3JPOU42SFc5d2FUVzVMYjdRV243OWlueG1ZUkFVaktPd2I0M2RMeFFtMTZLWEdCSUJVZkJBbl9SYWhTblo?oc=5",
    "published": "2026-12-07T13:02:46Z",
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
@@ -3093,17 +3093,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T12:33:16Z"
-  },
-  {
-   "id": "572481b53c24bf7d",
-   "company": "Xenon Pharmaceuticals",
-   "title": "Financials & Filings - Xenon Pharmaceuticals Inc.",
-   "summary": "Financials & Filings Xenon Pharmaceuticals Inc.",
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOTWc4cGN3Tm1ibm5HdkZJbV9Iby1WOTNReS0tQWhzQk51SUhSUE1GWG1pUnZscXZ6NGRndUJ1Qk12cTlHUGJlR3ZxNjhnamhOckh0Rk92b1VWNm9sREpZMy1qMTB1NFAtT05FZW9LNkV5MUpnS3pUU1YtWE1GeURuVS10OG11TkZzZ055UHR2V1lRRkdfdWNuTC1MLWNZN0V1OHZSMExULWhIanh2R01oeXU0WDhJRnVNSjY5bXVEXzVNeFB1WGZCZ1VvSGVZbGpoZVlGTHpxOTJZaEFqY0F2Q0dZbm9NbTBNQWJpVTJiSzB6eThlVWVoVm14UERjZkxDM2pxSGlvZHhsQjlGRjJiUWRZak1QMDdaclRUakQ0ckdzVkhiekc1a1lRX01jUF9NR0lxaFRiT18xVFhpcXFacmNDUi0?oc=5",
-   "published": "2026-12-02T22:02:59Z",
-   "outlet": "Xenon Pharmaceuticals Inc.",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-02T18:13:21Z"
   },
   {
    "id": "2b9279a3dbed6606",
@@ -4787,6 +4776,17 @@
    "outlet": "Remepy",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T07:22:01Z"
+  },
+  {
+   "id": "572481b53c24bf7d",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Financials & Filings - Xenon Pharmaceuticals Inc.",
+   "summary": "Financials & Filings Xenon Pharmaceuticals Inc.",
+   "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPUDVMOUVKeTZhY2xPQW1DN2VVRkk0WGQwWEtfY2RqS1NQT3BhZ1pVOVNJc0VkUTF5YTROUzBUNFduNk1ORE9MY19oWmhUal95TGszblNEMFpKU3NEZVhrSDNMUHQwbDJHN2E2TzU4b3g0MGxOTUdEQTNPYkcxT05VclRiZ1RMZGIwME9yWjUybGFOU0hkS2RoTWk3VFVYbU5kLWtfN3JZNWxlMHBWa2lnR1lCbEF4MHBuS0xQZEIwYW5SRkZJeFZlVjg1SUM2NTRlVUxpQW5NeUpxdHU4MEc2VTFPb0ZYZEJRZ2w5NmtDbm0zcmVpRzNRTHJEM053dzcyakp1eWgwUkdsSE9vaFp5SV96aDBDNnNJR3VvQ1NaT2prUHltMDNYRU92OXdSWHhORE1iejZyaUpadUNuLXcwUUtUc3FhS19NcGJZMQ?oc=5",
+   "published": "2026-12-01T13:27:04Z",
+   "outlet": "Xenon Pharmaceuticals Inc.",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-02T18:13:21Z"
   },
   {
    "id": "92e19a0e4cb3ebc0",
@@ -46894,6 +46894,17 @@
    "published": "2026-06-02T07:00:00Z",
    "outlet": "Xenon Pharmaceuticals Inc.",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "7b7b65a0f71d827a",
+   "company": "XellSmart",
+   "title": "Stamping Ground officials discuss possible zoning reform - News-Graphic.com",
+   "summary": "Stamping Ground officials discuss possible zoning reform News-Graphic.com",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZzhEazZZcGNNOXFvSHprYk4zbXFGWllvZGI4TUVXX3BXOUJ6NWtjV1d4UWNsNGdrSHRVemZuQWNIclFQSnJqVWFUY0ctNW1qSFlqdDlfczdjREx1Y1NhRmVMaE4tUjRDSnV2S1d0SUh3elU4dzdGd2U5VkNLejFiNkoxYmxNckZLWjBGdjNlMWplTjVTcWgyckN6bFpPVTYtc1BVaFJIb3R2ZXNmNHZUWUZBbkdLQ1N5d1gtTzZjNDF1RktkMnJBYjQzMkhsM2RuRTJKUDFoVQ?oc=5",
+   "published": "2026-06-02T07:00:00Z",
+   "outlet": "News-Graphic.com",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
