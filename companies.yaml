@@ -27,8 +27,7 @@ companies:
     - {program: Polyamine, list: List A, priority: 1, assets: "ND0612 / Onerji"}
     - {program: Polyamine, list: List B, priority: 2, assets: "ND0612"}
 - name: NeuroDerm
-  site: https://neuroderm.com/
-  verify: true
+  site: https://neuroderm.com/our-company/news-and-events/
   trials: {terms: ["ND0612"]}
   lists:
     - {program: Polyamine, list: List A, priority: 1, assets: "ND0612 / Onerji"}
@@ -42,8 +41,7 @@ companies:
     - {program: Yoda, list: PTSD, priority: 2, assets: "SAGE-547/SAGE-102 (brexanolone)"}
     - {program: Valine, list: Valine, priority: 2, assets: "Zuranolone, SPN-820/821, NV-5138"}
 - name: Dizlin Pharmaceuticals
-  site: https://www.dizlin.com/
-  verify: true
+  site: https://www.dizlin.se/news/
   search: '"Dizlin" OR "Infudopa"'
   trials: {terms: ["DIZ101", "DIZ102", "Infudopa"]}
   lists:
@@ -93,8 +91,7 @@ companies:
   lists:
     - {program: Polyamine, list: List A, priority: 2, assets: "DBS"}
 - name: Newronika
-  site: https://www.newronika.com/
-  verify: true
+  site: https://newronika.com/news
   trials: {sponsor: "Newronika"}
   lists:
     - {program: Polyamine, list: List A, priority: 2, assets: "DBS"}
@@ -119,9 +116,9 @@ companies:
   trials: {terms: ["bemdaneprocel", "BRT-DA01"]}
   lists:
     - {program: Polyamine, list: List A, priority: 2, assets: "Bemdaneprocel (cell therapy)"}
-- name: Britannia Pharmaceuticals
-  site: https://www.britannia-pharm.com/
-  verify: true
+- name: Britannia Pharmaceuticals (Stada)
+  keywords: [Britannia, APO-go, apomorphine, Parkinson]
+  site: https://www.stada.com/media/newsroom
   search: '"Britannia Pharmaceuticals" OR "APO-go"'
   trials: {sponsor: "Britannia Pharmaceuticals"}
   lists:
@@ -135,9 +132,8 @@ companies:
   lists:
     - {program: Polyamine, list: List B, priority: 1, assets: "Neupro (marketed); UCB0022 (pipeline)"}
 - name: Merz Therapeutics (Inbrija, ex-Acorda)
-  site: https://www.merztherapeutics.com/news/
+  site: https://merztherapeutics.com/news-media/
   keywords: [Inbrija, Parkinson, levodopa]
-  verify: true
   trials: {terms: ["CVT-301"], sponsor: "Merz", condition: "Parkinson"}
   lists:
     - {program: Polyamine, list: List B, priority: 1, assets: "Inbrija"}
@@ -166,8 +162,7 @@ companies:
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Nourianz"}
 - name: Pharma Two B
-  site: https://www.pharma2b.com/
-  verify: true
+  site: null
   search: '"Pharma Two B" OR "P2B001"'
   trials: {terms: ["P2B001"]}
   lists:
@@ -197,7 +192,7 @@ companies:
     - {program: Polyamine, list: List B, priority: 2, assets: "Lu AF28996"}
     - {program: Valine, list: Valine, priority: 1, assets: "Rexulti (with Otsuka)"}
 - name: Gain Therapeutics
-  site: https://www.gaintherapeutics.com/news
+  site: https://gaintherapeutics.com/investors-media/news-events/
   trials: {terms: ["GT-02287"]}
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "GT-02287 / Rexaceract"}
@@ -214,9 +209,8 @@ companies:
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Bezisterim"}
 - name: Vertero
-  site: null
+  site: https://vertero.com/news
   search: "Vertero VT-5006"
-  verify: true
   trials: {terms: ["VT-5006"]}
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "VT-5006"}
@@ -232,22 +226,19 @@ companies:
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "ARV-102"}
 - name: Brenig Therapeutics
-  site: https://www.brenigtx.com/
-  verify: true
+  site: https://www.brenigther.com/news/
   search: '"Brenig Therapeutics" OR "BT-267"'
   trials: {terms: ["BT-267"]}
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "BT-267"}
 - name: Abli Therapeutics
-  site: null
+  site: https://www.ablitherapeutics.com/news
   search: "Abli Therapeutics risvodetinib"
-  verify: true
   trials: {terms: ["risvodetinib", "IkT-148009"]}
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Risvodetinib"}
 - name: NRG Therapeutics
-  site: https://nrgtherapeutics.com/
-  verify: true
+  site: https://www.nrgtherapeutics.com/news-events/
   trials: {terms: ["NRG5051"]}
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "NRG5051"}
@@ -258,15 +249,13 @@ companies:
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "VTX-3232"}
 - name: Remepy
-  site: https://www.remepy.com/
-  verify: true
+  site: https://www.remepy.com/news
   trials: {sponsor: "Remepy"}
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Hybridopa"}
 - name: IO Therapeutics
-  site: null
+  site: https://io-therapeutics.com/news-pess/
   search: "IO Therapeutics IRX4204"
-  verify: true
   trials: {terms: ["IRX4204"]}
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "IRX4204"}
@@ -283,9 +272,8 @@ companies:
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Prasinezumab"}
 - name: S.Biomedics
-  site: null
+  site: https://www.sbiomedics.com/eng/
   search: "S.Biomedics Parkinson"
-  verify: true
   trials: {terms: ["TED-A9"], sponsor: "S.Biomedics"}
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Cell therapy"}
@@ -295,35 +283,30 @@ companies:
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Cell therapy (ANPD001)"}
 - name: Unixell
-  site: null
+  site: https://www.unixell.com/en/CompanyNews/index.aspx
   search: "Unixell Parkinson"
-  verify: true
   trials: {sponsor: "Unixell"}
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Cell therapy"}
 - name: XellSmart
-  site: null
+  site: https://www.xellsmart.com/gsxw.html
   search: "XellSmart Parkinson"
-  verify: true
   trials: {sponsor: "XellSmart"}
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Cell therapy"}
 - name: iRegene Therapeutics
   site: null
   search: "iRegene Therapeutics"
-  verify: true
   trials: {terms: ["NouvNeu001"], sponsor: "iRegene"}
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Cell therapy (NouvNeu001)"}
 - name: International Stem Cell Corp (ISCO)
-  site: https://internationalstemcell.com/
-  verify: true
+  site: https://investors.internationalstemcell.com/Press_Releases
   trials: {terms: ["ISC-hpNSC"]}
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Cell therapy"}
 - name: Kenai Therapeutics
-  site: https://www.kenaitx.com/
-  verify: true
+  site: https://www.kenaitx.com/news/
   trials: {terms: ["RNDP-001"], sponsor: "Kenai"}
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Cell therapy"}
@@ -341,8 +324,8 @@ companies:
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Cell therapy"}
 - name: Oryon Cell Therapies
-  site: https://oryoncell.com/
-  verify: true
+  rss: https://oryoncelltherapies.com/category/news/feed/
+  site: https://oryoncelltherapies.com/category/news/
   search: '"Oryon Cell" OR "Oryon Cell Therapies"'
   trials: {sponsor: "Oryon"}
   lists:
@@ -354,8 +337,8 @@ companies:
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Gene therapy (AB-1005)"}
 - name: Prevail Therapeutics (Lilly)
-  site: https://www.prevailtherapeutics.com/
-  verify: true
+  search: '"Prevail Therapeutics" OR "PR001" OR "LY3884961"'
+  site: null
   trials: {terms: ["PR001", "LY3884961"]}
   lists:
     - {program: Polyamine, list: List B, priority: 2, assets: "Gene therapy (PR001)"}
@@ -374,9 +357,8 @@ companies:
 
 # ---------------- Yoda: GAD and PTSD ----------------
 - name: Definium Therapeutics (formerly MindMed)
-  site: https://ir.mindmed.co/news-events/press-releases
+  site: https://ir.definiumtx.com/news-events/press-releases
   search: "Definium DT120"
-  verify: true
   trials: {terms: ["MM120", "MM-120", "DT120", "lysergide"]}
   lists:
     - {program: Yoda, list: GAD, priority: 1, assets: "MM120 / DT120 (lysergide tartrate)"}
@@ -405,7 +387,6 @@ companies:
 - name: Luye Pharma
   site: https://www.luye.cn/lvye_en/news.php
   keywords: [toludesvenlafaxine, anxiety, depression, Ruoxinlin]
-  verify: true
   trials: {terms: ["toludesvenlafaxine", "ansofaxine", "LY03005"]}
   lists:
     - {program: Yoda, list: GAD, priority: 2, assets: "Toludesvenlafaxine HCl"}
@@ -424,8 +405,7 @@ companies:
     - {program: Yoda, list: GAD, priority: 2, assets: "ENX-102"}
     - {program: Yoda, list: PTSD, priority: 2, assets: "ENX-205"}
 - name: GABA Therapeutics
-  site: https://www.gabatx.com/
-  verify: true
+  site: https://gabarx.com/media
   search: '"GABA Therapeutics" OR "GRX-917"'
   trials: {terms: ["GRX-917"]}
   lists:
@@ -443,36 +423,31 @@ companies:
   lists:
     - {program: Yoda, list: GAD, priority: 2, assets: "Psilocybin"}
 - name: Protagenic Therapeutics
-  site: https://www.protagenic.com/news
-  verify: true
+  site: https://protagenic.com/
   trials: {terms: ["PT00114", "PT-00114"]}
   lists:
     - {program: Yoda, list: GAD, priority: 2, assets: "PT-00114"}
     - {program: Yoda, list: PTSD, priority: 2, assets: "PT-00114"}
-- name: Cynaptec Pharmaceuticals
-  site: null
-  search: "Cynaptec L-130"
-  verify: true
-  trials: {sponsor: "Cynaptec"}
+- name: Lobe Sciences (acquired Cynaptec, 2025)
+  site: https://lobesciences.com/investors/press/
+  search: '"Lobe Sciences" OR "Cynaptec" OR "L-130"'
+  trials: {sponsor: "Lobe Sciences"}
   lists:
     - {program: Yoda, list: GAD, priority: 2, assets: "L-130"}
 - name: Sensorium Therapeutics
-  site: https://www.sensoriumtx.com/
-  verify: true
+  site: https://www.sensorium.bio/news
   search: '"Sensorium Therapeutics" OR "SENS-01"'
   trials: {terms: ["SENS-01"]}
   lists:
     - {program: Yoda, list: GAD, priority: 2, assets: "SENS-01"}
 - name: Arcadia Medicine
-  site: null
+  site: https://arcadiamedicine.com/news/
   search: "Arcadia Medicine AM-1002 MDMA"
-  verify: true
   trials: {terms: ["AM-1002"]}
   lists:
     - {program: Yoda, list: GAD, priority: 2, assets: "AM-1002"}
 - name: Usona Institute
-  site: https://www.usona.org/news/
-  verify: true
+  site: https://www.usonainstitute.org/publications
   search: '"Usona Institute" OR "Usona"'
   trials: {sponsor: "Usona"}
   lists:
@@ -480,8 +455,7 @@ companies:
     - {program: Yoda, list: PTSD, priority: 2, assets: "Psilocybin"}
     - {program: Valine, list: Valine, priority: 1, assets: "Psilocybin (first entrant)"}
 - name: Transcend Therapeutics
-  site: https://www.transcendtherapeutics.com/
-  verify: true
+  site: https://transcendtherapeutics.com/news/
   trials: {terms: ["TSND-201", "methylone"]}
   lists:
     - {program: Yoda, list: PTSD, priority: 1, assets: "TSND-201 (methylone)"}
@@ -500,25 +474,22 @@ companies:
 - name: Resilient Pharmaceuticals (ex-Lykos)
   site: null
   search: "Resilient Pharmaceuticals MDMA"
-  verify: true
   trials: {terms: ["MDMA"], condition: "PTSD"}
   lists:
     - {program: Yoda, list: PTSD, priority: 1, assets: "MDMA"}
 - name: Neuphoria Therapeutics
-  site: https://neuphoriatx.com/
-  verify: true
+  site: https://ir.neuphoriatx.com/news-events/news-releases
   trials: {terms: ["BNC210"]}
   lists:
     - {program: Yoda, list: PTSD, priority: 2, assets: "BNC210"}
 - name: Palisades Therapeutics
-  site: null
+  site: https://poptestllc.com/
   search: "Palisades Therapeutics PT-150"
-  verify: true
   trials: {terms: ["PT150", "PT-150"]}
   lists:
     - {program: Yoda, list: PTSD, priority: 2, assets: "PT-150"}
 - name: Idorsia
-  site: https://www.idorsia.com/media/news-details
+  site: https://www.idorsia.com/media/news/news-archive?page=1&limit=20
   keywords: [daridorexant, PTSD, Quviviq, psychiatr]
   trials: {terms: ["daridorexant"], condition: "PTSD"}
   lists:
@@ -526,7 +497,6 @@ companies:
 - name: Honeybrains Biotech
   site: null
   search: '"Honeybrains" OR "HB-1 PTSD"'
-  verify: true
   trials: {sponsor: "Honeybrains"}
   lists:
     - {program: Yoda, list: PTSD, priority: 2, assets: "HB-1 (telmisartan + verapamil)"}
@@ -538,8 +508,7 @@ companies:
     - {program: Yoda, list: PTSD, priority: 2, assets: "BI-1358894"}
     - {program: Valine, list: Valine, priority: 3, assets: "BI 1358894, BI 1569912"}
 - name: Ananda Scientific
-  site: https://anandascientific.com/
-  verify: true
+  site: https://anandascientific.com/press-releases/
   search: '"Ananda Scientific"'
   trials: {sponsor: "Ananda Scientific"}
   lists:
@@ -551,15 +520,13 @@ companies:
   lists:
     - {program: Yoda, list: PTSD, priority: 2, assets: "CORT-108297"}
 - name: Neurala Biosciences
-  site: null
+  site: https://www.neurala.co/news
   search: '"Neurala Biosciences" OR "NBX-100"'
-  verify: true
   trials: {terms: ["NBX-100"]}
   lists:
     - {program: Yoda, list: PTSD, priority: 2, assets: "NBX-100"}
 - name: Filament Health
-  site: https://filament.health/news/
-  verify: true
+  site: https://www.filament.health/news
   trials: {terms: ["PEX010"]}
   lists:
     - {program: Yoda, list: PTSD, priority: 2, assets: "PEX010 (psilocybin)"}
@@ -623,8 +590,7 @@ companies:
   lists:
     - {program: Valine, list: Valine, priority: 2, assets: "Fanapt, Bysanti (milsaperidone)"}
 - name: Autobahn Therapeutics
-  site: https://www.autobahntx.com/news
-  verify: true
+  site: https://autobahntx.com/news/
   trials: {terms: ["ABX-002", "elunetirom"]}
   lists:
     - {program: Valine, list: Valine, priority: 2, assets: "Elunetirom (ABX-002)"}
@@ -640,8 +606,7 @@ companies:
   lists:
     - {program: Valine, list: Valine, priority: 2, assets: "ML-007C-MA (M1/M4 agonist)"}
 - name: LB Pharmaceuticals
-  site: https://www.lbpharma.us/
-  verify: true
+  site: https://ir.lbpharma.com/investors/news/
   trials: {terms: ["LB-102"]}
   lists:
     - {program: Valine, list: Valine, priority: 2, assets: "LB-102"}
@@ -660,7 +625,6 @@ companies:
 - name: Tortugas Neuroscience
   site: null
   search: "Tortugas Neuroscience obuprazine"
-  verify: true
   trials: {terms: ["obuprazine", "TRTL-107", "HS-10380"]}
   lists:
     - {program: Valine, list: Valine, priority: 2, assets: "Obuprazine / TRTL-107 / HS-10380"}
@@ -680,15 +644,13 @@ companies:
   lists:
     - {program: Valine, list: Valine, priority: 3, assets: "Roluperidone (MIN-101)"}
 - name: Spinogenix
-  site: https://www.spinogenix.com/news
-  verify: true
+  site: https://spinogenix.com/media/in-the-news/
   trials: {terms: ["SPG302", "SPG-302"]}
   lists:
     - {program: Valine, list: Valine, priority: 3, assets: "Tazbentetol (SPG-302)"}
 - name: Suven Pharmaceuticals
-  site: https://www.suven.com/
+  site: https://www.suven.com/newsandevents.aspx
   keywords: [ropanicant, SUVN-911, depression, CNS, psychiatr]
-  verify: true
   trials: {terms: ["ropanicant", "SUVN-911"]}
   lists:
     - {program: Valine, list: Valine, priority: 3, assets: "Ropanicant (SUVN-911)"}
@@ -699,8 +661,7 @@ companies:
   lists:
     - {program: Valine, list: Valine, priority: 3, assets: "GXV813"}
 - name: Seaport Therapeutics
-  site: https://www.seaporttx.com/news
-  verify: true
+  site: https://investors.seaporttx.com/news-events/news-releases
   trials: {terms: ["SPT-300", "GlyphAllo", "SPT-348"]}
   lists:
     - {program: Valine, list: Valine, priority: 3, assets: "GlyphAllo (SPT-300), Glyph2BLSD (SPT-348)"}
