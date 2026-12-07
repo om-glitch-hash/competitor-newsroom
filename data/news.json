@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:16:22Z",
+ "updated": "2026-12-07T01:44:46Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,17 @@
  },
  "items": [
   {
+   "id": "0e608008c1b8bfc5",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics (SER) Stock Chart - Stock Titan",
+   "summary": "Serina Therapeutics (SER) Stock Chart Stock Titan",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5iMUNlcGtjQ2EwT1YtaUxqMVNKQVBNVzlSblJfNXFpX3dIRnIyYVJsT2tCdExOU212S3I1WEVqM213MGYzblJZSEZUblo3SHc?oc=5",
+   "published": "2026-12-07T00:40:16Z",
+   "outlet": "Stock Titan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-07T01:44:46Z"
+  },
+  {
    "id": "6a44cabf22e1e54b",
    "company": "Novartis",
    "title": "Principal Scientist, Neuroscience - Novartis",
@@ -2818,6 +2829,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
+   "id": "572481b53c24bf7d",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Financials & Filings - Xenon Pharmaceuticals Inc.",
+   "summary": "Financials & Filings Xenon Pharmaceuticals Inc.",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOTWc4cGN3Tm1ibm5HdkZJbV9Iby1WOTNReS0tQWhzQk51SUhSUE1GWG1pUnZscXZ6NGRndUJ1Qk12cTlHUGJlR3ZxNjhnamhOckh0Rk92b1VWNm9sREpZMy1qMTB1NFAtT05FZW9LNkV5MUpnS3pUU1YtWE1GeURuVS10OG11TkZzZ055UHR2V1lRRkdfdWNuTC1MLWNZN0V1OHZSMExULWhIanh2R01oeXU0WDhJRnVNSjY5bXVEXzVNeFB1WGZCZ1VvSGVZbGpoZVlGTHpxOTJZaEFqY0F2Q0dZbm9NbTBNQWJpVTJiSzB6eThlVWVoVm14UERjZkxDM2pxSGlvZHhsQjlGRjJiUWRZak1QMDdaclRUakQ0ckdzVkhiekc1a1lRX01jUF9NR0lxaFRiT18xVFhpcXFacmNDUi0?oc=5",
+   "published": "2026-12-02T22:02:59Z",
+   "outlet": "Xenon Pharmaceuticals Inc.",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-02T18:13:21Z"
   },
   {
    "id": "2b9279a3dbed6606",
@@ -4314,17 +4336,6 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T21:13:37Z"
-  },
-  {
-   "id": "572481b53c24bf7d",
-   "company": "Xenon Pharmaceuticals",
-   "title": "Financials & Filings - Xenon Pharmaceuticals Inc.",
-   "summary": "Financials & Filings Xenon Pharmaceuticals Inc.",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQdU8xVDJNa1pVZDhFU2dCMFdZY0JaQ0owUi1iQlNVMk90NnJacmhQTVlGZnBkeElOS2NXN2czeDdZM0pxX0JMb1hwVjNEdkwyWG04TkdLaHBJLVVDSGNvSTRnbFRHNC1pbDZEY1JIYmR1QkxUQkFId2tpd080azh5aGRZRVpRRFR1eXFQNmYydzVVWlVMMVBWSm4tRGt0dHN5ZV9YU3hOMjFKSnFaRzdtbUZTRTkxbU0xUjdXSUwtVmcwQ2pfMzFlTEpPV1dSX3pDcDVRNTZsX2VVLVNCNGFJd2lzTnc2NWFla2Z3VzE5OXNidndGcnY0M1M3b19fWE5NODE3bVBDOXhybHpQRVJoSXRKMFp1dw?oc=5",
-   "published": "2026-12-01T15:13:51Z",
-   "outlet": "Xenon Pharmaceuticals Inc.",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-02T18:13:21Z"
   },
   {
    "id": "98ca7c268d7d1ca7",
@@ -12654,17 +12665,6 @@
    "first_seen": null
   },
   {
-   "id": "d7b8a2f31b7b13a5",
-   "company": "Alkermes",
-   "title": "SEC Filings - Alkermes",
-   "summary": "SEC Filings Alkermes",
-   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOX0ZLNXQ0RDNfT0Z0WFd4aUNwQVZ2a1BocTA1UTlfanNUME9lUFl5TVZQMTh4dEgxQlpUdU16LVRndEpfZ1RobmhWVVlGM0d2VHBlVEh1cXlpeDJYTW4ySEFnN2s5VW0zRkV4bF8wdUhFUTlzTmVnT1BqQ2swbkRqa1pVd0Vya2tuNkNVSE9QVHNFUVFseHk2MlJhaGxocUwyZTM2SnU0bzJlU2VZbS11N3pIOTR6ZVlUZm1CWVBMX1R4LV95UFZlUXhPdlVxejJwWk5DUEdFalFUWXhpd3ZCSXp0dHZqOEJ3RzNoNnhpV0p3aTF5NmVpQmY2ZHoxd014YlhxaHBjUTR1WWJZZnFHOXc2Ujc?oc=5",
-   "published": "2026-11-18T05:57:17Z",
-   "outlet": "Alkermes",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "ebbe1cb3a86c04a2",
    "company": "Alterity Therapeutics",
    "title": "Alterity Therapeutics Limited (ATH.AX) Seasonal returns chart - Yahoo Finance UK",
@@ -12849,6 +12849,17 @@
    "published": "2026-11-17T21:56:00Z",
    "outlet": "Investing.com UK",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "d7b8a2f31b7b13a5",
+   "company": "Alkermes",
+   "title": "SEC Filings - Alkermes",
+   "summary": "SEC Filings Alkermes",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPeGRoaFV1QW1taXNOTkpMUlYwQWFLRWM0dV9DY0xUQzRFNnNEYjZyUEVvMVhENUNpcGM0dXkzX1R2dUhEU0pWME1LNkZXbld5dVNKaFV3MFB5MHZVOEdZeGd2eGtrLW5XQkE4NXRCX1NSTG00WFphM0Zyb0dmU1ZSR09KQWtBYmh2cXg3Q0d0M2pGc3dTcXJFMWxuNHUtUDl5STlYLUJiejZzRDNjaURMVjhIdGw2S3FCdDU0bGI3amJVMDZyUUlFdnEya0JxOEppRHVaUnVXWldrVVVTeml2RG9oUjJIMzNXakVUbG9CYXJ5Qm5lcnY3ZXlpSlBhdGVkSHFwYVJSelNkbmVtMjViQWFYRUY?oc=5",
+   "published": "2026-11-17T21:54:57Z",
+   "outlet": "Alkermes",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -25884,17 +25895,6 @@
    "published": "2026-10-18T07:00:00Z",
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
-   "first_seen": null
-  },
-  {
-   "id": "665f112c18984b56",
-   "company": "Medtronic",
-   "title": "SenSight™ Directional Lead - Medtronic",
-   "summary": "SenSight™ Directional Lead Medtronic",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc2d4ZFZ3emVZNVNrZzRwSXBnc25Mb1BLZlNBRXNLMWMycmplU2M3RmNDclBQd3MxaGx3OWNQNUNLSmp5bXF5NE94dDJhNnd1Y3BwS0trVF9hR19xVV9jT1BGbGQ3cVRyVi1SS3BZQlQwOS0xb05qXy14OUcyRW10M3hVZThIY21OVmFGczE2Zjc3bDJEc21YM0dULVlLckFzcjRPQVZuZDgydWVUM0dmZDdueGI2Nk81S2hDX2RHOHZoQjd1OUFnempNT3poS1RoYWlvSm1FZFdQa2hOMnBDZ3JGQUg?oc=5",
-   "published": "2026-10-17T13:40:47Z",
-   "outlet": "Medtronic",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -51550,6 +51550,17 @@
    "first_seen": null
   },
   {
+   "id": "665f112c18984b56",
+   "company": "Medtronic",
+   "title": "SenSight™ Directional Lead - Medtronic",
+   "summary": "SenSight™ Directional Lead Medtronic",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM2VNVVF4X2dSa2w1MmpPbU1Bd2ZMV3NDVkFZQlEtQUpQLW9qVHhOSkFlTmxVbzU2TGV3bHRSQUZrZHJmWkV3ZThuQU9wRFJwbGxKX0syZVE2eURteEhtUE9SS0tGc256M0N0T0k2UmtIUEczWnFfM3NSVUk3N0tzNEN6VFNSTGxpX0ZOcURxbVBMcEVXdzM1SHdjMHdMaldJOXp0aU4wRFh1WVFPcVpOSmtOal9ySktReExMY3I4SVdtal9IRHlacnNadGd6VU1YenNIQUxKRXNOZ2NqZnJibXNuYVY?oc=5",
+   "published": "2026-04-13T00:47:50Z",
+   "outlet": "Medtronic",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "9e4bb750ee4cb278",
    "company": "Neumora Therapeutics",
    "title": "Neumora Therapeutics (NMRA) Is Among the Best Penny Stocks Set to Explode - Yahoo Finance",
@@ -54399,17 +54410,6 @@
    "first_seen": null
   },
   {
-   "id": "54e9bd4c75648127",
-   "company": "Idorsia",
-   "title": "Idorsia expands QUVIVIQ’s global footprint through new partnership with Pharmalink - Yahoo Finance UK",
-   "summary": "Idorsia expands QUVIVIQ’s global footprint through new partnership with Pharmalink Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkxJMnJ0RHhEMHdFUzdlVE5uWFNtZXdCUVBScFA0QndrWEtOeWg4RVJ4UkpkLTlFSEpSOFRsWVNiT0JCMFdNdkEzdHRJOXkyZkpMX2JFYW1MbS1TNGQ3bmhhU1NOX2hYX0xuS0tuampmNENLTHJBeUQwSm4zSDhPVzgtMERLdEs3TFFsRDN4X0NoWDQ?oc=5",
-   "published": "2026-03-10T07:00:00Z",
-   "outlet": "Yahoo Finance UK",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "5901e17ed8f8af6a",
    "company": "Alkermes",
    "title": "Alkermes to Present at the Stifel 2026 Virtual CNS Forum - Alkermes",
@@ -54451,6 +54451,17 @@
    "published": "2026-03-09T11:35:06Z",
    "outlet": "Xenon Pharmaceuticals Inc.",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "54e9bd4c75648127",
+   "company": "Idorsia",
+   "title": "Idorsia expands QUVIVIQ’s global footprint through new partnership with Pharmalink - Yahoo Finance UK",
+   "summary": "Idorsia expands QUVIVIQ’s global footprint through new partnership with Pharmalink Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVkxJMnJ0RHhEMHdFUzdlVE5uWFNtZXdCUVBScFA0QndrWEtOeWg4RVJ4UkpkLTlFSEpSOFRsWVNiT0JCMFdNdkEzdHRJOXkyZkpMX2JFYW1MbS1TNGQ3bmhhU1NOX2hYX0xuS0tuampmNENLTHJBeUQwSm4zSDhPVzgtMERLdEs3TFFsRDN4X0NoWDQ?oc=5",
+   "published": "2026-03-09T07:00:00Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
