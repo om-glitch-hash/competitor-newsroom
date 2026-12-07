@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:17:50Z",
+ "updated": "2026-12-07T13:53:55Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1654,6 +1654,72 @@
  },
  "items": [
   {
+   "id": "e6a9293714c3fdcf",
+   "company": "TG Therapeutics",
+   "title": "Trial status changed Active not recruiting → Completed: A Study Evaluating the Presence and Concentration of BRIUMVI™ (Ublituximab) in Breast Milk",
+   "summary": "NCT06143514 · Completed · TG Therapeutics, Inc. · Relapsing Multiple Sclerosis",
+   "link": "https://clinicaltrials.gov/study/NCT06143514",
+   "published": "2026-12-07T13:53:55Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-07T13:53:55Z"
+  },
+  {
+   "id": "06a3a883e46d5759",
+   "company": "TG Therapeutics",
+   "title": "Trial primary completion changed 2026-10-31 → 2026-09-21: A Study Evaluating the Presence and Concentration of BRIUMVI™ (Ublituximab) in Breast Milk",
+   "summary": "NCT06143514 · Completed · TG Therapeutics, Inc. · Relapsing Multiple Sclerosis",
+   "link": "https://clinicaltrials.gov/study/NCT06143514",
+   "published": "2026-12-07T13:53:55Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-07T13:53:55Z"
+  },
+  {
+   "id": "a0f1cf50d406655d",
+   "company": "BioVie",
+   "title": "BioVie approves $2M stock repurchase program By Investing.com - Investing.com India",
+   "summary": "BioVie approves $2M stock repurchase program By Investing.com Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPamdsTFNRVGtpQUJ1a0swNTBORXVEUU9GaEQtMHZqVkUyTUhORHdGem9Tb0tMTG0xbjFhQ01WcTU1b2I1UXhTRXhERUZMYWs2UVh6RTNYWGVxSTFSWm5OR3JiUktxaThjSkFfYmN0R2xXQnRLbFZ5S3FrUWxZN3hzTDVzZG41Tzd3Y3J3VEE1XzlVeHUyUVdUNExsYUdiNnRNeDA3T2pEQQ?oc=5",
+   "published": "2026-12-07T13:21:58Z",
+   "outlet": "Investing.com India",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-07T13:53:55Z"
+  },
+  {
+   "id": "12c39ee6ea6f4822",
+   "company": "BioVie",
+   "title": "BioVie Inc. Board Approves $2 Million Stock Repurchase Program - Quiver Quantitative",
+   "summary": "BioVie Inc. Board Approves $2 Million Stock Repurchase Program Quiver Quantitative",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVmFTcEpuSG1WX3QzTnhGbWFvN2pDUXFGQUxGVlFVZWpfVk1pRlo4QVU4djNCWWFsVmE2aW9reHhfaE9neEtqd2RIYmZUT0xRdmExWnRzUFBDS3BYdmtVZHJGY1p5WmpveG01N2g1M2hsVUUtVEtWd2F5VHJmbGFIX1B5UTlzN0pjTTlnbURsRUs1bVpHOFk4UWtmdFQ0UQ?oc=5",
+   "published": "2026-12-07T13:12:00Z",
+   "outlet": "Quiver Quantitative",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-07T13:53:55Z"
+  },
+  {
+   "id": "6cfe31437499a845",
+   "company": "BioVie",
+   "title": "BioVie authorizes $2M stock repurchase program - TradingView",
+   "summary": "BioVie authorizes $2M stock repurchase program TradingView",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWFYUGs5WXpjYUwtWEhTRFc0RGpaOThMcUNXRVJzSDAzYzJ5Q3pRNUZ3RUVYZFFDUGdkb1ZfZzB4SHRnV25YQmpxNGpvVWdScm1kZW5XR0F6NDBQTDY2MlpxUkJqRFBpeEJORklPQ1k5cDEzdThQOWpJS0xTSmFaUkQ0YXJuMzJkdFh6WTNTR01uSVJFS1NkcGdNLXBhVUV4eTI1Zjd5RldpRzBV?oc=5",
+   "published": "2026-12-07T13:07:07Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-07T13:53:55Z"
+  },
+  {
+   "id": "4d559fcbf853bc9c",
+   "company": "BioVie",
+   "title": "BioVie Authorizes Stock Repurchase Program - The Manila Times",
+   "summary": "BioVie Authorizes Stock Repurchase Program The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGxuQkNFUjdidXVDVktoZVhNMHZ1QmF4QjNHczcyYzJhb09MTGpSMTVHTllwLW45ZFJrVGZudDNFRUQzX0dRNlpIcFlPaTRqbG9neVYwcl9hS2wtM2tQdldGZTlVU3FZSkFxWjBRdjdHOUlkOGFEUkY5dHVIbnpSNDJwTTJTX2h5M3NmbUlMaDlJb0FNdk5fRGdvd0dzbVllclRUNGJPZ2Qtb2FYQUJmRkd0ckhXVWvSAbwBQVVfeXFMTkpja3VPazJQN1dOZkI5cUc0akZVWnN3b3A1S3c3bUlTOHFBbG5oalRQMWZZUXVpd3ZQamZSOUxEM1dabHNla1dNQWJQMHJsR0dfMWhIR0haT2xNbzh1Y3l1MU1xREgwYzZUMWc3NFdfX2RYTm1xbFQ0X29fbThIS3JPOU42SFc5d2FUVzVMYjdRV243OWlueG1ZUkFVaktPd2I0M2RMeFFtMTZLWEdCSUJVZkJBbl9SYWhTblo?oc=5",
+   "published": "2026-12-07T13:02:46Z",
+   "outlet": "The Manila Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-07T13:53:55Z"
+  },
+  {
    "id": "1d1b9acb06e5cf33",
    "company": "Alkermes",
    "title": "Alkermes Appoints Michelle L. Kramer, M.D., M.P.H. as Chief Development Officer - Alkermes",
@@ -1674,6 +1740,17 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-07T12:17:50Z"
+  },
+  {
+   "id": "35366cbbc010a666",
+   "company": "XellSmart",
+   "title": "XellSmart's iPSC Parkinson's therapy XS411 receives FDA RMAT designation - AllSci",
+   "summary": "XellSmart's iPSC Parkinson's therapy XS411 receives FDA RMAT designation AllSci",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQk5naFZOOVZhS3N1RER1SExRUmU4ZmxaVF9QckRkSGhEblI5WXB1Y1R3Y01uSGxkM0JjRTZqUDQ3V1JSalMxb2t3S3p4Q3Z2U3ZJR0xvcUtfMGlFZUxMbjNHOHRoQlNwRWZwQUR3ZS10VHJoVXpsbTUteWpRQlBvUGpreXlMTU0?oc=5",
+   "published": "2026-12-07T10:44:12Z",
+   "outlet": "AllSci",
+   "method": "news search (no newsroom found)",
+   "first_seen": "2026-12-07T13:53:55Z"
   },
   {
    "id": "33f266c85ecf356e",
@@ -2319,7 +2396,7 @@
    "title": "Alterity Therapeutics Limited (ATH.XA) Seasonal returns chart - Yahoo Finance UK",
    "summary": "Alterity Therapeutics Limited (ATH.XA) Seasonal returns chart Yahoo Finance UK",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1oU1Q4R1NuQVkzanAta2ZrZHRoRWFaV2FoZGpNSG9hajhsUFJLU0ExSF9KMWtid3BLWHJIdVczeUFJN2toS2ZSWHA5VWhtUXJiODR3djlXVElTTFpGM19xVjE2NFc?oc=5",
-   "published": "2026-12-04T05:38:15Z",
+   "published": "2026-12-04T04:58:30Z",
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T22:24:07Z"
@@ -2917,17 +2994,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T12:33:16Z"
-  },
-  {
-   "id": "572481b53c24bf7d",
-   "company": "Xenon Pharmaceuticals",
-   "title": "Financials & Filings - Xenon Pharmaceuticals Inc.",
-   "summary": "Financials & Filings Xenon Pharmaceuticals Inc.",
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOTWc4cGN3Tm1ibm5HdkZJbV9Iby1WOTNReS0tQWhzQk51SUhSUE1GWG1pUnZscXZ6NGRndUJ1Qk12cTlHUGJlR3ZxNjhnamhOckh0Rk92b1VWNm9sREpZMy1qMTB1NFAtT05FZW9LNkV5MUpnS3pUU1YtWE1GeURuVS10OG11TkZzZ055UHR2V1lRRkdfdWNuTC1MLWNZN0V1OHZSMExULWhIanh2R01oeXU0WDhJRnVNSjY5bXVEXzVNeFB1WGZCZ1VvSGVZbGpoZVlGTHpxOTJZaEFqY0F2Q0dZbm9NbTBNQWJpVTJiSzB6eThlVWVoVm14UERjZkxDM2pxSGlvZHhsQjlGRjJiUWRZak1QMDdaclRUakQ0ckdzVkhiekc1a1lRX01jUF9NR0lxaFRiT18xVFhpcXFacmNDUi0?oc=5",
-   "published": "2026-12-02T22:02:59Z",
-   "outlet": "Xenon Pharmaceuticals Inc.",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-02T18:13:21Z"
   },
   {
    "id": "2b9279a3dbed6606",
@@ -4309,8 +4375,8 @@
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Product Director Access Marketing - Caplyta, Titusville - Johnson & Johnson Careers",
    "summary": "Product Director Access Marketing - Caplyta, Titusville Johnson & Johnson Careers",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQandVODZvdFVKNVhtZzJ3ODMxTDBwYXpLbk80N0dQSmxsNmJCVTdlQ05QcWRlR1ptRnQ1MjVfdmticXVwUERJem9NdC1Ka01PUk4zSEN1c3N4UTY4Z3BkamhvSVA5N2ZhYVNkWmZMNXVYTFpXVzlONVl2SUVrUzZJSG0ySUwwa1I5MmotSEFVZ3B6TXpq?oc=5",
-   "published": "2026-12-01T20:24:42Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaHVyN3JrbThZaW82dGNmMV9lc1cxMDVDQWEwMEFPVHNNNnRBdExTTUNrbGZUWElBWHoxa1lVd0RfM3FkT3VGdzZ5NkQ5MVpqblNWVmN3WlVmT0JkdFNtcXAwRFJiX19LcmFEdEpXYjRTQV9SaVowd19ybnRCOFZEYWk2ZjRzQjRHTlhfcFJvQU1GMmJm?oc=5",
+   "published": "2026-12-01T20:24:46Z",
    "outlet": "Johnson & Johnson Careers",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-01T22:20:52Z"
@@ -4611,6 +4677,17 @@
    "outlet": "Remepy",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T07:22:01Z"
+  },
+  {
+   "id": "572481b53c24bf7d",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Financials & Filings - Xenon Pharmaceuticals Inc.",
+   "summary": "Financials & Filings Xenon Pharmaceuticals Inc.",
+   "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPUDVMOUVKeTZhY2xPQW1DN2VVRkk0WGQwWEtfY2RqS1NQT3BhZ1pVOVNJc0VkUTF5YTROUzBUNFduNk1ORE9MY19oWmhUal95TGszblNEMFpKU3NEZVhrSDNMUHQwbDJHN2E2TzU4b3g0MGxOTUdEQTNPYkcxT05VclRiZ1RMZGIwME9yWjUybGFOU0hkS2RoTWk3VFVYbU5kLWtfN3JZNWxlMHBWa2lnR1lCbEF4MHBuS0xQZEIwYW5SRkZJeFZlVjg1SUM2NTRlVUxpQW5NeUpxdHU4MEc2VTFPb0ZYZEJRZ2w5NmtDbm0zcmVpRzNRTHJEM053dzcyakp1eWgwUkdsSE9vaFp5SV96aDBDNnNJR3VvQ1NaT2prUHltMDNYRU92OXdSWHhORE1iejZyaUpadUNuLXcwUUtUc3FhS19NcGJZMQ?oc=5",
+   "published": "2026-12-01T13:27:04Z",
+   "outlet": "Xenon Pharmaceuticals Inc.",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-02T18:13:21Z"
   },
   {
    "id": "92e19a0e4cb3ebc0",
@@ -4985,6 +5062,17 @@
    "outlet": "Yahoo Finance Australia",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-01T20:37:51Z"
+  },
+  {
+   "id": "8ace2d226f661b69",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics Reports Cessation of 430,000 Unexercised Options on 29 November 2026 - Kalkine",
+   "summary": "Alterity Therapeutics Reports Cessation of 430,000 Unexercised Options on 29 November 2026 Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR1RlRTNwSFRaRDRUOVpQWDFiT1piVXlhczMzM1RLY2k3ZW5KR1RlT2ZISDV5Q3pzTUFYUmxOWVNKaHVnSFdhYnRYamRYbXdET3RuTE9WdlVWMHdlaEQ3TkkxNng2WWdNUjdzOHZMbHFOVXhnQTBhbnNwSHFpS0VCOThBTVk4dFVSSXpsQ1ptWFRIeXFsVGh4TnJYSEhVM01FRVMtUFpIWGJfUmxXUHR0NHFNc21Kak5qLXZ2WmFYem1KT2FnX0dUTkxBZw?oc=5",
+   "published": "2026-12-01T06:08:33Z",
+   "outlet": "Kalkine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-01T07:11:59Z"
   },
   {
    "id": "16c42d8fceae15f4",
@@ -6052,17 +6140,6 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-29T11:21:11Z"
-  },
-  {
-   "id": "8ace2d226f661b69",
-   "company": "Alterity Therapeutics",
-   "title": "Alterity Therapeutics Reports Cessation of 430,000 Unexercised Options on 29 November 2026 - Kalkine",
-   "summary": "Alterity Therapeutics Reports Cessation of 430,000 Unexercised Options on 29 November 2026 Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNR1RlRTNwSFRaRDRUOVpQWDFiT1piVXlhczMzM1RLY2k3ZW5KR1RlT2ZISDV5Q3pzTUFYUmxOWVNKaHVnSFdhYnRYamRYbXdET3RuTE9WdlVWMHdlaEQ3TkkxNng2WWdNUjdzOHZMbHFOVXhnQTBhbnNwSHFpS0VCOThBTVk4dFVSSXpsQ1ptWFRIeXFsVGh4TnJYSEhVM01FRVMtUFpIWGJfUmxXUHR0NHFNc21Kak5qLXZ2WmFYem1KT2FnX0dUTkxBZw?oc=5",
-   "published": "2026-11-29T08:00:00Z",
-   "outlet": "Kalkine",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-01T07:11:59Z"
   },
   {
    "id": "7480e82e2c8dde4e",
@@ -26371,6 +26448,17 @@
    "first_seen": null
   },
   {
+   "id": "da26f314ec7034eb",
+   "company": "XellSmart",
+   "title": "Scientists spot cosmic waves in shape of a treble clef - News-Graphic.com",
+   "summary": "Scientists spot cosmic waves in shape of a treble clef News-Graphic.com",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSEwyd21wdmk1eWVYa3F0R3YtR21zY2lLbEhmbEFQaU9WazlYMnR3amJ6dlhySEJnUzc2VVBFaS1iX0pEYVpkZ3pvbnN1TDNwMzgzcXZpbVpmNXVlV2JrVnJMRDhWQVpENUswMXo5azBHTEI0c0hfTVNNd3hobE4xYjZrcWJNLWMtYi1VVG9JeUN5ZWxPOWJ6d2UtZzlyWVprR1owWWZKT3Z4TWlnVG1HUklaYjFlc2Roel9xWlFWdlhKUHliUTM4eTRaYlVGSmxBYXl0TmQwWmFoWW9tOF80Rg?oc=5",
+   "published": "2026-10-15T07:00:00Z",
+   "outlet": "News-Graphic.com",
+   "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
    "id": "8644e23223844f87",
    "company": "Novartis",
    "title": "Neuroscience Territory Account Specialist – Jackson / Memphis - Novartis",
@@ -36015,6 +36103,17 @@
    "published": "2026-08-14T07:00:00Z",
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "a99c3fb1ae437a6d",
+   "company": "XellSmart",
+   "title": "New TMMK President to lead plant in ‘next chapter’ - News-Graphic.com",
+   "summary": "New TMMK President to lead plant in ‘next chapter’ News-Graphic.com",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaTBWb2J5N2l4SXBvTWowdWkwZ3hZNjI0dGpHMjZicWNTT1NzaVlScUFRU1pRY2FEaG1ReFlJQmZyMU1QZF9zWW5lQUVBemQxWU5LUzlWTTF6cFJqUnctN1c2R3lRUEFieVRMNjRyOHB4WmZkRHdsWmlHVlNja0Q5c3JqaXBubDdKY2xUZm1WVXFfVTd0ajdYQnVWZkUtWWY5ZzMtcmhrU2ltTjJvakZYRDhySGxYb2tWTXhaUDBLeVduRzNsSl9JMGxwSmI?oc=5",
+   "published": "2026-08-14T07:00:00Z",
+   "outlet": "News-Graphic.com",
+   "method": "news search (no newsroom found)",
    "first_seen": null
   },
   {
@@ -58231,7 +58330,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases - Eli Lilly",
    "summary": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MHZlRnFhQUVIclZpX19KdS00Rk1kX2R5SERTa3ZqT3FhMDNWc083ckYtRnZsaWt4eTM1ZDlHZWdjUi1GazVwTlJnZHdEdjNKMUk0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjdwYWFSNE1WN3JMRkFzUnk5NGk4cWo3N05TMGhrdHphaFJDajVYeUZDRnR3TG43Q0ZXUm1lZXN6QXM4LURmWldsX1NkaWgyY3R5VWpjd2Z4RmZOY1ZuZWZ3NjNYLUVYUm5NdHg0dFVURlpMbnY1dU5mUVJtV0lOLUVlNEk2U0RDMklxSXNrcEVIUW8yUWNYeE05TUZQOWhVMXhvaFZfaWdwbXJYUlVOUGZ4Z2h3UXA5?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
@@ -60061,28 +60160,6 @@
    "published": "2025-12-08T08:00:00Z",
    "outlet": "Longevity.Technology",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "468e19dad0cab5d1",
-   "company": "AtaiBeckley (Atai Beckley)",
-   "title": "INTRODUCTION APPROACH - AtaiBeckley",
-   "summary": "INTRODUCTION APPROACH AtaiBeckley",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd0MxNlBtbG1MSU51M3Y3N2JPaHFfOEh3QXVCam80UmtyZlNvSXZITVFPNUJ3NmZPekxrX2w5bzVMdlU1M0kwbUhDYWxPVjhmNWxtQ0k2S2p3Q1YzYWJBR2pTSTdnOUhKWWZtSFdDQ0dDR2ViMm5jdmFqVmdtbGF5R0E5bjlkWjBPVzBubFVmclEyR0RWVnZzd0RCSGNiZ3RQRGxTWEdpRU4tQQ?oc=5",
-   "published": "2025-12-07T12:59:27Z",
-   "outlet": "AtaiBeckley",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "e1ee7a6c655fe719",
-   "company": "AtaiBeckley (Atai Beckley)",
-   "title": "Acute and durable miniscope-based neurobehavioral profiling of 5-HT2A receptor agonists with hallucinogenic and non - AtaiBeckley",
-   "summary": "Acute and durable miniscope-based neurobehavioral profiling of 5-HT2A receptor agonists with hallucinogenic and non AtaiBeckley",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX0YtN0pfcEFXUjdJeDRrYkduVWN5RTBWTTJJa2RPNzVvMm1MZktUa01GNGlRRElYdEFlb0s4YUF0RFJCTlhqMHNReU9XZnFKV2stWGp0UTN5NjFUSzJNWUFCWTB0RHYyYW9UWDB0Y1g5ZnZFeUtfa3N0Nko3M0FLSWZrNmRRQzdPaWZYc2RR?oc=5",
-   "published": "2025-12-07T12:46:28Z",
-   "outlet": "AtaiBeckley",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   }
  ]
