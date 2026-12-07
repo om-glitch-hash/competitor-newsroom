@@ -1,17 +1,18 @@
 name: Update competitor news
 
+# The site is published straight from the main branch (Settings > Pages > Deploy from a branch:
+# main / root). Each run saves the new data to main, and GitHub republishes the site from it.
+
 on:
   schedule:
     - cron: "7 * * * *"        # hourly backup only; the 15-minute runs are triggered by cron-job.org
   workflow_dispatch:           # used by cron-job.org every 15 min, and the "Run workflow" button
   push:
     branches: [main]
-    paths: ["companies.yaml", "scripts/**", "index.html", ".github/workflows/**"]
+    paths: ["companies.yaml", "scripts/**", ".github/workflows/**"]
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 concurrency:
   group: update-news
@@ -21,9 +22,6 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -33,13 +31,14 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python scripts/fetch.py
 
-      # Keep the news history in the repo so "first seen" dates survive between runs.
+      # Save the new data to main (this also publishes the site).
       # If another run saved data in the meantime, keep this run's (newer) data and retry.
-      - name: Commit data if it changed
+      - name: Save data and publish
         run: |
           git config user.name  "ci-news-bot"
           git config user.email "ci-news-bot@users.noreply.github.com"
-          git add data/
+          touch .nojekyll               # tells GitHub Pages to serve the files as they are
+          git add data/ .nojekyll
           if git diff --cached --quiet; then
             echo "No changes"
             exit 0
@@ -53,13 +52,3 @@ jobs:
           done
           echo "Could not save data after 5 attempts"
           exit 1
-
-      # Publish the site (index.html + data/) to GitHub Pages
-      - name: Build site folder
-        run: mkdir -p _site && cp index.html _site/ && cp -r data _site/
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - id: deploy
-        uses: actions/deploy-pages@v4
