@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:00:12Z",
+ "updated": "2026-12-08T22:00:38Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1684,7 +1684,7 @@
    "published": "2026-12-08T21:42:00Z",
    "outlet": "Investing.com UK",
    "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T22:00:12Z"
+   "first_seen": "2026-12-08T22:00:38Z"
   },
   {
    "id": "2e4f401a9d9ec7b8",
@@ -2697,6 +2697,17 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-07T14:46:37Z"
+  },
+  {
+   "id": "d56da9b6d1f9b120",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "07b9f1397da4b75b",
@@ -5702,6 +5713,17 @@
    "first_seen": "2026-12-03T12:33:16Z"
   },
   {
+   "id": "31048dd7d24b213c",
+   "company": "Supernus",
+   "title": "Supernus, Inc. Completes Sale of SUBUTEX® Businesses in France and Germany - Supernus Pharmaceuticals",
+   "summary": "Supernus, Inc. Completes Sale of SUBUTEX® Businesses in France and Germany Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UazJYZF92R0wtX1MtZTh0S0dJWHp4MzNJeXp3cG52b0k3N1dDb1FCNE9wOFNVVHhMektYRnVBd0tvbVJIR2ZuU0NTckZ0a0E?oc=5",
+   "published": "2026-12-02T20:10:11Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T19:15:33Z"
+  },
+  {
    "id": "b4c1f639a32d17c2",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics, Inc. (TGTX) Stock Forecasts - Yahoo! Finance Canada",
@@ -6074,17 +6096,6 @@
    "outlet": "Quiver Quantitative",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T13:59:11Z"
-  },
-  {
-   "id": "31048dd7d24b213c",
-   "company": "Supernus",
-   "title": "Supernus, Inc. Completes Sale of SUBUTEX® Businesses in France and Germany - Supernus Pharmaceuticals",
-   "summary": "Supernus, Inc. Completes Sale of SUBUTEX® Businesses in France and Germany Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV1REX1ZVeXNpM0p0dmFHWmUtbVdlWHNBTUY0SnpWMm1Dc1dxeXZhaUIwN0hESGpMNXBBc1RwUnozSVRwakxIRERuYXA0RHBPN1RwaWpxMkhvaVhtUGVzdXFJRFptUEFfRzEwVzd0WFlWb21vT2t0UUVnSU9ZS0I5QngxN2ppTVY5dzVvQWQ4c3VqaDVZS2F1LW1XMy1KZWE2ZmoxQW5BTmtiV3JzX1JNVnkyVmpySjZT?oc=5",
-   "published": "2026-12-02T13:30:38Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-03T19:15:33Z"
   },
   {
    "id": "881d7bccafabeca6",
@@ -21144,17 +21155,6 @@
    "outlet": "MarketBeat",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
-  },
-  {
-   "id": "d56da9b6d1f9b120",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-11-10T08:00:00Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "0b2e7af62290a524",
