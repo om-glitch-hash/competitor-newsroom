@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:00:30Z",
+ "updated": "2026-12-08T14:15:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2147,6 +2147,17 @@
    "outlet": "Proactive financial news",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-07T16:00:32Z"
+  },
+  {
+   "id": "90de1fc3af9eba02",
+   "company": "BioVie",
+   "title": "BioVie authorizes up to $2 million share repurchase program - Yahoo! Finance Canada",
+   "summary": "BioVie authorizes up to $2 million share repurchase program Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV3BYcFc0TkxhSTJZb3hlRlZvczRJTDVMNHdpbjBzU21zcEFSRjlROFJRTFJGTDdDbXFzamg4Y2s1ZkhBTnIyRDhQTi1Hd3pGTWpoallQRmlTRm9iQ1RybDFQcVBZSjU2Q0ZLc3dwS19PX3lCUElaLWl5V3N0LWpmWjFnTTk0RURhb1E?oc=5",
+   "published": "2026-12-07T14:57:00Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T14:15:19Z"
   },
   {
    "id": "dbf2135d729f64b5",
@@ -6916,8 +6927,8 @@
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Product Director Access Marketing - Caplyta, Titusville - Johnson & Johnson Careers",
    "summary": "Product Director Access Marketing - Caplyta, Titusville Johnson & Johnson Careers",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzNReUl0NFJ6X1VHNFdqeXB6SExBUkwtRWRia1NxTk82VUFGU3VMNUE1eXJnTHJldXVzSm15UlJNRUtOMDZXNWZ0SHNLcU1JeWJkYVJLbC14TmhkanJyY1VWbkRKNFp5M2h3bHF4dlNSbV9VcHV1WENUMHlYWnJ1TE5hOFdwWW9jYlY4a2JBYmRycUpv?oc=5",
-   "published": "2026-12-01T20:20:09Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQandVODZvdFVKNVhtZzJ3ODMxTDBwYXpLbk80N0dQSmxsNmJCVTdlQ05QcWRlR1ptRnQ1MjVfdmticXVwUERJem9NdC1Ka01PUk4zSEN1c3N4UTY4Z3BkamhvSVA5N2ZhYVNkWmZMNXVYTFpXVzlONVl2SUVrUzZJSG0ySUwwa1I5MmotSEFVZ3B6TXpq?oc=5",
+   "published": "2026-12-01T20:24:42Z",
    "outlet": "Johnson & Johnson Careers",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-01T22:20:52Z"
@@ -7737,17 +7748,6 @@
    "first_seen": null
   },
   {
-   "id": "09dc9da2ee08778e",
-   "company": "Novartis",
-   "title": "Neuroscience Territory Account Specialist – Albany / White Plains - Novartis",
-   "summary": "Neuroscience Territory Account Specialist – Albany / White Plains Novartis",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb2JwTlR3R0trcDhiSnJGb05JQTZOeWYyWWExejRWX0NqWVRGLVE5QW5RNHd2aXd1QlZ4RHh1eEZ4b3JnQW9HSGh2ZGlVSDdwSmNuMlFOaHZ5TnZYcGhnYVh4VVpuWld6dldobzlHLTlGS3AtaVRBNUloTnVOcW5aeWlQWFR3VndUczF1N0JXSThvNlFvMVBYNUFkT2VPOTQ3U2QzUV84NjJMWjl3V3lHY2xvaGxMT2c4Mkk4VG9zTW9mSEJvNVBaWF9SLV94WG1yRTNPY2J3?oc=5",
-   "published": "2026-12-01T05:11:47Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "55762b5c1788e368",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics Inc (19X.HA) company profile and facts - Yahoo Finance UK",
@@ -8120,6 +8120,17 @@
    "outlet": "Yahoo Finance Singapore",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-01T20:37:51Z"
+  },
+  {
+   "id": "09dc9da2ee08778e",
+   "company": "Novartis",
+   "title": "Neuroscience Territory Account Specialist – Albany / White Plains - Novartis",
+   "summary": "Neuroscience Territory Account Specialist – Albany / White Plains Novartis",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONW1RZWtwbHJxU1dNTUVFc1ROXzFibWtVYVRhdm1XcTVoa3FoYko2WEdOTnpURk1lQ0c1eFNwdTd0YmQwQXNwVnBnNENCZDh0MEtfc1J2OEViLWE3XzN4azlFVnVnRjk4TzcweEJjVDJKX19iSk04YmlUd2NFT2IxQjA4VnpMdkdiR2twaWdJcjBJQXk5RmRORFp1ZFdmbmZJMnVidEI5MEczWlU1bkcyWm1GZlA4S1lzUVJNRThtMlJTM0ZzVUZGVXJLaV8xazZpNW9NMF9n?oc=5",
+   "published": "2026-11-30T21:55:14Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "5b2021fc845d5d73",
@@ -17938,7 +17949,7 @@
    "company": "MapLight Therapeutics",
    "title": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... - Quantisnow",
    "summary": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmtiSHNSMDNJUlBvWnRnckNISFd4S3lHZ3FiT3Z3aGIzXzZDbVBqNmFORm1TY19wN3JDRG9Ycmc1bU4zU0lZZEczVVpGaDloR2VybXl1em9vVmU3NElFWlRob3h3NmYtdTZSVnZ5TWNyZnVtbnlid1FndlpEc1BUV2JlSF9VaUgwajVIci1LcWdKdFItVHNKT21ucHpiamdHR3Z5NmlwY1FNUU56bXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FoVkFZYUd5Skxjem5wbE42ZjBEbi1UZ0xFTjJWRUpNOW1IOUJWSlRVNGd3Sks0SDFQSzN6Y2lHN3hIc2hCVkFKMGlhN01aYUVla1BpdjdIX0REUWlhT1dNMGFKWERtMnQ0ZWlnQWZwX2s3aURLTE8zRXNFT1kyQjFEcFBkWTM0cVNXN1RtSk0xSkR0MXQ5dGVNeW1vbWYyTzB1TWNMS2o?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
@@ -29726,17 +29737,6 @@
    "first_seen": null
   },
   {
-   "id": "bcd2a343057d78ef",
-   "company": "Teva",
-   "title": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" - BigGo Finance",
-   "summary": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYmF0U2ZfX0xqWVlfb1BCbFhCQkY1N09OcTNsMDV0S0N2NG5JcS16ZVVCeUNyYkJ1SkpCaXhnaEc1Uy1mRWJmMU8xYWg5WXF6TkwzanYyVFdtMTA?oc=5",
-   "published": "2026-10-16T15:12:05Z",
-   "outlet": "BigGo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "1e77a771e12aa77a",
    "company": "Filament Health",
    "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health to Supply Belgium's First Psilocybin Compassionate Use Program, to Help Open the Door to Patient Access for Treatment-Resistant Depression - TMX Newsfile",
@@ -29744,6 +29744,17 @@
    "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPYkJMV1pfNUxHdUZsLXlncHRtazIzaWhRUFpxQUZhaTJDLTBOdHNjTnYwS0E2bFBZQUI3c0lEc0cyck1ibXBuWU5pZVpjWFdmeGJTMkV5QmpFcUNhYkZEaDlicU1nVW4ycGNYS0c1a3NkQTdTeHEzaWEyaHdhN2I5UmkwTF9OZmFUeThQRUF4b0pUWjVrQ1VKWC1KZDRKWEVMbDhCenFIRGFMVlpFa1dBcW45TGQzcm95Tnp6WHkyaG5EVXczNnEtYS1USnJHMnpNNUE5a3pYOTlGMjlRSkEwS0c3UGQ4eVpPSWpSYXQ2NFN1c1p6YVNQUktteDJqNnRERzZxNVNqbWIwcVIxdnNYbHFMS1FXQ0RDNW5ZclBORFdsUzdYRktEWDVNdTFTRG8wcV9VQmU4Vlh6SlRXTDhFZFhDcGZPaURIRV9OdktySlotSzZGU1VJYmtaYUVPUQ?oc=5",
    "published": "2026-10-16T13:42:43Z",
    "outlet": "TMX Newsfile",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "bcd2a343057d78ef",
+   "company": "Teva",
+   "title": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" - BigGo Finance",
+   "summary": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYmF0U2ZfX0xqWVlfb1BCbFhCQkY1N09OcTNsMDV0S0N2NG5JcS16ZVVCeUNyYkJ1SkpCaXhnaEc1Uy1mRWJmMU8xYWg5WXF6TkwzanYyVFdtMTA?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "outlet": "BigGo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -39582,6 +39593,17 @@
    "first_seen": null
   },
   {
+   "id": "28f54a30bff8f1cd",
+   "company": "Neumora Therapeutics",
+   "title": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 - Moomoo",
+   "summary": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaDIweDNOZTNUNGxDajMyMkNtaUxfSC1jamxvY2xycDBlSURqcTRkdFZidzBuUkhyUjVVcW83Wm5fQVEyc2VGckJZenZzd3laOElJbUgzeTBEWEdBSU5FMWJzUTVVTzQwQTlwQTVwN2YzZGxIVzV0enpxZjM4OGdMQ0hYeWg2WmRjYTU2cUxIM3JKUUpfd05MLVpHZHZtTUQ3Q2xQZDltN0RtM1Z0THlCZUFkbHlXSS1HVmc4?oc=5",
+   "published": "2026-08-24T07:00:00Z",
+   "outlet": "Moomoo",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "537eab7638108e6b",
    "company": "MapLight Therapeutics",
    "title": "Segal Trials Reinforces Leadership in Acute Schizophrenia Research Following Participation in MapLight Therapeutics’ Phase 2 ZEPHYR Study - BioSpace",
@@ -40250,17 +40272,6 @@
    "published": "2026-08-18T12:00:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "28f54a30bff8f1cd",
-   "company": "Neumora Therapeutics",
-   "title": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 - Moomoo",
-   "summary": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUm5hOGxxSzJJUHVhNjl0cnJ3dFp2THhfeUxlUllGWkNFQWJqSmw0cEsxazBjYWk2eHpFU3ZIazB3MmxHQmk1QkhvOWNObEh4c3RQTnBoeWZTNVNRLWlFNGRrb1RFZDhGSTdPc1VmWGl4ZVJ2TzRxSlR5MWVJT3RRekh5VVZIZE5YalZOLUk5Y2lqMXdJdlN6SWlPbEpmRjQ1VWpicDE1b1NmQTdFXzVwdVJPb3NTS29CTGVB?oc=5",
-   "published": "2026-08-18T07:00:00Z",
-   "outlet": "Moomoo",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -42923,6 +42934,17 @@
    "published": "2026-08-05T07:00:00Z",
    "outlet": "newswire.com",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "0e4b5184b7eba5a1",
+   "company": "Neurocrine Biosciences",
+   "title": "Neurocrine Biosciences to Present New Two‑Year CRENESSITY® (crinecerfont) Data on Key Clinical and Patient‑Reported Outcome - neurocrine.gcs-web.com",
+   "summary": "Neurocrine Biosciences to Present New Two‑Year CRENESSITY® (crinecerfont) Data on Key Clinical and Patient‑Reported Outcome neurocrine.gcs-web.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ULVdDekVneWwyMW1PN1BGQTU0ZEpWdF8xOUdoX2RBNjVUc2RnUGNMTjBzSmdpUEZSZ0w0REZsUlBNcExEcmJiTnJ5TEFxVXB5LWpGSWdvVDA?oc=5",
+   "published": "2026-08-04T18:26:28Z",
+   "outlet": "neurocrine.gcs-web.com",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
