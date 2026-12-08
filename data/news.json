@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:30:27Z",
+ "updated": "2026-12-08T10:45:18Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "fbdc8c6a616a959c",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Mizuho initiates Helus Pharma stock with Outperform on psychedelics momentum - Investing.com Canada",
+   "summary": "Mizuho initiates Helus Pharma stock with Outperform on psychedelics momentum Investing.com Canada",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeDZKVWpvNG1fMFUwN3EtNU9fSW5pb3BfX0IwSWxUaldGaEp4YUg0eEFtTkNMRDRBNmdaSTY2S3p2Z2Y0VDR4NnpfMjV0ZXZ2Ylg3N2l0bnBpcjZKa2dCandXY3VlWWhwcUhHYWlXRWVuLUlheHpFN2hZbFNkcmRxR19NcWlJVFJzMFhaU0g2VXVGRTd3UFgxS1d1bnVEZm5JUmtkWnMyb3ltck1jWExndWdMeW8xb3QwdUQydjgyYnhrN2diTHB3NEhWVlozd1Rod004?oc=5",
+   "published": "2026-12-08T10:42:38Z",
+   "outlet": "Investing.com Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T10:45:18Z"
+  },
+  {
    "id": "a3abeb28d92eae00",
    "company": "XellSmart",
    "title": "FDA Grants RMAT Designation to XS411 for Parkinson Disease - NeurologyLive",
@@ -1861,6 +1872,17 @@
    "outlet": "Yahoo! Finance Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T05:30:21Z"
+  },
+  {
+   "id": "c15d55fa46d85348",
+   "company": "Axsome Therapeutics",
+   "title": "Axsome Therapeutics Inc (19X.HA) Analyst Ratings, Estimates & Forecasts - Yahoo Finance - Yahoo! Finance Canada",
+   "summary": "Axsome Therapeutics Inc (19X.HA) Analyst Ratings, Estimates & Forecasts - Yahoo Finance Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nSmlNS0pFSjlFa1p2WTJiaEt3N3Zzb1VYWkF5azJDRHQ0dFlPX0U4Vk1EWjAyQ2VwSkVvd0tzTkplbkV0anNJZGJsbFRMVlZ5Q0NsTnF6bDM4X0E1UUNaTw?oc=5",
+   "published": "2026-12-07T20:05:40Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-05T18:45:45Z"
   },
   {
    "id": "a7e84cbaf1b84d44",
@@ -2325,17 +2347,6 @@
    "first_seen": "2026-12-07T14:46:37Z"
   },
   {
-   "id": "07b9f1397da4b75b",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
-   "summary": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQXBlVnpaYXZrREVyWXZsOXpic2NJY2ViT2hWVFNTdzdNcG93RDcxaFRLODdUNnZ2YUxiTHNMNmozT3diVmJub1dLYS14Rkp1WEI5dWE2WTdLVDVHUWFkVw?oc=5",
-   "published": "2026-12-07T07:32:44Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
    "id": "13355a41349f2562",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics (GANX) Stock Chart - Stock Titan",
@@ -2774,6 +2785,17 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-07T16:00:32Z"
+  },
+  {
+   "id": "07b9f1397da4b75b",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+   "summary": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQXBlVnpaYXZrREVyWXZsOXpic2NJY2ViT2hWVFNTdzdNcG93RDcxaFRLODdUNnZ2YUxiTHNMNmozT3diVmJub1dLYS14Rkp1WEI5dWE2WTdLVDVHUWFkVw?oc=5",
+   "published": "2026-12-05T13:00:47Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "f6bd8b98a4c852bf",
@@ -3808,17 +3830,6 @@
    "outlet": "Yahoo Finance Australia",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T06:46:23Z"
-  },
-  {
-   "id": "c15d55fa46d85348",
-   "company": "Axsome Therapeutics",
-   "title": "Axsome Therapeutics Inc (19X.HA) Analyst Ratings, Estimates & Forecasts - Yahoo Finance - Yahoo! Finance Canada",
-   "summary": "Axsome Therapeutics Inc (19X.HA) Analyst Ratings, Estimates & Forecasts - Yahoo Finance Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nSmlNS0pFSjlFa1p2WTJiaEt3N3Zzb1VYWkF5azJDRHQ0dFlPX0U4Vk1EWjAyQ2VwSkVvd0tzTkplbkV0anNJZGJsbFRMVlZ5Q0NsTnF6bDM4X0E1UUNaTw?oc=5",
-   "published": "2026-12-04T07:30:08Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-05T18:45:45Z"
   },
   {
    "id": "b3f370818c97b8d4",
@@ -36652,6 +36663,17 @@
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNb2p4WEIxcnVWUDZTQ0dCWUlDYVVaMWNlelZQNkRqdVJwV3pCUmZkd1MzV21iQmtQTHU1WUhBUXI0dFF5YWFfNXBfalAwaTlOSEJiNTBmSTFMa1ZBZ3g1My0xd3dyOFBMTHNxTWwwRnBiakExZXUwTFZ6U2RtdHpBNDlVdmZ3dkVpaWl4YVM1QjRhVk1GbWs5MEtweGVQeDJhVDM2QjJFM3FVYjZyaXE2a0plaU5jZ3RxXzZTZjd1X1FFQ1FXQ3lWWF9hbjdNZzBXRk9hU0xzbVlrWUhJdXB6c2JGVm44TFVaT3pwc0hTNVpzZHVMUUcxbQ?oc=5",
    "published": "2026-09-13T07:00:00Z",
    "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "bc3e75abdab78bc3",
+   "company": "Teva",
+   "title": "Teva’s (TEVA) $125 Million BioXcel Bid Offers Upside, but FDA and Auction Risks Remain - Yahoo Finance",
+   "summary": "Teva’s (TEVA) $125 Million BioXcel Bid Offers Upside, but FDA and Auction Risks Remain Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVnBFaVFFVWdqQ3ExbjR6VTlzZnliVXkzSE9pRmstbHJMOEFMR3NXWnE1UnJyRV92X0dnVTcxWjZpcUJsUzJPQVdYRHBRcGg0TExJa0J3VUVhMEF0bTRiU1JsMTBXS2xCTW93WEtfU2d5aGFRNDk4SHJWcGFNVDkzN3B1d1lBZ25RdkVPMEUtajNncnZP?oc=5",
+   "published": "2026-09-12T07:00:00Z",
+   "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
