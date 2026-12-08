@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:30:30Z",
+ "updated": "2026-12-08T19:45:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2281,17 +2281,6 @@
    "first_seen": "2026-12-08T07:29:24Z"
   },
   {
-   "id": "d56da9b6d1f9b120",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-12-07T14:02:06Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T04:28:09Z"
-  },
-  {
    "id": "3f0257651e5f1224",
    "company": "Alkermes",
    "title": "Alkermes Appoints Michelle L. Kramer as Chief Development Officer - citybiz",
@@ -2587,6 +2576,17 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T04:30:21Z"
+  },
+  {
+   "id": "8f5c4373b1d76067",
+   "company": "Vanda Pharmaceuticals",
+   "title": "FDA Decision Watch: Vanda Awaits Regulatory Decision On GPP Treatment – Why Investors Are Also Tracking AnaptysBio And First Tracks Bio - Yahoo Finance",
+   "summary": "FDA Decision Watch: Vanda Awaits Regulatory Decision On GPP Treatment – Why Investors Are Also Tracking AnaptysBio And First Tracks Bio Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQktTZEhPUXE2djAyNWZPLXlCX0w5NzF1dWhjcld2V2wwTWtrRjhDeFVZUUpBelcyN2dDVkNWdzZVWm5aWEhsb3A3U19VS3llZzdIS2Z4eXhUcVFvNEdnTVd4SFBCcVA3c2gzUThrbkhkbENBc1BHdVZOTU1adjZlMEIzTHZUSUxCbnhmYXVIeFZFOTVaMHU0?oc=5",
+   "published": "2026-12-07T10:36:14Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T19:45:29Z"
   },
   {
    "id": "7d18b9d0e257bc12",
@@ -10091,17 +10091,6 @@
    "first_seen": "2026-11-27T19:44:14Z"
   },
   {
-   "id": "09bd537b38279955",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals Targets $1 Billion in Revenue as BYSANTI Launch Nears - TradingView",
-   "summary": "Vanda Pharmaceuticals Targets $1 Billion in Revenue as BYSANTI Launch Nears TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ28xd0RZc3JHYUFVODRyYkdtMjM3cWpZWmpFTWNHWmY0WFZWdTVyMEJKakhWc3FyUzdkS2RsRHVNRVg2dEFBaVJDc2lxa3J2Rkt6QlRYTkpFbnJxSVJMVmF5OEwzRTgwQ1ZvSlJfN3NRV2g0cmM1Sjk0NzIzV2ZzaFU5QnB1ZkxCd2pKNDh3Nm5xN216ZFBiSUtqZ3V2NlIyNS1ja2JFZGFxVUlDdFFFUF9Gd3RSTTBvSnhSdzhoaHg4TndBS1NfajZOSWM5dE1X?oc=5",
-   "published": "2026-11-26T03:12:00Z",
-   "outlet": "TradingView",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-27T16:35:40Z"
-  },
-  {
    "id": "cd7b4572d5b8eb8a",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics Inc (19X.HM) Analyst Ratings, Estimates & Forecasts - Yahoo Finance - Yahoo! Finance Canada",
@@ -10826,6 +10815,17 @@
    "outlet": "Simply Wall St",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T09:33:49Z"
+  },
+  {
+   "id": "09bd537b38279955",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals Targets $1 Billion in Revenue as BYSANTI Launch Nears - TradingView",
+   "summary": "Vanda Pharmaceuticals Targets $1 Billion in Revenue as BYSANTI Launch Nears TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ28xd0RZc3JHYUFVODRyYkdtMjM3cWpZWmpFTWNHWmY0WFZWdTVyMEJKakhWc3FyUzdkS2RsRHVNRVg2dEFBaVJDc2lxa3J2Rkt6QlRYTkpFbnJxSVJMVmF5OEwzRTgwQ1ZvSlJfN3NRV2g0cmM1Sjk0NzIzV2ZzaFU5QnB1ZkxCd2pKNDh3Nm5xN216ZFBiSUtqZ3V2NlIyNS1ja2JFZGFxVUlDdFFFUF9Gd3RSTTBvSnhSdzhoaHg4TndBS1NfajZOSWM5dE1X?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-27T16:35:40Z"
   },
   {
    "id": "25bbfa492605d991",
@@ -15683,7 +15683,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -21047,6 +21047,17 @@
    "first_seen": null
   },
   {
+   "id": "d56da9b6d1f9b120",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T04:28:09Z"
+  },
+  {
    "id": "0b2e7af62290a524",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics, Inc. (GANX) Tops Q3 EPS by 5c - StreetInsider",
@@ -23177,6 +23188,17 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lOXVZX3h2X0tLeGFTd0l3bWZuNWE1d0dHUm5aRk1NdmotdDRrbFNiMW9Id3FpVWxjTDVKQlFMUmUyVlJZWFZkMHg0Y2lJQUxCR3JRVkkzb2ZncjIyS0NVekE3UzdBYWJfd291Mw?oc=5",
    "published": "2026-11-06T08:00:00Z",
    "outlet": "StreetInsider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "33d777549057f46a",
+   "company": "Minerva Neurosciences",
+   "title": "Minerva Neurosciences reports Q3 results, Phase 3 data due 2H 2027 - Investing.com India",
+   "summary": "Minerva Neurosciences reports Q3 results, Phase 3 data due 2H 2027 Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSmJHRzNTVk5oSHRwUGJhdXdJMnllaU9paVJyU3BzZGI2V1RXMC1jUXJGZzJyOVJMTW54NVBTT1JjU0lJN2ZHMGdjYmg0NUp5N084VklHanZoTmVoYW4wbkhCTFJ6NjNHWWRVV2N2M0I3Ui1xLW5zVnVzQ09rMnY2X2ZFYjZ3RDVnY3hOV0VLd1BzZXNXVEtlS0RXR1ZLV2ttYlp0SU91RFF3QWpSTF9KRUx5ekszRTd0aVk5enFFSnFPZG1Z?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "outlet": "Investing.com India",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
