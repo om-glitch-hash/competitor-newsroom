@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:15:19Z",
+ "updated": "2026-12-08T14:25:03Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -29737,6 +29737,17 @@
    "first_seen": null
   },
   {
+   "id": "14ab7fdff7a4696c",
+   "company": "Teva",
+   "title": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" - finance.biggo.com",
+   "summary": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYmF0U2ZfX0xqWVlfb1BCbFhCQkY1N09OcTNsMDV0S0N2NG5JcS16ZVVCeUNyYkJ1SkpCaXhnaEc1Uy1mRWJmMU8xYWg5WXF6TkwzanYyVFdtMTA?oc=5",
+   "published": "2026-10-16T15:12:05Z",
+   "outlet": "finance.biggo.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "1e77a771e12aa77a",
    "company": "Filament Health",
    "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health to Supply Belgium's First Psilocybin Compassionate Use Program, to Help Open the Door to Patient Access for Treatment-Resistant Depression - TMX Newsfile",
@@ -29755,17 +29766,6 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYmF0U2ZfX0xqWVlfb1BCbFhCQkY1N09OcTNsMDV0S0N2NG5JcS16ZVVCeUNyYkJ1SkpCaXhnaEc1Uy1mRWJmMU8xYWg5WXF6TkwzanYyVFdtMTA?oc=5",
    "published": "2026-10-16T07:00:00Z",
    "outlet": "BigGo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "14ab7fdff7a4696c",
-   "company": "Teva",
-   "title": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" - finance.biggo.com",
-   "summary": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYmF0U2ZfX0xqWVlfb1BCbFhCQkY1N09OcTNsMDV0S0N2NG5JcS16ZVVCeUNyYkJ1SkpCaXhnaEc1Uy1mRWJmMU8xYWg5WXF6TkwzanYyVFdtMTA?oc=5",
-   "published": "2026-10-16T07:00:00Z",
-   "outlet": "finance.biggo.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -39593,17 +39593,6 @@
    "first_seen": null
   },
   {
-   "id": "28f54a30bff8f1cd",
-   "company": "Neumora Therapeutics",
-   "title": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 - Moomoo",
-   "summary": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaDIweDNOZTNUNGxDajMyMkNtaUxfSC1jamxvY2xycDBlSURqcTRkdFZidzBuUkhyUjVVcW83Wm5fQVEyc2VGckJZenZzd3laOElJbUgzeTBEWEdBSU5FMWJzUTVVTzQwQTlwQTVwN2YzZGxIVzV0enpxZjM4OGdMQ0hYeWg2WmRjYTU2cUxIM3JKUUpfd05MLVpHZHZtTUQ3Q2xQZDltN0RtM1Z0THlCZUFkbHlXSS1HVmc4?oc=5",
-   "published": "2026-08-24T07:00:00Z",
-   "outlet": "Moomoo",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "537eab7638108e6b",
    "company": "MapLight Therapeutics",
    "title": "Segal Trials Reinforces Leadership in Acute Schizophrenia Research Following Participation in MapLight Therapeutics’ Phase 2 ZEPHYR Study - BioSpace",
@@ -40272,6 +40261,17 @@
    "published": "2026-08-18T12:00:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "28f54a30bff8f1cd",
+   "company": "Neumora Therapeutics",
+   "title": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 - Moomoo",
+   "summary": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUm5hOGxxSzJJUHVhNjl0cnJ3dFp2THhfeUxlUllGWkNFQWJqSmw0cEsxazBjYWk2eHpFU3ZIazB3MmxHQmk1QkhvOWNObEh4c3RQTnBoeWZTNVNRLWlFNGRrb1RFZDhGSTdPc1VmWGl4ZVJ2TzRxSlR5MWVJT3RRekh5VVZIZE5YalZOLUk5Y2lqMXdJdlN6SWlPbEpmRjQ1VWpicDE1b1NmQTdFXzVwdVJPb3NTS29CTGVB?oc=5",
+   "published": "2026-08-18T07:00:00Z",
+   "outlet": "Moomoo",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
