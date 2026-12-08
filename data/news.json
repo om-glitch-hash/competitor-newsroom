@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:00:30Z",
+ "updated": "2026-12-08T15:15:28Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1685,6 +1685,17 @@
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T13:00:29Z"
+  },
+  {
+   "id": "fdc1a7872a8601df",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Mizuho initiates coverage of Helus Pharma at Outperform, sets price target at $36 - TradingView",
+   "summary": "Mizuho initiates coverage of Helus Pharma at Outperform, sets price target at $36 TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPd1NoOWlzRlJQSExiVm83eUFGYk1FMDVpZUJiQmRESEtNRl93RnN3R3RQMFpOai1oQUw3OUxvUkJPMzI4U3hqakpKZGNKcWI4NktIY1RyZ3EzQ1F5T0JYdTVFWXNiM1hLVVpPQzJ3MlVMejN2VE53cVFoLTNid05LSnhJTEI4cXJ1VEhlTFJyLTlUYUJrMk8zV2dnS016MEVUNjBNb2REMG51aGw2NWZBQlZpV2JrUHlTSXRYbHdiTkxndmJLVHZocXIzbTVYUU93bldENXBuRTg?oc=5",
+   "published": "2026-12-08T12:31:04Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T15:15:28Z"
   },
   {
    "id": "ce67da7415167893",
@@ -6938,8 +6949,8 @@
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Product Director Access Marketing - Caplyta, Titusville - Johnson & Johnson Careers",
    "summary": "Product Director Access Marketing - Caplyta, Titusville Johnson & Johnson Careers",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQandVODZvdFVKNVhtZzJ3ODMxTDBwYXpLbk80N0dQSmxsNmJCVTdlQ05QcWRlR1ptRnQ1MjVfdmticXVwUERJem9NdC1Ka01PUk4zSEN1c3N4UTY4Z3BkamhvSVA5N2ZhYVNkWmZMNXVYTFpXVzlONVl2SUVrUzZJSG0ySUwwa1I5MmotSEFVZ3B6TXpq?oc=5",
-   "published": "2026-12-01T20:24:42Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzNReUl0NFJ6X1VHNFdqeXB6SExBUkwtRWRia1NxTk82VUFGU3VMNUE1eXJnTHJldXVzSm15UlJNRUtOMDZXNWZ0SHNLcU1JeWJkYVJLbC14TmhkanJyY1VWbkRKNFp5M2h3bHF4dlNSbV9VcHV1WENUMHlYWnJ1TE5hOFdwWW9jYlY4a2JBYmRycUpv?oc=5",
+   "published": "2026-12-01T20:20:09Z",
    "outlet": "Johnson & Johnson Careers",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-01T22:20:52Z"
@@ -39615,6 +39626,17 @@
    "first_seen": null
   },
   {
+   "id": "28f54a30bff8f1cd",
+   "company": "Neumora Therapeutics",
+   "title": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 - Moomoo",
+   "summary": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaDIweDNOZTNUNGxDajMyMkNtaUxfSC1jamxvY2xycDBlSURqcTRkdFZidzBuUkhyUjVVcW83Wm5fQVEyc2VGckJZenZzd3laOElJbUgzeTBEWEdBSU5FMWJzUTVVTzQwQTlwQTVwN2YzZGxIVzV0enpxZjM4OGdMQ0hYeWg2WmRjYTU2cUxIM3JKUUpfd05MLVpHZHZtTUQ3Q2xQZDltN0RtM1Z0THlCZUFkbHlXSS1HVmc4?oc=5",
+   "published": "2026-08-24T07:00:00Z",
+   "outlet": "Moomoo",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "537eab7638108e6b",
    "company": "MapLight Therapeutics",
    "title": "Segal Trials Reinforces Leadership in Acute Schizophrenia Research Following Participation in MapLight Therapeutics’ Phase 2 ZEPHYR Study - BioSpace",
@@ -40283,17 +40305,6 @@
    "published": "2026-08-18T12:00:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "28f54a30bff8f1cd",
-   "company": "Neumora Therapeutics",
-   "title": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 - Moomoo",
-   "summary": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUm5hOGxxSzJJUHVhNjl0cnJ3dFp2THhfeUxlUllGWkNFQWJqSmw0cEsxazBjYWk2eHpFU3ZIazB3MmxHQmk1QkhvOWNObEh4c3RQTnBoeWZTNVNRLWlFNGRrb1RFZDhGSTdPc1VmWGl4ZVJ2TzRxSlR5MWVJT3RRekh5VVZIZE5YalZOLUk5Y2lqMXdJdlN6SWlPbEpmRjQ1VWpicDE1b1NmQTdFXzVwdVJPb3NTS29CTGVB?oc=5",
-   "published": "2026-08-18T07:00:00Z",
-   "outlet": "Moomoo",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
