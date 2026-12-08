@@ -93,7 +93,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Alundbeck.com+%28%22Lu+AF28996%22+OR+%22Parkinson%22+OR+%22Rexulti%22+OR+%22brexpiprazole%22+OR+%22schizophrenia%22+OR+%22depression%22+OR+%22PTSD%22+OR+%22anxiety%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.lundbeck.com/global/media/media-releases\", null, null, [\"Lu AF28996\", \"Parkinson\", \"Rexulti\", \"brexpiprazole\", \"schizophrenia\", \"depression\", \"PTSD\", \"anxiety\", \"psychiatr\"]]",
-  "checked": "2026-12-05T20:31:45Z"
+  "checked": "2026-12-08T00:00:28Z"
  },
  "Newronika": {
   "feed": "https://news.google.com/rss/search?q=site%3Anewronika.com&hl=en-US&gl=US&ceid=US:en",
@@ -226,7 +226,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Xinzhi%22+Parkinson&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"Xinzhi\\\" Parkinson\", null]",
-  "checked": "2026-12-07T23:45:17Z"
+  "checked": "2026-12-08T00:00:28Z"
  },
  "Zambon": {
   "feed": "https://news.google.com/rss/search?q=site%3Azambon.com+%28%22Hopledo%22+OR+%22Crexont%22+OR+%22Parkinson%22+OR+%22levodopa%22+OR+%22Xadago%22+OR+%22safinamide%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -280,7 +280,7 @@
   "feed": "https://news.google.com/rss/search?q=Aprix+PSX-001&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Aprix PSX-001\", null]",
-  "checked": "2026-12-07T23:45:17Z"
+  "checked": "2026-12-08T00:00:28Z"
  },
  "NeuroDerm": {
   "feed": "https://news.google.com/rss/search?q=site%3Aneuroderm.com&hl=en-US&gl=US&ceid=US:en",
@@ -389,7 +389,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Ainsightec.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://insightec.com/news/\", null, null, null]",
-  "checked": "2026-12-07T02:46:24Z"
+  "checked": "2026-12-08T00:00:28Z"
  },
  "Boehringer Ingelheim": {
   "feed": "https://news.google.com/rss/search?q=site%3Aboehringer-ingelheim.com+%28%22BI+1358894%22+OR+%22BI-1358894%22+OR+%22BI+1569912%22+OR+%22PTSD%22+OR+%22schizophrenia%22+OR+%22depression%22+OR+%22psychiatry%22+OR+%22iclepertin%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -617,7 +617,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Albpharma.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://ir.lbpharma.com/investors/news/\", null, null, null]",
-  "checked": "2026-12-07T16:00:32Z"
+  "checked": "2026-12-08T00:00:28Z"
  },
  "Luye Pharma": {
   "feed": "https://news.google.com/rss/search?q=site%3Aluye.cn+%28%22toludesvenlafaxine%22+OR+%22anxiety%22+OR+%22depression%22+OR+%22Ruoxinlin%22%29&hl=en-US&gl=US&ceid=US:en",
