@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:30:27Z",
+ "updated": "2026-12-08T09:45:18Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "a3abeb28d92eae00",
+   "company": "XellSmart",
+   "title": "FDA Grants RMAT Designation to XS411 for Parkinson Disease - NeurologyLive",
+   "summary": "FDA Grants RMAT Designation to XS411 for Parkinson Disease NeurologyLive",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdk9IWlpzdktaSEZyWnFTNk1icm5LSjlDMEUtbTZucnhQdXRfVWN3WHRKajNfaWZiRjJmZzZ2NDJpVFZlM2QwMXBYbHlCdlhJM0tCYmd1R2l0cnhhNDFaUkpkaTFBakdPYnRZeW1GTlRFRFlQLTMzVFlXRkZtNm1UbXA4Q2x0WFU1ZXFDY0ZEZw?oc=5",
+   "published": "2026-12-08T09:33:45Z",
+   "outlet": "NeurologyLive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T02:30:24Z"
+  },
+  {
    "id": "adaa80a621fe441a",
    "company": "Alterity Therapeutics",
    "title": "Alterity Therapeutics Limited (ASX:ATH) Opens a New Chapter Through an ownership disclosure - Kalkine Media",
@@ -1740,17 +1751,6 @@
    "outlet": "Labroots",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T04:09:55Z"
-  },
-  {
-   "id": "a3abeb28d92eae00",
-   "company": "XellSmart",
-   "title": "FDA Grants RMAT Designation to XS411 for Parkinson Disease - NeurologyLive",
-   "summary": "FDA Grants RMAT Designation to XS411 for Parkinson Disease NeurologyLive",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdk9IWlpzdktaSEZyWnFTNk1icm5LSjlDMEUtbTZucnhQdXRfVWN3WHRKajNfaWZiRjJmZzZ2NDJpVFZlM2QwMXBYbHlCdlhJM0tCYmd1R2l0cnhhNDFaUkpkaTFBakdPYnRZeW1GTlRFRFlQLTMzVFlXRkZtNm1UbXA4Q2x0WFU1ZXFDY0ZEZw?oc=5",
-   "published": "2026-12-08T00:54:17Z",
-   "outlet": "NeurologyLive",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T02:30:24Z"
   },
   {
    "id": "e175308ef2a1d7ce",
@@ -2314,17 +2314,6 @@
    "first_seen": "2026-12-07T14:46:37Z"
   },
   {
-   "id": "07b9f1397da4b75b",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
-   "summary": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQXBlVnpaYXZrREVyWXZsOXpic2NJY2ViT2hWVFNTdzdNcG93RDcxaFRLODdUNnZ2YUxiTHNMNmozT3diVmJub1dLYS14Rkp1WEI5dWE2WTdLVDVHUWFkVw?oc=5",
-   "published": "2026-12-07T07:32:44Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
    "id": "13355a41349f2562",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics (GANX) Stock Chart - Stock Titan",
@@ -2763,6 +2752,17 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-07T16:00:32Z"
+  },
+  {
+   "id": "07b9f1397da4b75b",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+   "summary": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQXBlVnpaYXZrREVyWXZsOXpic2NJY2ViT2hWVFNTdzdNcG93RDcxaFRLODdUNnZ2YUxiTHNMNmozT3diVmJub1dLYS14Rkp1WEI5dWE2WTdLVDVHUWFkVw?oc=5",
+   "published": "2026-12-05T13:00:47Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "f6bd8b98a4c852bf",
@@ -17164,6 +17164,17 @@
    "first_seen": null
   },
   {
+   "id": "348bae68735ab624",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora Posts $0.18 Q3 GAAP Loss Per Share and $85.7 Million in Cash - tokenpost.com",
+   "summary": "Neumora Posts $0.18 Q3 GAAP Loss Per Share and $85.7 Million in Cash tokenpost.com",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9sd2RXaHo5d1p6V1ltVVR2OXBoMFUzQV9falluREVSUTJTNlloc3hwdlI4cTEzVzlrWW5lUFdUTGpRYlczblh5SExnLWdiNkxNZFdFcS1odTE?oc=5",
+   "published": "2026-11-16T13:40:20Z",
+   "outlet": "tokenpost.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "f4b9833e6ae2155b",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma's psychedelic depression drug succeeds in late-stage study, shares jump - Yahoo! Finance Canada",
@@ -17696,7 +17707,7 @@
    "company": "MapLight Therapeutics",
    "title": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... - Quantisnow",
    "summary": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmtiSHNSMDNJUlBvWnRnckNISFd4S3lHZ3FiT3Z3aGIzXzZDbVBqNmFORm1TY19wN3JDRG9Ycmc1bU4zU0lZZEczVVpGaDloR2VybXl1em9vVmU3NElFWlRob3h3NmYtdTZSVnZ5TWNyZnVtbnlid1FndlpEc1BUV2JlSF9VaUgwajVIci1LcWdKdFItVHNKT21ucHpiamdHR3Z5NmlwY1FNUU56bXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FoVkFZYUd5Skxjem5wbE42ZjBEbi1UZ0xFTjJWRUpNOW1IOUJWSlRVNGd3Sks0SDFQSzN6Y2lHN3hIc2hCVkFKMGlhN01aYUVla1BpdjdIX0REUWlhT1dNMGFKWERtMnQ0ZWlnQWZwX2s3aURLTE8zRXNFT1kyQjFEcFBkWTM0cVNXN1RtSk0xSkR0MXQ5dGVNeW1vbWYyTzB1TWNMS2o?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
@@ -20666,7 +20677,7 @@
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Johnson & Johnson Announces CAPLYTA (lumateperone) Shows Significant and Rapid Improvement in Bipolar Mania in Second Pivotal Phase 3 Study - Johnson & Johnson",
    "summary": "Johnson & Johnson Announces CAPLYTA (lumateperone) Shows Significant and Rapid Improvement in Bipolar Mania in Second Pivotal Phase 3 Study Johnson & Johnson",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNYWFvOUhrNXVuTkVzb0FJb3RjY3B0TXRON2hYb3E2ZGNsaFVuQTg5V0ZfZnlFZzBGZU5DQmF2anVBMXR1cmVGRXRCXzRQcW1GeE1FYXF0UC1hckJILWktT1F1RVlsSXlRSHA3WnJjckFZeWh4cE9UWWYxZklSRjRjQnJLTDFFMlVLZUVlUUNkVkpRRlVYWDBHZEU5TF9WRzd4SXpRX0U5RU90d1h1OVhSOWkycHFNdnMtYXh2aFBaRG5Zb2pCS3h2ckRVVnJvaG1uX2lKOFdkRFNnSlNmYnp1Skd3dVN5dlE3TFZJNGhwTS03Y1pmNWFCMHNWWU9xU2pGM3ppRS1LVk5xZk9rdlBIVk1SeGR6NVVNb2Z4Qi1TUlhackhBRkZGbXY4S0pqZm5aa2xBQg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTkhvOGlxN2tNRGpzTGFCZHJ4bmYxUGtHWUd6SGNMN01JV1Q4VGh5dGhtb3c3MkVrWENUc2NQaXhJSkJ0amNfaHBiWEstaXo3SGt5YXg2Q1pNUEVZM1QzYTJaZXBJOXpaOFFlSWI4YzVrbHRuLThPV2NxQUZsNEk0bmdndWFsNkhzcnBUNmQ1dVV3aHZMQ2ZLQzIzNHdEVE9JbGJuN0VoXzZNNlFodEFEM1hNWjRKOGpLanB3U3k1dXZtTTU1Y1dMazlzZ3RhYTFlS2ZvenBoZGVraWlPcXppQ3ktN0FEdElvalhxb2R4ZW9vRDFIQ19Mc2hnYTZpTDJyVDltUmRUUXo1TEs1UmMxSA?oc=5",
    "published": "2026-11-10T08:00:00Z",
    "outlet": "Johnson & Johnson",
    "method": "newsroom via Google News (site:)",
@@ -28623,6 +28634,17 @@
    "published": "2026-10-21T07:00:00Z",
    "outlet": "Abbott MediaRoom",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "39e241321e6fc963",
+   "company": "Rapport Therapeutics",
+   "title": "Wells Fargo cuts Rapport Therapeutics price target on FOS risk - Investing.com",
+   "summary": "Wells Fargo cuts Rapport Therapeutics price target on FOS risk Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFR5SHJMa1hBOTY4MVRONmVGeExwVTJQQnllbmhrdEhjazVzY1AxU2NWLUEtRkYwOExBbEI5QTFaaVN6bDV2MV9hVDU3NTVjQVFOZWRYZHZycHlYNUZ6bV9LLUlVZ1h5aURTSEkyc3RyLU8yNW5QNVZGRWZBR0M2al9qSHlONTBWXzhJTGZxVEtia3pSUjEtR3JkLUFCZ0ljeUlmdV9uMVo0VWRETWhGRnFWZDZXZnl3WGVLWWZpOA?oc=5",
+   "published": "2026-10-21T07:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -40106,6 +40128,17 @@
    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRGF1Sk9RdlNEMXJlX3NCN2o0UU5nLUNVS0ZwQ3ozTUdxX3ZiSFVPX2NvWDZ3XzNRM3hPOERxRzBhVVA3WWlXN1ZNN0x3YS1sTVhfNHRpZUJmYWNIR2stbUZ0d2JoSTB3YjRRejE3RmNzamxlNml1bmtDak1BN0M2WHcxQVVqZTl4M0xnODB0c05IS2ZUS2dLc0YxaTlZYlVlbGhNSG1sUU1lUVdwdFN6eDVTR18zSk5KeUl4Y0J1b20?oc=5",
    "published": "2026-08-17T07:00:00Z",
    "outlet": "Moomoo",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "d92868259250b65b",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRX Pharmaceuticals earnings missed by $0.33, revenue fell short of estimates - Investing.com",
+   "summary": "NRX Pharmaceuticals earnings missed by $0.33, revenue fell short of estimates Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWRpX0dmSHB5cU5kVW1wVUM5ak44VzAwdDhXQ2h0MFRRdFd2TjdlRUNUSHJBUmczYUF3ZUI2NTVTM2l0QldfaUhubXpkNXduLTFuT3k2ajI1QUZIaHRtcTZEV2FJOVZxbUtfakQxVmNoenpVYkhCQjFjaFRPT2R4ek5jTWliVENldTQ3dk5sMGsta1pPdWRjZTBzOXdVaUYyMXJHUXBOTE1FTFJDcW84bWNOUHZHOEdRVDhFekZ1dw?oc=5",
+   "published": "2026-08-17T07:00:00Z",
+   "outlet": "Investing.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -53167,6 +53200,17 @@
    "first_seen": null
   },
   {
+   "id": "7484c0bf58e02d50",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals Reports First Quarter 2026 Financial Results and Provides Corporate Update - Investing News Network",
+   "summary": "NRx Pharmaceuticals Reports First Quarter 2026 Financial Results and Provides Corporate Update Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQWZNWjMyTS1oZkdCallFYnJkWks5UmlJUGxLTnI2Q1VnT213RUVsQXVUNHFlYVlMd05fcDVFdU81NWJhaXZYSEVPcG9kWkZkNUQ1ai1pQ0hTOUJ2RGo5ZnB1Tnk0REV1UzE2NHNsa0ZyM0k5OWNFVHNrUno4TXpVS0tsNXk2RFJUaWttM3ltdUZBdmoxVVZ3d2xpNFZaS3lfRGNmT2F4Smxfd0U2ZlN1ZzZfeVhoMTRJeF94NkRR?oc=5",
+   "published": "2026-05-18T07:00:00Z",
+   "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "3622b002c251c800",
    "company": "Vanda Pharmaceuticals",
    "title": "How The Vanda Pharmaceuticals (VNDA) Investment Story Is Shifting With BYSANTI And Nereus - Yahoo Finance",
@@ -64017,7 +64061,7 @@
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Johnson & Johnson elevates leadership in depression with new data at 2026 American College of Neuropsychopharmacology Annual Meeting - Johnson & Johnson",
    "summary": "Johnson & Johnson elevates leadership in depression with new data at 2026 American College of Neuropsychopharmacology Annual Meeting Johnson & Johnson",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNUjI2blNPVV9UbElmUmI4TGZUR1h0OG12V1NjOHNOUk5GSzJ6VWNUR2FfOVBiSW9MZ1E3blVBVFFOMGphalE5dlRIczJKYkVSNEtCX3VkZThiT2RIUlVoWno0ZFdYVHA3U2JDRzV3NXFyRjNiVE9tcTBBT0gzZWhZWGQwTTVRLUxObjBFNVczb0REdVFWOWk1WUktRmZDbG1Lbm4xN3VCSGo1X3EtZTNOX1ZrdDVGeUpSSjZfQ0lXdGlwelZEbmdZUFN5cUh3dFlyTldfc0lFbEV3TWRlVVFiN1dKTG5seExoMmdKOUhPOFFIMmdZdTlYM3h6aENVWEtEa0N5Rk5abGpsc3dnV3dfUkUzRDNZempSZ3hxLU9hbE9VVi1aNjBHaUYzVkljUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdFBDQnpnOWpNczB2Y0YzcUNtSnNpa1ZfdnpYVWFGbTZaSjhfR1dIQTM3UEZFRDJLcjRnY09KS3NzMmtJWlJVeW93T0NNc2dESXpLb2JKd09YZUxsRU9LcDJsQ0c0ZTBVSkZVb0FxdkxIcFRUbldXaDBadzNpRURVWkdRSk00aEZuX3RwQzRvTHFFRDZRVUE3d0c1Y1pDTHV6emY3Sk82V1FwcnozSU42TzNJdm5VcXl0Sm1qdUJBYmRSVFN3TVkwTHYxdUhzeUJnUUxjd3l1UlpmRlc1U0VSdHJBbUZubWdwSEx3aGVDc09pX0FoUGQwbGFmVEZxT3pOSFR1WE5VeFM1UQ?oc=5",
    "published": "2026-01-13T08:00:00Z",
    "outlet": "Johnson & Johnson",
    "method": "newsroom via Google News (site:)",
