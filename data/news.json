@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:10:32Z",
+ "updated": "2026-12-08T16:15:18Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1687,6 +1687,17 @@
    "first_seen": "2026-12-08T13:30:26Z"
   },
   {
+   "id": "e4c31099ca60d79f",
+   "company": "Neumora Therapeutics",
+   "title": "Eikon Therapeutics, Inc. (NASDAQ:EIKN) Indicated +6.35% at USD 5.36 After EIK1001 Lung Cancer Data - kalkine.com",
+   "summary": "Eikon Therapeutics, Inc. (NASDAQ:EIKN) Indicated +6.35% at USD 5.36 After EIK1001 Lung Cancer Data kalkine.com",
+   "link": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxORWlnbFlFUnpfaVg3TXRnV3RxcmVRZktCcGxXRTRpTU5wQ2ExWUhGa0VzNDZGYUNnT1U5TnlBNURveVZjVDQwb0lhcGVYMlRNd0wwbnhPSFB0dWNNSGFyYW5yU0JPLUMwd0hieGJjOVVtekFwdjd4anJLUi1NN0FPMzNTVXNEenlhUWVydnEyN2hPczVlS1ROVW96OVlrMm96aURvbWNyNm4wbjVSOXh6SFFFZjN5VUtIeXEyTEdvWVV2Mlh0REc3a2Z0ZmdpRUVDejhENi1vSWpwVExWX0dNejUtd2J1cXFZZnRNcElfLVhDQWUyRFZaZDBycGNYNHpFT1JvcTlMRUJJUDVwRnJWcmVobC1FZ2pid1ctdmtDZWIxUVNEMGpQU1VPSENtYnBuRENtdGNEaS1jS1QtUUltZjZxLVRHX3hFSEtMNVZsQWdMSjZMcXNpSUZnVHlaUS1qZ2RrX1Nxck1YOXJTekJWVEtURW9jS2Z2QXFkV1BVdDB5LW9tSTUxbEdTLUFJQnZCeER1a1J1TVQzZlpKd1E3dWlfZ0Z6X2U2S1czWno0VmJ3UnU4YjlCZHFjaWxDN01VQ3c?oc=5",
+   "published": "2026-12-08T13:23:00Z",
+   "outlet": "kalkine.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T16:15:18Z"
+  },
+  {
    "id": "7b4434b6bb33bf0c",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Mizuho initiated coverage on Cybin with a new price target - Quantisnow",
@@ -2556,17 +2567,6 @@
    "first_seen": "2026-12-07T14:46:37Z"
   },
   {
-   "id": "07b9f1397da4b75b",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
-   "summary": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQXBlVnpaYXZrREVyWXZsOXpic2NJY2ViT2hWVFNTdzdNcG93RDcxaFRLODdUNnZ2YUxiTHNMNmozT3diVmJub1dLYS14Rkp1WEI5dWE2WTdLVDVHUWFkVw?oc=5",
-   "published": "2026-12-07T07:32:44Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
    "id": "13355a41349f2562",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics (GANX) Stock Chart - Stock Titan",
@@ -3005,6 +3005,17 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-07T16:00:32Z"
+  },
+  {
+   "id": "07b9f1397da4b75b",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+   "summary": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQXBlVnpaYXZrREVyWXZsOXpic2NJY2ViT2hWVFNTdzdNcG93RDcxaFRLODdUNnZ2YUxiTHNMNmozT3diVmJub1dLYS14Rkp1WEI5dWE2WTdLVDVHUWFkVw?oc=5",
+   "published": "2026-12-05T13:00:47Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "f6bd8b98a4c852bf",
@@ -18004,7 +18015,7 @@
    "company": "MapLight Therapeutics",
    "title": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... - Quantisnow",
    "summary": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmtiSHNSMDNJUlBvWnRnckNISFd4S3lHZ3FiT3Z3aGIzXzZDbVBqNmFORm1TY19wN3JDRG9Ycmc1bU4zU0lZZEczVVpGaDloR2VybXl1em9vVmU3NElFWlRob3h3NmYtdTZSVnZ5TWNyZnVtbnlid1FndlpEc1BUV2JlSF9VaUgwajVIci1LcWdKdFItVHNKT21ucHpiamdHR3Z5NmlwY1FNUU56bXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FoVkFZYUd5Skxjem5wbE42ZjBEbi1UZ0xFTjJWRUpNOW1IOUJWSlRVNGd3Sks0SDFQSzN6Y2lHN3hIc2hCVkFKMGlhN01aYUVla1BpdjdIX0REUWlhT1dNMGFKWERtMnQ0ZWlnQWZwX2s3aURLTE8zRXNFT1kyQjFEcFBkWTM0cVNXN1RtSk0xSkR0MXQ5dGVNeW1vbWYyTzB1TWNMS2o?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
@@ -39648,17 +39659,6 @@
    "first_seen": null
   },
   {
-   "id": "28f54a30bff8f1cd",
-   "company": "Neumora Therapeutics",
-   "title": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 - Moomoo",
-   "summary": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaDIweDNOZTNUNGxDajMyMkNtaUxfSC1jamxvY2xycDBlSURqcTRkdFZidzBuUkhyUjVVcW83Wm5fQVEyc2VGckJZenZzd3laOElJbUgzeTBEWEdBSU5FMWJzUTVVTzQwQTlwQTVwN2YzZGxIVzV0enpxZjM4OGdMQ0hYeWg2WmRjYTU2cUxIM3JKUUpfd05MLVpHZHZtTUQ3Q2xQZDltN0RtM1Z0THlCZUFkbHlXSS1HVmc4?oc=5",
-   "published": "2026-08-24T07:00:00Z",
-   "outlet": "Moomoo",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "537eab7638108e6b",
    "company": "MapLight Therapeutics",
    "title": "Segal Trials Reinforces Leadership in Acute Schizophrenia Research Following Participation in MapLight Therapeutics’ Phase 2 ZEPHYR Study - BioSpace",
@@ -40338,6 +40338,17 @@
    "published": "2026-08-18T12:00:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "28f54a30bff8f1cd",
+   "company": "Neumora Therapeutics",
+   "title": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 - Moomoo",
+   "summary": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUm5hOGxxSzJJUHVhNjl0cnJ3dFp2THhfeUxlUllGWkNFQWJqSmw0cEsxazBjYWk2eHpFU3ZIazB3MmxHQmk1QkhvOWNObEh4c3RQTnBoeWZTNVNRLWlFNGRrb1RFZDhGSTdPc1VmWGl4ZVJ2TzRxSlR5MWVJT3RRekh5VVZIZE5YalZOLUk5Y2lqMXdJdlN6SWlPbEpmRjQ1VWpicDE1b1NmQTdFXzVwdVJPb3NTS29CTGVB?oc=5",
+   "published": "2026-08-18T07:00:00Z",
+   "outlet": "Moomoo",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
