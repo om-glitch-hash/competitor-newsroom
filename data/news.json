@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:29:24Z",
+ "updated": "2026-12-08T07:30:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2259,6 +2259,17 @@
    "first_seen": "2026-12-07T14:46:37Z"
   },
   {
+   "id": "07b9f1397da4b75b",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+   "summary": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQXBlVnpaYXZrREVyWXZsOXpic2NJY2ViT2hWVFNTdzdNcG93RDcxaFRLODdUNnZ2YUxiTHNMNmozT3diVmJub1dLYS14Rkp1WEI5dWE2WTdLVDVHUWFkVw?oc=5",
+   "published": "2026-12-07T07:32:44Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
+  },
+  {
    "id": "13355a41349f2562",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics (GANX) Stock Chart - Stock Titan",
@@ -2708,17 +2719,6 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-07T16:00:32Z"
-  },
-  {
-   "id": "07b9f1397da4b75b",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
-   "summary": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQXBlVnpaYXZrREVyWXZsOXpic2NJY2ViT2hWVFNTdzdNcG93RDcxaFRLODdUNnZ2YUxiTHNMNmozT3diVmJub1dLYS14Rkp1WEI5dWE2WTdLVDVHUWFkVw?oc=5",
-   "published": "2026-12-05T13:00:47Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "f6bd8b98a4c852bf",
@@ -26840,6 +26840,17 @@
    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNSEttVFNLWFJSeFM3clRWNEUzamhlWmVRZE81Ujc2bUVXek9wOG5CNk9OVjlSRGdQYWlHWTdyVE5JWVlPT2RrNEhBcm0tN3ltcTVBMjdTLS1laHpaY2R2RFhORFJyRnFRNTFwSVlUbXJ6R2xIMjFQb3pMaHZHMERTc1N3ank2Z0M5WC1aVW9Yd200UTVKdEVudmQ1UEpWVFBJRTR3Vm9tTnhfdkZaQjY4UHdKd0l1SFF5NFB5UUptY0pfT0ZnRVB2ZXdBM3N3WHZLNnRKN1l6b1FnMkI4Vk83LUZiVjI0YVlmbTN6VlY0ZkhNRXU5UGlNVFRtRHBicWxVSllrdkNHRkxzNkYtcWlfSW5vRVfSAZoCQVVfeXFMTWY5SmktN1VaNGR2TjAxZklZVWhoRlotRVU1MnE5V3BhQXB1SGo5NW0zWll5dDNoWnB1bllURWxKTUl1Q21nX1VXX3N2WEE3ZGp3Njc1QVVGbm00OGZaQVZ0MXl3QTBfMXNENzhUcnQ2VTZXMHpHQWNnMXpmTHVrem9sTlh1MmNLMF9MU2hBNjBEU0JIUFl1UlBud1VRNjhsSTlKbWJhenM1R19FM3RvSVBhOUhNdFM2Y2dsRmlBWEdCWFAxQkNGTFVaNlctZmZnRWZhRFhyU3FkUWEzTEJjVmhXTGRYT3V1eHhFVjVWSURPUjAzV2lZMTkzRUxOeVJWWlgyemNHeml1RDFVV205RUJHS2MtWXotUTRB?oc=5",
    "published": "2026-10-28T07:00:00Z",
    "outlet": "The Manila Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "fb6d8054432ca85b",
+   "company": "Minerva Neurosciences",
+   "title": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia - Yahoo Finance",
+   "summary": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONy0tTTVPejZiRERSWVlCeUJGTnkzbXNNZnBRcl9waC1Hb2VLV3AyN0hBbFk0blJlNEQ4MWhqMGN3c0l5aVYwckV6V0taaVBPU3BPZ2hIbXJJNlFlWXhBMDlCMUF2aFRxX21sNTBFbDBDWG1qTUZ5LTVCSVRjVEhJRmFGOVFpWmZhTnhIV3FRLVBJN0RiTUJrUmUzeDlYTW8?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
