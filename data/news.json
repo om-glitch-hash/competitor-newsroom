@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:45:19Z",
+ "updated": "2026-12-08T17:58:12Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2235,6 +2235,17 @@
    "outlet": "Yahoo! Finance Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T14:15:19Z"
+  },
+  {
+   "id": "ac9bddb239dedcea",
+   "company": "BioVie",
+   "title": "BioVie authorizes up to $2 million share repurchase program - Yahoo Finance",
+   "summary": "BioVie authorizes up to $2 million share repurchase program Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUlhWak1lWENieDJaRVMyaVJuazU1am14V2E0ZS1CRHZPdXMzekx4Q21WZ2hRUTE4U3V3VHljdkdHLVh2UXdSVmhJbjZxcGdwbUFWLUkzZ1ZIb3pwMmxxbG92UW1BRjBjYWRULTRJNjBsMTFDdWs2eG5qOWVFSTdwTm50aVE1YklZb0xqOXhRcWdHTlYyZ1BITzZBejktWm8?oc=5",
+   "published": "2026-12-07T14:57:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T17:58:12Z"
   },
   {
    "id": "dbf2135d729f64b5",
@@ -29847,6 +29858,17 @@
    "first_seen": null
   },
   {
+   "id": "14ab7fdff7a4696c",
+   "company": "Teva",
+   "title": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" - finance.biggo.com",
+   "summary": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYmF0U2ZfX0xqWVlfb1BCbFhCQkY1N09OcTNsMDV0S0N2NG5JcS16ZVVCeUNyYkJ1SkpCaXhnaEc1Uy1mRWJmMU8xYWg5WXF6TkwzanYyVFdtMTA?oc=5",
+   "published": "2026-10-16T15:12:05Z",
+   "outlet": "finance.biggo.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "1e77a771e12aa77a",
    "company": "Filament Health",
    "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health to Supply Belgium's First Psilocybin Compassionate Use Program, to Help Open the Door to Patient Access for Treatment-Resistant Depression - TMX Newsfile",
@@ -29854,17 +29876,6 @@
    "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPYkJMV1pfNUxHdUZsLXlncHRtazIzaWhRUFpxQUZhaTJDLTBOdHNjTnYwS0E2bFBZQUI3c0lEc0cyck1ibXBuWU5pZVpjWFdmeGJTMkV5QmpFcUNhYkZEaDlicU1nVW4ycGNYS0c1a3NkQTdTeHEzaWEyaHdhN2I5UmkwTF9OZmFUeThQRUF4b0pUWjVrQ1VKWC1KZDRKWEVMbDhCenFIRGFMVlpFa1dBcW45TGQzcm95Tnp6WHkyaG5EVXczNnEtYS1USnJHMnpNNUE5a3pYOTlGMjlRSkEwS0c3UGQ4eVpPSWpSYXQ2NFN1c1p6YVNQUktteDJqNnRERzZxNVNqbWIwcVIxdnNYbHFMS1FXQ0RDNW5ZclBORFdsUzdYRktEWDVNdTFTRG8wcV9VQmU4Vlh6SlRXTDhFZFhDcGZPaURIRV9OdktySlotSzZGU1VJYmtaYUVPUQ?oc=5",
    "published": "2026-10-16T13:42:43Z",
    "outlet": "TMX Newsfile",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "14ab7fdff7a4696c",
-   "company": "Teva",
-   "title": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" - finance.biggo.com",
-   "summary": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYmF0U2ZfX0xqWVlfb1BCbFhCQkY1N09OcTNsMDV0S0N2NG5JcS16ZVVCeUNyYkJ1SkpCaXhnaEc1Uy1mRWJmMU8xYWg5WXF6TkwzanYyVFdtMTA?oc=5",
-   "published": "2026-10-16T07:00:00Z",
-   "outlet": "finance.biggo.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -42097,6 +42108,17 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVXA0Z3dvc0xZbC1BVU9Tb3Zad1FNazlKdUFLMXgwZWJ4b19fTXAwdVdHdGtoUjRtdzFqNXpYUFZyZm9XcXVUbDJQdjJ0amxiOXlqd1pVSExmNGt1SGsyNlhIR2tHbkY3a2k2cGQyS3RYUTE0czFtazJDR2FtYk9wNUJKTEFQRHFKT2Z0Vm03Y0NaTk91Z0VYYWg1TmVmbDg?oc=5",
    "published": "2026-08-11T07:00:00Z",
    "outlet": "TipRanks",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "5e5839dd780927c1",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics Granted ATH434 Patent to Treat Neurodegenerative Diseases - Small Caps",
+   "summary": "Alterity Therapeutics Granted ATH434 Patent to Treat Neurodegenerative Diseases Small Caps",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR0lMbGhwV1pZa2tzM01GYk5nN0dGNlYxREU5M1R0Ry1PV19PQ2FZS1VwM0tQTHhiRFVlcldSYlh4alAwTElFMjdoZk9mUm9nVXVmd0U1MGstbE1GVEdPM1YzMGdzWWZCNDJ1aHhiSEdkaGFjaWpYOG1Gb1pHLThoa2o4RmZkeDJoRUxfM0VoVmlsWFR0VXBhd2o2aGhWMzdSMV9SOUt4alRfT1FGY3ppaVRB?oc=5",
+   "published": "2026-08-11T07:00:00Z",
+   "outlet": "Small Caps",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
