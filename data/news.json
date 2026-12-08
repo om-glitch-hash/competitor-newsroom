@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:00:31Z",
+ "updated": "2026-12-08T11:03:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1676,12 +1676,23 @@
    "first_seen": "2026-12-08T10:45:18Z"
   },
   {
+   "id": "0cb9bbaad6df4475",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Mizuho initiates Helus Pharma stock with Outperform on psychedelics momentum - Investing.com India",
+   "summary": "Mizuho initiates Helus Pharma stock with Outperform on psychedelics momentum Investing.com India",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ0xNbFVUWTNwVDhFX2kyR0poQzZUZ2lscWJSN2NzNnloZEJVNUZ0U1ItTWQ2VWVkQS1MYjJ4aGlTTHFLdHpXUlBrUEg0Z1Jlb1FLbjVGWjRqc3dmeC1HODR5YTI0dFZBTVU1akxSTWNOVzE3RlREM3pFcjRkMEF3TFRPbEMxV0k0aGlDZEdyV0J0TTAwUVgzQ0FwS1lUNUh2anEwLTNyMXgydVVOekUwRDIxaVBRdVRmNEZ5NVRkVTE0el82RkhzRlUwMjRCMzFOMm9B?oc=5",
+   "published": "2026-12-08T10:41:15Z",
+   "outlet": "Investing.com India",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T11:03:19Z"
+  },
+  {
    "id": "a3abeb28d92eae00",
    "company": "XellSmart",
    "title": "FDA Grants RMAT Designation to XS411 for Parkinson Disease - NeurologyLive",
    "summary": "FDA Grants RMAT Designation to XS411 for Parkinson Disease NeurologyLive",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdk9IWlpzdktaSEZyWnFTNk1icm5LSjlDMEUtbTZucnhQdXRfVWN3WHRKajNfaWZiRjJmZzZ2NDJpVFZlM2QwMXBYbHlCdlhJM0tCYmd1R2l0cnhhNDFaUkpkaTFBakdPYnRZeW1GTlRFRFlQLTMzVFlXRkZtNm1UbXA4Q2x0WFU1ZXFDY0ZEZw?oc=5",
-   "published": "2026-12-08T09:33:45Z",
+   "published": "2026-12-08T09:42:51Z",
    "outlet": "NeurologyLive",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T02:30:24Z"
@@ -1872,17 +1883,6 @@
    "outlet": "Yahoo! Finance Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T05:30:21Z"
-  },
-  {
-   "id": "c15d55fa46d85348",
-   "company": "Axsome Therapeutics",
-   "title": "Axsome Therapeutics Inc (19X.HA) Analyst Ratings, Estimates & Forecasts - Yahoo Finance - Yahoo! Finance Canada",
-   "summary": "Axsome Therapeutics Inc (19X.HA) Analyst Ratings, Estimates & Forecasts - Yahoo Finance Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nSmlNS0pFSjlFa1p2WTJiaEt3N3Zzb1VYWkF5azJDRHQ0dFlPX0U4Vk1EWjAyQ2VwSkVvd0tzTkplbkV0anNJZGJsbFRMVlZ5Q0NsTnF6bDM4X0E1UUNaTw?oc=5",
-   "published": "2026-12-07T20:05:40Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-05T18:45:45Z"
   },
   {
    "id": "a7e84cbaf1b84d44",
@@ -2358,17 +2358,6 @@
    "first_seen": "2026-12-07T14:46:37Z"
   },
   {
-   "id": "07b9f1397da4b75b",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
-   "summary": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQXBlVnpaYXZrREVyWXZsOXpic2NJY2ViT2hWVFNTdzdNcG93RDcxaFRLODdUNnZ2YUxiTHNMNmozT3diVmJub1dLYS14Rkp1WEI5dWE2WTdLVDVHUWFkVw?oc=5",
-   "published": "2026-12-07T07:32:44Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
    "id": "13355a41349f2562",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics (GANX) Stock Chart - Stock Titan",
@@ -2818,6 +2807,17 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-07T16:00:32Z"
+  },
+  {
+   "id": "07b9f1397da4b75b",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+   "summary": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQXBlVnpaYXZrREVyWXZsOXpic2NJY2ViT2hWVFNTdzdNcG93RDcxaFRLODdUNnZ2YUxiTHNMNmozT3diVmJub1dLYS14Rkp1WEI5dWE2WTdLVDVHUWFkVw?oc=5",
+   "published": "2026-12-05T13:00:47Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "f6bd8b98a4c852bf",
@@ -3852,6 +3852,17 @@
    "outlet": "Yahoo Finance Australia",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T06:46:23Z"
+  },
+  {
+   "id": "c15d55fa46d85348",
+   "company": "Axsome Therapeutics",
+   "title": "Axsome Therapeutics Inc (19X.HA) Analyst Ratings, Estimates & Forecasts - Yahoo Finance - Yahoo! Finance Canada",
+   "summary": "Axsome Therapeutics Inc (19X.HA) Analyst Ratings, Estimates & Forecasts - Yahoo Finance Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nSmlNS0pFSjlFa1p2WTJiaEt3N3Zzb1VYWkF5azJDRHQ0dFlPX0U4Vk1EWjAyQ2VwSkVvd0tzTkplbkV0anNJZGJsbFRMVlZ5Q0NsTnF6bDM4X0E1UUNaTw?oc=5",
+   "published": "2026-12-04T07:30:08Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-05T18:45:45Z"
   },
   {
    "id": "b3f370818c97b8d4",
@@ -6707,8 +6718,8 @@
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Product Director Access Marketing - Caplyta, Titusville - Johnson & Johnson Careers",
    "summary": "Product Director Access Marketing - Caplyta, Titusville Johnson & Johnson Careers",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzNReUl0NFJ6X1VHNFdqeXB6SExBUkwtRWRia1NxTk82VUFGU3VMNUE1eXJnTHJldXVzSm15UlJNRUtOMDZXNWZ0SHNLcU1JeWJkYVJLbC14TmhkanJyY1VWbkRKNFp5M2h3bHF4dlNSbV9VcHV1WENUMHlYWnJ1TE5hOFdwWW9jYlY4a2JBYmRycUpv?oc=5",
-   "published": "2026-12-01T20:20:09Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQandVODZvdFVKNVhtZzJ3ODMxTDBwYXpLbk80N0dQSmxsNmJCVTdlQ05QcWRlR1ptRnQ1MjVfdmticXVwUERJem9NdC1Ka01PUk4zSEN1c3N4UTY4Z3BkamhvSVA5N2ZhYVNkWmZMNXVYTFpXVzlONVl2SUVrUzZJSG0ySUwwa1I5MmotSEFVZ3B6TXpq?oc=5",
+   "published": "2026-12-01T20:24:42Z",
    "outlet": "Johnson & Johnson Careers",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-01T22:20:52Z"
@@ -20710,7 +20721,7 @@
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Johnson & Johnson Announces CAPLYTA (lumateperone) Shows Significant and Rapid Improvement in Bipolar Mania in Second Pivotal Phase 3 Study - Johnson & Johnson",
    "summary": "Johnson & Johnson Announces CAPLYTA (lumateperone) Shows Significant and Rapid Improvement in Bipolar Mania in Second Pivotal Phase 3 Study Johnson & Johnson",
-   "link": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNYWFvOUhrNXVuTkVzb0FJb3RjY3B0TXRON2hYb3E2ZGNsaFVuQTg5V0ZfZnlFZzBGZU5DQmF2anVBMXR1cmVGRXRCXzRQcW1GeE1FYXF0UC1hckJILWktT1F1RVlsSXlRSHA3WnJjckFZeWh4cE9UWWYxZklSRjRjQnJLTDFFMlVLZUVlUUNkVkpRRlVYWDBHZEU5TF9WRzd4SXpRX0U5RU90d1h1OVhSOWkycHFNdnMtYXh2aFBaRG5Zb2pCS3h2ckRVVnJvaG1uX2lKOFdkRFNnSlNmYnp1Skd3dVN5dlE3TFZJNGhwTS03Y1pmNWFCMHNWWU9xU2pGM3ppRS1LVk5xZk9rdlBIVk1SeGR6NVVNb2Z4Qi1TUlhackhBRkZGbXY4S0pqZm5aa2xBQg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQTkhvOGlxN2tNRGpzTGFCZHJ4bmYxUGtHWUd6SGNMN01JV1Q4VGh5dGhtb3c3MkVrWENUc2NQaXhJSkJ0amNfaHBiWEstaXo3SGt5YXg2Q1pNUEVZM1QzYTJaZXBJOXpaOFFlSWI4YzVrbHRuLThPV2NxQUZsNEk0bmdndWFsNkhzcnBUNmQ1dVV3aHZMQ2ZLQzIzNHdEVE9JbGJuN0VoXzZNNlFodEFEM1hNWjRKOGpLanB3U3k1dXZtTTU1Y1dMazlzZ3RhYTFlS2ZvenBoZGVraWlPcXppQ3ktN0FEdElvalhxb2R4ZW9vRDFIQ19Mc2hnYTZpTDJyVDltUmRUUXo1TEs1UmMxSA?oc=5",
    "published": "2026-11-10T08:00:00Z",
    "outlet": "Johnson & Johnson",
    "method": "newsroom via Google News (site:)",
@@ -64149,7 +64160,7 @@
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Johnson & Johnson elevates leadership in depression with new data at 2026 American College of Neuropsychopharmacology Annual Meeting - Johnson & Johnson",
    "summary": "Johnson & Johnson elevates leadership in depression with new data at 2026 American College of Neuropsychopharmacology Annual Meeting Johnson & Johnson",
-   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNUjI2blNPVV9UbElmUmI4TGZUR1h0OG12V1NjOHNOUk5GSzJ6VWNUR2FfOVBiSW9MZ1E3blVBVFFOMGphalE5dlRIczJKYkVSNEtCX3VkZThiT2RIUlVoWno0ZFdYVHA3U2JDRzV3NXFyRjNiVE9tcTBBT0gzZWhZWGQwTTVRLUxObjBFNVczb0REdVFWOWk1WUktRmZDbG1Lbm4xN3VCSGo1X3EtZTNOX1ZrdDVGeUpSSjZfQ0lXdGlwelZEbmdZUFN5cUh3dFlyTldfc0lFbEV3TWRlVVFiN1dKTG5seExoMmdKOUhPOFFIMmdZdTlYM3h6aENVWEtEa0N5Rk5abGpsc3dnV3dfUkUzRDNZempSZ3hxLU9hbE9VVi1aNjBHaUYzVkljUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdFBDQnpnOWpNczB2Y0YzcUNtSnNpa1ZfdnpYVWFGbTZaSjhfR1dIQTM3UEZFRDJLcjRnY09KS3NzMmtJWlJVeW93T0NNc2dESXpLb2JKd09YZUxsRU9LcDJsQ0c0ZTBVSkZVb0FxdkxIcFRUbldXaDBadzNpRURVWkdRSk00aEZuX3RwQzRvTHFFRDZRVUE3d0c1Y1pDTHV6emY3Sk82V1FwcnozSU42TzNJdm5VcXl0Sm1qdUJBYmRSVFN3TVkwTHYxdUhzeUJnUUxjd3l1UlpmRlc1U0VSdHJBbUZubWdwSEx3aGVDc09pX0FoUGQwbGFmVEZxT3pOSFR1WE5VeFM1UQ?oc=5",
    "published": "2026-01-13T08:00:00Z",
    "outlet": "Johnson & Johnson",
    "method": "newsroom via Google News (site:)",
