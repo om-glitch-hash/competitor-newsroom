@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:58:12Z",
+ "updated": "2026-12-08T18:00:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -3148,6 +3148,17 @@
    "outlet": "Yahoo Finance Australia",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T04:30:21Z"
+  },
+  {
+   "id": "6e3917099c339a36",
+   "company": "Boston Scientific",
+   "title": "Vice President, Health Economics & Market Access (HEMA), Neuromodulation - Boston Scientific",
+   "summary": "Vice President, Health Economics & Market Access (HEMA), Neuromodulation Boston Scientific",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWHJ5Q3JIMU1fZjYxUVNwU0pJTG92X0dmUlBBYUdVN3NJUGlRZmJwTEhORTRJR25wWmNjazJacXc1WVFrWFJVbEV5VF9GenpKX183M3IxVEtYeUZXblhvR0szeWczdml5OERIbU5kRWZjVmVkR0J3T1VmOHRFRWFGb3N6Y3EtMDRDOVFJdFBYT3NtbnpacC0tb1pVenBlYWZoZ2ZYbjU2Z09fMzdkY0R3NFMtdW5kbVhxLUJ1c2QzbnMxWVB1WHViTW9velFZQlZqVncwTkRQVEQzZU54YVBrelln?oc=5",
+   "published": "2026-12-05T08:00:00Z",
+   "outlet": "Boston Scientific",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "a2b6b598b8265bfe",
@@ -12203,6 +12214,17 @@
    "first_seen": null
   },
   {
+   "id": "a88ca9c8c75b2c17",
+   "company": "Biogen",
+   "title": "Parkinson's Antibody Exidavnemab Well Tolerated; Brain-Fluid Levels Match Biogen's Failed Drug - Tech Times",
+   "summary": "Parkinson's Antibody Exidavnemab Well Tolerated; Brain-Fluid Levels Match Biogen's Failed Drug Tech Times",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFFNVHZ5LXViVmNsQ0tLcGMwNWlRYnJqSV9RSmRIUjlXQUtmM2VVOUtEYVN6bnpibnN4WmFZRnR6OHdDYktwSDdDYW8yNFlXZVF3OEdsX0x6VkpTcDJGblh6WmVfZEZfMkFDdm8zb20wY3dPSlg1bGNfT2VNUElCdUpLYmQzaU1WY1pmVjZ5ck9BeDhDMUZ3LVdtN19oZUJjMHdwWVRLMEtfRHVRM0EtRVpfMldaWkNMVy0wT1RieWVaakhtWU50aEZ5NjFfbjA1aS1Oc3RFSlJXUl9wQlNB?oc=5",
+   "published": "2026-11-23T23:10:32Z",
+   "outlet": "Tech Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-23T23:23:20Z"
+  },
+  {
    "id": "f42c832b9e65dc7f",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Strengthens Evenamide Intellectual Property Portfolio - Yahoo Finance",
@@ -12597,17 +12619,6 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T12:46:16Z"
-  },
-  {
-   "id": "a88ca9c8c75b2c17",
-   "company": "Biogen",
-   "title": "Parkinson's Antibody Exidavnemab Well Tolerated; Brain-Fluid Levels Match Biogen's Failed Drug - Tech Times",
-   "summary": "Parkinson's Antibody Exidavnemab Well Tolerated; Brain-Fluid Levels Match Biogen's Failed Drug Tech Times",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFFNVHZ5LXViVmNsQ0tLcGMwNWlRYnJqSV9RSmRIUjlXQUtmM2VVOUtEYVN6bnpibnN4WmFZRnR6OHdDYktwSDdDYW8yNFlXZVF3OEdsX0x6VkpTcDJGblh6WmVfZEZfMkFDdm8zb20wY3dPSlg1bGNfT2VNUElCdUpLYmQzaU1WY1pmVjZ5ck9BeDhDMUZ3LVdtN19oZUJjMHdwWVRLMEtfRHVRM0EtRVpfMldaWkNMVy0wT1RieWVaakhtWU50aEZ5NjFfbjA1aS1Oc3RFSlJXUl9wQlNB?oc=5",
-   "published": "2026-11-23T08:00:00Z",
-   "outlet": "Tech Times",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-23T23:23:20Z"
   },
   {
    "id": "427acec5b6b37841",
@@ -19372,17 +19383,6 @@
    "published": "2026-11-14T02:23:00Z",
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "6e3917099c339a36",
-   "company": "Boston Scientific",
-   "title": "Vice President, Health Economics & Market Access (HEMA), Neuromodulation - Boston Scientific",
-   "summary": "Vice President, Health Economics & Market Access (HEMA), Neuromodulation Boston Scientific",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWHJ5Q3JIMU1fZjYxUVNwU0pJTG92X0dmUlBBYUdVN3NJUGlRZmJwTEhORTRJR25wWmNjazJacXc1WVFrWFJVbEV5VF9GenpKX183M3IxVEtYeUZXblhvR0szeWczdml5OERIbU5kRWZjVmVkR0J3T1VmOHRFRWFGb3N6Y3EtMDRDOVFJdFBYT3NtbnpacC0tb1pVenBlYWZoZ2ZYbjU2Z09fMzdkY0R3NFMtdW5kbVhxLUJ1c2QzbnMxWVB1WHViTW9velFZQlZqVncwTkRQVEQzZU54YVBrelln?oc=5",
-   "published": "2026-11-13T22:29:54Z",
-   "outlet": "Boston Scientific",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -57167,6 +57167,17 @@
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUXlTWGo3X0hsVy1PdFZ5d2xqMEFybW0zQXRMdHFlZFBpRldUMkpGeklnSE1SeWxHVndBYnFsRzI2MVhLWVZjVHhVbi1kT1FJckVjRmFzMWV4N1ZGWXhQbXNEaDJkczhlWEtHemMwWGRKNGlJbFpmZXF1MU1HN2t0Rl9yOHlOYkhUY0JNWVlsRWtLUGpvRzVQYVVXaWwwQXZ1dHo4a1EtM1pENkxfVFNqNkUzRm4wXzVOZjRSa3ZBVlMzM1JYWTR5RDhJUFhEQzd3d2N2clBYMGJKWjdTcEY5Qzgxdw?oc=5",
    "published": "2026-04-23T07:00:00Z",
    "outlet": "newswire.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "17802f484d83a168",
+   "company": "Medtronic",
+   "title": "Medtronic aDBS launched in India - Voice of Healthcare",
+   "summary": "Medtronic aDBS launched in India Voice of Healthcare",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObjVEaC1JR0lVMS1xQTlTQ2Nrb2dIYWFNUjBuR1VvZUhRY25sNFd3bHJqempYSC1wdkFMaHk0THgwU3JrZml3Vy1GdGNGY2VUY2loX3NVNHR0bkttcmNnZkdWSHVaaVpWdkZjdkkzalJiYjN5VnFfM1h5bGtnbVRLVTl6bDFxd1p3cF9XVGlHQ0V4QTRoM25qUVJ5NFRDaGx6M3F3MURJTUQtUzZSNnB6cXAwWHZHcEN1cm11eHpRQVpkSm9N?oc=5",
+   "published": "2026-04-23T07:00:00Z",
+   "outlet": "Voice of Healthcare",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
