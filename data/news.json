@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:45:23Z",
+ "updated": "2026-12-08T17:00:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -3137,6 +3137,17 @@
    "outlet": "Yahoo Finance Australia",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T04:30:21Z"
+  },
+  {
+   "id": "6e3917099c339a36",
+   "company": "Boston Scientific",
+   "title": "Vice President, Health Economics & Market Access (HEMA), Neuromodulation - Boston Scientific",
+   "summary": "Vice President, Health Economics & Market Access (HEMA), Neuromodulation Boston Scientific",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWHJ5Q3JIMU1fZjYxUVNwU0pJTG92X0dmUlBBYUdVN3NJUGlRZmJwTEhORTRJR25wWmNjazJacXc1WVFrWFJVbEV5VF9GenpKX183M3IxVEtYeUZXblhvR0szeWczdml5OERIbU5kRWZjVmVkR0J3T1VmOHRFRWFGb3N6Y3EtMDRDOVFJdFBYT3NtbnpacC0tb1pVenBlYWZoZ2ZYbjU2Z09fMzdkY0R3NFMtdW5kbVhxLUJ1c2QzbnMxWVB1WHViTW9velFZQlZqVncwTkRQVEQzZU54YVBrelln?oc=5",
+   "published": "2026-12-05T08:00:00Z",
+   "outlet": "Boston Scientific",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "a2b6b598b8265bfe",
@@ -6993,8 +7004,8 @@
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Product Director Access Marketing - Caplyta, Titusville - Johnson & Johnson Careers",
    "summary": "Product Director Access Marketing - Caplyta, Titusville Johnson & Johnson Careers",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQandVODZvdFVKNVhtZzJ3ODMxTDBwYXpLbk80N0dQSmxsNmJCVTdlQ05QcWRlR1ptRnQ1MjVfdmticXVwUERJem9NdC1Ka01PUk4zSEN1c3N4UTY4Z3BkamhvSVA5N2ZhYVNkWmZMNXVYTFpXVzlONVl2SUVrUzZJSG0ySUwwa1I5MmotSEFVZ3B6TXpq?oc=5",
-   "published": "2026-12-01T20:24:42Z",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRzNReUl0NFJ6X1VHNFdqeXB6SExBUkwtRWRia1NxTk82VUFGU3VMNUE1eXJnTHJldXVzSm15UlJNRUtOMDZXNWZ0SHNLcU1JeWJkYVJLbC14TmhkanJyY1VWbkRKNFp5M2h3bHF4dlNSbV9VcHV1WENUMHlYWnJ1TE5hOFdwWW9jYlY4a2JBYmRycUpv?oc=5",
+   "published": "2026-12-01T20:20:09Z",
    "outlet": "Johnson & Johnson Careers",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-01T22:20:52Z"
@@ -12181,6 +12192,17 @@
    "first_seen": null
   },
   {
+   "id": "a88ca9c8c75b2c17",
+   "company": "Biogen",
+   "title": "Parkinson's Antibody Exidavnemab Well Tolerated; Brain-Fluid Levels Match Biogen's Failed Drug - Tech Times",
+   "summary": "Parkinson's Antibody Exidavnemab Well Tolerated; Brain-Fluid Levels Match Biogen's Failed Drug Tech Times",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFFNVHZ5LXViVmNsQ0tLcGMwNWlRYnJqSV9RSmRIUjlXQUtmM2VVOUtEYVN6bnpibnN4WmFZRnR6OHdDYktwSDdDYW8yNFlXZVF3OEdsX0x6VkpTcDJGblh6WmVfZEZfMkFDdm8zb20wY3dPSlg1bGNfT2VNUElCdUpLYmQzaU1WY1pmVjZ5ck9BeDhDMUZ3LVdtN19oZUJjMHdwWVRLMEtfRHVRM0EtRVpfMldaWkNMVy0wT1RieWVaakhtWU50aEZ5NjFfbjA1aS1Oc3RFSlJXUl9wQlNB?oc=5",
+   "published": "2026-11-23T23:10:32Z",
+   "outlet": "Tech Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-23T23:23:20Z"
+  },
+  {
    "id": "f42c832b9e65dc7f",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Strengthens Evenamide Intellectual Property Portfolio - Yahoo Finance",
@@ -12575,17 +12597,6 @@
    "outlet": "Simply Wall St",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
-  },
-  {
-   "id": "a88ca9c8c75b2c17",
-   "company": "Biogen",
-   "title": "Parkinson's Antibody Exidavnemab Well Tolerated; Brain-Fluid Levels Match Biogen's Failed Drug - Tech Times",
-   "summary": "Parkinson's Antibody Exidavnemab Well Tolerated; Brain-Fluid Levels Match Biogen's Failed Drug Tech Times",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFFNVHZ5LXViVmNsQ0tLcGMwNWlRYnJqSV9RSmRIUjlXQUtmM2VVOUtEYVN6bnpibnN4WmFZRnR6OHdDYktwSDdDYW8yNFlXZVF3OEdsX0x6VkpTcDJGblh6WmVfZEZfMkFDdm8zb20wY3dPSlg1bGNfT2VNUElCdUpLYmQzaU1WY1pmVjZ5ck9BeDhDMUZ3LVdtN19oZUJjMHdwWVRLMEtfRHVRM0EtRVpfMldaWkNMVy0wT1RieWVaakhtWU50aEZ5NjFfbjA1aS1Oc3RFSlJXUl9wQlNB?oc=5",
-   "published": "2026-11-23T08:00:00Z",
-   "outlet": "Tech Times",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-23T23:23:20Z"
   },
   {
    "id": "427acec5b6b37841",
@@ -18026,7 +18037,7 @@
    "company": "MapLight Therapeutics",
    "title": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... - Quantisnow",
    "summary": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmtiSHNSMDNJUlBvWnRnckNISFd4S3lHZ3FiT3Z3aGIzXzZDbVBqNmFORm1TY19wN3JDRG9Ycmc1bU4zU0lZZEczVVpGaDloR2VybXl1em9vVmU3NElFWlRob3h3NmYtdTZSVnZ5TWNyZnVtbnlid1FndlpEc1BUV2JlSF9VaUgwajVIci1LcWdKdFItVHNKT21ucHpiamdHR3Z5NmlwY1FNUU56bXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FoVkFZYUd5Skxjem5wbE42ZjBEbi1UZ0xFTjJWRUpNOW1IOUJWSlRVNGd3Sks0SDFQSzN6Y2lHN3hIc2hCVkFKMGlhN01aYUVla1BpdjdIX0REUWlhT1dNMGFKWERtMnQ0ZWlnQWZwX2s3aURLTE8zRXNFT1kyQjFEcFBkWTM0cVNXN1RtSk0xSkR0MXQ5dGVNeW1vbWYyTzB1TWNMS2o?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
@@ -19350,17 +19361,6 @@
    "published": "2026-11-14T02:23:00Z",
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "6e3917099c339a36",
-   "company": "Boston Scientific",
-   "title": "Vice President, Health Economics & Market Access (HEMA), Neuromodulation - Boston Scientific",
-   "summary": "Vice President, Health Economics & Market Access (HEMA), Neuromodulation Boston Scientific",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWHJ5Q3JIMU1fZjYxUVNwU0pJTG92X0dmUlBBYUdVN3NJUGlRZmJwTEhORTRJR25wWmNjazJacXc1WVFrWFJVbEV5VF9GenpKX183M3IxVEtYeUZXblhvR0szeWczdml5OERIbU5kRWZjVmVkR0J3T1VmOHRFRWFGb3N6Y3EtMDRDOVFJdFBYT3NtbnpacC0tb1pVenBlYWZoZ2ZYbjU2Z09fMzdkY0R3NFMtdW5kbVhxLUJ1c2QzbnMxWVB1WHViTW9velFZQlZqVncwTkRQVEQzZU54YVBrelln?oc=5",
-   "published": "2026-11-13T22:29:54Z",
-   "outlet": "Boston Scientific",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -29825,17 +29825,6 @@
    "first_seen": null
   },
   {
-   "id": "14ab7fdff7a4696c",
-   "company": "Teva",
-   "title": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" - finance.biggo.com",
-   "summary": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" finance.biggo.com",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYmF0U2ZfX0xqWVlfb1BCbFhCQkY1N09OcTNsMDV0S0N2NG5JcS16ZVVCeUNyYkJ1SkpCaXhnaEc1Uy1mRWJmMU8xYWg5WXF6TkwzanYyVFdtMTA?oc=5",
-   "published": "2026-10-16T15:12:05Z",
-   "outlet": "finance.biggo.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "bcd2a343057d78ef",
    "company": "Teva",
    "title": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" - BigGo Finance",
@@ -29854,6 +29843,17 @@
    "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPYkJMV1pfNUxHdUZsLXlncHRtazIzaWhRUFpxQUZhaTJDLTBOdHNjTnYwS0E2bFBZQUI3c0lEc0cyck1ibXBuWU5pZVpjWFdmeGJTMkV5QmpFcUNhYkZEaDlicU1nVW4ycGNYS0c1a3NkQTdTeHEzaWEyaHdhN2I5UmkwTF9OZmFUeThQRUF4b0pUWjVrQ1VKWC1KZDRKWEVMbDhCenFIRGFMVlpFa1dBcW45TGQzcm95Tnp6WHkyaG5EVXczNnEtYS1USnJHMnpNNUE5a3pYOTlGMjlRSkEwS0c3UGQ4eVpPSWpSYXQ2NFN1c1p6YVNQUktteDJqNnRERzZxNVNqbWIwcVIxdnNYbHFMS1FXQ0RDNW5ZclBORFdsUzdYRktEWDVNdTFTRG8wcV9VQmU4Vlh6SlRXTDhFZFhDcGZPaURIRV9OdktySlotSzZGU1VJYmtaYUVPUQ?oc=5",
    "published": "2026-10-16T13:42:43Z",
    "outlet": "TMX Newsfile",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "14ab7fdff7a4696c",
+   "company": "Teva",
+   "title": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" - finance.biggo.com",
+   "summary": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYmF0U2ZfX0xqWVlfb1BCbFhCQkY1N09OcTNsMDV0S0N2NG5JcS16ZVVCeUNyYkJ1SkpCaXhnaEc1Uy1mRWJmMU8xYWg5WXF6TkwzanYyVFdtMTA?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "outlet": "finance.biggo.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -47172,6 +47172,17 @@
    "first_seen": null
   },
   {
+   "id": "f0e9fab6b5e3d12f",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals Announces EMA Positive Opinion for Orphan Drug Designation of Imsidolimab for Generalized Pustular Psoriasis - A Milestone Recognition of GPP as a Distinct Rare Disease in Europe - PR Newswire",
+   "summary": "Vanda Pharmaceuticals Announces EMA Positive Opinion for Orphan Drug Designation of Imsidolimab for Generalized Pustular Psoriasis - A Milestone Recognition of GPP as a Distinct Rare Disease in Europe PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNVm0tcC1nYld0X1ktWVlGaGxDOGRmZl9SckdlUDFiVnRMb0FRR3MweVVHbjc5b0xjRExyRWNJLUZsY3QtNTlKVWd0cjZyMDRsUkk3TTQxV09iSDRIYXc4Qk9IN3NHaWltRmpIVDFGSjR1WjUxLW0taU1EajdRQVQzLXQ5ZGpOXzF2RUZXWVJudE4wOUU4QzFGWjJtZUZnRW9adTJjcFQ5RkFfLVpURk5yc09iSHdMZGxIZWNPRUlaVU5HX3dvMjJ4MHhrZ3htSFZVcWhWVzVMS2ZGT3Vza1pXSl9OOFNsdGVDNEVCUXpqMVF0TjAyb0wwTmRRXzZTckJ1UGVFQUNiVGtNLUh5bGY5dGhWLUF2UG1iVmVzTEVxVzNNRHhabnkyVVRTRm9yX19uZnpVQ2hqR1dTOWZTNVpSOWltZVkzTzlRZFVNcHNlVE5iZjZIU1gzNzFkUnZkNy1oNjJJcUxFYU01eW9MTkQ2dA?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "outlet": "PR Newswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "6aaca477a3374ca9",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics Announces FDA Acceptance of New Drug Application for AXS-12 for the Treatment of Cataplexy in Narcolepsy - July 15, 2026 - axsometherapeuticsinc.gcs-web.com",
@@ -53581,6 +53592,17 @@
    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaEFTOWlEUVRTemlfNWVxa19QZnlUa2YwN2FmZF85eFJMOTBKNGNaa2g1UjJIZDhpRFEzejd3UEp0VUdycEhmQnRKR0d1YlV6bXUzSXNjUFV3NG9IWmNMSV9ZbXpYdUZyYmZLZ1FXcFgwT2RsZldLUzF1V3ZrOWFRQXZSSGM1bTBxa1hyMzlsYVJMc3B3N3UzdnJSUzdNeW00UExBbGo3ekI5dTltbW1obWd5ZG5WNmc0emFteTFEUjBpYjFRZE1GTkZYdzdQVy1zQ05pMmloNFJ0enp6aTlzZElrZXI?oc=5",
    "published": "2026-05-19T07:00:00Z",
    "outlet": "ACCESS Newswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "9af9867486cb2824",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Kim Wijkstrom of Vanda Pharmaceuticals on the AI Revolution in Health Marketing - Muse by Clio",
+   "summary": "Kim Wijkstrom of Vanda Pharmaceuticals on the AI Revolution in Health Marketing Muse by Clio",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQckNXX1lXQmVxZEtiSF9KdmprNWJHbEd1WEJzUVJ0MjJwYTZXbkhtQURsU0dRNFlWeDIzV01ialRmOWR6NUV1ZUl2OE9rOENQdWJpNEFOWVh2ejhYYXNBbnlvU1U1UFpuRVBocThaRXREaWhiQ3ZNX2FBWTRibFNrWDRVOV9ZdzBwc3hUbUp0QmxmZnBNMl9rUlBDRmVZS3V5MFdZWWZmQTh0VVFPZVdobU5tQkNUUFV2Q2dr?oc=5",
+   "published": "2026-05-19T07:00:00Z",
+   "outlet": "Muse by Clio",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -62000,6 +62022,17 @@
    "first_seen": null
   },
   {
+   "id": "f979078ddc8e4921",
+   "company": "Vanda Pharmaceuticals",
+   "title": "US FDA Accepts Vanda Pharmaceuticals’ BLA for Imsidolimab for GPP - The Dermatology Digest",
+   "summary": "US FDA Accepts Vanda Pharmaceuticals’ BLA for Imsidolimab for GPP The Dermatology Digest",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHZiVFd1VEI4WVlfZGJIeTI5MGIxaldycVh0QWc1Mml3b0ZTZ3d3RExkODRLaks0N21TeWVPalBIN1V3SlhxTm9zR1NMb2hGOUFtUVpTVC1mUll6ZFExc185ZVI3bVJjT0NJb19jYkFtaEE0YVhJZjVIc0lGd0VhX3VsMU94MW1HVjFSWEV0YjRQUlNtRUE?oc=5",
+   "published": "2026-02-26T16:02:55Z",
+   "outlet": "The Dermatology Digest",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "b7f507713c44805f",
    "company": "Eli Lilly",
    "title": "The purpose of this study is to see if brenipatide, when compared to placebo, is safe and effective for participants with opioid use disorder, when used with buprenorphine with or without naloxone. (RENEW-Op-1) - Lilly Trials",
@@ -66275,6 +66308,17 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMnM0QjRKNEFIMmNpYnNkSlFxNjlURUJxSjdQT3NDRi02UEJpSjlwZTgtR25JUWdyeEZnQzY4Q0xxenIwN2s5LXhETmhETVRuMl9Damk2dDJDdlB2QkY2dHVmOXJjU3BtcDBfeXY1cU5Nck1GQzdtNnY2NG1EdFRfb2FUSUtMZFVjUkhwUlFmX1ltWTlSNVlRUThKTkVnNTZRc003S0QzOGtta0x6Zm9VQmIwTDJsc3JCd3hNbFEtYWp0anJicDlDRU13?oc=5",
    "published": "2025-12-31T08:00:00Z",
    "outlet": "Reuters",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "b7851791ebb8491d",
+   "company": "Vanda Pharmaceuticals",
+   "title": "FDA Approves Vanda Pharmaceuticals Motion Sickness Drug Nereus - Pharmaceutical Technology",
+   "summary": "FDA Approves Vanda Pharmaceuticals Motion Sickness Drug Nereus Pharmaceutical Technology",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMmcwZVRnSXZuRXR6azJzWWpVbTF4Z1dyRHBjS2llUnY1SmFTRzVCc0ZHelRVXzg4TWpQcEFfT25HSUxmSFhuU3YyLXlmVy0wX21jbG90ai0xUFYycjJGYUNuVzgtWHduV3lIOXJZbW01cF9IQWRyN1FmLVJ1R3owU01VZnpCSU54R1JpY3IycnpLTUx6eUdiRVhOemxmbXR2U0pvWm5Ld0R2cVNvWFhr?oc=5",
+   "published": "2025-12-31T08:00:00Z",
+   "outlet": "Pharmaceutical Technology",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
