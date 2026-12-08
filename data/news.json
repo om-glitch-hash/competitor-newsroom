@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:15:17Z",
+ "updated": "2026-12-08T06:30:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1929,17 +1929,6 @@
    "first_seen": "2026-12-07T16:00:32Z"
   },
   {
-   "id": "d56da9b6d1f9b120",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-12-07T14:06:21Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T04:28:09Z"
-  },
-  {
    "id": "3f0257651e5f1224",
    "company": "Alkermes",
    "title": "Alkermes Appoints Michelle L. Kramer as Chief Development Officer - citybiz",
@@ -2224,17 +2213,6 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-07T14:46:37Z"
-  },
-  {
-   "id": "07b9f1397da4b75b",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
-   "summary": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQXBlVnpaYXZrREVyWXZsOXpic2NJY2ViT2hWVFNTdzdNcG93RDcxaFRLODdUNnZ2YUxiTHNMNmozT3diVmJub1dLYS14Rkp1WEI5dWE2WTdLVDVHUWFkVw?oc=5",
-   "published": "2026-12-07T07:32:44Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "13355a41349f2562",
@@ -2686,6 +2664,17 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-07T16:00:32Z"
+  },
+  {
+   "id": "07b9f1397da4b75b",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+   "summary": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQXBlVnpaYXZrREVyWXZsOXpic2NJY2ViT2hWVFNTdzdNcG93RDcxaFRLODdUNnZ2YUxiTHNMNmozT3diVmJub1dLYS14Rkp1WEI5dWE2WTdLVDVHUWFkVw?oc=5",
+   "published": "2026-12-05T13:00:47Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "f6bd8b98a4c852bf",
@@ -6373,6 +6362,17 @@
    "first_seen": "2026-12-02T13:59:11Z"
   },
   {
+   "id": "eb91bff9c2d5f7c1",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Why is Helus Pharma stock sliding today? - Investing.com",
+   "summary": "Why is Helus Pharma stock sliding today? Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOHJzbGdQbXFnZWJEcHFyb00xWjdiV2ljM215NEVreDdabGNnQlJfNmVPaWRmTU9rWHd3V3p3M3R5WkpzbGZpSm55ZHI1NEZGZEdhZVk2d25FTjJzbnBEU0hDZEl0dmtHSGowVGZjWkdvNFZCemhqU0U0dEpmSWM2VzJkdERZT1N3Mm9sVlVVdmQ4a3E3NXEwdlJteURFOGFVaW44?oc=5",
+   "published": "2026-12-01T21:57:47Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "02c94ce6eb222a22",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics, Inc. (0VGI.IL) Stock Historical Prices & Data - Yahoo Finance - Yahoo! Finance Canada",
@@ -6547,6 +6547,17 @@
    "outlet": "kalkine.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T09:31:01Z"
+  },
+  {
+   "id": "f0ece627e579e496",
+   "company": "Supernus",
+   "title": "Supernus Pharmaceuticals: Growth assets and disciplined M&A anchor the expanded CNS platform - TradingView",
+   "summary": "Supernus Pharmaceuticals: Growth assets and disciplined M&A anchor the expanded CNS platform TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMmxWWTJXRHBYQjJDTFlWdGhrdnh0VGFVLW5Pa1psVU1LYmFJUTh5U3M2ejE1WUNYOGxsdl91RmZaU3Jtck9DeDFTRXpjQjRCbXdtRENHWXQyR0tZemRmUFJZc0xJQ1Nac3hIZXZDcmY5Q1hQUWdRODhwajRFaDJ6ZXF2SWJzcER4c0xlTFdsMmJqSmJZQ0oyc0gxenQ3SUMybVNoVkNPdWc4ZVc4M0ZDdDJpYkh6SHJGZHgwUE5na0FDYlk0cUZpYkNtQlhCXzhoSWdxVDJhSng2YkhqZ25RSGxMQk9lQl91a3hjRzYwbjdGcVlzSmV6di05Mmoxb25OZ2dETjJzcUpfQQ?oc=5",
+   "published": "2026-12-01T20:17:06Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "7384ad59fb73b379",
@@ -17542,7 +17553,7 @@
    "company": "MapLight Therapeutics",
    "title": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... - Quantisnow",
    "summary": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmtiSHNSMDNJUlBvWnRnckNISFd4S3lHZ3FiT3Z3aGIzXzZDbVBqNmFORm1TY19wN3JDRG9Ycmc1bU4zU0lZZEczVVpGaDloR2VybXl1em9vVmU3NElFWlRob3h3NmYtdTZSVnZ5TWNyZnVtbnlid1FndlpEc1BUV2JlSF9VaUgwajVIci1LcWdKdFItVHNKT21ucHpiamdHR3Z5NmlwY1FNUU56bXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FoVkFZYUd5Skxjem5wbE42ZjBEbi1UZ0xFTjJWRUpNOW1IOUJWSlRVNGd3Sks0SDFQSzN6Y2lHN3hIc2hCVkFKMGlhN01aYUVla1BpdjdIX0REUWlhT1dNMGFKWERtMnQ0ZWlnQWZwX2s3aURLTE8zRXNFT1kyQjFEcFBkWTM0cVNXN1RtSk0xSkR0MXQ5dGVNeW1vbWYyTzB1TWNMS2o?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
@@ -20508,6 +20519,17 @@
    "first_seen": null
   },
   {
+   "id": "d56da9b6d1f9b120",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T04:28:09Z"
+  },
+  {
    "id": "0b2e7af62290a524",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics, Inc. (GANX) Tops Q3 EPS by 5c - StreetInsider",
@@ -23111,6 +23133,17 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdkZ2NVVLUUY3NHB3TDhlUmVpdkxMWUdBYVFxREhKR2Z2N0RNdGdZY2VQZWx0ZG8zbVp2QTdGWFp4UTRJRVNTdkhVTm1RWFVYNEU2dkozcTVqejE3R0cxRlVOZXFOU2xmek8zblQwbm9UeXRJN3d2VkM2aHlpaElxMXJ2MEFxTXNOUXlMSm0xbGZmTC0tNVhIWUVNSjZhaUUzb3ROdQ?oc=5",
    "published": "2026-11-05T08:00:00Z",
    "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "063356c05c714bff",
+   "company": "Gain Therapeutics",
+   "title": "Two Parkinson’s research presentations are scheduled in Milan, with another in Washington. - Stock Titan",
+   "summary": "Two Parkinson’s research presentations are scheduled in Milan, with another in Washington. Stock Titan",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaG1ycVdicXhmWEVLUlJ1cUl2Q2dyNnVCNm9ZaWx0NUdfMkd4cHROSGYzM3RfeFBlNHZHSmhFTlZuTWVObWgxZ0NFc28yaVk4ZjdYclk3ZkM0WXo1cW9XRDUxV19QcnZtcHhreGpSZVA3dDZHNEpWeFFLNnBRZEJNdTE1b2oyY3A1Qlh5Z3FTMHg4QnhDclpZZlotNUJRU2VtZjhhX3BqN2pWSjUwdTN6RnlIallNSWdqZXB6SnhR?oc=5",
+   "published": "2026-11-05T08:00:00Z",
+   "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -31238,6 +31271,17 @@
    "title": "Helus Pharma to Host Investor Presentation on October 21, 2026 - Yahoo Finance",
    "summary": "Helus Pharma to Host Investor Presentation on October 21, 2026 Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ1kwcmlWdjY4dTU0WFhCRXFZcFpVTUVmZTlaM2ZfMGxSVXFNU0wyd1h1bTBja2tDRmJ5WFRteF9WUEE2ZXZUUnV0WVRlcTRxejR5bGVSZmpWQmhvYnVRRkRpOWNlaHJ6dldZZVk5cWx0b0VSMGVBN3E5QkhlNXF1Qzk2SGx3M21vb1pSb0ppZjRYU0N0YmYyZU1EV2tzSmFQSUE?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "8bb1c27fff3125a5",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences Announces Proposed Capital Markets Initiatives to Support Planned Growth - Yahoo Finance",
+   "summary": "Lobe Sciences Announces Proposed Capital Markets Initiatives to Support Planned Growth Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZWlPWHFyYUItZDBITUZJV1o2cHFEMjF1ZGl0dmhjZ3E2bmhMOVk2aVZPeGNQWkpGNTBvMDQtc3BsS0tMRVo1bC11eE9WLXZIbGlscGRjbEtyOF9oQm5XeG0yWE54SXl5MHc2MjNCdEVDeWxROEhDZUNNdHJCUjRHakFFbGV6MkFCNG5oai1ZM2R2eE1xN3UzYXU2YU0zbHZxSExpVFRGOTI?oc=5",
    "published": "2026-10-08T07:00:00Z",
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
@@ -40953,6 +40997,17 @@
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0eFFnN1NfVTJiRFYwT3Nib3pWLUM2bjl2ekR4TnlrMTFhdUh5aHNuR0RRVlpnaGo3VGt2dHRia05EajdRQkF4LTFmbGZtSzNJWVg5Q0dCY0xJXy12bGZvaTdJbDhTcGlEZmJhQW1tNFFuM1lBdG83c2M0YTVkeHM?oc=5",
    "published": "2026-08-12T07:00:00Z",
    "outlet": "FinSMEs",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "d8ddd37236ebf118",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences Ltd. Announces Non-Brokered Private Placement - Newswire",
+   "summary": "Lobe Sciences Ltd. Announces Non-Brokered Private Placement Newswire",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTjlQSDB1ZC1udTA0bGNUZ1NXZjFyZ0lNMzJlUnhSYmh1UkM5Tkp0bFZYdjgxQjI0dDhjM3RBWkJhVm1mMndic1FLMkMxMTRueG91ZENsNVFnMDBuN0Y4emQzV0xpWEdSMk9BY1JTX1dtUUhHdkdkdGgzb1hMbnhXazdnTnNXWHJrOWppUHVIVGlhYTlsS2lOUmY1ZC1NdmNMa3hkWUhXazhNZW0xeFNhM2d6VGd1UXZHZXc?oc=5",
+   "published": "2026-08-12T07:00:00Z",
+   "outlet": "Newswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
