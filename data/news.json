@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:09:24Z",
+ "updated": "2026-12-08T12:15:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1929,17 +1929,6 @@
    "first_seen": "2026-12-08T05:30:21Z"
   },
   {
-   "id": "c15d55fa46d85348",
-   "company": "Axsome Therapeutics",
-   "title": "Axsome Therapeutics Inc (19X.HA) Analyst Ratings, Estimates & Forecasts - Yahoo Finance - Yahoo! Finance Canada",
-   "summary": "Axsome Therapeutics Inc (19X.HA) Analyst Ratings, Estimates & Forecasts - Yahoo Finance Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nSmlNS0pFSjlFa1p2WTJiaEt3N3Zzb1VYWkF5azJDRHQ0dFlPX0U4Vk1EWjAyQ2VwSkVvd0tzTkplbkV0anNJZGJsbFRMVlZ5Q0NsTnF6bDM4X0E1UUNaTw?oc=5",
-   "published": "2026-12-07T20:05:40Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-05T18:45:45Z"
-  },
-  {
    "id": "a7e84cbaf1b84d44",
    "company": "Eli Lilly",
    "title": "Eli Lilly to advance monthly obesity drug to late-stage trials - STAT",
@@ -2424,17 +2413,6 @@
    "first_seen": "2026-12-07T14:46:37Z"
   },
   {
-   "id": "07b9f1397da4b75b",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
-   "summary": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQXBlVnpaYXZrREVyWXZsOXpic2NJY2ViT2hWVFNTdzdNcG93RDcxaFRLODdUNnZ2YUxiTHNMNmozT3diVmJub1dLYS14Rkp1WEI5dWE2WTdLVDVHUWFkVw?oc=5",
-   "published": "2026-12-07T07:32:44Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
    "id": "13355a41349f2562",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics (GANX) Stock Chart - Stock Titan",
@@ -2884,6 +2862,17 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-07T16:00:32Z"
+  },
+  {
+   "id": "07b9f1397da4b75b",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
+   "summary": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuQXBlVnpaYXZrREVyWXZsOXpic2NJY2ViT2hWVFNTdzdNcG93RDcxaFRLODdUNnZ2YUxiTHNMNmozT3diVmJub1dLYS14Rkp1WEI5dWE2WTdLVDVHUWFkVw?oc=5",
+   "published": "2026-12-05T13:00:47Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "f6bd8b98a4c852bf",
@@ -3942,6 +3931,17 @@
    "first_seen": "2026-12-04T06:46:23Z"
   },
   {
+   "id": "c15d55fa46d85348",
+   "company": "Axsome Therapeutics",
+   "title": "Axsome Therapeutics Inc (19X.HA) Analyst Ratings, Estimates & Forecasts - Yahoo Finance - Yahoo! Finance Canada",
+   "summary": "Axsome Therapeutics Inc (19X.HA) Analyst Ratings, Estimates & Forecasts - Yahoo Finance Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9nSmlNS0pFSjlFa1p2WTJiaEt3N3Zzb1VYWkF5azJDRHQ0dFlPX0U4Vk1EWjAyQ2VwSkVvd0tzTkplbkV0anNJZGJsbFRMVlZ5Q0NsTnF6bDM4X0E1UUNaTw?oc=5",
+   "published": "2026-12-04T07:30:08Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-05T18:45:45Z"
+  },
+  {
    "id": "b3f370818c97b8d4",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics Inc (19X.HA) insider ownership and holdings - Yahoo Finance UK",
@@ -4820,6 +4820,17 @@
    "outlet": "Xenon Pharmaceuticals Inc.",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-04T10:40:24Z"
+  },
+  {
+   "id": "62154db64546d47d",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Inc. Current Report (Foreign Issuer) - Stock Titan",
+   "summary": "Helus Pharma Inc. Current Report (Foreign Issuer) Stock Titan",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNclNCRG9na2tQOVNIeHl4cENuSHp4OXZhRkJqOU9od1lpVmxoOElxRzh2cHZQUVdpMk5hVHFqRzJYbDlpOVBUajlDVkFxNmEwQ0ZVSkhzdEJmc3VtOUFfU0VkTjdCcFJsMjBtUms0VlJhaFZnWFAyaEtVaWZnLWFYSFJhZ25OQzQza0VTNmpqTzcyaW5xNlgxNVJyRnMtcGhJRmpwLUdWYjhaN0R5aW1LRThn?oc=5",
+   "published": "2026-12-03T12:40:49Z",
+   "outlet": "Stock Titan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "53ea026fcc9df7f5",
@@ -12192,17 +12203,6 @@
    "first_seen": "2026-11-23T19:15:56Z"
   },
   {
-   "id": "150016f9a0a63dde",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Inc (R7E0.DU) Stock Major Holders - Yahoo Finance - Yahoo! Finance Canada",
-   "summary": "Helus Pharma Inc (R7E0.DU) Stock Major Holders - Yahoo Finance Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfcjY5YXFzZ1VTRlo0S2t4dnQwOWJhdUNvelk5MGt2b3lWdGU4alM4S1MzeFI2Q0tKY25Seloyd0dYVFR4UV93bUVsT3VCMUhmZXNud2ZzRERhOUNSM2dzQw?oc=5",
-   "published": "2026-11-23T12:30:16Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T00:18:09Z"
-  },
-  {
    "id": "96cb4f0d6354aeaf",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Strengthens Evenamide Intellectual Property Portfolio - The Manila Times",
@@ -12839,6 +12839,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-23T01:52:08Z"
+  },
+  {
+   "id": "150016f9a0a63dde",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Inc (R7E0.DU) Stock Major Holders - Yahoo Finance - Yahoo! Finance Canada",
+   "summary": "Helus Pharma Inc (R7E0.DU) Stock Major Holders - Yahoo Finance Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfcjY5YXFzZ1VTRlo0S2t4dnQwOWJhdUNvelk5MGt2b3lWdGU4alM4S1MzeFI2Q0tKY25Seloyd0dYVFR4UV93bUVsT3VCMUhmZXNud2ZzRERhOUNSM2dzQw?oc=5",
+   "published": "2026-11-21T08:21:34Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T00:18:09Z"
   },
   {
    "id": "53332634217d492d",
@@ -29627,6 +29638,17 @@
    "first_seen": null
   },
   {
+   "id": "14ab7fdff7a4696c",
+   "company": "Teva",
+   "title": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" - finance.biggo.com",
+   "summary": "Teva's Hughes: Weltruza Is an Olanzapine LAI With \"No Viable Competition\" finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zYmF0U2ZfX0xqWVlfb1BCbFhCQkY1N09OcTNsMDV0S0N2NG5JcS16ZVVCeUNyYkJ1SkpCaXhnaEc1Uy1mRWJmMU8xYWg5WXF6TkwzanYyVFdtMTA?oc=5",
+   "published": "2026-10-16T15:12:05Z",
+   "outlet": "finance.biggo.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "1e77a771e12aa77a",
    "company": "Filament Health",
    "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health to Supply Belgium's First Psilocybin Compassionate Use Program, to Help Open the Door to Patient Access for Treatment-Resistant Depression - TMX Newsfile",
@@ -39439,6 +39461,17 @@
    "first_seen": null
   },
   {
+   "id": "28f54a30bff8f1cd",
+   "company": "Neumora Therapeutics",
+   "title": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 - Moomoo",
+   "summary": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaDIweDNOZTNUNGxDajMyMkNtaUxfSC1jamxvY2xycDBlSURqcTRkdFZidzBuUkhyUjVVcW83Wm5fQVEyc2VGckJZenZzd3laOElJbUgzeTBEWEdBSU5FMWJzUTVVTzQwQTlwQTVwN2YzZGxIVzV0enpxZjM4OGdMQ0hYeWg2WmRjYTU2cUxIM3JKUUpfd05MLVpHZHZtTUQ3Q2xQZDltN0RtM1Z0THlCZUFkbHlXSS1HVmc4?oc=5",
+   "published": "2026-08-24T07:00:00Z",
+   "outlet": "Moomoo",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "537eab7638108e6b",
    "company": "MapLight Therapeutics",
    "title": "Segal Trials Reinforces Leadership in Acute Schizophrenia Research Following Participation in MapLight Therapeutics’ Phase 2 ZEPHYR Study - BioSpace",
@@ -40107,17 +40140,6 @@
    "published": "2026-08-18T12:00:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "28f54a30bff8f1cd",
-   "company": "Neumora Therapeutics",
-   "title": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 - Moomoo",
-   "summary": "H.C. Wainwright Maintains Neumora Therapeutics(NMRA.US) With Buy Rating, Maintains Target Price $7 Moomoo",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUm5hOGxxSzJJUHVhNjl0cnJ3dFp2THhfeUxlUllGWkNFQWJqSmw0cEsxazBjYWk2eHpFU3ZIazB3MmxHQmk1QkhvOWNObEh4c3RQTnBoeWZTNVNRLWlFNGRrb1RFZDhGSTdPc1VmWGl4ZVJ2TzRxSlR5MWVJT3RRekh5VVZIZE5YalZOLUk5Y2lqMXdJdlN6SWlPbEpmRjQ1VWpicDE1b1NmQTdFXzVwdVJPb3NTS29CTGVB?oc=5",
-   "published": "2026-08-18T07:00:00Z",
-   "outlet": "Moomoo",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -53699,6 +53721,17 @@
    "company": "Lobe Sciences (acquired Cynaptec, 2025)",
    "title": "Paige Tattersall - smcgaels.com",
    "summary": "Paige Tattersall smcgaels.com",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGZ0dGQmxpTVZyUXFldzEtOVl0MmNrcUVTTldwak5Vc2RwODc0SzdZYXMwYzUzdDNqcUk2dlZtdzhZbXRpeTBNbnFCV256cmpncWdvN3RJV0M5b1RYblhEM0RELThGTTJrSDRsS2RQMExvUVIyRjRkQ2pnS0pIUQ?oc=5",
+   "published": "2026-05-13T15:09:01Z",
+   "outlet": "smcgaels.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "40475b44538bc4d9",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Paige Tattersall - Swimming Coach - SMC California Athletics - smcgaels.com",
+   "summary": "Paige Tattersall - Swimming Coach - SMC California Athletics smcgaels.com",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGZ0dGQmxpTVZyUXFldzEtOVl0MmNrcUVTTldwak5Vc2RwODc0SzdZYXMwYzUzdDNqcUk2dlZtdzhZbXRpeTBNbnFCV256cmpncWdvN3RJV0M5b1RYblhEM0RELThGTTJrSDRsS2RQMExvUVIyRjRkQ2pnS0pIUQ?oc=5",
    "published": "2026-05-13T15:09:01Z",
    "outlet": "smcgaels.com",
