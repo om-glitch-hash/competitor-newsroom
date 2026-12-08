@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:30:24Z",
+ "updated": "2026-12-08T02:45:17Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1676,17 +1676,6 @@
    "first_seen": "2026-12-08T02:30:24Z"
   },
   {
-   "id": "b2d65e1be692ddc1",
-   "company": "Boston Scientific",
-   "title": "Therapy Consultant, DBS - Indianapolis, IN - Boston Scientific",
-   "summary": "Therapy Consultant, DBS - Indianapolis, IN Boston Scientific",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWRldGxSZm94MjAtQkpXX3dGVGo4ZGNuMkdUaE91QTQ2UzRvUmowaVNhVERnUTFnaHFhLVFRRm5yUDFqeHFMa1MzVVJKRGZZT0xMeXFnWUpZTWoybGpROVliNTktYV90ZlJMZWtzT2FEbmY5amV3UEkzNmxKSFYtMlprMXFxNzFIbnBCU2RGSW9oTEJScmVISGxaXzVtUUYxZ0xsMUhaTVFZWU9CRXQyWEZhSjl4bW8?oc=5",
-   "published": "2026-12-07T23:44:45Z",
-   "outlet": "Boston Scientific",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-04T21:26:15Z"
-  },
-  {
    "id": "36dc87c9522cd039",
    "company": "Otsuka",
    "title": "Otsuka's First-in-Class SIMTRIYO® (centanafadine) Now Available in the United States for the Treatment of Attention-Deficit Hyperactivity Disorder (ADHD) in Adults and Pediatric Patients Aged 6 Years and Older",
@@ -1790,7 +1779,7 @@
    "company": "BioVie",
    "title": "BioVie Authorizes Stock Repurchase Program - The Manila Times",
    "summary": "BioVie Authorizes Stock Repurchase Program The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSmNrdU9rMlA3V05mQjlxRzRqRlVac3dvcDVLdzdtSVM4cUFsbmhqVFAxZllRdWl3dlBqZlI5TEQzV1psc2VrV01BYlAwcmxHR18xaEhHSFpPbE1vOHVjeXUxTXFESDBjNlQxZzc0V19fZFhObXFsVDRfb19tOEhLck85TjZIVzl3YVRXNUxiN1FXbjc5aW54bVlSQVVqS093YjQzZEx4UW0xNktYR0JJQlVmQkFuX1JhaFNuWtIBvAFBVV95cUxOSmNrdU9rMlA3V05mQjlxRzRqRlVac3dvcDVLdzdtSVM4cUFsbmhqVFAxZllRdWl3dlBqZlI5TEQzV1psc2VrV01BYlAwcmxHR18xaEhHSFpPbE1vOHVjeXUxTXFESDBjNlQxZzc0V19fZFhObXFsVDRfb19tOEhLck85TjZIVzl3YVRXNUxiN1FXbjc5aW54bVlSQVVqS093YjQzZEx4UW0xNktYR0JJQlVmQkFuX1JhaFNuWg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNGxuQkNFUjdidXVDVktoZVhNMHZ1QmF4QjNHczcyYzJhb09MTGpSMTVHTllwLW45ZFJrVGZudDNFRUQzX0dRNlpIcFlPaTRqbG9neVYwcl9hS2wtM2tQdldGZTlVU3FZSkFxWjBRdjdHOUlkOGFEUkY5dHVIbnpSNDJwTTJTX2h5M3NmbUlMaDlJb0FNdk5fRGdvd0dzbVllclRUNGJPZ2Qtb2FYQUJmRkd0ckhXVWvSAbwBQVVfeXFMTkpja3VPazJQN1dOZkI5cUc0akZVWnN3b3A1S3c3bUlTOHFBbG5oalRQMWZZUXVpd3ZQamZSOUxEM1dabHNla1dNQWJQMHJsR0dfMWhIR0haT2xNbzh1Y3l1MU1xREgwYzZUMWc3NFdfX2RYTm1xbFQ0X29fbThIS3JPOU42SFc5d2FUVzVMYjdRV243OWlueG1ZUkFVaktPd2I0M2RMeFFtMTZLWEdCSUJVZkJBbl9SYWhTblo?oc=5",
    "published": "2026-12-07T13:02:46Z",
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
@@ -1938,6 +1927,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-30T17:05:26Z"
+  },
+  {
+   "id": "b2d65e1be692ddc1",
+   "company": "Boston Scientific",
+   "title": "Therapy Consultant, DBS - Indianapolis, IN - Boston Scientific",
+   "summary": "Therapy Consultant, DBS - Indianapolis, IN Boston Scientific",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWRldGxSZm94MjAtQkpXX3dGVGo4ZGNuMkdUaE91QTQ2UzRvUmowaVNhVERnUTFnaHFhLVFRRm5yUDFqeHFMa1MzVVJKRGZZT0xMeXFnWUpZTWoybGpROVliNTktYV90ZlJMZWtzT2FEbmY5amV3UEkzNmxKSFYtMlprMXFxNzFIbnBCU2RGSW9oTEJScmVISGxaXzVtUUYxZ0xsMUhaTVFZWU9CRXQyWEZhSjl4bW8?oc=5",
+   "published": "2026-12-06T18:18:34Z",
+   "outlet": "Boston Scientific",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-04T21:26:15Z"
   },
   {
    "id": "fb769879f75ad3bb",
@@ -19734,6 +19734,17 @@
    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1lU2Z5UTNHRU5aNi1DX25CdmdsLUJLQTB0RVJYRGphOWdPWTlOQXZ3Q1pTZzZfS0VnVlhUWkJDNi1qVUpK?oc=5",
    "published": "2026-11-08T19:03:05Z",
    "outlet": "UCB",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "b686cb159dafc782",
+   "company": "Supernus",
+   "title": "0001104659-26-107109 - DEFM14A - Supernus Pharmaceuticals",
+   "summary": "0001104659-26-107109 - DEFM14A Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMlBTZ21BVTFCVHE3R29hTWtxV21QMmtmZzBsUUpqZ3hsVHYxSkZWMlR0OGdfS0c1OUoyT3pSOUVWdTNjWjN2Ul8yekZ0a21EY05qSmRqSmdON2Q0OExHSEp1SmZvSnN1d2hJU0txSVpNMVk1TEhBLVZXb19mS2xKbg?oc=5",
+   "published": "2026-11-08T15:24:16Z",
+   "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
