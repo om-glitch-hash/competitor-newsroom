@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:15:19Z",
+ "updated": "2026-12-08T17:30:31Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -3630,6 +3630,17 @@
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pZHRBNHM2YTlvMkxPWU85WTAzbGdqeDA1dmF2MVBmVnZGZjJaa1BBTVlISGN1Qzc2NE5NMEtkYkI2cFQyQjN5SUJhUGZ2WGNIWXhudzhrY19fZWM1Z1ZjUENvcw?oc=5",
    "published": "2026-12-04T21:00:00Z",
    "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "11889c3fe96a19e5",
+   "company": "NeuroDerm",
+   "title": "Mitsubishi Tanabe Pharma buys Neuroderm for $1.1 billion - Chemistry World",
+   "summary": "Mitsubishi Tanabe Pharma buys Neuroderm for $1.1 billion Chemistry World",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNDYyVEpYYVVEQ3hSWnJYekVUYVZRNlpTbjZRbVJoOUdsYkVuUmJBQVpfQzZUdkZ2T1dmTUlLdkhLSUdhR1czMk1vbWtoXzdvdm80RldMSFVhckF2VDRhSzFfbDNVTXpXRUlSWVJXYUQ2SjgtcFdRWDNBMmJqMThNcllwVTNkQW02ei1GOEpjdi1WenlyTXlqZjhqOERiN3Z1b0tVdVg5bmVkVDg?oc=5",
+   "published": "2026-12-04T20:51:12Z",
+   "outlet": "Chemistry World",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
