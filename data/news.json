@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:00:27Z",
+ "updated": "2026-12-09T05:15:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -10091,17 +10091,6 @@
    "first_seen": "2026-11-29T03:02:02Z"
   },
   {
-   "id": "ecd0812bcb323953",
-   "company": "Alterity Therapeutics",
-   "title": "Alterity Therapeutics Issues 2 Million Unquoted Options at A$1.00 Exercise Price Expiring November 2031 - Kalkine",
-   "summary": "Alterity Therapeutics Issues 2 Million Unquoted Options at A$1.00 Exercise Price Expiring November 2031 Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaG1WQUVNZFRNSEFOMDBoSmZKOVVHS0ZlMjdxN3hKYVAwQzdka1NrdElFYzRzdDA5TE92ck1ZTGJRMGhyOFhmeWJUdnktT2NZYjZzWTFySi16WWs0amVHTGhVcFhBUUtueG95MFBXU19MX0hZdENFUUlNM1RabFNUUmd0S00xczZ3YllobEtJMEJsVnZLX1plMUVBTS1YTk1VQ2lPUEFEcG4zUGkxZkhzRUVaY2Q5eFpkeDhSYzRXUV9MVFQzN3ZvMkI1NVJYd1lfbGU4cHFHd3BlZEE?oc=5",
-   "published": "2026-11-26T08:00:00Z",
-   "outlet": "Kalkine",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-26T04:59:29Z"
-  },
-  {
    "id": "21565d598f4b6ce4",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics Inc (NKB2.MU) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
@@ -10188,6 +10177,17 @@
    "outlet": "Yahoo Finance Singapore",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-26T17:40:21Z"
+  },
+  {
+   "id": "ecd0812bcb323953",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics Issues 2 Million Unquoted Options at A$1.00 Exercise Price Expiring November 2031 - Kalkine",
+   "summary": "Alterity Therapeutics Issues 2 Million Unquoted Options at A$1.00 Exercise Price Expiring November 2031 Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaG1WQUVNZFRNSEFOMDBoSmZKOVVHS0ZlMjdxN3hKYVAwQzdka1NrdElFYzRzdDA5TE92ck1ZTGJRMGhyOFhmeWJUdnktT2NZYjZzWTFySi16WWs0amVHTGhVcFhBUUtueG95MFBXU19MX0hZdENFUUlNM1RabFNUUmd0S00xczZ3YllobEtJMEJsVnZLX1plMUVBTS1YTk1VQ2lPUEFEcG4zUGkxZkhzRUVaY2Q5eFpkeDhSYzRXUV9MVFQzN3ZvMkI1NVJYd1lfbGU4cHFHd3BlZEE?oc=5",
+   "published": "2026-11-26T03:55:07Z",
+   "outlet": "Kalkine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-26T04:59:29Z"
   },
   {
    "id": "f1496cd897acff49",
@@ -47619,6 +47619,17 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPT0YwYW45aWd4QW9EWFozaEJwcGgtQnBHeXc0bHFnc3p1cW5lRHdNbGpUcmFBa1pXRUdGaWJEQTVDZU1JRE9lc0Nud1Q1WFg0TVJodjFTYXByWlhKWGpsalozOXJxVlJLaGFiT19pZFE2bVN6WnlFd3ZfOVFxSGdZSEdPeDROSjhlOWtfMVh2UXlWMlZnM3I1RzZkSjZPUWxtUWc?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "563818635144beca",
+   "company": "AtaiBeckley (Atai Beckley)",
+   "title": "Eli Lilly to acquire psychedelic drugmaker AtaiBeckley for $2.8 billion - Quartz",
+   "summary": "Eli Lilly to acquire psychedelic drugmaker AtaiBeckley for $2.8 billion Quartz",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbHdqTFhnTHM4NHNkendFX0M3c1ZIZ2xvMUZHdjRJZ2FoSXAwVWZkR3R5TXBKUU44ZXo5OU9fNUFIeFg1WDQ4a21pYnBnYmUxc1A0RzZsMUxpR0s0THRONTl0Z0x4M0xjblZST0hfeXFVcGhOSDNKMFNDWHdtSHhDeVVNdVg?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "outlet": "Quartz",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
