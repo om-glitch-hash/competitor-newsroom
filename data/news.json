@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:00:29Z",
+ "updated": "2026-12-09T02:15:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5746,6 +5746,17 @@
    "first_seen": "2026-12-03T12:33:16Z"
   },
   {
+   "id": "31048dd7d24b213c",
+   "company": "Supernus",
+   "title": "Supernus, Inc. Completes Sale of SUBUTEX® Businesses in France and Germany - Supernus Pharmaceuticals",
+   "summary": "Supernus, Inc. Completes Sale of SUBUTEX® Businesses in France and Germany Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UazJYZF92R0wtX1MtZTh0S0dJWHp4MzNJeXp3cG52b0k3N1dDb1FCNE9wOFNVVHhMektYRnVBd0tvbVJIR2ZuU0NTckZ0a0E?oc=5",
+   "published": "2026-12-02T20:10:11Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T19:15:33Z"
+  },
+  {
    "id": "b4c1f639a32d17c2",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics, Inc. (TGTX) Stock Forecasts - Yahoo! Finance Canada",
@@ -6118,17 +6129,6 @@
    "outlet": "Quiver Quantitative",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T13:59:11Z"
-  },
-  {
-   "id": "31048dd7d24b213c",
-   "company": "Supernus",
-   "title": "Supernus, Inc. Completes Sale of SUBUTEX® Businesses in France and Germany - Supernus Pharmaceuticals",
-   "summary": "Supernus, Inc. Completes Sale of SUBUTEX® Businesses in France and Germany Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV1REX1ZVeXNpM0p0dmFHWmUtbVdlWHNBTUY0SnpWMm1Dc1dxeXZhaUIwN0hESGpMNXBBc1RwUnozSVRwakxIRERuYXA0RHBPN1RwaWpxMkhvaVhtUGVzdXFJRFptUEFfRzEwVzd0WFlWb21vT2t0UUVnSU9ZS0I5QngxN2ppTVY5dzVvQWQ4c3VqaDVZS2F1LW1XMy1KZWE2ZmoxQW5BTmtiV3JzX1JNVnkyVmpySjZT?oc=5",
-   "published": "2026-12-02T13:30:38Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-03T19:15:33Z"
   },
   {
    "id": "881d7bccafabeca6",
@@ -31658,6 +31658,28 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSVdtM1E0akVteHNwRTRNZDNxbU9BN2hOWnBVdWJBWlZqUk03VGNKaHNTWFlTNEFpZHRzV2JqemRHSW1FcHJmSDlmM1lvWHJYZUFVWnNxMUNZQlVtRDJSbkhGU2I3bjdUX1BYSjRHN2xyRG40cU1ORG5SSDg2LWhMWC1nWXdGMVlsblNyXw?oc=5",
    "published": "2026-10-09T07:00:00Z",
    "outlet": "PharmTech.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "086edf811e19d05d",
+   "company": "Seaport Therapeutics",
+   "title": "PureTech Founded Entity Seaport Therapeutics Presents Additional Pharmacokinetic Data from Phase 1 Clinical Trial of GlyphAgo™ at the 39th European College of Neuropsychopharmacology (ECNP) Congress - Yahoo Finance",
+   "summary": "PureTech Founded Entity Seaport Therapeutics Presents Additional Pharmacokinetic Data from Phase 1 Clinical Trial of GlyphAgo™ at the 39th European College of Neuropsychopharmacology (ECNP) Congress Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbUNVTVJnWWQtZ3dYRXdmcFFpeFJvLUVSNlVIRUdTbjZJU2YxaF9CZDRMZU5ZaWFHaVBQWTdxS01OTnh1a1FUeGVtRk9OQ1lfLXZFNWJKNmpqbXpaNXpJaG1KNUZUaDduQmxEdFhkZFg4U2hJUDl2anBPdlR0UHMycXFSZUpkck84aXprczhuV1M4QVQ2clNRMUpKQkZxb1B5bVVkajNwY00?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "18b275288b36c7c0",
+   "company": "Seaport Therapeutics",
+   "title": "Analysts Offer Insights on NA Companies: Quantinuum (QNT) and Seaport Therapeutics, Inc. (SPTX) - The Globe and Mail",
+   "summary": "Analysts Offer Insights on NA Companies: Quantinuum (QNT) and Seaport Therapeutics, Inc. (SPTX) The Globe and Mail",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPNjZLY3RaUHMzQTE1SVY2U1VlRzZhb0pZN2lnNmtnWGZMdXlPQ01Zd29zZmtPMGppLUZKTHdpVUxrX29XRVJEVDhEdFhVMnl1bnNQYzdWUXJqWVdnSnlfYnFBd1BCVGVnZ2I4LW9ObDdvZ0FEOTM4SXhHbk1HWDAtdlhfRkJiVGthN0R3bTYxSnljWmYzTkZDNjk4SjBSZWVodGt0T25Bck1QQjUxbEoxdzBHanlkV0JxNGxzelFsdWZZQzhsQmNJM0hqblpsaEU1aF95SXFNaU9IaUFXbDlWbkxydHFGUHhud3lKc3BpdWRwLXU3VWRMenQyLTRVSGdKcmc?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "outlet": "The Globe and Mail",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
