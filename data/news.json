@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:15:22Z",
+ "updated": "2026-12-09T15:30:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1894,17 +1894,6 @@
    "outlet": "kalkine.ca",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T16:45:23Z"
-  },
-  {
-   "id": "d56da9b6d1f9b120",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-12-08T14:00:15Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "5295ddbd963bdeb7",
@@ -21353,6 +21342,17 @@
    "outlet": "MarketBeat",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "d56da9b6d1f9b120",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "0b2e7af62290a524",
@@ -48723,6 +48723,17 @@
    "first_seen": null
   },
   {
+   "id": "f8465c3a37e886f8",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics Launches Phase 2 Trial of BRIUMVI in Treatment-Resistant Schizophrenia - The Clinical Trial Vanguard",
+   "summary": "TG Therapeutics Launches Phase 2 Trial of BRIUMVI in Treatment-Resistant Schizophrenia The Clinical Trial Vanguard",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTmhtQ1dJVVZYSlkzaXUwNDVCYW00UUthSmFUbE5Dd2JnZlIxR09lZXcwTXJENWV1UzhxeE9vMkp2VXJOX1Z2U2xUSjV4cUszbmIzV0NwN0pHclVlZm9OcEpIcm9YWXE4RmVCZ0lWM2lYc3Vjdm5hMXJxSkU3TGk3b1JEeHBjczhtbXFETnNlRS1QdUJhSTRfSE1KeC1HMHdPLUFFbDcxdERuREZUemdfcXVnRFhuVFdBTVFUMVp0ODJ5TThhOFdxSDh3?oc=5",
+   "published": "2026-07-07T07:00:00Z",
+   "outlet": "The Clinical Trial Vanguard",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "fa932859bbbeaa29",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics Announces Initiation of Phase 2 Trial Evaluating BRIUMVI in Patients with Treatment-Resistant Schizophrenia - TG Therapeutics",
@@ -51931,6 +51942,17 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMC1acU1aQ1lQMVpGOWRJeDVDWjJfOGRHbjNVQ1dJMnNhNmlPMUhPNXlYdU9KQVAzWFFPYzVzTFlKREhyckJoTUtjb0VhWjRuTUw5NGYyZG5PRFEzb0JHOEFVZ0JOcUNRYlJsbW9ZR01RYmhMUWVtNUo3QVM2Z21SZk5vUVlyejdkdDZIQWhNWG5SVTdIbzlUYlhRZXVvSGVkSHBJ?oc=5",
    "published": "2026-06-05T07:00:00Z",
    "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "d2c8934e55773e6b",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics’ Subcutaneous BRIUMVI Meets Phase 1 Bioavailability Goals - The Clinical Trial Vanguard",
+   "summary": "TG Therapeutics’ Subcutaneous BRIUMVI Meets Phase 1 Bioavailability Goals The Clinical Trial Vanguard",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTER0dmRNc0t4OGUxYnBJa282ZkRCQmJkVk9QUzM1Q21lSmYyd0dMMFBoUy1FbDB5NjBmRFFXejg4M25LaFhoNDZwdUxfR0FJeUdYS2p3VEZDeDJ3MlE5UldOaXBiSl96ck8ydW5NaDJXSDA4T1hoLW9DRldGV0VFSDVPX1RGNERvRW9KOEFIRTVPWUloSk1GdUJyOGdrR2VKS21HVk1IRzNUWVJJamdwcU5OU1N5dVU?oc=5",
+   "published": "2026-06-05T07:00:00Z",
+   "outlet": "The Clinical Trial Vanguard",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
