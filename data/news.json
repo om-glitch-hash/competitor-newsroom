@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:00:27Z",
+ "updated": "2026-12-09T07:15:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5746,17 +5746,6 @@
    "first_seen": "2026-12-03T12:33:16Z"
   },
   {
-   "id": "31048dd7d24b213c",
-   "company": "Supernus",
-   "title": "Supernus, Inc. Completes Sale of SUBUTEX® Businesses in France and Germany - Supernus Pharmaceuticals",
-   "summary": "Supernus, Inc. Completes Sale of SUBUTEX® Businesses in France and Germany Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5UazJYZF92R0wtX1MtZTh0S0dJWHp4MzNJeXp3cG52b0k3N1dDb1FCNE9wOFNVVHhMektYRnVBd0tvbVJIR2ZuU0NTckZ0a0E?oc=5",
-   "published": "2026-12-02T20:10:11Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-03T19:15:33Z"
-  },
-  {
    "id": "b4c1f639a32d17c2",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics, Inc. (TGTX) Stock Forecasts - Yahoo! Finance Canada",
@@ -6129,6 +6118,17 @@
    "outlet": "Quiver Quantitative",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T13:59:11Z"
+  },
+  {
+   "id": "31048dd7d24b213c",
+   "company": "Supernus",
+   "title": "Supernus, Inc. Completes Sale of SUBUTEX® Businesses in France and Germany - Supernus Pharmaceuticals",
+   "summary": "Supernus, Inc. Completes Sale of SUBUTEX® Businesses in France and Germany Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV1REX1ZVeXNpM0p0dmFHWmUtbVdlWHNBTUY0SnpWMm1Dc1dxeXZhaUIwN0hESGpMNXBBc1RwUnozSVRwakxIRERuYXA0RHBPN1RwaWpxMkhvaVhtUGVzdXFJRFptUEFfRzEwVzd0WFlWb21vT2t0UUVnSU9ZS0I5QngxN2ppTVY5dzVvQWQ4c3VqaDVZS2F1LW1XMy1KZWE2ZmoxQW5BTmtiV3JzX1JNVnkyVmpySjZT?oc=5",
+   "published": "2026-12-02T13:30:38Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T19:15:33Z"
   },
   {
    "id": "881d7bccafabeca6",
@@ -26954,17 +26954,6 @@
    "first_seen": null
   },
   {
-   "id": "89fde5d35994c022",
-   "company": "Idorsia",
-   "title": "Idorsia reports accelerating QUVIVIQ growth, advances key value drivers, and reaffirms full-year financial guidance - Yahoo Finance UK",
-   "summary": "Idorsia reports accelerating QUVIVIQ growth, advances key value drivers, and reaffirms full-year financial guidance Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeHc2R3V6bF9iQko1ZDJnQzRKVWpWV2JxNE54dlFlQUExRU1kZnI2N3Q2ekJhYU5VTFRKbDA4Y2RSX3NzRThMcXR0dzh0endKd3BHdGQtUXF6VF85dW5RSlREWm0wclhQU3Bac3dZUTZ0WlktUGh5bTA5eXNveU9wc0s3RHc2ZVVkMVJtQndDVjFBVFctdU0w?oc=5",
-   "published": "2026-10-29T07:00:00Z",
-   "outlet": "Yahoo Finance UK",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "6f0c965764112d8e",
    "company": "Idorsia",
    "title": "Idorsia Q3FY26 Results: QUVIVIQ sales up 54% YoY, loss narrows - scanx.trade",
@@ -27017,6 +27006,17 @@
    "published": "2026-10-28T10:30:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "89fde5d35994c022",
+   "company": "Idorsia",
+   "title": "Idorsia reports accelerating QUVIVIQ growth, advances key value drivers, and reaffirms full-year financial guidance - Yahoo Finance UK",
+   "summary": "Idorsia reports accelerating QUVIVIQ growth, advances key value drivers, and reaffirms full-year financial guidance Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeHc2R3V6bF9iQko1ZDJnQzRKVWpWV2JxNE54dlFlQUExRU1kZnI2N3Q2ekJhYU5VTFRKbDA4Y2RSX3NzRThMcXR0dzh0endKd3BHdGQtUXF6VF85dW5RSlREWm0wclhQU3Bac3dZUTZ0WlktUGh5bTA5eXNveU9wc0s3RHc2ZVVkMVJtQndDVjFBVFctdU0w?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -67452,6 +67452,17 @@
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc0o2QjBPYzYxOXdWelhqRV9yRk1tTmJHYkZEbXhYYk9uRFNFT3U3LWtjNzd6OUg5Z0tGREd0N3pFZS1UTlNsci1sWGFqNThXdUF5NHE1aUpGS1M5Y1JLZ1Y0WEdYU3Y3U3RvQ3RhanBpSzFkX1E4bWZmTnhEOEE3azVOTQ?oc=5",
    "published": "2025-12-14T21:03:06Z",
    "outlet": "maplighttherapeutics.gcs-web.com",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "dfcbfe92219b0170",
+   "company": "Arvinas",
+   "title": "Publications Archive - Arvinas",
+   "summary": "Publications Archive Arvinas",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GT2J1aFU2UDFNVlBBT2tZWnl2RmJsZHR3ejFOY253bnF4NEtyMGlJYWZEMFV0YmNqUXN6Rm5TMzRsQmlZdktDUjZ5WUNYQQ?oc=5",
+   "published": "2025-12-14T09:37:42Z",
+   "outlet": "Arvinas",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
