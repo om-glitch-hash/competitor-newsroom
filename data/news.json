@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:15:22Z",
+ "updated": "2026-12-09T09:30:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2741,6 +2741,17 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-07T14:46:37Z"
+  },
+  {
+   "id": "d56da9b6d1f9b120",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "07b9f1397da4b75b",
@@ -21212,17 +21223,6 @@
    "first_seen": null
   },
   {
-   "id": "d56da9b6d1f9b120",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-11-10T08:00:00Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T04:28:09Z"
-  },
-  {
    "id": "0b2e7af62290a524",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics, Inc. (GANX) Tops Q3 EPS by 5c - StreetInsider",
@@ -27603,6 +27603,17 @@
    "first_seen": null
   },
   {
+   "id": "e6ee0010ce1cc771",
+   "company": "Idorsia",
+   "title": "Idorsia seeks US label update for QUVIVIQ daytime functioning benefits – first patients enrolled in Dari-Dream - Idorsia",
+   "summary": "Idorsia seeks US label update for QUVIVIQ daytime functioning benefits – first patients enrolled in Dari-Dream Idorsia",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYnBmTWViSVNBd0RlRXU0aVBQdXBjNjlBeGJSTjZIUlM0TmxHbm5YQjNncm14RUktSXV1QTA3TjJzYUZqMi0xSUpTY1RZRnA0WHo3U3dZaklaQ2dHaXlPeDBoZlhCZU83dkVOOXA1NnBFOGtqTXVZMzU0VDR5eGc4eXRhZUdGRFE?oc=5",
+   "published": "2026-10-27T07:50:26Z",
+   "outlet": "Idorsia",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "0a3ab34d77b3d5de",
    "company": "LB Pharmaceuticals",
    "title": "LB Pharmaceuticals Eyes 2027 Phase III Data for LB-102 in Schizophrenia - TradingView",
@@ -27632,17 +27643,6 @@
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBIQ21aYmFvMXYyLTlUX0VIbUtUY0pLdzVxUDFtVnd1Vy1DLWZKRVBnU3dISTVvU0lRM2VpV1VzMGpramVoNlMyaFNFMA?oc=5",
    "published": "2026-10-27T07:00:00Z",
    "outlet": "Helus Pharma",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "e6ee0010ce1cc771",
-   "company": "Idorsia",
-   "title": "Idorsia seeks US label update for QUVIVIQ daytime functioning benefits – first patients enrolled in Dari-Dream - Idorsia",
-   "summary": "Idorsia seeks US label update for QUVIVIQ daytime functioning benefits – first patients enrolled in Dari-Dream Idorsia",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYnBmTWViSVNBd0RlRXU0aVBQdXBjNjlBeGJSTjZIUlM0TmxHbm5YQjNncm14RUktSXV1QTA3TjJzYUZqMi0xSUpTY1RZRnA0WHo3U3dZaklaQ2dHaXlPeDBoZlhCZU83dkVOOXA1NnBFOGtqTXVZMzU0VDR5eGc4eXRhZUdGRFE?oc=5",
-   "published": "2026-10-27T07:00:00Z",
-   "outlet": "Idorsia",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -52724,6 +52724,17 @@
    "published": "2026-05-28T07:00:00Z",
    "outlet": "News-Graphic.com",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "fc4d8e266068b261",
+   "company": "Sensorium Therapeutics",
+   "title": "Sensorium Therapeutics to Present SNTX-2643 Mechanistic Data and Phase 1a Study Design at ASCP 2026 - Sensorium.bio",
+   "summary": "Sensorium Therapeutics to Present SNTX-2643 Mechanistic Data and Phase 1a Study Design at ASCP 2026 Sensorium.bio",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hVEhVaFFRTkNQSnF5REdXZVQyY2VyNURScWlWTVFVU1dfdHpOMHZEcER6V3VZTFl5TkZCbTNpVGZkY0tVRFhRN25mUWxqRzBXMGc?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Sensorium.bio",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
