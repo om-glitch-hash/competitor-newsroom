@@ -96,10 +96,10 @@
   "checked": "2026-12-09T21:00:39Z"
  },
  "Newronika": {
-  "feed": "https://news.google.com/rss/search?q=%22Newronika%22&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Anewronika.com&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://newronika.com/news\", null, null, null]",
-  "checked": "2026-12-09T21:00:39Z"
+  "checked": "2026-12-09T22:17:07Z"
  },
  "Vertero": {
   "feed": "https://news.google.com/rss/search?q=Vertero+VT-5006&hl=en-US&gl=US&ceid=US:en",
@@ -129,7 +129,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Brenig+Therapeutics%22+OR+%22BT-267%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.brenigther.com/news/\", null, \"\\\"Brenig Therapeutics\\\" OR \\\"BT-267\\\"\", null]",
-  "checked": "2026-12-09T22:00:34Z"
+  "checked": "2026-12-09T22:17:07Z"
  },
  "Neuron23": {
   "feed": "https://news.google.com/rss/search?q=%22Neuron23%22&hl=en-US&gl=US&ceid=US:en",
@@ -226,7 +226,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Xinzhi%22+Parkinson&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"Xinzhi\\\" Parkinson\", null]",
-  "checked": "2026-12-09T22:15:20Z"
+  "checked": "2026-12-09T22:17:07Z"
  },
  "Zambon": {
   "feed": "https://news.google.com/rss/search?q=%22Zambon%22+%28%22Hopledo%22+OR+%22Crexont%22+OR+%22Parkinson%22+OR+%22levodopa%22+OR+%22Xadago%22+OR+%22safinamide%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -280,7 +280,7 @@
   "feed": "https://news.google.com/rss/search?q=Aprix+PSX-001&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Aprix PSX-001\", null]",
-  "checked": "2026-12-09T22:15:20Z"
+  "checked": "2026-12-09T22:17:07Z"
  },
  "NeuroDerm": {
   "feed": "https://news.google.com/rss/search?q=%22NeuroDerm%22&hl=en-US&gl=US&ceid=US:en",
@@ -479,7 +479,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Alterity+Therapeutics%22+OR+%22ATH434%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://alteritytherapeutics.com/\", null, \"\\\"Alterity Therapeutics\\\" OR \\\"ATH434\\\"\", null]",
-  "checked": "2026-12-09T21:00:39Z"
+  "checked": "2026-12-09T22:17:07Z"
  },
  "Neurocrine Biosciences": {
   "feed": "https://news.google.com/rss/search?q=%22Neurocrine+Biosciences%22&hl=en-US&gl=US&ceid=US:en",
@@ -644,10 +644,10 @@
   "checked": "2026-12-09T21:00:39Z"
  },
  "Incannex Healthcare": {
-  "feed": "https://news.google.com/rss/search?q=%22Incannex+Healthcare%22&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aincannex.com&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.incannex.com/news/\", null, null, null]",
-  "checked": "2026-12-09T21:00:39Z"
+  "checked": "2026-12-09T22:17:07Z"
  },
  "Merz Therapeutics (Inbrija, ex-Acorda)": {
   "feed": "https://news.google.com/rss/search?q=%22Merz+Therapeutics%22+%28%22Inbrija%22+OR+%22Parkinson%22+OR+%22levodopa%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -659,7 +659,7 @@
   "feed": "https://news.google.com/rss/search?q=%22VTX3232%22+OR+%22VTX-3232%22+OR+%22Ventyx%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"VTX3232\\\" OR \\\"VTX-3232\\\" OR \\\"Ventyx\\\"\", null]",
-  "checked": "2026-12-09T21:00:39Z"
+  "checked": "2026-12-09T22:17:07Z"
  },
  "AtaiBeckley (Atai Beckley)": {
   "feed": "https://news.google.com/rss/search?q=%22AtaiBeckley%22+OR+%22Atai+Beckley%22&hl=en-US&gl=US&ceid=US:en",
@@ -668,10 +668,10 @@
   "checked": "2026-12-09T21:00:39Z"
  },
  "Britannia Pharmaceuticals (Stada)": {
-  "feed": "https://news.google.com/rss/search?q=%22Britannia+Pharmaceuticals%22+OR+%22APO-go%22&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Astada.com+%28%22Britannia%22+OR+%22APO-go%22+OR+%22apomorphine%22+OR+%22Parkinson%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.stada.com/media/newsroom\", null, \"\\\"Britannia Pharmaceuticals\\\" OR \\\"APO-go\\\"\", [\"Britannia\", \"APO-go\", \"apomorphine\", \"Parkinson\"]]",
-  "checked": "2026-12-09T21:00:39Z"
+  "checked": "2026-12-09T22:17:07Z"
  },
  "Lobe Sciences (acquired Cynaptec, 2025)": {
   "feed": "https://news.google.com/rss/search?q=%22Lobe+Sciences%22+OR+%22Cynaptec%22+OR+%22L-130%22&hl=en-US&gl=US&ceid=US:en",
