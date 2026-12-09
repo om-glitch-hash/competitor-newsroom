@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:00:36Z",
+ "updated": "2026-12-09T14:15:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1896,6 +1896,17 @@
    "first_seen": "2026-12-08T16:45:23Z"
   },
   {
+   "id": "d56da9b6d1f9b120",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
+   "published": "2026-12-08T14:00:15Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T04:28:09Z"
+  },
+  {
    "id": "5295ddbd963bdeb7",
    "company": "TG Therapeutics",
    "title": "How a Promotion to the S&P MidCap 400 Puts TG Therapeutics (NASDAQ:TGTX) in the Spotlight - kalkine.com",
@@ -2840,17 +2851,6 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-07T14:46:37Z"
-  },
-  {
-   "id": "d56da9b6d1f9b120",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-12-07T08:00:00Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "008413d5378ef256",
@@ -21905,17 +21905,6 @@
    "first_seen": null
   },
   {
-   "id": "9aff136a92ffcdeb",
-   "company": "Annovis Bio",
-   "title": "Press Release - Annovis Bio",
-   "summary": "Press Release Annovis Bio",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5INzJVWFdsVkJiT3ZRdUppZ2w5cWZFUEhPTVAtR2pLRVIwNTNyOXg5RkpzZnFlVm0xMnNjb0EyNnd3aW8xdkh5eTh6WnNob29HbXhXbDNPZmVoRHhvLUMxd2RtS1dDSEU?oc=5",
-   "published": "2026-11-09T14:24:27Z",
-   "outlet": "Annovis Bio",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "60202acb108332ff",
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Johnson & Johnson is backing a psychedelic-inspired depression startup in a $100 million round - Quartz",
@@ -26686,6 +26675,17 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DX2pXa0hMZFhPMElNMDdVYkF5R2t1T2lTMUFZS0tJQ0lEbzBENFVTa3BxdzJfQWFCRVc2UDBLS3F6Z3hVN1hFWVJlOWRFZmRQb0dZT3E0Y0k4bk9LRU5BT3FsWlNiZXlzZThJNndnS2I1Z24wZWljd0RqaE8?oc=5",
    "published": "2026-10-30T05:13:38Z",
    "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "9aff136a92ffcdeb",
+   "company": "Annovis Bio",
+   "title": "Press Release - Annovis Bio",
+   "summary": "Press Release Annovis Bio",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IQzVEdDRaRnJhRTFxQjl6SHl5Ykp1M3JtOUdZOFJLemxmLUotYmxUcXBubXcyeE9RN3BWMl9NNFJGZER5eG9hNkstQ01fZERmbTgxSjF6eENnNHhLZThGdjlaUU91MTA?oc=5",
+   "published": "2026-10-30T04:55:12Z",
+   "outlet": "Annovis Bio",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
