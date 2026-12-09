@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:30:26Z",
+ "updated": "2026-12-09T22:45:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2226,6 +2226,17 @@
    "first_seen": "2026-12-08T19:15:19Z"
   },
   {
+   "id": "3d1cd40487bb0229",
+   "company": "Axsome Therapeutics",
+   "title": "Axsome Therapeutics, Inc. (AXSM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "Axsome Therapeutics, Inc. (AXSM) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hemhGek1JOFJvX05hZk5MQjhWRjdhR1JfZEFkVHpxWEZ3ODRVR3B4OTc0aksxUGFZYm4wTHhudjU1QWM4ODRNb181c3ptMEdPY1E?oc=5",
+   "published": "2026-12-08T18:51:09Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T04:25:52Z"
+  },
+  {
    "id": "18ef70772241fb5d",
    "company": "LB Pharmaceuticals",
    "title": "LB Pharmaceuticals Inc (LBRX) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
@@ -2235,17 +2246,6 @@
    "outlet": "Yahoo! Finance Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T19:45:19Z"
-  },
-  {
-   "id": "3d1cd40487bb0229",
-   "company": "Axsome Therapeutics",
-   "title": "Axsome Therapeutics, Inc. (AXSM) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "Axsome Therapeutics, Inc. (AXSM) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9hemhGek1JOFJvX05hZk5MQjhWRjdhR1JfZEFkVHpxWEZ3ODRVR3B4OTc0aksxUGFZYm4wTHhudjU1QWM4ODRNb181c3ptMEdPY1E?oc=5",
-   "published": "2026-12-08T17:15:58Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T04:25:52Z"
   },
   {
    "id": "834a5052cffbd69f",
@@ -13528,7 +13528,7 @@
    "title": "How Does Annovis Bio's FDA Safety Data Agreement Advance Buntanetap Toward an NDA Filing? - Kalkine",
    "summary": "How Does Annovis Bio's FDA Safety Data Agreement Advance Buntanetap Toward an NDA Filing? Kalkine",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYloxQ2E1eXpXSjBBLTdMR3ozT25GQ3RrRUt4NExMbTN0ZFFfWlk5NGdVdHhtakFsdGxoX2xlalVtUlJzOWdiN2EtOURncFY5NGN6c3pNMFg3SHl6OVpTQ0pvVmhzblZ2U3Q4X1hqQU5LX3pUSlE3aklsa2tnb2d3aTE0N19kTGlicEZ1ZDk5SFQwamxGakFJcllFVHdOSHhDbUZYNlA1V1M1ZmJlbWtUcUEySW4tS3ptX28xb1hDLW9YbzJt?oc=5",
-   "published": "2026-11-23T07:34:00Z",
+   "published": "2026-11-23T08:00:00Z",
    "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T08:03:38Z"
@@ -33440,6 +33440,17 @@
    "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTnFVbEFlX3FCMlVtUnBBVEVZSTd5all5dXQ4Tk5hSVZ5cW5XVTFpRURHeDk5bmJmeFFRdEtSdUpiTWRJbVAteVJ5OWN6RGlhOGlsTnhVYV9hRWQ2NUFfT2VGblRaU19kWXhYa0Zab0Zld2hMalJrZi1FaWtLVFRDa1lkODVqOWYxMW1oZ2xmb1NUN2l4UWlrMmx4ZVBNZksyV0ctWGplUlBkU0wtT1pZMmRoVTV0dGFVNXdWN0hmQVJPUzltVzZaZjlOOVFSQ0hNdEJKWkxtQUxrMGtJS2xfMVBQa2FTcjNlQ05ULUVmQ3hLc1E?oc=5",
    "published": "2026-10-06T07:00:00Z",
    "outlet": "Quiver Quantitative",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "b3bbaf9fb3518043",
+   "company": "International Stem Cell Corp (ISCO)",
+   "title": "VJET Stock Price and Chart — AMEX:VJET - TradingView",
+   "summary": "VJET Stock Price and Chart — AMEX:VJET TradingView",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QR0wzdG1DbVBpQkFZQ3F6WHZOTjhPMFNaRXJyeTV6cElSZlNxT3RUY09mckE0bHlqemk0T1JCVjFDbm53TUs1WklyLU1Bdi1uN081a2pfVkV4UQ?oc=5",
+   "published": "2026-10-05T20:55:43Z",
+   "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -65626,6 +65637,17 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjc0djeEI3empPRHFqRDRXODVoN3F1X3FXdlFldXdrVnhrYVlsS0RLQndBcGdWamRSYmNPXzQzNjJZV1hwdW9kNTdBd1pvYWZBVFp2dU94WFJYSnBSTGtXbG1odUZSWVdkWmxLMzlqWQ?oc=5",
    "published": "2026-01-29T08:00:00Z",
    "outlet": "medwatch.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "b21c7c50bbc46238",
+   "company": "Lundbeck",
+   "title": "Price negotiations could affect one-third of Lundbeck's US Rexulti sales - MedWatch",
+   "summary": "Price negotiations could affect one-third of Lundbeck's US Rexulti sales MedWatch",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjc0djeEI3empPRHFqRDRXODVoN3F1X3FXdlFldXdrVnhrYVlsS0RLQndBcGdWamRSYmNPXzQzNjJZV1hwdW9kNTdBd1pvYWZBVFp2dU94WFJYSnBSTGtXbG1odUZSWVdkWmxLMzlqWQ?oc=5",
+   "published": "2026-01-29T08:00:00Z",
+   "outlet": "MedWatch",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
