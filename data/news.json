@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:45:20Z",
+ "updated": "2026-12-09T17:00:32Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1674,6 +1674,17 @@
    "outlet": "Yahoo! Finance Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-22T04:28:09Z"
+  },
+  {
+   "id": "c1046dfa2af85fc2",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics (TGTX) Up 4.8% Since Last Earnings Report: Can It Continue? - Yahoo Finance",
+   "summary": "TG Therapeutics (TGTX) Up 4.8% Since Last Earnings Report: Can It Continue? Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaEdLNTFhTFlhM25wbDF4b0xORHNaajVOcjl2VnZRQi13N2NnTVRXOWt0b3VxejBNSG5NdHZ3ZEpiUVhLUFVlMkU4SEtaVjVuWHFZZmVMZGRWUW0tOFhmRllJOWF0UmxaNFhFbkpTdjFpRWV0Rks3QzBUUFlWUEU3U2JBN01OX3k4aEtkMmVaLVo4ZkE?oc=5",
+   "published": "2026-12-09T15:30:13Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T17:00:32Z"
   },
   {
    "id": "39b4ad04b8310f48",
@@ -17384,17 +17395,6 @@
    "first_seen": "2026-11-20T00:26:37Z"
   },
   {
-   "id": "6561b3d67d3a47e7",
-   "company": "Biogen",
-   "title": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 - Biogen",
-   "summary": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 Biogen",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoczRESnJac1FyV2M3ZlkzaVVCYXZ6T1RrM3liMGl0SnBUeWtpZjhyNklYd3JWWnVkS3ZCdFM2dHZFZVJqN1RUWXVZUGdRRU53clhzZHpB?oc=5",
-   "published": "2026-11-17T00:55:53Z",
-   "outlet": "Biogen",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-11-19T17:11:01Z"
-  },
-  {
    "id": "5bfd1837338d4db0",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Pharmaceuticals SpA (NP5.HA) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
@@ -18262,6 +18262,17 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "6561b3d67d3a47e7",
+   "company": "Biogen",
+   "title": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 - Biogen",
+   "summary": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 Biogen",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZm1kZ0otbW1OVzlwMWdxQlR1VzVzajlxRWtlTUJEY0EtY3dfSEZQZlhSWEM1ZVVwTlZMTGxCYS1rNWdrMXRCZnYxUWRWcUpieU1Ec0VzUDQzYVRHY3lUTjZMcTFlSjFYcDh3ZnBLOUo4c1dQd0Y4cUdQeDNYNzYtdTJEMWxlQmJkWXpxM1k2SjVlTVpGNjRvcjFZVWRKcTZoeERoNEhJQXNrZmJYakFZb1k0QzRQZFVINGF3?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "Biogen",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-11-19T17:11:01Z"
   },
   {
    "id": "54ff36ec01051dc5",
@@ -21333,17 +21344,6 @@
    "first_seen": null
   },
   {
-   "id": "a1c88d5b0cf2208d",
-   "company": "Idorsia",
-   "title": "A new scientific avenue for daridorexant: Idorsia to advance development in autism spectrum disorder - Idorsia",
-   "summary": "A new scientific avenue for daridorexant: Idorsia to advance development in autism spectrum disorder Idorsia",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc1owVGg3ZExwbDBPVGNPazNSVTJRUGpZT2lnbG9IclRSQjRNbkRIQmJtdk8yNGhFWjQzSVJzT0hPZ2NaVjhINkJlRllfWTgtRlphcHdUcEk5SFVoMDdQdHhta0lVemRmSzQ1N1pvd1UzSkd4ckRSXzJSakljQzdMQ0xRX0xsYkRLNE9XSFFNUFVyTnJtRWotcjdKRTVpUQ?oc=5",
-   "published": "2026-11-10T12:00:58Z",
-   "outlet": "Idorsia",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "0266d0052533e228",
    "company": "Eli Lilly",
    "title": "New trial registered: A Study of Brenipatide in Participants With Major Depressive Disorder",
@@ -21923,6 +21923,17 @@
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByVkJ1RjdxZXN1d0k3ajJMSUo3RHU2ZWRCcm9FT3Y0czJMYzEydTM2a0o4R25XcHdIWmJzSDlJZ2QyaVdubHBZ?oc=5",
    "published": "2026-11-09T15:17:04Z",
    "outlet": "Newron Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "9aff136a92ffcdeb",
+   "company": "Annovis Bio",
+   "title": "Press Release - Annovis Bio",
+   "summary": "Press Release Annovis Bio",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5INzJVWFdsVkJiT3ZRdUppZ2w5cWZFUEhPTVAtR2pLRVIwNTNyOXg5RkpzZnFlVm0xMnNjb0EyNnd3aW8xdkh5eTh6WnNob29HbXhXbDNPZmVoRHhvLUMxd2RtS1dDSEU?oc=5",
+   "published": "2026-11-09T14:24:27Z",
+   "outlet": "Annovis Bio",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -26701,17 +26712,6 @@
    "first_seen": null
   },
   {
-   "id": "9aff136a92ffcdeb",
-   "company": "Annovis Bio",
-   "title": "Press Release - Annovis Bio",
-   "summary": "Press Release Annovis Bio",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IQzVEdDRaRnJhRTFxQjl6SHl5Ykp1M3JtOUdZOFJLemxmLUotYmxUcXBubXcyeE9RN3BWMl9NNFJGZER5eG9hNkstQ01fZERmbTgxSjF6eENnNHhLZThGdjlaUU91MTA?oc=5",
-   "published": "2026-10-30T04:55:12Z",
-   "outlet": "Annovis Bio",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "f044358f3ef95ad1",
    "company": "Supernus",
    "title": "Supernus: Q3 Earnings Snapshot - 10tv.com",
@@ -28337,6 +28337,17 @@
    "published": "2026-10-26T11:00:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "a1c88d5b0cf2208d",
+   "company": "Idorsia",
+   "title": "A new scientific avenue for daridorexant: Idorsia to advance development in autism spectrum disorder - Idorsia",
+   "summary": "A new scientific avenue for daridorexant: Idorsia to advance development in autism spectrum disorder Idorsia",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb0pUcmU3Sk9uc0sxNkRXNGNaMS1LbGNpdmYtVHVDd0hHVi11SUg0VUpCazdteEZMelJQcHduV2hXNk12cDZDNzZGbFVaQzhwRGNOR2o2eEZVc3A2TjdQMk5xRWFmX1M5akVqNC1JbXczbkJNMUNURXBNUTBWQTlNbm1iMy1mYU0?oc=5",
+   "published": "2026-10-26T08:19:10Z",
+   "outlet": "Idorsia",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -66165,6 +66176,17 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5fc25odUdQU2tCZE82dFpnb2xrWUI3bFE4TnRqNlhBeHhjWXJzc3VrZlgyVzNYMHBhT0JZZHdMNFpHOFVEYlVUR2RyWEJndU1wa2pDRzllVTdOUXRRUC1KbFRaSlk5N0psd0Q2YzVIcw?oc=5",
    "published": "2026-01-08T08:00:00Z",
    "outlet": "medwatch.com",
+   "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
+   "id": "74a168eb5a962c00",
+   "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
+   "title": "Eli Lilly Enters $1.2 Billion Definitive Agreement to Acquire Ventyx Biosciences - PharmExec.com",
+   "summary": "Eli Lilly Enters $1.2 Billion Definitive Agreement to Acquire Ventyx Biosciences PharmExec.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaGRIUk9PVjZoOUtlTzZ6TExhMnl5QjFOQzVKME4yZ2hHbmo4c3J6R1JrMGp0OGlzMnVqMnppRHRNOTVNc1RZSERjOUprZVZyNmxJMmoyN181NXdoOVVzMmt6R2YtRV85eVl2MDVoYXdUSTcyQjRVblJ1bUJ5VDl0MTlEUU01YWdPSy1NV1Vfc0YzSHRLRGU3MGRINjg3ZElB?oc=5",
+   "published": "2026-01-08T08:00:00Z",
+   "outlet": "PharmExec.com",
    "method": "news search (no newsroom found)",
    "first_seen": null
   },
