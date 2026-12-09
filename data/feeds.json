@@ -129,7 +129,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Brenig+Therapeutics%22+OR+%22BT-267%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.brenigther.com/news/\", null, \"\\\"Brenig Therapeutics\\\" OR \\\"BT-267\\\"\", null]",
-  "checked": "2026-12-09T21:00:39Z"
+  "checked": "2026-12-09T22:00:34Z"
  },
  "Neuron23": {
   "feed": "https://news.google.com/rss/search?q=%22Neuron23%22&hl=en-US&gl=US&ceid=US:en",
@@ -226,7 +226,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Xinzhi%22+Parkinson&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"Xinzhi\\\" Parkinson\", null]",
-  "checked": "2026-12-09T21:45:21Z"
+  "checked": "2026-12-09T22:00:34Z"
  },
  "Zambon": {
   "feed": "https://news.google.com/rss/search?q=%22Zambon%22+%28%22Hopledo%22+OR+%22Crexont%22+OR+%22Parkinson%22+OR+%22levodopa%22+OR+%22Xadago%22+OR+%22safinamide%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -235,10 +235,10 @@
   "checked": "2026-12-09T21:00:39Z"
  },
  "Oryon Cell Therapies": {
-  "feed": "https://oryoncelltherapies.com/category/news/feed/",
-  "method": "rss (configured)",
+  "feed": "https://news.google.com/rss/search?q=%22Oryon+Cell%22+OR+%22Oryon+Cell+Therapies%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://oryoncelltherapies.com/category/news/\", \"https://oryoncelltherapies.com/category/news/feed/\", \"\\\"Oryon Cell\\\" OR \\\"Oryon Cell Therapies\\\"\", null]",
-  "checked": "2026-12-09T21:00:39Z"
+  "checked": "2026-12-09T22:00:34Z"
  },
  "Prevail Therapeutics (Lilly)": {
   "feed": "https://news.google.com/rss/search?q=%22Prevail+Therapeutics%22+OR+%22PR001%22+OR+%22LY3884961%22&hl=en-US&gl=US&ceid=US:en",
@@ -280,7 +280,7 @@
   "feed": "https://news.google.com/rss/search?q=Aprix+PSX-001&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Aprix PSX-001\", null]",
-  "checked": "2026-12-09T21:45:21Z"
+  "checked": "2026-12-09T22:00:34Z"
  },
  "NeuroDerm": {
   "feed": "https://news.google.com/rss/search?q=%22NeuroDerm%22&hl=en-US&gl=US&ceid=US:en",
@@ -341,7 +341,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Pharma+Two+B%22+OR+%22P2B001%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"Pharma Two B\\\" OR \\\"P2B001\\\"\", null]",
-  "checked": "2026-12-09T21:30:24Z"
+  "checked": "2026-12-09T22:00:34Z"
  },
  "Helus Pharma (ex-Cybin)": {
   "feed": "https://news.google.com/rss/search?q=%22Helus+Pharma%22&hl=en-US&gl=US&ceid=US:en",
@@ -572,10 +572,10 @@
   "checked": "2026-12-07T16:00:32Z"
  },
  "Idorsia": {
-  "feed": "https://news.google.com/rss/search?q=%22Idorsia%22+%28%22daridorexant%22+OR+%22PTSD%22+OR+%22Quviviq%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aidorsia.com+%28%22daridorexant%22+OR+%22PTSD%22+OR+%22Quviviq%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.idorsia.com/media/news/news-archive?page=1&limit=20\", null, null, [\"daridorexant\", \"PTSD\", \"Quviviq\", \"psychiatr\"]]",
-  "checked": "2026-12-09T21:00:39Z"
+  "checked": "2026-12-09T22:00:34Z"
  },
  "Teva": {
   "feed": "https://news.google.com/rss/search?q=%22Teva%22+%28%22Uzedy%22+OR+%22olanzapine%22+OR+%22TEV-749%22+OR+%22Igalmi%22+OR+%22BXCL501%22+OR+%22schizophrenia%22+OR+%22bipolar%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
