@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:30:27Z",
+ "updated": "2026-12-09T16:45:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,17 @@
   }
  },
  "items": [
+  {
+   "id": "d56da9b6d1f9b120",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
+   "published": "2026-12-09T16:12:14Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T04:28:09Z"
+  },
   {
    "id": "39b4ad04b8310f48",
    "company": "NRx Pharmaceuticals (Hope Therapeutics)",
@@ -21322,6 +21333,17 @@
    "first_seen": null
   },
   {
+   "id": "a1c88d5b0cf2208d",
+   "company": "Idorsia",
+   "title": "A new scientific avenue for daridorexant: Idorsia to advance development in autism spectrum disorder - Idorsia",
+   "summary": "A new scientific avenue for daridorexant: Idorsia to advance development in autism spectrum disorder Idorsia",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQc1owVGg3ZExwbDBPVGNPazNSVTJRUGpZT2lnbG9IclRSQjRNbkRIQmJtdk8yNGhFWjQzSVJzT0hPZ2NaVjhINkJlRllfWTgtRlphcHdUcEk5SFVoMDdQdHhta0lVemRmSzQ1N1pvd1UzSkd4ckRSXzJSakljQzdMQ0xRX0xsYkRLNE9XSFFNUFVyTnJtRWotcjdKRTVpUQ?oc=5",
+   "published": "2026-11-10T12:00:58Z",
+   "outlet": "Idorsia",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "0266d0052533e228",
    "company": "Eli Lilly",
    "title": "New trial registered: A Study of Brenipatide in Participants With Major Depressive Disorder",
@@ -21353,17 +21375,6 @@
    "outlet": "MarketBeat",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
-  },
-  {
-   "id": "d56da9b6d1f9b120",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-11-10T08:00:00Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "0b2e7af62290a524",
@@ -21912,17 +21923,6 @@
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByVkJ1RjdxZXN1d0k3ajJMSUo3RHU2ZWRCcm9FT3Y0czJMYzEydTM2a0o4R25XcHdIWmJzSDlJZ2QyaVdubHBZ?oc=5",
    "published": "2026-11-09T15:17:04Z",
    "outlet": "Newron Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "9aff136a92ffcdeb",
-   "company": "Annovis Bio",
-   "title": "Press Release - Annovis Bio",
-   "summary": "Press Release Annovis Bio",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5INzJVWFdsVkJiT3ZRdUppZ2w5cWZFUEhPTVAtR2pLRVIwNTNyOXg5RkpzZnFlVm0xMnNjb0EyNnd3aW8xdkh5eTh6WnNob29HbXhXbDNPZmVoRHhvLUMxd2RtS1dDSEU?oc=5",
-   "published": "2026-11-09T14:24:27Z",
-   "outlet": "Annovis Bio",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -26701,6 +26701,17 @@
    "first_seen": null
   },
   {
+   "id": "9aff136a92ffcdeb",
+   "company": "Annovis Bio",
+   "title": "Press Release - Annovis Bio",
+   "summary": "Press Release Annovis Bio",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IQzVEdDRaRnJhRTFxQjl6SHl5Ykp1M3JtOUdZOFJLemxmLUotYmxUcXBubXcyeE9RN3BWMl9NNFJGZER5eG9hNkstQ01fZERmbTgxSjF6eENnNHhLZThGdjlaUU91MTA?oc=5",
+   "published": "2026-10-30T04:55:12Z",
+   "outlet": "Annovis Bio",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "f044358f3ef95ad1",
    "company": "Supernus",
    "title": "Supernus: Q3 Earnings Snapshot - 10tv.com",
@@ -28326,17 +28337,6 @@
    "published": "2026-10-26T11:00:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "a1c88d5b0cf2208d",
-   "company": "Idorsia",
-   "title": "A new scientific avenue for daridorexant: Idorsia to advance development in autism spectrum disorder - Idorsia",
-   "summary": "A new scientific avenue for daridorexant: Idorsia to advance development in autism spectrum disorder Idorsia",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOb0pUcmU3Sk9uc0sxNkRXNGNaMS1LbGNpdmYtVHVDd0hHVi11SUg0VUpCazdteEZMelJQcHduV2hXNk12cDZDNzZGbFVaQzhwRGNOR2o2eEZVc3A2TjdQMk5xRWFmX1M5akVqNC1JbXczbkJNMUNURXBNUTBWQTlNbm1iMy1mYU0?oc=5",
-   "published": "2026-10-26T08:19:10Z",
-   "outlet": "Idorsia",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
