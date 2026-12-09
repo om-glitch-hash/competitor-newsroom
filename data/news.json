@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:30:24Z",
+ "updated": "2026-12-09T21:45:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -14161,17 +14161,6 @@
    "first_seen": "2026-11-22T21:17:39Z"
   },
   {
-   "id": "7e6bdf058635be55",
-   "company": "Annovis Bio",
-   "title": "Annovis Raises $21M to Fund Pivotal Alzheimer’s Trial Readout - MyChesCo",
-   "summary": "Annovis Raises $21M to Fund Pivotal Alzheimer’s Trial Readout MyChesCo",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbzFVWjY3Y0xOYW9KSDdIX3o5RXdIRDdkNndkNFBIa0M3d1dxVXNJVTJDQ1dwQmxlMkNSM3RSYjBmWFQtQ2xXMkkxamp2cUVJbGwtYXNxMl9KRlBPV3BFTEcxbzR2TlJLWGNEOGxFcjBQZ1QtRWNqUDdMYll4Mk9wM3hqZlJ5bTIzMUZTUldPOWs0T0xTRkFKNVZCR1FKM1VEd2hRR3NCV1ZrUnp1MUE?oc=5",
-   "published": "2026-11-20T15:00:00Z",
-   "outlet": "MyChesCo",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T01:26:11Z"
-  },
-  {
    "id": "7bdc003d3bc5b891",
    "company": "TG Therapeutics",
    "title": "Is TG Therapeutics (TGTX) Undervalued After Raising Guidance And Earning Growth Recognition? - Simply Wall St",
@@ -14337,6 +14326,17 @@
    "first_seen": "2026-11-21T01:26:11Z"
   },
   {
+   "id": "905267d166b60c13",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic - StreetInsider",
+   "summary": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUo1UngyTDdzLWJ2aExNNnl0ZzNhU21VQWxzM2wybERkU290T1gyMzNmdy1KME9TN2ZicVRpSFRrVG5BVkV2VFBQLXRrWDE1cDdpMWs5QVZKc3BISkN0cDNUT3NsV1U1bUE3RkZwVzFLc2cyWjZlU1NiU0NwNlhMN1VqZ1ZDaC1MZGphWEF4dlE2SWtOWXFWcjhtNmt3RFFoOFJaUjU5c0ZJbXF1M1VJZE5YU0RiUmtSLThLMjZVUXZudzZFaUE?oc=5",
+   "published": "2026-11-20T12:29:03Z",
+   "outlet": "StreetInsider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T01:26:11Z"
+  },
+  {
    "id": "edc57f198dd3515c",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda Pharmaceuticals settles patent litigation with MSN over HETLIOZ LQ generic - Investing.com Canada",
@@ -14403,13 +14403,13 @@
    "first_seen": "2026-11-20T11:07:16Z"
   },
   {
-   "id": "905267d166b60c13",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic - StreetInsider",
-   "summary": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUo1UngyTDdzLWJ2aExNNnl0ZzNhU21VQWxzM2wybERkU290T1gyMzNmdy1KME9TN2ZicVRpSFRrVG5BVkV2VFBQLXRrWDE1cDdpMWs5QVZKc3BISkN0cDNUT3NsV1U1bUE3RkZwVzFLc2cyWjZlU1NiU0NwNlhMN1VqZ1ZDaC1MZGphWEF4dlE2SWtOWXFWcjhtNmt3RFFoOFJaUjU5c0ZJbXF1M1VJZE5YU0RiUmtSLThLMjZVUXZudzZFaUE?oc=5",
+   "id": "7e6bdf058635be55",
+   "company": "Annovis Bio",
+   "title": "Annovis Raises $21M to Fund Pivotal Alzheimer’s Trial Readout - MyChesCo",
+   "summary": "Annovis Raises $21M to Fund Pivotal Alzheimer’s Trial Readout MyChesCo",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbzFVWjY3Y0xOYW9KSDdIX3o5RXdIRDdkNndkNFBIa0M3d1dxVXNJVTJDQ1dwQmxlMkNSM3RSYjBmWFQtQ2xXMkkxamp2cUVJbGwtYXNxMl9KRlBPV3BFTEcxbzR2TlJLWGNEOGxFcjBQZ1QtRWNqUDdMYll4Mk9wM3hqZlJ5bTIzMUZTUldPOWs0T0xTRkFKNVZCR1FKM1VEd2hRR3NCV1ZrUnp1MUE?oc=5",
    "published": "2026-11-20T08:00:00Z",
-   "outlet": "StreetInsider",
+   "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T01:26:11Z"
   },
@@ -31141,6 +31141,17 @@
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTU5OUG9fbTc2MmhySG1xS0hhTEpiT3ZGVW1nYnhQWVl3VkN5V21HVVNvbHBSVWFLUnQ5V1o3QVRPOWRsNmcxcmQ1dVBkMkNYTWJGa2NscVZDTEJaeW9UcktUQURPVU0xTWVfZjAzT0Y1OXhWbGZBWEZqc19uNWZLZHVqSlBQSzdZX3FISTBCNWxZLUNxNlE0UVJkS1RpNXhZVW54OHNPLVlUUQ?oc=5",
    "published": "2026-10-15T07:00:00Z",
    "outlet": "Fierce Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "868c3b4a86425631",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Appoints Dr. Suresh Durgam to Board of Directors - Yahoo Finance",
+   "summary": "Helus Pharma Appoints Dr. Suresh Durgam to Board of Directors Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzk2QTZKclJqWC10WVEzSDRzTnQ5bWZpd1hsWnZ3VXlSRDk4N2o3Z3A4T0NOUjI5T1gwNEEyU01CS1hBRzhTLUJySnVZOURQWlIxTVV5WHV3NmF6QW55MUhQLXduSHpqQWxiMENVYUZ3Y2NqRUdkaEZuNGZWYnFneTZiN1Z2b2xPSFluTDBxMzktSXl1UjJV?oc=5",
+   "published": "2026-10-15T07:00:00Z",
+   "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -58234,6 +58245,17 @@
    "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPWXJfSDF6dXVNb2ZTZ2R5djNJbzhJSFppZzB3SmktZmxVQU80QjJQMFRuX3VHVElNak5ZaGs1dkJYQ1MyU3lCTnhZZjltZmZPd1Q5S0tWbTljTDVfRzhwdDJwdjVEQkhzR0p6OG1Ka21xN245Z2s0Vkt0YWJBOWkzTmtHNm0yVnRLZDdlLWxZU1FadzYwNlJpNThLR1ZJY2ZGLVNoME1Ib1loWFVVcXhtTzNHeWVIeUdUbjFMa2dxNTd1bVlhSjRia0tRMkVNUFZvTHdHSC1KcDlLQXllb0I5Y291aHFwaUdaWmlTQTFTTko0ZTk0UnR3Y0Rn?oc=5",
    "published": "2026-04-27T07:00:00Z",
    "outlet": "Business Wire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "48be4515e3aafba7",
+   "company": "Johnson & Johnson (incl. Intra-Cellular)",
+   "title": "FDA Approves Caplyta for Prevention of Schizophrenia in Adults - PharmExec.com",
+   "summary": "FDA Approves Caplyta for Prevention of Schizophrenia in Adults PharmExec.com",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEFuYzdKcGdfdmlKczlQMGlGRUpRSGVFYmJaU0tlNDV2aXk5NER1MTdWa0txejFUUmRuRmJyQjVXeW1SSFNHcURyYTFtRGJleURyNHVKN1hqbXM1MEZTejNXNnNFYWhQUHJDNmF2dUlDR1cxTmNsZzdheFdBbktjMjFfdzd1RkFOc2FF?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "outlet": "PharmExec.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
