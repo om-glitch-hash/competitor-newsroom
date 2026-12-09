@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:15:21Z",
+ "updated": "2026-12-09T16:30:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,17 @@
   }
  },
  "items": [
+  {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-09T14:29:09Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
+  },
   {
    "id": "6655fa30af65d544",
    "company": "Alterity Therapeutics",
@@ -11642,17 +11653,6 @@
    "first_seen": "2026-11-26T02:49:37Z"
   },
   {
-   "id": "2f2fc4abdacd36c9",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics Hits Record High as FDA Takes Up One-Shot Briumvi Start - BigGo Finance",
-   "summary": "TG Therapeutics Hits Record High as FDA Takes Up One-Shot Briumvi Start BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HeHgwVE8tQWNzcVE2OEluUDlxTVBiNXp3bk9JMVNTZkRTOXpnNmU2ZFFMcU1HejFMZ2tnb0tNZXl2SzNzSllfalFORUlmWU1kZ2M0YkR5YVdfaU4zSndmWGJoUG5rS3hiT01CY1VPUDNlTUNRTnc?oc=5",
-   "published": "2026-11-24T21:05:00Z",
-   "outlet": "BigGo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-27T19:44:14Z"
-  },
-  {
    "id": "d584c67072bb076b",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics Hits Record High as FDA Takes Up One-Shot Briumvi Start - finance.biggo.com",
@@ -12234,6 +12234,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
+  },
+  {
+   "id": "2f2fc4abdacd36c9",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics Hits Record High as FDA Takes Up One-Shot Briumvi Start - BigGo Finance",
+   "summary": "TG Therapeutics Hits Record High as FDA Takes Up One-Shot Briumvi Start BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HeHgwVE8tQWNzcVE2OEluUDlxTVBiNXp3bk9JMVNTZkRTOXpnNmU2ZFFMcU1HejFMZ2tnb0tNZXl2SzNzSllfalFORUlmWU1kZ2M0YkR5YVdfaU4zSndmWGJoUG5rS3hiT01CY1VPUDNlTUNRTnc?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "BigGo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-27T19:44:14Z"
   },
   {
    "id": "0e8f400b7ed37ecf",
@@ -17362,6 +17373,17 @@
    "first_seen": "2026-11-20T00:26:37Z"
   },
   {
+   "id": "6561b3d67d3a47e7",
+   "company": "Biogen",
+   "title": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 - Biogen",
+   "summary": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 Biogen",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoczRESnJac1FyV2M3ZlkzaVVCYXZ6T1RrM3liMGl0SnBUeWtpZjhyNklYd3JWWnVkS3ZCdFM2dHZFZVJqN1RUWXVZUGdRRU53clhzZHpB?oc=5",
+   "published": "2026-11-17T00:55:53Z",
+   "outlet": "Biogen",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-11-19T17:11:01Z"
+  },
+  {
    "id": "5bfd1837338d4db0",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Pharmaceuticals SpA (NP5.HA) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
@@ -18229,17 +18251,6 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
-  },
-  {
-   "id": "6561b3d67d3a47e7",
-   "company": "Biogen",
-   "title": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 - Biogen",
-   "summary": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 Biogen",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZm1kZ0otbW1OVzlwMWdxQlR1VzVzajlxRWtlTUJEY0EtY3dfSEZQZlhSWEM1ZVVwTlZMTGxCYS1rNWdrMXRCZnYxUWRWcUpieU1Ec0VzUDQzYVRHY3lUTjZMcTFlSjFYcDh3ZnBLOUo4c1dQd0Y4cUdQeDNYNzYtdTJEMWxlQmJkWXpxM1k2SjVlTVpGNjRvcjFZVWRKcTZoeERoNEhJQXNrZmJYakFZb1k0QzRQZFVINGF3?oc=5",
-   "published": "2026-11-16T08:00:00Z",
-   "outlet": "Biogen",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-11-19T17:11:01Z"
   },
   {
    "id": "54ff36ec01051dc5",
@@ -21901,6 +21912,17 @@
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFByVkJ1RjdxZXN1d0k3ajJMSUo3RHU2ZWRCcm9FT3Y0czJMYzEydTM2a0o4R25XcHdIWmJzSDlJZ2QyaVdubHBZ?oc=5",
    "published": "2026-11-09T15:17:04Z",
    "outlet": "Newron Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "9aff136a92ffcdeb",
+   "company": "Annovis Bio",
+   "title": "Press Release - Annovis Bio",
+   "summary": "Press Release Annovis Bio",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5INzJVWFdsVkJiT3ZRdUppZ2w5cWZFUEhPTVAtR2pLRVIwNTNyOXg5RkpzZnFlVm0xMnNjb0EyNnd3aW8xdkh5eTh6WnNob29HbXhXbDNPZmVoRHhvLUMxd2RtS1dDSEU?oc=5",
+   "published": "2026-11-09T14:24:27Z",
+   "outlet": "Annovis Bio",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -26675,17 +26697,6 @@
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DX2pXa0hMZFhPMElNMDdVYkF5R2t1T2lTMUFZS0tJQ0lEbzBENFVTa3BxdzJfQWFCRVc2UDBLS3F6Z3hVN1hFWVJlOWRFZmRQb0dZT3E0Y0k4bk9LRU5BT3FsWlNiZXlzZThJNndnS2I1Z24wZWljd0RqaE8?oc=5",
    "published": "2026-10-30T05:13:38Z",
    "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "9aff136a92ffcdeb",
-   "company": "Annovis Bio",
-   "title": "Press Release - Annovis Bio",
-   "summary": "Press Release Annovis Bio",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5IQzVEdDRaRnJhRTFxQjl6SHl5Ykp1M3JtOUdZOFJLemxmLUotYmxUcXBubXcyeE9RN3BWMl9NNFJGZER5eG9hNkstQ01fZERmbTgxSjF6eENnNHhLZThGdjlaUU91MTA?oc=5",
-   "published": "2026-10-30T04:55:12Z",
-   "outlet": "Annovis Bio",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -40997,6 +41008,17 @@
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQT3FQc01aNlBqQ0VIUWxnMUlmdDc5R0ZrTU5JM3AyQ3BtQlIwUW4wck5jV2NnVVZ4am5rMFlscno4SE5YWjhNZVBnNEctN3l5eE1oZnE0a2hNSGtyUlNFQ2UtYklnOE5HRm43VnRod0VFQWJCOGRsT2NiR3RVazJqX2hSakcxTzE5d2E0MVBWdUt2aHo4ZVl3dFJITHM?oc=5",
    "published": "2026-08-18T07:00:00Z",
    "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "12b5c00f5963f254",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "BTIG Maintains NRX Pharmaceuticals(NRXP.US) With Buy Rating, Cuts Target Price to $10 - Moomoo",
+   "summary": "BTIG Maintains NRX Pharmaceuticals(NRXP.US) With Buy Rating, Cuts Target Price to $10 Moomoo",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUExUWTJDS2hITmFIUnJ2UEZ6ck41WF9VUl9wWUlBYmcwRHFuUUNmQjVqNUVmcFhMWlhZbEZRZGdTbzF2WS0xSXhiWnh4djI3a0diVUREc2NlMmFiaEZxcDVMV2k3T25yUF9HM0cxbFdKakl5ZlJmY2pWZHRYVC1WVkppUnNVc0lzb1YwZGw1cnlNd1BSQ2FoWjl6SHYtbVVjaUpZSU5INWRuUjExMk0xRA?oc=5",
+   "published": "2026-08-18T07:00:00Z",
+   "outlet": "Moomoo",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -63459,6 +63481,17 @@
    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNOEVMbkJfT3pock5Fd25ubkFKQVJiRDByQWNJWDh4UlBGWmJlV3p1UmhSSUY0cENRX0U5RVdkNGhfMFJrWkxGSjNXdXpRTzVlWkYyUUNZWUFnRXhmUzdGSFF2dzJtZ1JVT3FWRjRlTVh5ZzRkYy1HSEZqdklfTmlTTmMzRmlZTndlQ3UtUUhjaVZia29Pd3FKUmp3WnFOQXQ5Y1NEeVJHZkRlQTMwT3ZZRjRjNHc4UXJnUndDNXVJWmJuaXdiYklHRk02dzY5UUk2Y2U2OW5zSklQNnppRXp5VFRuZnBXYXljQkNFekRYTHVSeHU4bWluUkh4SnFjMjlGdVU2S0V1aGd0eUZNckJnOHI0dkFSaE9mLXVJeTN4aXd3Rkk?oc=5",
    "published": "2026-02-20T08:00:00Z",
    "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "7c8b48c19eda90fd",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals Announces FDA Approval of BYSANTI™ (milsaperidone) for the treatment of Bipolar I Disorder and Schizophr - Vanda Pharmaceuticals Inc.",
+   "summary": "Vanda Pharmaceuticals Announces FDA Approval of BYSANTI™ (milsaperidone) for the treatment of Bipolar I Disorder and Schizophr Vanda Pharmaceuticals Inc.",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XWVpTcWNCUW1admRGYW5xSUczaEhwUFo4dlpMZW1xMWY4SmV1cTlWdzhUMDFzM29MeWU3bm5QdDBVcEhMYWFLS3dJSWhTTjQ0bE5TckFIN1JCaWl5RmJhZ0c0Y3F5Z1VCeGc?oc=5",
+   "published": "2026-02-20T08:00:00Z",
+   "outlet": "Vanda Pharmaceuticals Inc.",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
