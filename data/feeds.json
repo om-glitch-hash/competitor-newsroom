@@ -9,7 +9,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Abostonscientific.com+%28%22Parkinson%22+OR+%22DBS%22+OR+%22deep+brain%22+OR+%22Vercise%22+OR+%22neuromodulation%22%29&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://news.bostonscientific.com/\", null, null, [\"Parkinson\", \"DBS\", \"deep brain\", \"Vercise\", \"neuromodulation\"]]",
-  "checked": "2026-12-09T04:45:18Z"
+  "checked": "2026-12-09T08:00:28Z"
  },
  "Serina Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22Serina+Therapeutics%22+OR+%22SER-252%22+OR+%22SER-290%22&hl=en-US&gl=US&ceid=US:en",
@@ -117,7 +117,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Astada.com+%28%22Parkinson%22+OR+%22Bain%22+OR+%22NeuroDerm%22+OR+%22ND0612%22+OR+%22Britannia%22+OR+%22apomorphine%22+OR+%22APO-go%22%29&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.stada.com/media/press-releases\", null, null, [\"Parkinson\", \"Bain\", \"NeuroDerm\", \"ND0612\", \"Britannia\", \"apomorphine\", \"APO-go\"]]",
-  "checked": "2026-12-08T22:00:38Z"
+  "checked": "2026-12-09T08:00:28Z"
  },
  "Arvinas": {
   "feed": "https://news.google.com/rss/search?q=site%3Aarvinas.com+%28%22ARV-102%22+OR+%22LRRK2%22+OR+%22Parkinson%22+OR+%22neuroscience%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -196,7 +196,7 @@
   "feed": "https://news.google.com/rss/search?q=iRegene+Therapeutics&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"iRegene Therapeutics\", null]",
-  "checked": "2026-12-09T05:15:21Z"
+  "checked": "2026-12-09T08:00:28Z"
  },
  "Kenai Therapeutics": {
   "feed": "https://www.kenaitx.com/feed/",
@@ -226,7 +226,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Xinzhi%22+Parkinson&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"Xinzhi\\\" Parkinson\", null]",
-  "checked": "2026-12-09T07:52:37Z"
+  "checked": "2026-12-09T08:00:28Z"
  },
  "Zambon": {
   "feed": "https://news.google.com/rss/search?q=site%3Azambon.com+%28%22Hopledo%22+OR+%22Crexont%22+OR+%22Parkinson%22+OR+%22levodopa%22+OR+%22Xadago%22+OR+%22safinamide%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -244,7 +244,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Prevail+Therapeutics%22+OR+%22PR001%22+OR+%22LY3884961%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"Prevail Therapeutics\\\" OR \\\"PR001\\\" OR \\\"LY3884961\\\"\", null]",
-  "checked": "2026-12-08T14:00:30Z"
+  "checked": "2026-12-09T08:00:28Z"
  },
  "UCB": {
   "feed": "https://news.google.com/rss/search?q=site%3Aucb.com+%28%22Parkinson%22+OR+%22Neupro%22+OR+%22rotigotine%22+OR+%22UCB0022%22+OR+%22minzasolmin%22+OR+%22glovadalen%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -280,7 +280,7 @@
   "feed": "https://news.google.com/rss/search?q=Aprix+PSX-001&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Aprix PSX-001\", null]",
-  "checked": "2026-12-09T07:52:37Z"
+  "checked": "2026-12-09T08:00:28Z"
  },
  "NeuroDerm": {
   "feed": "https://news.google.com/rss/search?q=%22NeuroDerm%22&hl=en-US&gl=US&ceid=US:en",
@@ -335,7 +335,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Asensorium.bio&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.sensorium.bio/news\", null, \"\\\"Sensorium Therapeutics\\\" OR \\\"SENS-01\\\"\", null]",
-  "checked": "2026-12-08T11:15:30Z"
+  "checked": "2026-12-09T08:00:28Z"
  },
  "Pharma Two B": {
   "feed": "https://news.google.com/rss/search?q=%22Pharma+Two+B%22+OR+%22P2B001%22&hl=en-US&gl=US&ceid=US:en",
@@ -617,7 +617,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Albpharma.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://ir.lbpharma.com/investors/news/\", null, null, null]",
-  "checked": "2026-12-08T22:00:38Z"
+  "checked": "2026-12-09T08:00:28Z"
  },
  "Luye Pharma": {
   "feed": "https://news.google.com/rss/search?q=%22Luye+Pharma%22+%28%22toludesvenlafaxine%22+OR+%22anxiety%22+OR+%22depression%22+OR+%22Ruoxinlin%22%29&hl=en-US&gl=US&ceid=US:en",
