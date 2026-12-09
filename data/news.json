@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:00:32Z",
+ "updated": "2026-12-09T17:15:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,15 +1665,15 @@
  },
  "items": [
   {
-   "id": "d56da9b6d1f9b120",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-12-09T16:12:14Z",
-   "outlet": "Yahoo! Finance Canada",
+   "id": "e93ab6c16658d4af",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals (XENE) Down 2.6% Since Last Earnings Report: Can It Rebound? - Yahoo Finance Australia",
+   "summary": "Xenon Pharmaceuticals (XENE) Down 2.6% Since Last Earnings Report: Can It Rebound? Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNTNLaVdGMGtTY1NQZUw2OUtSRm9ZN3g2WFNRbXpVeWc1Zlg3ZnVSSzRtN3FidWc2YVBMYkNybkxRNER6RXcxUjZSdnNReXR4YWtBUnRSU2RHbDNYbkdGZ2FVZkg4UE51bEpWb01jN1dGdTVCelhPRzNtLXdscnkzV3pqZlNhdXMwenc?oc=5",
+   "published": "2026-12-09T15:30:15Z",
+   "outlet": "Yahoo Finance Australia",
    "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T04:28:09Z"
+   "first_seen": "2026-12-09T17:15:21Z"
   },
   {
    "id": "c1046dfa2af85fc2",
@@ -1916,6 +1916,17 @@
    "outlet": "MarketBeat",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T19:15:19Z"
+  },
+  {
+   "id": "d56da9b6d1f9b120",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
+   "published": "2026-12-08T17:12:01Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "05fb84a9d1796741",
@@ -59763,6 +59774,17 @@
    "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPQ1NBOVctT1BpQVJUbi1ZTVJLdXZ1emVvSWxyRmRwNGNwSHVkMWdUMUxHcWRvUktTZ2toZVcycW05eVMxa29uRW1vY0xkalF6NmNjMUlzOWdiWHVGT2F2bDA5SEF6bkJLWWk0cS1nUWJGY0xjLVM4cUhBZnk5TENoa1BTc25sbEowT25mU1pGd0w1Zi11LXBkbUpXeVJQQ0lxMEJkVEVUSEJsdkw3aDVlV1M5SlgyZEppcHRmRU11Zl9BTWdnTl9RajhYZkpRQ1hnLUJ6WG4wdVRqdUpIMjlTNmNVaEhiTGRFQnZydHVMUVB0Z1FuX3NiME52UkRNOVRJVUpEUE9IRmh5dW05TXpjbUxBblpwemtRcVE?oc=5",
    "published": "2026-04-02T07:00:00Z",
    "outlet": "Business Wire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "b42572bea909a898",
+   "company": "Minerva Neurosciences",
+   "title": "Minerva Announces Leadership Transition - Investing News Network",
+   "summary": "Minerva Announces Leadership Transition Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9iS2R5RS13cjV6NjNRWG10dXRzS2hvMmQwSDNGVVE4Ujd5MVc1eEhRdm00NHBmUzZWNWw1QlRVZDN1WU1ZbFF3T2RRRURNQWZQLWREZ09pVElYTUFOV3JhdzNLazNTYWRJUjZqZ2drc2R5VkFO?oc=5",
+   "published": "2026-04-02T07:00:00Z",
+   "outlet": "Investing News Network",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
