@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:15:19Z",
+ "updated": "2026-12-09T03:16:48Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2070,6 +2070,17 @@
    "outlet": "Stock Traders Daily",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T07:29:24Z"
+  },
+  {
+   "id": "7abba44b21cccf86",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) stock price, news, quote and history - Yahoo Finance UK",
+   "summary": "BioVie Inc. (BIVI) stock price, news, quote and history Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wZV9md256RWdTcGVmcF9UbE5UaTJjci1uZ0cwVXo4NGs5eEZ3THNkWVhiMDlFRXRYakg5d2lOTE9PVFV5cEFGUjdwejF4cGpxSnc?oc=5",
+   "published": "2026-12-08T02:13:49Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-20T00:26:37Z"
   },
   {
    "id": "6b466957c6b7ecb8",
@@ -10091,17 +10102,6 @@
    "first_seen": "2026-11-29T03:02:02Z"
   },
   {
-   "id": "ecd0812bcb323953",
-   "company": "Alterity Therapeutics",
-   "title": "Alterity Therapeutics Issues 2 Million Unquoted Options at A$1.00 Exercise Price Expiring November 2031 - Kalkine",
-   "summary": "Alterity Therapeutics Issues 2 Million Unquoted Options at A$1.00 Exercise Price Expiring November 2031 Kalkine",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaG1WQUVNZFRNSEFOMDBoSmZKOVVHS0ZlMjdxN3hKYVAwQzdka1NrdElFYzRzdDA5TE92ck1ZTGJRMGhyOFhmeWJUdnktT2NZYjZzWTFySi16WWs0amVHTGhVcFhBUUtueG95MFBXU19MX0hZdENFUUlNM1RabFNUUmd0S00xczZ3YllobEtJMEJsVnZLX1plMUVBTS1YTk1VQ2lPUEFEcG4zUGkxZkhzRUVaY2Q5eFpkeDhSYzRXUV9MVFQzN3ZvMkI1NVJYd1lfbGU4cHFHd3BlZEE?oc=5",
-   "published": "2026-11-26T08:00:00Z",
-   "outlet": "Kalkine",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-26T04:59:29Z"
-  },
-  {
    "id": "21565d598f4b6ce4",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics Inc (NKB2.MU) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
@@ -10188,6 +10188,17 @@
    "outlet": "Yahoo Finance Singapore",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-26T17:40:21Z"
+  },
+  {
+   "id": "ecd0812bcb323953",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics Issues 2 Million Unquoted Options at A$1.00 Exercise Price Expiring November 2031 - Kalkine",
+   "summary": "Alterity Therapeutics Issues 2 Million Unquoted Options at A$1.00 Exercise Price Expiring November 2031 Kalkine",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaG1WQUVNZFRNSEFOMDBoSmZKOVVHS0ZlMjdxN3hKYVAwQzdka1NrdElFYzRzdDA5TE92ck1ZTGJRMGhyOFhmeWJUdnktT2NZYjZzWTFySi16WWs0amVHTGhVcFhBUUtueG95MFBXU19MX0hZdENFUUlNM1RabFNUUmd0S00xczZ3YllobEtJMEJsVnZLX1plMUVBTS1YTk1VQ2lPUEFEcG4zUGkxZkhzRUVaY2Q5eFpkeDhSYzRXUV9MVFQzN3ZvMkI1NVJYd1lfbGU4cHFHd3BlZEE?oc=5",
+   "published": "2026-11-26T03:55:07Z",
+   "outlet": "Kalkine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-26T04:59:29Z"
   },
   {
    "id": "f1496cd897acff49",
@@ -16623,17 +16634,6 @@
    "outlet": "ad-hoc-news.de",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
-  },
-  {
-   "id": "7abba44b21cccf86",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) stock price, news, quote and history - Yahoo Finance UK",
-   "summary": "BioVie Inc. (BIVI) stock price, news, quote and history Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wZV9md256RWdTcGVmcF9UbE5UaTJjci1uZ0cwVXo4NGs5eEZ3THNkWVhiMDlFRXRYakg5d2lOTE9PVFV5cEFGUjdwejF4cGpxSnc?oc=5",
-   "published": "2026-11-17T08:50:20Z",
-   "outlet": "Yahoo Finance UK",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-20T00:26:37Z"
   },
   {
    "id": "558a417f5d63d7f5",
