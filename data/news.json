@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:45:20Z",
+ "updated": "2026-12-09T00:00:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -11785,17 +11785,6 @@
    "first_seen": "2026-11-24T14:28:23Z"
   },
   {
-   "id": "0e8f400b7ed37ecf",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics bid to simplify Briumvi dosing gets FDA review - Seeking Alpha",
-   "summary": "TG Therapeutics bid to simplify Briumvi dosing gets FDA review Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdzJuZzlhMFJwTEZiVVZqekN6Wm9xUkVfdlNXWXpYS2RQN29BMWE0T05lMTVxMWZXTHNFMDg2V2xFZGN1dXhQOTRER3JPRHdsRmRQQ0RGcUxLMm54UUtLcUZWRDJLU3pjTXZvUy1ubnJfSFBNSVRtRlNMVFlfRzFVNGVVaFV2Wm1RMVdKWlNyNE8wd1cySE5FM25QRzQ4Szg?oc=5",
-   "published": "2026-11-24T13:59:13Z",
-   "outlet": "Seeking Alpha",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "1d2d04a79dd7f269",
    "company": "Supernus",
    "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - The Manila Times",
@@ -12113,6 +12102,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
+  },
+  {
+   "id": "0e8f400b7ed37ecf",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics bid to simplify Briumvi dosing gets FDA review - Seeking Alpha",
+   "summary": "TG Therapeutics bid to simplify Briumvi dosing gets FDA review Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdzJuZzlhMFJwTEZiVVZqekN6Wm9xUkVfdlNXWXpYS2RQN29BMWE0T05lMTVxMWZXTHNFMDg2V2xFZGN1dXhQOTRER3JPRHdsRmRQQ0RGcUxLMm54UUtLcUZWRDJLU3pjTXZvUy1ubnJfSFBNSVRtRlNMVFlfRzFVNGVVaFV2Wm1RMVdKWlNyNE8wd1cySE5FM25QRzQ4Szg?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "Seeking Alpha",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "63b54f5a05b25c51",
@@ -46417,7 +46417,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions - Eli Lilly",
    "summary": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92T3ZmNng2MVhya3ZjX1EwZUNDMWlsLWI0Tmd0cEJFU3A4N3FRWjdWTnpoZVpRc3NIWU5ISDNkSzMzSHVKekFxdFNnRktsV0UyanhN?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS280WDZmcXhMU2J5MmdnQ0hKejh0X1prSWN3MDJUTko1NG1lSENxWXlLN1lfUGNVMDUtQktXYzVLd0p1c3A2WjdCUW9jUWw0OWhIek5DdlR2WTBCYmtXYWpOTTFWMnBCZjRDNzduTl9BTDlWWlJPdWc4eUd2emlJNnYzUmc3VUd5NU5OZmwxajlRMXdwTTdpZXNYUDFXeTctMTVmWnBnXzhlMk5yTjBwbFh1SF82b3BSM29tMnVhNTYyeFU?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
@@ -65722,7 +65722,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases - Eli Lilly",
    "summary": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MHZlRnFhQUVIclZpX19KdS00Rk1kX2R5SERTa3ZqT3FhMDNWc083ckYtRnZsaWt4eTM1ZDlHZWdjUi1GazVwTlJnZHdEdjNKMUk0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjdwYWFSNE1WN3JMRkFzUnk5NGk4cWo3N05TMGhrdHphaFJDajVYeUZDRnR3TG43Q0ZXUm1lZXN6QXM4LURmWldsX1NkaWgyY3R5VWpjd2Z4RmZOY1ZuZWZ3NjNYLUVYUm5NdHg0dFVURlpMbnY1dU5mUVJtV0lOLUVlNEk2U0RDMklxSXNrcEVIUW8yUWNYeE05TUZQOWhVMXhvaFZfaWdwbXJYUlVOUGZ4Z2h3UXA5?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
