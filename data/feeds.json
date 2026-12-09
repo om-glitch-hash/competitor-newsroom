@@ -184,7 +184,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Aunixell.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.unixell.com/en/CompanyNews/index.aspx\", null, \"Unixell Parkinson\", null]",
-  "checked": "2026-12-08T12:15:20Z"
+  "checked": "2026-12-09T06:30:24Z"
  },
  "XellSmart": {
   "feed": "https://news.google.com/rss/search?q=XellSmart+Parkinson&hl=en-US&gl=US&ceid=US:en",
@@ -214,7 +214,7 @@
   "feed": "https://news.google.com/rss/search?q=iCamuno&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"iCamuno\", null]",
-  "checked": "2026-12-08T22:00:38Z"
+  "checked": "2026-12-09T06:30:24Z"
  },
  "Remepy": {
   "feed": "https://news.google.com/rss/search?q=%22Remepy%22&hl=en-US&gl=US&ceid=US:en",
@@ -226,7 +226,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Xinzhi%22+Parkinson&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"Xinzhi\\\" Parkinson\", null]",
-  "checked": "2026-12-09T06:15:21Z"
+  "checked": "2026-12-09T06:30:24Z"
  },
  "Zambon": {
   "feed": "https://news.google.com/rss/search?q=site%3Azambon.com+%28%22Hopledo%22+OR+%22Crexont%22+OR+%22Parkinson%22+OR+%22levodopa%22+OR+%22Xadago%22+OR+%22safinamide%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -268,7 +268,7 @@
   "feed": "https://news.google.com/rss/search?q=%22International+Stem+Cell+Corp%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://investors.internationalstemcell.com/Press_Releases\", null, null, null]",
-  "checked": "2026-12-08T05:45:28Z"
+  "checked": "2026-12-09T06:30:24Z"
  },
  "Herantis Pharma": {
   "feed": "https://news.google.com/rss/search?q=%22Herantis%22+OR+%22HER-096%22&hl=en-US&gl=US&ceid=US:en",
@@ -280,7 +280,7 @@
   "feed": "https://news.google.com/rss/search?q=Aprix+PSX-001&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Aprix PSX-001\", null]",
-  "checked": "2026-12-09T06:15:21Z"
+  "checked": "2026-12-09T06:30:24Z"
  },
  "NeuroDerm": {
   "feed": "https://news.google.com/rss/search?q=%22NeuroDerm%22&hl=en-US&gl=US&ceid=US:en",
@@ -298,7 +298,7 @@
   "feed": "https://news.google.com/rss/search?q=%22GABA+Therapeutics%22+OR+%22GRX-917%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://gabarx.com/media\", null, \"\\\"GABA Therapeutics\\\" OR \\\"GRX-917\\\"\", null]",
-  "checked": "2026-12-08T20:30:22Z"
+  "checked": "2026-12-09T06:30:24Z"
  },
  "AskBio (Bayer)": {
   "feed": "https://www.askbio.com/feed/",
@@ -389,7 +389,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Ainsightec.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://insightec.com/news/\", null, null, null]",
-  "checked": "2026-12-09T00:00:27Z"
+  "checked": "2026-12-09T06:30:24Z"
  },
  "Boehringer Ingelheim": {
   "feed": "https://news.google.com/rss/search?q=site%3Aboehringer-ingelheim.com+%28%22BI+1358894%22+OR+%22BI-1358894%22+OR+%22BI+1569912%22+OR+%22PTSD%22+OR+%22schizophrenia%22+OR+%22depression%22+OR+%22psychiatry%22+OR+%22iclepertin%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -455,7 +455,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Anrxpharma.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://ir.nrxpharma.com/news-events/press-releases\", null, null, null]",
-  "checked": "2026-12-08T12:00:33Z"
+  "checked": "2026-12-09T06:30:24Z"
  },
  "Neumora Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=site%3Aneumoratx.com&hl=en-US&gl=US&ceid=US:en",
@@ -473,7 +473,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Aalkermes.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://investor.alkermes.com/news-releases\", null, null, null]",
-  "checked": "2026-12-08T09:12:38Z"
+  "checked": "2026-12-09T06:30:24Z"
  },
  "Alterity Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22Alterity+Therapeutics%22+OR+%22ATH434%22&hl=en-US&gl=US&ceid=US:en",
@@ -659,7 +659,7 @@
   "feed": "https://news.google.com/rss/search?q=%22VTX3232%22+OR+%22VTX-3232%22+OR+%22Ventyx%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"VTX3232\\\" OR \\\"VTX-3232\\\" OR \\\"Ventyx\\\"\", null]",
-  "checked": "2026-12-08T14:00:30Z"
+  "checked": "2026-12-09T06:30:24Z"
  },
  "AtaiBeckley (Atai Beckley)": {
   "feed": "https://news.google.com/rss/search?q=%22AtaiBeckley%22+OR+%22Atai+Beckley%22&hl=en-US&gl=US&ceid=US:en",
