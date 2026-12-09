@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:15:19Z",
+ "updated": "2026-12-09T13:30:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2831,17 +2831,6 @@
    "first_seen": null
   },
   {
-   "id": "2001756fbca8a506",
-   "company": "TG Therapeutics",
-   "title": "Tg Therapeutics Stock Price Forecast. Should You Buy TGTX? - StockInvest.us",
-   "summary": "Tg Therapeutics Stock Price Forecast. Should You Buy TGTX? StockInvest.us",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAxcXFFU3kzU0xUcExBYjJ2TUwtNXZhZnI1cWJDRF9pcFB4XzdSRlZMbm04ZUhsX2J2cTBUM29USjhRUmdXZzVZZA?oc=5",
-   "published": "2026-12-07T08:00:00Z",
-   "outlet": "StockInvest.us",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-28T19:12:14Z"
-  },
-  {
    "id": "07b9f1397da4b75b",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
@@ -3742,6 +3731,17 @@
    "outlet": "StockInvest.us",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "2001756fbca8a506",
+   "company": "TG Therapeutics",
+   "title": "Tg Therapeutics Stock Price Forecast. Should You Buy TGTX? - StockInvest.us",
+   "summary": "Tg Therapeutics Stock Price Forecast. Should You Buy TGTX? StockInvest.us",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFAxcXFFU3kzU0xUcExBYjJ2TUwtNXZhZnI1cWJDRF9pcFB4XzdSRlZMbm04ZUhsX2J2cTBUM29USjhRUmdXZzVZZA?oc=5",
+   "published": "2026-12-04T22:22:06Z",
+   "outlet": "StockInvest.us",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-28T19:12:14Z"
   },
   {
    "id": "31404f1a805c5711",
@@ -55187,6 +55187,17 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcDRuREY4eVdvZUlja24yQkZ4YjhQbGtqUVcyNjVHeWJqZ2xQa0JQbThNS21hY2pJMHJ3N01INklPc25hYUY3RnZhYUY3amp3YjhzSWNiTHRiQUVwNUNtQlhta2ZYaTZCOXdRTlRaUHBsLV9rd1lLNVQwSTBIMTRoRDhBdDYtdS1SR3FYMndwRlljWlZ0YWFhM0laVmQ0QUI5UV9Ya3RmTnB1YjJJQVk0LWZOWXNOZWFxN2lwOUd0UjcybWxkejNoaA?oc=5",
    "published": "2026-05-08T21:08:23Z",
    "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "9ff120e1be597b6b",
+   "company": "Boehringer Ingelheim",
+   "title": "Press Releases & Media Statements - Boehringer Ingelheim",
+   "summary": "Press Releases & Media Statements Boehringer Ingelheim",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uQm5ubldXU2JoblZQbzZRWG1EMlVlb0xuay0yM1hWdm5GcXhPenA4SjkyaHU3RjB5Slk2Q2lyamFydnVFanRjaTRyQ0piRGR1T1dtVjFuSXhsdngtN1BJLVNSNEcwS0VmaC11dDd5d0NIMFpwR2NR?oc=5",
+   "published": "2026-05-08T19:05:05Z",
+   "outlet": "Boehringer Ingelheim",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
