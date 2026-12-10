@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:00:26Z",
+ "updated": "2026-12-10T03:15:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1962,17 +1962,6 @@
    "first_seen": "2026-12-09T10:15:21Z"
   },
   {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-09T09:25:57Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
-  },
-  {
    "id": "2e1d35b3c5fc3971",
    "company": "Supernus",
    "title": "Supernus, Inc. (SUPN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -2307,8 +2296,8 @@
    "company": "LB Pharmaceuticals",
    "title": "LB Pharmaceuticals Inc (LBRX) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
    "summary": "LB Pharmaceuticals Inc (LBRX) Options Chain - Yahoo Finance Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFkyRFdyTXNzbDZZX0RDT0FiQlJqMXN3d0Z5eGoyT3Vlc0g1NUxtY2YzYWN3d29wajYyZ19NcUF0TEZUc1cwZjVSdEdGeWstM3NiZXZBZzJlNGFHRjFkc3BJVmR3MGpqWVZuamh3RTdVQTFSU0c5TXZhR2xhd3oxSjA3TGt0VVNQS011ajd2LXNYdw?oc=5",
-   "published": "2026-12-08T17:38:59Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORjhUTlVfVmkwNExTWU83OWEwSjlOdFd2a2tHcG1BdjF2Z3lZcWx5VW5VT0F4elBaYXdUVWhIdUdPNVF4RDhfN2oweFctZ2hxR0QzYlFDSGt2eGhTUWZxazREYU13V1dBZVJCMGVtVDlsV1diekRkWFFxWE54Rml1YjlYc2ZqUEotOC01Y2s0bjE5UQ?oc=5",
+   "published": "2026-12-08T17:23:17Z",
    "outlet": "Yahoo! Finance Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T19:45:19Z"
@@ -2686,6 +2675,17 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T20:29:10Z"
+  },
+  {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-08T03:02:46Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "a6fefa273f6e2bd7",
@@ -11323,6 +11323,17 @@
    "first_seen": "2026-11-28T05:53:12Z"
   },
   {
+   "id": "ba2b28579f8f084f",
+   "company": "Herantis Pharma",
+   "title": "Herantis raises €15M to fund Parkinson's Phase 2 trial - Dealroom",
+   "summary": "Herantis raises €15M to fund Parkinson's Phase 2 trial Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRms3eFlmcGNkX1RqNEpnNERjbDU4Y2ZGOTJFRWNhNG5QYlVReUZQQ0RvUUxqYmVSVlZCUXBwZzlkSEF4cUFSWjVkX0t5UFVTUEhXMDZzYnNPWTJ6WFlORVVtbTVYZDlFVWF5OXZoZFJJT3QyWnpyeVFrcVZOUlg3MFU5dlRVSlNZNkpkc2xFeVQ?oc=5",
+   "published": "2026-11-25T20:35:54Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T23:33:22Z"
+  },
+  {
    "id": "bba1f086b25d77a3",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics, Inc. (19X.DE) latest stock news and headlines - Yahoo Finance UK",
@@ -12080,17 +12091,6 @@
    "outlet": "GuruFocus",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T03:11:52Z"
-  },
-  {
-   "id": "ba2b28579f8f084f",
-   "company": "Herantis Pharma",
-   "title": "Herantis raises €15M to fund Parkinson's Phase 2 trial - Dealroom",
-   "summary": "Herantis raises €15M to fund Parkinson's Phase 2 trial Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRms3eFlmcGNkX1RqNEpnNERjbDU4Y2ZGOTJFRWNhNG5QYlVReUZQQ0RvUUxqYmVSVlZCUXBwZzlkSEF4cUFSWjVkX0t5UFVTUEhXMDZzYnNPWTJ6WFlORVVtbTVYZDlFVWF5OXZoZFJJT3QyWnpyeVFrcVZOUlg3MFU5dlRVSlNZNkpkc2xFeVQ?oc=5",
-   "published": "2026-11-24T23:16:01Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T23:33:22Z"
   },
   {
    "id": "da5780f1da3d2e3a",
@@ -16662,7 +16662,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -24226,17 +24226,6 @@
    "first_seen": null
   },
   {
-   "id": "85c3cd5d905f4924",
-   "company": "Minerva Neurosciences",
-   "title": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia - Investing News Network",
-   "summary": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia Investing News Network",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb1NNbkxiLTVaaXdfS1BMbjl0Ul8tUDVEN0djMmtUY2ZLanNQNEhKdFNmMk1jNFRMOXZkbjZRMWtveVlkUnFjZUtzdm5VdXZsOEh3aHo3ZEc5c1dBTmxGZXJJZlpkSGVrbFVTek94Nmhob0dQSzlBTk9zYVhXSFU3RHhRYVVMQ3lzMVZrc29Oek5ZVV9rZ2d5QWtCSTREOW1fN2FxbjdZcWsyeGhRTEVUZG45TTZqMU9jeG5Fc0tvZ1hDcVVFdXB4MjE1S3FiQ1JXSXpFMXd3?oc=5",
-   "published": "2026-11-05T21:31:29Z",
-   "outlet": "Investing News Network",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "5c22e9ada5452190",
    "company": "Compass Pathways",
    "title": "Compass Pathways Announces New Employee Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
@@ -27886,6 +27875,17 @@
    "published": "2026-10-28T10:30:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "85c3cd5d905f4924",
+   "company": "Minerva Neurosciences",
+   "title": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia - Investing News Network",
+   "summary": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb1NNbkxiLTVaaXdfS1BMbjl0Ul8tUDVEN0djMmtUY2ZLanNQNEhKdFNmMk1jNFRMOXZkbjZRMWtveVlkUnFjZUtzdm5VdXZsOEh3aHo3ZEc5c1dBTmxGZXJJZlpkSGVrbFVTek94Nmhob0dQSzlBTk9zYVhXSFU3RHhRYVVMQ3lzMVZrc29Oek5ZVV9rZ2d5QWtCSTREOW1fN2FxbjdZcWsyeGhRTEVUZG45TTZqMU9jeG5Fc0tvZ1hDcVVFdXB4MjE1S3FiQ1JXSXpFMXd3?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -36593,7 +36593,7 @@
    "id": "69045b1a4d6d9044",
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "J&J goes after bipolar's manic side with Caplyta - FirstWord Pharma",
-   "summary": "J&J goes after bipolar's manic side with Caplyta FirstWord PHARMA",
+   "summary": "J&J goes after bipolar's manic side with Caplyta FirstWord Pharma",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PS1JiblhHd0xIRUo5MmdXaW5SbkFSMnloWGZKaHpuYjQ3Mmx2XzFlWWt2SVZLVWNkS20tRFd2WjlkUDVOX2JNaDQ3NlBMM01tNHBJ?oc=5",
    "published": "2026-09-21T07:00:00Z",
    "outlet": "FirstWord Pharma",
