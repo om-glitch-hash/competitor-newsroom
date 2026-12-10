@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:45:20Z",
+ "updated": "2026-12-10T00:00:28Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1676,6 +1676,17 @@
    "first_seen": "2026-12-09T21:15:20Z"
   },
   {
+   "id": "78431e5cab3a61fd",
+   "company": "MapLight Therapeutics",
+   "title": "MapLight Therapeutics (MPLT) Stock Is Up 12.1% Today Without Company News - GuruFocus",
+   "summary": "MapLight Therapeutics (MPLT) Stock Is Up 12.1% Today Without Company News GuruFocus",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXlETm40b1hGNkVFSkFTZzVka1loZm9USFBDN3VXbGNiVTlCRnhlanBtbGRBdkN6RnU0RUZCaDI3YWNmdTVnU0tYSllkWFVkNmtjWDQ0NFFFRmZraWoyemtORTNfZ0xBMVI0Wm5vSmtOSk9ZbjFTTWdBOTBzWHZFSXhiaG1aMWRUaVJyMHZKTFRSM1h4Y2VRQTlmRl82akc2VkRGVE42RzE3MWlh?oc=5",
+   "published": "2026-12-09T18:51:32Z",
+   "outlet": "GuruFocus",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T00:00:28Z"
+  },
+  {
    "id": "922caf6f1adf3834",
    "company": "Annovis Bio",
    "title": "FDA agrees to combine Annovis’ Alzheimer’s and Parkinson’s data - Longevity.Technology",
@@ -1817,6 +1828,17 @@
    "outlet": "",
    "method": "ClinicalTrials.gov",
    "first_seen": "2026-12-09T14:00:36Z"
+  },
+  {
+   "id": "7a92c6239d235c9e",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Inc (R7E0.HA) Analyst insights, Price targets and Recommendations - Yahoo Finance - Yahoo Finance Singapore",
+   "summary": "Helus Pharma Inc (R7E0.HA) Analyst insights, Price targets and Recommendations - Yahoo Finance Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4OWFnaXdrV0pFdHV4WHd1WUtweUpENnRnSXRrenJSUFBBMVljRDhnenh3LVZnc2FhOVBIVG1mTmwyd3RTTlI1aUlHWUp2Q3pZMGdGRzR6M2FscFZnQ3ZVN0JJQ2VGV1pEbWRlTg?oc=5",
+   "published": "2026-12-09T13:37:52Z",
+   "outlet": "Yahoo Finance Singapore",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T00:00:28Z"
   },
   {
    "id": "543fe7bd6cc4af91",
@@ -4734,6 +4756,17 @@
    "first_seen": null
   },
   {
+   "id": "a29c1064fe507aa4",
+   "company": "Alkermes",
+   "title": "Alkermes PLC (8AK.DU) stock price, news, quote and history - Yahoo Finance UK",
+   "summary": "Alkermes PLC (8AK.DU) stock price, news, quote and history Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90SjBVWHNwYVNWNWZIb1VWbHlnZGNldDRjOEpOLVdGY1NuazNibk14UWljbGFkN0ZHODhtN0xfRUdzT0p3UmJGMDRhdkl1UmVEX0lMM1g5d0dQY0FPZU5YUmNFNjg?oc=5",
+   "published": "2026-12-04T13:32:47Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "fd1d8a2c3683c36a",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Announces New Data at AES 2026 Highlighting Efficacy and Safety Profile for Azetukalner in Focal Seizures - Xenon Pharmaceuticals Inc.",
@@ -5095,17 +5128,6 @@
    "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T08:16:39Z"
-  },
-  {
-   "id": "a29c1064fe507aa4",
-   "company": "Alkermes",
-   "title": "Alkermes PLC (8AK.DU) stock price, news, quote and history - Yahoo Finance UK",
-   "summary": "Alkermes PLC (8AK.DU) stock price, news, quote and history Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90SjBVWHNwYVNWNWZIb1VWbHlnZGNldDRjOEpOLVdGY1NuazNibk14UWljbGFkN0ZHODhtN0xfRUdzT0p3UmJGMDRhdkl1UmVEX0lMM1g5d0dQY0FPZU5YUmNFNjg?oc=5",
-   "published": "2026-12-04T05:32:47Z",
-   "outlet": "Yahoo Finance UK",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "8705a1a80789b664",
@@ -6101,7 +6123,7 @@
    "id": "955309f7965801bc",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's - FirstWord Pharma",
-   "summary": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's FirstWord PHARMA",
+   "summary": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's FirstWord Pharma",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSTHVLVXlTZnE2aHNPdTR2dFJsWG93dmRyVEJESmxuc0w1SEVlNHFaaG9qLTlQR2p2cHlUZlpYSDFtZldjMER2YlJWTnpjNXhsQ0ln?oc=5",
    "published": "2026-12-03T02:56:04Z",
    "outlet": "FirstWord Pharma",
@@ -16541,7 +16563,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
