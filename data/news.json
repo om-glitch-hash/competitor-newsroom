@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:30:32Z",
+ "updated": "2026-12-10T17:40:02Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1940,6 +1940,17 @@
    "first_seen": "2026-12-10T16:15:22Z"
   },
   {
+   "id": "4c51f3529784ec66",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Price performance - Yahoo Finance Australia",
+   "summary": "Price performance Yahoo Finance Australia",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1FeTZQdURFM0ZIRF9yM09pN2pkMVd6TGZuT1pVQVRFbmYxeFJDTTB6cEJzSmdkZGZiUjFkMWU1ZEZvM3lxSTl0UTlFdE5XcFpwNFU5SWp5OA?oc=5",
+   "published": "2026-12-10T14:41:50Z",
+   "outlet": "Yahoo Finance Australia",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T17:40:02Z"
+  },
+  {
    "id": "bc29913173507b3d",
    "company": "Neumora Therapeutics",
    "title": "Neumora Therapeutics, Inc. Reports Private Placement and Pipeline Updates - Nasdaq",
@@ -2303,17 +2314,6 @@
    "first_seen": "2026-12-10T13:00:33Z"
   },
   {
-   "id": "bfe62f4d84b28676",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Why is Vanda Pharmaceuticals stock surging today? - Investing.com",
-   "summary": "Why is Vanda Pharmaceuticals stock surging today? Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRWtrb3M3SlpaLW1VU19EV1ctYzlGaDBldkpaNWtydThCcUFuN0M3TGdEejJsRHY1bWNqd25abVJodGthdkZSdG5iU0xaNXJ1c1BTU0xNNFVlXzFmaFZEN2hnR2E0Vk80UTdkLWw3VVl1R1d3TjBXZTJpQm9UVVVXazMzMTU3MnFkNlp4NXhVcWRuSnBIQ0V5OW1YbEtWVXhwWlhqeXp6STRabmNFY3dr?oc=5",
-   "published": "2026-12-10T12:52:21Z",
-   "outlet": "Investing.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "a55f7e37e384c561",
    "company": "AC Immune",
    "title": "AC Immune secures CHF 58.5 million from Kiniksa deal - grafa.com",
@@ -2631,17 +2631,6 @@
    "outlet": "Yahoo Finance Singapore",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T13:00:33Z"
-  },
-  {
-   "id": "d56da9b6d1f9b120",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-12-09T15:59:39Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "2e0df191de8f2348",
@@ -3304,6 +3293,17 @@
    "first_seen": "2026-12-09T21:15:20Z"
   },
   {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-08T15:25:45Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
+  },
+  {
    "id": "659bb210e899c2f8",
    "company": "Eli Lilly",
    "title": "Lilly Details Monthly Brenipatide Obesity Drug Results - Oz Arab Media",
@@ -3313,17 +3313,6 @@
    "outlet": "Oz Arab Media",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-08T14:25:07Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "f05ebbddb2180b0b",
@@ -3951,6 +3940,17 @@
    "outlet": "GuruFocus",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T08:00:24Z"
+  },
+  {
+   "id": "d56da9b6d1f9b120",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
+   "published": "2026-12-07T17:36:10Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "ed2b30824fa96c3d",
@@ -9156,17 +9156,6 @@
    "first_seen": "2026-12-01T16:28:11Z"
   },
   {
-   "id": "a2915b84d257f933",
-   "company": "Minerva Neurosciences",
-   "title": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know - Yahoo Finance",
-   "summary": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZfT18yX1F3R0c2Q0kzM2ZPUXNZaEpQaWpzRXdFdl9BWE8wcE8yUDQ5ZC1DaWxDRHdQSFItMnNMUlo2Z1pCaE4zcmxIVzlxd2ZfTUlWaW9nWkNCckdJMk5NelpMSnI2am5ZZmY3bEM4UXkyS2xzbGxGMFdWeUZiR2JJbndVWUNHM2pOazRJVU1UN1hpejFqc29zX3VxVnpOaF9FcTVBbw?oc=5",
-   "published": "2026-12-01T16:00:03Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "c1af0c421f2cd685",
    "company": "Neurocrine Biosciences",
    "title": "Neurocrine Biosciences, Inc. (NBIX) stock price, news, quote and history - Yahoo Finance UK",
@@ -9737,6 +9726,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-01T20:37:51Z"
+  },
+  {
+   "id": "a2915b84d257f933",
+   "company": "Minerva Neurosciences",
+   "title": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know - Yahoo Finance",
+   "summary": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZfT18yX1F3R0c2Q0kzM2ZPUXNZaEpQaWpzRXdFdl9BWE8wcE8yUDQ5ZC1DaWxDRHdQSFItMnNMUlo2Z1pCaE4zcmxIVzlxd2ZfTUlWaW9nWkNCckdJMk5NelpMSnI2am5ZZmY3bEM4UXkyS2xzbGxGMFdWeUZiR2JJbndVWUNHM2pOazRJVU1UN1hpejFqc29zX3VxVnpOaF9FcTVBbw?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "cbaee76bb3253983",
@@ -18143,17 +18143,6 @@
    "first_seen": null
   },
   {
-   "id": "e09a7a5f515b6a89",
-   "company": "Teva",
-   "title": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder - Dealroom",
-   "summary": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSktaZjIyWVFOQ1NVQV9GeTc0UUJnX19QRTFxNmR5S05ka08yR2g0eGo0QkVaYy1ERG9iRFlvckk4SVY5YlJGVGJ1cTRwdmtGZFd1b25iYTh6ZloxbkNxNHhIYVJOZEFkT2ZpQl9rWEdlOFhUYWFSQWRqQ3hRSDRLZE5OV2hlWjNyaWcwLXp0UTMxWmdVUTl1N3JQYmNaeEpMNXNRR1RIeWRVZVk4SW1DVWFLMzA2THkwNVROZEp0dUdXR1JiLUtka0R2NW5qZw?oc=5",
-   "published": "2026-11-17T16:55:06Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "58b19e1c27b6e743",
    "company": "NRx Pharmaceuticals (Hope Therapeutics)",
    "title": "NRX Pharmaceuticals earnings beat by $0.18, revenue fell short of estimates - Investing.com Nigeria",
@@ -18183,6 +18172,17 @@
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOE9DMmZ6NmVJLVg0SUJ1dWlBLUxmWDBrejVISGRoRG92bTNfd0taS3hGR1RxcVhESjB0U2wwbWpNS2dPd1VPdnZQTkVYbjNNREZHd0FjWnd0REpkTTJrb1hubTR5WjExN1RoRXIySWtqYm9SbGxpMWJ6cmkwT1VZcWxtTng0NERVX0hLR05oVHRNal9QYVVEMTR1NWVwSnhGM1ZuUGh1UGstaTRpV0VMVUVmc1RhS2trZkZndDNDSmxvRHp0QlZBREZfLS03blFxQ0FMeTdINUQ?oc=5",
    "published": "2026-11-17T16:41:20Z",
    "outlet": "Investing.com Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "e09a7a5f515b6a89",
+   "company": "Teva",
+   "title": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder - Dealroom",
+   "summary": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSktaZjIyWVFOQ1NVQV9GeTc0UUJnX19QRTFxNmR5S05ka08yR2g0eGo0QkVaYy1ERG9iRFlvckk4SVY5YlJGVGJ1cTRwdmtGZFd1b25iYTh6ZloxbkNxNHhIYVJOZEFkT2ZpQl9rWEdlOFhUYWFSQWRqQ3hRSDRLZE5OV2hlWjNyaWcwLXp0UTMxWmdVUTl1N3JQYmNaeEpMNXNRR1RIeWRVZVk4SW1DVWFLMzA2THkwNVROZEp0dUdXR1JiLUtka0R2NW5qZw?oc=5",
+   "published": "2026-11-17T16:35:05Z",
+   "outlet": "Dealroom",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -19133,17 +19133,6 @@
    "first_seen": null
   },
   {
-   "id": "6561b3d67d3a47e7",
-   "company": "Biogen",
-   "title": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 - Biogen",
-   "summary": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 Biogen",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoczRESnJac1FyV2M3ZlkzaVVCYXZ6T1RrM3liMGl0SnBUeWtpZjhyNklYd3JWWnVkS3ZCdFM2dHZFZVJqN1RUWXVZUGdRRU53clhzZHpB?oc=5",
-   "published": "2026-11-17T00:55:53Z",
-   "outlet": "Biogen",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-11-19T17:11:01Z"
-  },
-  {
    "id": "5bfd1837338d4db0",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Pharmaceuticals SpA (NP5.HA) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
@@ -19989,6 +19978,17 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "6561b3d67d3a47e7",
+   "company": "Biogen",
+   "title": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 - Biogen",
+   "summary": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 Biogen",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZm1kZ0otbW1OVzlwMWdxQlR1VzVzajlxRWtlTUJEY0EtY3dfSEZQZlhSWEM1ZVVwTlZMTGxCYS1rNWdrMXRCZnYxUWRWcUpieU1Ec0VzUDQzYVRHY3lUTjZMcTFlSjFYcDh3ZnBLOUo4c1dQd0Y4cUdQeDNYNzYtdTJEMWxlQmJkWXpxM1k2SjVlTVpGNjRvcjFZVWRKcTZoeERoNEhJQXNrZmJYakFZb1k0QzRQZFVINGF3?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "Biogen",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-11-19T17:11:01Z"
   },
   {
    "id": "f4b9833e6ae2155b",
@@ -35718,6 +35718,17 @@
    "published": "2026-09-29T08:21:16Z",
    "outlet": "yespress.io",
    "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
+   "id": "bfe62f4d84b28676",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Why is Vanda Pharmaceuticals stock surging today? - Investing.com",
+   "summary": "Why is Vanda Pharmaceuticals stock surging today? Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeXFtaWFNVzVJR0ZhMkxRN191VElaZzdlV1NwVHpib3ZqTE1kcGhzY3RwUlRkYUpacFFsNl9SWjhSYmY2aE9RaXQtYUxvbzU5MllEMUJDOEZLYk1udk5HRExEN0R3UXVDcFlCZGU1MXNmb3I0RzJqd3g5aEktd3BGWklrclNoZFpsbTk3c05UZDhzbHU1aF9kVFZ6UTRlVWVzOEVBX0FRRzk5bUhXTTZn?oc=5",
+   "published": "2026-09-29T07:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -51858,6 +51869,17 @@
    "first_seen": null
   },
   {
+   "id": "381ba6dca0b89544",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Reports Recent Business Highlights and Fiscal Year 2026 Financial Results - Yahoo Finance",
+   "summary": "Helus Pharma Reports Recent Business Highlights and Fiscal Year 2026 Financial Results Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNldQQjRlYjRwTm9pcUE0YWpYOWswd0V6MTNnalcwWlZtMFVyTVJBSDhUN0N0VVlPWG1Mc2RxbEpaNUNROEEzZWdjaGxsMVBXVGNQSElacDhIbDNmbE5GNUN2Z1pDRjBieFBmNUM2YWI4eXRsQnlSMXllS2F5LUdaenA2T1lPbjZidXJISWFUNEt1OE44QnV6eGFFZGZiZw?oc=5",
+   "published": "2026-06-29T07:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "2e4e035f2d67684c",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda Pharmaceuticals Mallorca Women's Championships 2026 Scores | Latest Scores & Live Updates – WTA Official - WTA Tennis",
@@ -60586,7 +60608,7 @@
    "title": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s - Roche",
    "summary": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s Roche",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5acnhmWHFLc09TQWI0YWJGdjVTUFVFRzRkZ1ZpWkZNdFc4MHF2MHk1RDh2R0R3aHN2ZjFRYm1zRllkOTlCUmJoNkdNODY0dWdka0N5MFUtbEVscVlldFJ1aTNDcDNKNGI4Zy00aDJ5eHVoNDJQcnZKNQ?oc=5",
-   "published": "2026-04-21T09:05:27Z",
+   "published": "2026-04-21T07:00:00Z",
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
