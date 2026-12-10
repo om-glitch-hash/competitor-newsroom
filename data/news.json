@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:50:36Z",
+ "updated": "2026-12-10T16:00:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,28 @@
  },
  "items": [
   {
+   "id": "5e29f989a8d9b91e",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health - Quantisnow",
+   "summary": "Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNzFEVWFzbmpsLUFPX2RsTTJjUHRRSElnSHRzNGtPcHhfS2ExRTRUVzM4MzBHTkQ1bnNmdUVZZUMxTGQ2UHVoUlFhX3dSZjRvaDRWM2lUSVVrZU84WE55emhqaXZuVlB0dDNSTkJ4anpvX2huQUZtemNZY0pUek9hZ3lrNmRFNE9aX2RRRHdKMVFWc0w5bGhWNXFVUkoxS1IzT3VJMDRlUV9sb1ZaRWlsOTNCX0R3SklwYTJaeF9ZOThBUQ?oc=5",
+   "published": "2026-12-10T15:56:40Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:00:26Z"
+  },
+  {
+   "id": "a05118e80f5c6650",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals rejects Bausch Health's $7-per-share buyout bid - StreetInsider",
+   "summary": "Vanda Pharmaceuticals rejects Bausch Health's $7-per-share buyout bid StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUlFuSGs5a2VBTHl4M1RpakM1WDhNb0swWGhXa2ltVVNpaGt2V0lDUkQyalEzWFVQMW1aVDdQb0F1OTQzSWZmcTNyTnZsTzlxb1h3WlRyM0VGeGtjMlJ3a3hwZ0YwbHlONmxzbDc2OWlMMTNHdDZpWXQ5S0EyY2hfeFZLdXZqX0VjeXhxN19zY2p6Tkh0bndNdkpUUVBXNXRMN0dtS0JBVHBMZXlFNURaY2RsWFVNTFFVcWVjSTEzZURlZWV1NUtwZw?oc=5",
+   "published": "2026-12-10T15:54:27Z",
+   "outlet": "StreetInsider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:00:26Z"
+  },
+  {
    "id": "c388c1949834dc8b",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health Offers $7 a Share in Cash for Vanda, Sending Stock Up 40% - BigGo Finance",
@@ -2136,6 +2158,17 @@
    "outlet": "Seeking Alpha",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T11:00:30Z"
+  },
+  {
+   "id": "fc407b421cc76fac",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics Ltd (PBN0.MU) Seasonal returns chart - Yahoo Finance UK",
+   "summary": "Alterity Therapeutics Ltd (PBN0.MU) Seasonal returns chart Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3NkIySl9kc1pmRkk1MkdwUVhqLW9jb3ZSLWhBQjBCY1NoSGZqSEtjY3Q0UmloOTN1MXZ5S0dlV2hKaGRzck8zQTFoUkE0eHlBSWZiWDkxYUtKZUJQYUcyVkVGWUFjUQ?oc=5",
+   "published": "2026-12-10T10:39:37Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:00:26Z"
   },
   {
    "id": "c1ad2bc908c761cd",
@@ -3084,17 +3117,6 @@
    "first_seen": "2026-12-08T16:15:18Z"
   },
   {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-08T13:08:11Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
-  },
-  {
    "id": "7b4434b6bb33bf0c",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Mizuho initiated coverage on Cybin with a new price target - Quantisnow",
@@ -3269,6 +3291,17 @@
    "outlet": "Business Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T21:15:20Z"
+  },
+  {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-08T09:25:42Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "fe5f8fad483a58e8",
@@ -8859,6 +8892,17 @@
    "first_seen": "2026-12-01T16:28:11Z"
   },
   {
+   "id": "a2915b84d257f933",
+   "company": "Minerva Neurosciences",
+   "title": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know - Yahoo Finance",
+   "summary": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZfT18yX1F3R0c2Q0kzM2ZPUXNZaEpQaWpzRXdFdl9BWE8wcE8yUDQ5ZC1DaWxDRHdQSFItMnNMUlo2Z1pCaE4zcmxIVzlxd2ZfTUlWaW9nWkNCckdJMk5NelpMSnI2am5ZZmY3bEM4UXkyS2xzbGxGMFdWeUZiR2JJbndVWUNHM2pOazRJVU1UN1hpejFqc29zX3VxVnpOaF9FcTVBbw?oc=5",
+   "published": "2026-12-01T16:00:03Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "c1af0c421f2cd685",
    "company": "Neurocrine Biosciences",
    "title": "Neurocrine Biosciences, Inc. (NBIX) stock price, news, quote and history - Yahoo Finance UK",
@@ -9429,17 +9473,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-01T20:37:51Z"
-  },
-  {
-   "id": "a2915b84d257f933",
-   "company": "Minerva Neurosciences",
-   "title": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know - Yahoo Finance",
-   "summary": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZfT18yX1F3R0c2Q0kzM2ZPUXNZaEpQaWpzRXdFdl9BWE8wcE8yUDQ5ZC1DaWxDRHdQSFItMnNMUlo2Z1pCaE4zcmxIVzlxd2ZfTUlWaW9nWkNCckdJMk5NelpMSnI2am5ZZmY3bEM4UXkyS2xzbGxGMFdWeUZiR2JJbndVWUNHM2pOazRJVU1UN1hpejFqc29zX3VxVnpOaF9FcTVBbw?oc=5",
-   "published": "2026-12-01T08:00:00Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "29b8424196498bef",
@@ -11334,17 +11367,6 @@
    "first_seen": null
   },
   {
-   "id": "0c2f91c37981e602",
-   "company": "Lundbeck",
-   "title": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” - MedWatch",
-   "summary": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” MedWatch",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00T3dPcVNUc1UyXzMwOTNCeVhQYnFQY0FQOW9MVXNGSTZrc2J4M3lEa2E1emdOUUQ0RzNPRXNOYzNiYW9zWFgtM1d0ZlcxbXR6aXZwSWdxWDZXTmYzOHl0bFJxOWlSZnJiTWZjVkNTTQ?oc=5",
-   "published": "2026-11-27T08:00:00Z",
-   "outlet": "MedWatch",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9b8dd0472d3a07c3",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Pharmaceuticals SpA (NP5.HM) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
@@ -11352,6 +11374,17 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85NzJ3eVdvX2Y0ZGk0UTVIZXMyRDAzT2xKUjdQMnVOb01ZQUFwalgxU2l0SnhzVzcxVS1xcUhURE5DWEFyVEJsMlZNREJPRnZ3Ymk5cHoyMlctRTZPZm5GVHpzQzg?oc=5",
    "published": "2026-11-27T07:38:19Z",
    "outlet": "Yahoo Finance Singapore",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "0c2f91c37981e602",
+   "company": "Lundbeck",
+   "title": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” - MedWatch",
+   "summary": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” MedWatch",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00T3dPcVNUc1UyXzMwOTNCeVhQYnFQY0FQOW9MVXNGSTZrc2J4M3lEa2E1emdOUUQ0RzNPRXNOYzNiYW9zWFgtM1d0ZlcxbXR6aXZwSWdxWDZXTmYzOHl0bFJxOWlSZnJiTWZjVkNTTQ?oc=5",
+   "published": "2026-11-27T07:18:14Z",
+   "outlet": "MedWatch",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -21091,17 +21124,6 @@
    "first_seen": null
   },
   {
-   "id": "dd359d86190e407a",
-   "company": "Supernus",
-   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
-   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNRURYSDJkTzhHTm9HOGVXQVBvY0c3ZVZmdlVqV3lNTHlMY3gxMGpaMWkyZThvbTNxNFZaR3J2MlotY2JSMlU5SzFUTmJRaXJKbTdEMXFhVWU1UkprMlBxa1NzcUF0VnNqWHhxWF9OajJ4SlhmQUh4eHJod01wM3ZZVmpPYlNkdkl4MGVOSEtSWGpXdlB6b3VsaXZoall5ZjRKYTFqQXN2YlRMQUo0SDhwbjFtX2R6ZWc0aVByanBUbEVZNUhDZ0tHaTZiUkV2dktVNlE3MVFQdGk4V2dOZ01aNjNfWkg1TTJxT3U3TEJ1dlUydEJabVVWd3RNcWMxUkp0S3ZSZ1lKUlhPZXBYQ3hUTU9hVV9zWkplVl9DaGRwcDhidw?oc=5",
-   "published": "2026-11-14T12:29:03Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "d62d5236545b54e2",
    "company": "Eli Lilly",
    "title": "Alcohol Use Disorder Education for HCPs | Lilly - Eli Lilly",
@@ -22155,6 +22177,17 @@
    "published": "2026-11-11T21:00:00Z",
    "outlet": "Yahoo Finance Singapore",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "dd359d86190e407a",
+   "company": "Supernus",
+   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
+   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPXzJpam5hem16TXo0dExpek16dXc2eHR5cENHY0xWV2dEV3JpeTA5b0JPZGZfX0tyeG02bkpObzBtOEhDMXJ1cFF1bUZ1V2gwelRycGw3ZC0zbFZOLUxUZ2hVRUVyeUhhZS1oVjFZWThQSWR1VWdYN2l1ZkJ5akgyN1NaYUZYVlUyWFVuYThmT1NqSnBtdnpHYktsdzdWckRpMWs1X1ZUY1d1WXltaVZxbzZPTHpncUhPUlF3RVVvS1l5SkloaXFtRnlhR01NUHk2ZEJPWWpIRW1RdC1IS0lVS0l2VnFkX1JJQ3ZXNG9mQ0IySGlZeXBEX1ROQ2pVcWZRbVRFT3Q3U3lzdnVfdEM1V2lGY2o5UlhNV3BHT2xNaw?oc=5",
+   "published": "2026-11-11T20:38:59Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
