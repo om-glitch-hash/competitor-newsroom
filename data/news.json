@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:30:22Z",
+ "updated": "2026-12-10T07:45:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2710,6 +2710,17 @@
    "first_seen": "2026-12-03T12:33:16Z"
   },
   {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-08T06:12:56Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
+  },
+  {
    "id": "8268cf12ca65cb5e",
    "company": "Alkermes",
    "title": "Alkermes plc (ALKS) stock price, news, quote and history - Yahoo Finance Australia",
@@ -2719,17 +2730,6 @@
    "outlet": "Yahoo Finance Australia",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T23:45:20Z"
-  },
-  {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-08T04:06:34Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "fa0850e650c64383",
@@ -3764,17 +3764,6 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T06:15:17Z"
-  },
-  {
-   "id": "6a44cabf22e1e54b",
-   "company": "Novartis",
-   "title": "Principal Scientist, Neuroscience - Novartis",
-   "summary": "Principal Scientist, Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORVE5bXZqNkVUWkdfcHAtVGxPakM0RmZUR0ZoRUt4MW5wc0pqd3NNYlZ4dXF0Q0tiazNKX2wyLXV6UWtoU1VNQVpucjlGY2IycUg5REFEbXR3cDExQ0NTSGVmTklidUZIamFRTzZLdDhsck5xLV9idlIwS1hYUDhhbVhZM0JxNlJJWVZLY1pWUnVCanVGbE5rOEJXbjg4NU5PSWp4aTRCaw?oc=5",
-   "published": "2026-12-06T20:07:26Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-11-30T17:05:26Z"
   },
   {
    "id": "16bda980041a11f2",
@@ -10276,6 +10265,17 @@
    "outlet": "Benzinga",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T13:53:47Z"
+  },
+  {
+   "id": "6a44cabf22e1e54b",
+   "company": "Novartis",
+   "title": "Principal Scientist, Neuroscience - Novartis",
+   "summary": "Principal Scientist, Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYjl5UXpzUHBwU2pXbFZuZHNadFpsT2trZVREaVZBWEVXRXRJb2ZOMmk4VlBqTG5yVXFkMTBrcEE0VzRSRzlMTkFTcHZRWlFXY25QUDViX285U2VfbXRxTVdxRkU4czZOaFdrMkpZNzcwTFJfUTRhdFQzci1pMHZsRGJPUlRuWWo4eTN2WWZ6aUpzTHZ1R2xTOExDUG5KR1YxaUtWdmZwX2lYbjlCTmNr?oc=5",
+   "published": "2026-11-27T21:17:20Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-11-30T17:05:26Z"
   },
   {
    "id": "6d34faacaef43e71",
@@ -47847,7 +47847,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions - Eli Lilly",
    "summary": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92T3ZmNng2MVhya3ZjX1EwZUNDMWlsLWI0Tmd0cEJFU3A4N3FRWjdWTnpoZVpRc3NIWU5ISDNkSzMzSHVKekFxdFNnRktsV0UyanhN?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS280WDZmcXhMU2J5MmdnQ0hKejh0X1prSWN3MDJUTko1NG1lSENxWXlLN1lfUGNVMDUtQktXYzVLd0p1c3A2WjdCUW9jUWw0OWhIek5DdlR2WTBCYmtXYWpOTTFWMnBCZjRDNzduTl9BTDlWWlJPdWc4eUd2emlJNnYzUmc3VUd5NU5OZmwxajlRMXdwTTdpZXNYUDFXeTctMTVmWnBnXzhlMk5yTjBwbFh1SF82b3BSM29tMnVhNTYyeFU?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
