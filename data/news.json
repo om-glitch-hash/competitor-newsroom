@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:15:18Z",
+ "updated": "2026-12-10T10:30:35Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,17 @@
   }
  },
  "items": [
+  {
+   "id": "a00f090e6964540d",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Inc. (CN:HELP) Prices US$125 Million Public Offering to Advance HLP003 and HLP004 - kalkine.ca",
+   "summary": "Helus Pharma Inc. (CN:HELP) Prices US$125 Million Public Offering to Advance HLP003 and HLP004 kalkine.ca",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZlV1SHpCN0dlakN3dU9BczBjOXp2THlSQ0g0b05iaFRtbGVoMzNaVnR5WDVHZWN3RGxuQ1FTekd1MUxmQWdwUE40NUNGZ2piSThucl9vYnZaT2g5V2tYRVhUcmNUME9CNWdtYjRkR3djUHFEWmFvakx4ajJKaWlUd0Ywb2xTU24zVDctY1UxajZSdXJXODJtYTRlZzI1Zzc4cHgyVC1qTGVOamZMTzZGVU5QS0hmeEYwQk94ZzFQdlVVZw?oc=5",
+   "published": "2026-12-10T10:05:00Z",
+   "outlet": "kalkine.ca",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T10:30:35Z"
+  },
   {
    "id": "16634fa4248cb830",
    "company": "Otsuka",
@@ -6365,7 +6376,7 @@
    "id": "955309f7965801bc",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's - FirstWord Pharma",
-   "summary": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's FirstWord Pharma",
+   "summary": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSTHVLVXlTZnE2aHNPdTR2dFJsWG93dmRyVEJESmxuc0w1SEVlNHFaaG9qLTlQR2p2cHlUZlpYSDFtZldjMER2YlJWTnpjNXhsQ0ln?oc=5",
    "published": "2026-12-03T02:56:04Z",
    "outlet": "FirstWord Pharma",
@@ -8276,17 +8287,6 @@
    "first_seen": "2026-12-01T16:28:11Z"
   },
   {
-   "id": "a2915b84d257f933",
-   "company": "Minerva Neurosciences",
-   "title": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know - Yahoo Finance",
-   "summary": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZfT18yX1F3R0c2Q0kzM2ZPUXNZaEpQaWpzRXdFdl9BWE8wcE8yUDQ5ZC1DaWxDRHdQSFItMnNMUlo2Z1pCaE4zcmxIVzlxd2ZfTUlWaW9nWkNCckdJMk5NelpMSnI2am5ZZmY3bEM4UXkyS2xzbGxGMFdWeUZiR2JJbndVWUNHM2pOazRJVU1UN1hpejFqc29zX3VxVnpOaF9FcTVBbw?oc=5",
-   "published": "2026-12-01T16:00:03Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "c1af0c421f2cd685",
    "company": "Neurocrine Biosciences",
    "title": "Neurocrine Biosciences, Inc. (NBIX) stock price, news, quote and history - Yahoo Finance UK",
@@ -8857,6 +8857,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-01T20:37:51Z"
+  },
+  {
+   "id": "a2915b84d257f933",
+   "company": "Minerva Neurosciences",
+   "title": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know - Yahoo Finance",
+   "summary": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZfT18yX1F3R0c2Q0kzM2ZPUXNZaEpQaWpzRXdFdl9BWE8wcE8yUDQ5ZC1DaWxDRHdQSFItMnNMUlo2Z1pCaE4zcmxIVzlxd2ZfTUlWaW9nWkNCckdJMk5NelpMSnI2am5ZZmY3bEM4UXkyS2xzbGxGMFdWeUZiR2JJbndVWUNHM2pOazRJVU1UN1hpejFqc29zX3VxVnpOaF9FcTVBbw?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "29b8424196498bef",
@@ -14755,6 +14766,17 @@
    "first_seen": "2026-11-21T01:26:11Z"
   },
   {
+   "id": "905267d166b60c13",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic - StreetInsider",
+   "summary": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUo1UngyTDdzLWJ2aExNNnl0ZzNhU21VQWxzM2wybERkU290T1gyMzNmdy1KME9TN2ZicVRpSFRrVG5BVkV2VFBQLXRrWDE1cDdpMWs5QVZKc3BISkN0cDNUT3NsV1U1bUE3RkZwVzFLc2cyWjZlU1NiU0NwNlhMN1VqZ1ZDaC1MZGphWEF4dlE2SWtOWXFWcjhtNmt3RFFoOFJaUjU5c0ZJbXF1M1VJZE5YU0RiUmtSLThLMjZVUXZudzZFaUE?oc=5",
+   "published": "2026-11-20T12:29:03Z",
+   "outlet": "StreetInsider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T01:26:11Z"
+  },
+  {
    "id": "edc57f198dd3515c",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda Pharmaceuticals settles patent litigation with MSN over HETLIOZ LQ generic - Investing.com Canada",
@@ -14819,17 +14841,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-20T11:07:16Z"
-  },
-  {
-   "id": "905267d166b60c13",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic - StreetInsider",
-   "summary": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUo1UngyTDdzLWJ2aExNNnl0ZzNhU21VQWxzM2wybERkU290T1gyMzNmdy1KME9TN2ZicVRpSFRrVG5BVkV2VFBQLXRrWDE1cDdpMWs5QVZKc3BISkN0cDNUT3NsV1U1bUE3RkZwVzFLc2cyWjZlU1NiU0NwNlhMN1VqZ1ZDaC1MZGphWEF4dlE2SWtOWXFWcjhtNmt3RFFoOFJaUjU5c0ZJbXF1M1VJZE5YU0RiUmtSLThLMjZVUXZudzZFaUE?oc=5",
-   "published": "2026-11-20T08:00:00Z",
-   "outlet": "StreetInsider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T01:26:11Z"
   },
   {
    "id": "7e6bdf058635be55",
@@ -29220,6 +29231,17 @@
    "first_seen": null
   },
   {
+   "id": "3735d4dd1cc03b52",
+   "company": "Teva",
+   "title": "Teva Completes Acquisition of BioXcel Assets, Expands Neuroscience Pipeline - Contract Pharma",
+   "summary": "Teva Completes Acquisition of BioXcel Assets, Expands Neuroscience Pipeline Contract Pharma",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORW5sM0I3enU1MHpHdVhtYnlHM3V1cndObGVZQTM1SDBBSGkxNWF4U0lnNmtXdlpMYnVzd1NPN21vYzJKRml2UHJhMldlVzFwbmhyaVAxY0pQWk9UbmhvdnRJeFBmSTdCWHFxeWh5UU1EeWpWb1hIeWZDV195cEZUM3l1VmhJTVVoT3hLS0Z0aEI2ZHpWQUJBa1NhSFlHLXVJRExvTjdBb3lVMzdpU3ZnY0Q2WmZMclhCZXFzag?oc=5",
+   "published": "2026-10-27T07:00:00Z",
+   "outlet": "Contract Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "7f878831bd4bb9de",
    "company": "Tonix Pharmaceuticals",
    "title": "Tonix Pharmaceuticals to Report Third Quarter 2026 Financial Results on November 9, 2026",
@@ -36824,7 +36846,7 @@
    "id": "69045b1a4d6d9044",
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "J&J goes after bipolar's manic side with Caplyta - FirstWord Pharma",
-   "summary": "J&J goes after bipolar's manic side with Caplyta FirstWord Pharma",
+   "summary": "J&J goes after bipolar's manic side with Caplyta FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PS1JiblhHd0xIRUo5MmdXaW5SbkFSMnloWGZKaHpuYjQ3Mmx2XzFlWWt2SVZLVWNkS20tRFd2WjlkUDVOX2JNaDQ3NlBMM01tNHBJ?oc=5",
    "published": "2026-09-21T07:00:00Z",
    "outlet": "FirstWord Pharma",
@@ -41254,6 +41276,17 @@
    "first_seen": null
   },
   {
+   "id": "6f8e4d91c7ac96e3",
+   "company": "Denali Therapeutics",
+   "title": "Denali Therapeutics’ brain-crossing drug hits market - Longevity.Technology",
+   "summary": "Denali Therapeutics’ brain-crossing drug hits market Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMjAxTVo1WUFIZU55NDVSSVhLdkYtaC1MNzhweHVMazBjWm40cWM1UFpMTU0tZks0VHk1bkFaMXhObVptY2xaWFhvLWhVajUwaUR4S0lsRmRGTnNxQ1JvcmU1eEZoZTFHLXhvaUdFS09SWmtIQUZGcndVcVNJNFdTcEIwMHhfM3F0QnI3X2pmVQ?oc=5",
+   "published": "2026-08-25T07:00:00Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "ea1a1433ae29d229",
    "company": "Filament Health",
    "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Signs Letter of Intent with Darmiyan, Inc. to Explore Use of FDA De Novo Authorized BrainSee(R) AI Platform in Early Alzheimer's Disease Trial Design - Filament Health",
@@ -43470,7 +43503,7 @@
    "title": "ACIU Stock Heads For Best Day In Over 10 Months On FDA Fast Track Nod For Parkinson’s Disease Therapy – Retail Sees ‘Breakout Soon’ - Stocktwits",
    "summary": "ACIU Stock Heads For Best Day In Over 10 Months On FDA Fast Track Nod For Parkinson’s Disease Therapy – Retail Sees ‘Breakout Soon’ Stocktwits",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSzVvZU5pd2E1R1B1U2hONGpUV05jdmF2eGUxdmVLMldhV0lOek9lZE5ZS1FmWnpBcHZ0UDJkWjlEZlhqQzNWWGFDdTdjZnVzWVJCLWdnSGpvcktIbV9sT29xTDhCZV80OHM2T05aQmZfa1pzc2VCQjZHaFRaNVMwZUotNGlJaEFOOFpBTWIwaHhzbzlmN29XREdBdw?oc=5",
-   "published": "2026-08-11T16:22:57Z",
+   "published": "2026-08-11T07:00:00Z",
    "outlet": "Stocktwits",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
@@ -59563,7 +59596,7 @@
    "title": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s - Roche",
    "summary": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s Roche",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5acnhmWHFLc09TQWI0YWJGdjVTUFVFRzRkZ1ZpWkZNdFc4MHF2MHk1RDh2R0R3aHN2ZjFRYm1zRllkOTlCUmJoNkdNODY0dWdka0N5MFUtbEVscVlldFJ1aTNDcDNKNGI4Zy00aDJ5eHVoNDJQcnZKNQ?oc=5",
-   "published": "2026-04-21T09:05:27Z",
+   "published": "2026-04-21T07:00:00Z",
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
