@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:15:19Z",
+ "updated": "2026-12-10T01:30:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1929,17 +1929,6 @@
    "first_seen": "2026-12-09T10:15:21Z"
   },
   {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-09T09:25:57Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
-  },
-  {
    "id": "2e1d35b3c5fc3971",
    "company": "Supernus",
    "title": "Supernus, Inc. (SUPN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -2070,17 +2059,6 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T02:27:19Z"
-  },
-  {
-   "id": "d56da9b6d1f9b120",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-12-09T00:07:48Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "28452b1f70f8a5c3",
@@ -2774,6 +2752,17 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-07T23:45:17Z"
+  },
+  {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-07T22:53:59Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "d757a0e48a7f0871",
@@ -16607,7 +16596,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -21982,6 +21971,17 @@
    "first_seen": null
   },
   {
+   "id": "d56da9b6d1f9b120",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T04:28:09Z"
+  },
+  {
    "id": "0b2e7af62290a524",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics, Inc. (GANX) Tops Q3 EPS by 5c - StreetInsider",
@@ -24167,17 +24167,6 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOU5vVm1KTUNBRC00Zkp5Ni0tM0ZhaU41akxlRnp0VVVYUjNtVWs2T2l1MEJrdWRwVGFlZFFwbjJzUWhTYm5vb0FOOXRmNjdQd1JVc0hwUE1zSC12aFRKZlZPN3RJOG96ZS1uSHk1T2dyUmE5bGZXWkpTa0RlS3dncXRtVk1fMFpIa2ZWTjlibHVWU3FJZHlqdXlrLWMwanphejhBZGJNb0tpZURjTXFieVJQbWUzblpFWDBuYlRzcDFua050?oc=5",
    "published": "2026-11-05T21:58:13Z",
    "outlet": "Investing.com India",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "85c3cd5d905f4924",
-   "company": "Minerva Neurosciences",
-   "title": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia - Investing News Network",
-   "summary": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia Investing News Network",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb1NNbkxiLTVaaXdfS1BMbjl0Ul8tUDVEN0djMmtUY2ZLanNQNEhKdFNmMk1jNFRMOXZkbjZRMWtveVlkUnFjZUtzdm5VdXZsOEh3aHo3ZEc5c1dBTmxGZXJJZlpkSGVrbFVTek94Nmhob0dQSzlBTk9zYVhXSFU3RHhRYVVMQ3lzMVZrc29Oek5ZVV9rZ2d5QWtCSTREOW1fN2FxbjdZcWsyeGhRTEVUZG45TTZqMU9jeG5Fc0tvZ1hDcVVFdXB4MjE1S3FiQ1JXSXpFMXd3?oc=5",
-   "published": "2026-11-05T21:31:29Z",
-   "outlet": "Investing News Network",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -27831,6 +27820,17 @@
    "published": "2026-10-28T10:30:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "85c3cd5d905f4924",
+   "company": "Minerva Neurosciences",
+   "title": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia - Investing News Network",
+   "summary": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb1NNbkxiLTVaaXdfS1BMbjl0Ul8tUDVEN0djMmtUY2ZLanNQNEhKdFNmMk1jNFRMOXZkbjZRMWtveVlkUnFjZUtzdm5VdXZsOEh3aHo3ZEc5c1dBTmxGZXJJZlpkSGVrbFVTek94Nmhob0dQSzlBTk9zYVhXSFU3RHhRYVVMQ3lzMVZrc29Oek5ZVV9rZ2d5QWtCSTREOW1fN2FxbjdZcWsyeGhRTEVUZG45TTZqMU9jeG5Fc0tvZ1hDcVVFdXB4MjE1S3FiQ1JXSXpFMXd3?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -52331,6 +52331,17 @@
    "first_seen": null
   },
   {
+   "id": "fce751edce6c9c04",
+   "company": "Gain Therapeutics",
+   "title": "GAIN THERAPEUTICS - Gain Therapeutics",
+   "summary": "GAIN THERAPEUTICS Gain Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeXhMc2lJaXMxNWM2TmR1UW1Femd5SkgtR0lOMWtqNk9YRlRpZzhnbXY2OWV5bElXVDFDajVuSXNuTHUyVG11Qm5xSDZXWXE4bFFMc0FSM2RXeGlxTzVWaWxHVmVRNVZ4TDBaejRTMGFfY0txTW1UZXBfNE1zOGtNaVgxV1ZmTGJ4c2Q0Xzhjc3FzdWM?oc=5",
+   "published": "2026-06-11T23:49:23Z",
+   "outlet": "Gain Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "4bcb6bcb6d085707",
    "company": "AC Immune",
    "title": "AC Immune to Receive Research Grant from Goradia Family for Development of ACI-7104 in Parkinson’s Disease - AC Immune SA",
@@ -63361,17 +63372,6 @@
    "published": "2026-03-09T07:00:00Z",
    "outlet": "newswire.com",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "fce751edce6c9c04",
-   "company": "Gain Therapeutics",
-   "title": "GAIN THERAPEUTICS - Gain Therapeutics",
-   "summary": "GAIN THERAPEUTICS Gain Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHI1SEN6VFNXV3gtZERTRWpMS1A1b3JCNDhjbkJZeUJUMm1pdTF5WEVyRWl1SnlSQjJ3N3hScU9EcEpjNWlJbjFqdmRNcXBTNk1zbHQtdklNYkwxc183SFVoQ3lGTEZwOGN6eVVFMi1LREVnbjZOazd3b2JoOWxHR0UwYzBqZDZsWlBFRmY5OVVFc1lG?oc=5",
-   "published": "2026-03-09T06:23:56Z",
-   "outlet": "Gain Therapeutics",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
