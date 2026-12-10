@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:45:22Z",
+ "updated": "2026-12-10T11:47:53Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2743,6 +2743,17 @@
    "first_seen": "2026-12-09T21:15:20Z"
   },
   {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-08T09:25:42Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
+  },
+  {
    "id": "fe5f8fad483a58e8",
    "company": "Supernus",
    "title": "Supernus, Inc. (SUPN) stock price, news, quote and history - Yahoo Finance Singapore",
@@ -2796,17 +2807,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T12:33:16Z"
-  },
-  {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-08T06:12:56Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "8268cf12ca65cb5e",
@@ -6442,7 +6442,7 @@
    "id": "955309f7965801bc",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's - FirstWord Pharma",
-   "summary": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's FirstWord Pharma",
+   "summary": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSTHVLVXlTZnE2aHNPdTR2dFJsWG93dmRyVEJESmxuc0w1SEVlNHFaaG9qLTlQR2p2cHlUZlpYSDFtZldjMER2YlJWTnpjNXhsQ0ln?oc=5",
    "published": "2026-12-03T02:56:04Z",
    "outlet": "FirstWord Pharma",
@@ -14832,6 +14832,17 @@
    "first_seen": "2026-11-21T01:26:11Z"
   },
   {
+   "id": "905267d166b60c13",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic - StreetInsider",
+   "summary": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUo1UngyTDdzLWJ2aExNNnl0ZzNhU21VQWxzM2wybERkU290T1gyMzNmdy1KME9TN2ZicVRpSFRrVG5BVkV2VFBQLXRrWDE1cDdpMWs5QVZKc3BISkN0cDNUT3NsV1U1bUE3RkZwVzFLc2cyWjZlU1NiU0NwNlhMN1VqZ1ZDaC1MZGphWEF4dlE2SWtOWXFWcjhtNmt3RFFoOFJaUjU5c0ZJbXF1M1VJZE5YU0RiUmtSLThLMjZVUXZudzZFaUE?oc=5",
+   "published": "2026-11-20T12:29:03Z",
+   "outlet": "StreetInsider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T01:26:11Z"
+  },
+  {
    "id": "edc57f198dd3515c",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda Pharmaceuticals settles patent litigation with MSN over HETLIOZ LQ generic - Investing.com Canada",
@@ -14896,17 +14907,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-20T11:07:16Z"
-  },
-  {
-   "id": "905267d166b60c13",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic - StreetInsider",
-   "summary": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUo1UngyTDdzLWJ2aExNNnl0ZzNhU21VQWxzM2wybERkU290T1gyMzNmdy1KME9TN2ZicVRpSFRrVG5BVkV2VFBQLXRrWDE1cDdpMWs5QVZKc3BISkN0cDNUT3NsV1U1bUE3RkZwVzFLc2cyWjZlU1NiU0NwNlhMN1VqZ1ZDaC1MZGphWEF4dlE2SWtOWXFWcjhtNmt3RFFoOFJaUjU5c0ZJbXF1M1VJZE5YU0RiUmtSLThLMjZVUXZudzZFaUE?oc=5",
-   "published": "2026-11-20T08:00:00Z",
-   "outlet": "StreetInsider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T01:26:11Z"
   },
   {
    "id": "7e6bdf058635be55",
@@ -20563,6 +20563,17 @@
    "first_seen": null
   },
   {
+   "id": "dd359d86190e407a",
+   "company": "Supernus",
+   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
+   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNRURYSDJkTzhHTm9HOGVXQVBvY0c3ZVZmdlVqV3lNTHlMY3gxMGpaMWkyZThvbTNxNFZaR3J2MlotY2JSMlU5SzFUTmJRaXJKbTdEMXFhVWU1UkprMlBxa1NzcUF0VnNqWHhxWF9OajJ4SlhmQUh4eHJod01wM3ZZVmpPYlNkdkl4MGVOSEtSWGpXdlB6b3VsaXZoall5ZjRKYTFqQXN2YlRMQUo0SDhwbjFtX2R6ZWc0aVByanBUbEVZNUhDZ0tHaTZiUkV2dktVNlE3MVFQdGk4V2dOZ01aNjNfWkg1TTJxT3U3TEJ1dlUydEJabVVWd3RNcWMxUkp0S3ZSZ1lKUlhPZXBYQ3hUTU9hVV9zWkplVl9DaGRwcDhidw?oc=5",
+   "published": "2026-11-14T12:29:03Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "d62d5236545b54e2",
    "company": "Eli Lilly",
    "title": "Alcohol Use Disorder Education for HCPs | Lilly - Eli Lilly",
@@ -21616,17 +21627,6 @@
    "published": "2026-11-11T21:00:00Z",
    "outlet": "Yahoo Finance Singapore",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "dd359d86190e407a",
-   "company": "Supernus",
-   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
-   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPXzJpam5hem16TXo0dExpek16dXc2eHR5cENHY0xWV2dEV3JpeTA5b0JPZGZfX0tyeG02bkpObzBtOEhDMXJ1cFF1bUZ1V2gwelRycGw3ZC0zbFZOLUxUZ2hVRUVyeUhhZS1oVjFZWThQSWR1VWdYN2l1ZkJ5akgyN1NaYUZYVlUyWFVuYThmT1NqSnBtdnpHYktsdzdWckRpMWs1X1ZUY1d1WXltaVZxbzZPTHpncUhPUlF3RVVvS1l5SkloaXFtRnlhR01NUHk2ZEJPWWpIRW1RdC1IS0lVS0l2VnFkX1JJQ3ZXNG9mQ0IySGlZeXBEX1ROQ2pVcWZRbVRFT3Q3U3lzdnVfdEM1V2lGY2o5UlhNV3BHT2xNaw?oc=5",
-   "published": "2026-11-11T20:38:59Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -59706,7 +59706,7 @@
    "title": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s - Roche",
    "summary": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s Roche",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5acnhmWHFLc09TQWI0YWJGdjVTUFVFRzRkZ1ZpWkZNdFc4MHF2MHk1RDh2R0R3aHN2ZjFRYm1zRllkOTlCUmJoNkdNODY0dWdka0N5MFUtbEVscVlldFJ1aTNDcDNKNGI4Zy00aDJ5eHVoNDJQcnZKNQ?oc=5",
-   "published": "2026-04-21T09:05:27Z",
+   "published": "2026-04-21T07:00:00Z",
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
@@ -64395,6 +64395,17 @@
    "published": "2026-03-02T07:57:30Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "d9953223fa211d39",
+   "company": "Axsome Therapeutics",
+   "title": "Axsome Therapeutics, Inc. (AXSM): A Bull Case Theory - Yahoo Finance",
+   "summary": "Axsome Therapeutics, Inc. (AXSM): A Bull Case Theory Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORG5XSzZvQnMyU0ZucDVpVy1DRUtYSXVUYzkyS1JHc1R4TE4wLVBtanpxc011TGpWUnBWT0Rqd0pLdlE2cmVKYWhiUFU5QmRvUUNEeTMzRElvLTF5RGc4Z1dtR0hwd0xtS3FySGVjajR3V2pRTVZoWHJrNkswNnl5eFdnbXRxdw?oc=5",
+   "published": "2026-02-28T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
