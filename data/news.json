@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:00:27Z",
+ "updated": "2026-12-10T15:15:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,28 @@
  },
  "items": [
   {
+   "id": "c4d0808c07f784ec",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Shares Jump After Bausch Health Unveils $7 Per Share All-Cash Bid - Benzinga",
+   "summary": "Vanda Shares Jump After Bausch Health Unveils $7 Per Share All-Cash Bid Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM2RTcTBhZnVFdk9ONkwwSkRteXRybFpGdmVBUkttaC1ZaVhyYXNJT3BHQkE1ZDg3MUt0T3VWU2F2dlhxNDFLUVRYaFV2SldSc0UtVUhNNk9ubnotdFRSS0NIUlVuTmgzR01rbzlGNnBvRDR6ZHZyYml4MlUtd21MaDNpa1BRNG5LYkZtZGl1dzk1ZjdxX3JYT1NHVllvakk0OEZFTUczVmwyR000MlpQTWhmUEdtZ3M3T1BhOVZIZzV6QlJjekJ3dlNVbw?oc=5",
+   "published": "2026-12-10T15:02:07Z",
+   "outlet": "Benzinga",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T15:15:21Z"
+  },
+  {
+   "id": "b79f7b341e2bc385",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Bausch Health Makes a Proposal to Acquire Vanda Pharmaceuticals in an All-Cash Offer - marketscreener.com",
+   "summary": "Bausch Health Makes a Proposal to Acquire Vanda Pharmaceuticals in an All-Cash Offer marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOVS1qdkVBWVpWZ3lBWTU2NXRMRXZyeFI1QUQycWhEZVZDeXRkdGV2anhkNWFHejFOWDhiOG8tZkRWM1d0RG9DaFMwWVEwOWZrLV82dzZuajR2YWtSSWd5RFNGUEVHUF9jTnR1THB6UmpPejBsZEdTSThJOEVNbFNuY08wcHkteEJzcU5sMXVwcEh3eFZaamZyX3dNY0Ztd1Y0NFU2dVpLZFA0ZnJFRTg4a3p3US12TnpwRlhySTRWNDdEM2xVTzFqTlA4dndjLUdVeFNV?oc=5",
+   "published": "2026-12-10T14:56:14Z",
+   "outlet": "marketscreener.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T15:15:21Z"
+  },
+  {
    "id": "0ace432936e7252a",
    "company": "Vanda Pharmaceuticals",
    "title": "Roundup: Bristol Myers Squibb Acquires Halia Therapeutics, Bausch Health Submits Bid to Acquire Vanda Pharmaceuticals - Pharmaceutical Executive",
@@ -1674,6 +1696,17 @@
    "outlet": "Pharmaceutical Executive",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T15:00:27Z"
+  },
+  {
+   "id": "bc29913173507b3d",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora Therapeutics, Inc. Reports Private Placement and Pipeline Updates - Nasdaq",
+   "summary": "Neumora Therapeutics, Inc. Reports Private Placement and Pipeline Updates Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0RzVjJ5cVRYclNoZVBWYlE5X2JrMjB3dVBzel9oT3hyWGMwdl9iNU4wcC1sbVFZUFhMcGJhc0V3aDZxUGhnRmRQWnpITWVxR2dfMUJnY0lxV2FrdXZtNGQzTnRFemZTa0s3Y3ZmQ2dGSmZ6X2JtaGlqUEJ2UDUtTHZNUl9Vc3ZLcnlMOUlJMjFmRjRmOTlOM1FzZTlndUo3X1U5Y3JR?oc=5",
+   "published": "2026-12-10T14:28:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T15:15:21Z"
   },
   {
    "id": "e72e2e664da6b50d",
@@ -2136,6 +2169,17 @@
    "outlet": "The Business Journals",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T02:15:20Z"
+  },
+  {
+   "id": "e18108d4ef8fad29",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Kim Wijkstrom is raising Vanda Pharmaceutical's profile through sports marketing - Howl.Link",
+   "summary": "Kim Wijkstrom is raising Vanda Pharmaceutical's profile through sports marketing Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE0tdGNVejlCdzN4UnNxdE9aRktyRjZBQjlfODcxekpqWE1RSU1uTFBUQ3FoWUlEUUpicDBB?oc=5",
+   "published": "2026-12-10T02:00:00Z",
+   "outlet": "Howl.Link",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T15:15:21Z"
   },
   {
    "id": "ca3e33074f65c11c",
@@ -2857,8 +2901,8 @@
    "company": "LB Pharmaceuticals",
    "title": "LB Pharmaceuticals Inc (LBRX) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
    "summary": "LB Pharmaceuticals Inc (LBRX) Options Chain - Yahoo Finance Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFkyRFdyTXNzbDZZX0RDT0FiQlJqMXN3d0Z5eGoyT3Vlc0g1NUxtY2YzYWN3d29wajYyZ19NcUF0TEZUc1cwZjVSdEdGeWstM3NiZXZBZzJlNGFHRjFkc3BJVmR3MGpqWVZuamh3RTdVQTFSU0c5TXZhR2xhd3oxSjA3TGt0VVNQS011ajd2LXNYdw?oc=5",
-   "published": "2026-12-08T17:38:59Z",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORjhUTlVfVmkwNExTWU83OWEwSjlOdFd2a2tHcG1BdjF2Z3lZcWx5VW5VT0F4elBaYXdUVWhIdUdPNVF4RDhfN2oweFctZ2hxR0QzYlFDSGt2eGhTUWZxazREYU13V1dBZVJCMGVtVDlsV1diekRkWFFxWE54Rml1YjlYc2ZqUEotOC01Y2s0bjE5UQ?oc=5",
+   "published": "2026-12-08T17:23:17Z",
    "outlet": "Yahoo! Finance Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T19:45:19Z"
@@ -8760,17 +8804,6 @@
    "first_seen": "2026-12-01T16:28:11Z"
   },
   {
-   "id": "a2915b84d257f933",
-   "company": "Minerva Neurosciences",
-   "title": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know - Yahoo Finance",
-   "summary": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZfT18yX1F3R0c2Q0kzM2ZPUXNZaEpQaWpzRXdFdl9BWE8wcE8yUDQ5ZC1DaWxDRHdQSFItMnNMUlo2Z1pCaE4zcmxIVzlxd2ZfTUlWaW9nWkNCckdJMk5NelpMSnI2am5ZZmY3bEM4UXkyS2xzbGxGMFdWeUZiR2JJbndVWUNHM2pOazRJVU1UN1hpejFqc29zX3VxVnpOaF9FcTVBbw?oc=5",
-   "published": "2026-12-01T16:00:03Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "c1af0c421f2cd685",
    "company": "Neurocrine Biosciences",
    "title": "Neurocrine Biosciences, Inc. (NBIX) stock price, news, quote and history - Yahoo Finance UK",
@@ -9341,6 +9374,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-01T20:37:51Z"
+  },
+  {
+   "id": "a2915b84d257f933",
+   "company": "Minerva Neurosciences",
+   "title": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know - Yahoo Finance",
+   "summary": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZfT18yX1F3R0c2Q0kzM2ZPUXNZaEpQaWpzRXdFdl9BWE8wcE8yUDQ5ZC1DaWxDRHdQSFItMnNMUlo2Z1pCaE4zcmxIVzlxd2ZfTUlWaW9nWkNCckdJMk5NelpMSnI2am5ZZmY3bEM4UXkyS2xzbGxGMFdWeUZiR2JJbndVWUNHM2pOazRJVU1UN1hpejFqc29zX3VxVnpOaF9FcTVBbw?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "29b8424196498bef",
@@ -11235,17 +11279,6 @@
    "first_seen": null
   },
   {
-   "id": "0c2f91c37981e602",
-   "company": "Lundbeck",
-   "title": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” - MedWatch",
-   "summary": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” MedWatch",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00T3dPcVNUc1UyXzMwOTNCeVhQYnFQY0FQOW9MVXNGSTZrc2J4M3lEa2E1emdOUUQ0RzNPRXNOYzNiYW9zWFgtM1d0ZlcxbXR6aXZwSWdxWDZXTmYzOHl0bFJxOWlSZnJiTWZjVkNTTQ?oc=5",
-   "published": "2026-11-27T08:00:00Z",
-   "outlet": "MedWatch",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9b8dd0472d3a07c3",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Pharmaceuticals SpA (NP5.HM) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
@@ -11253,6 +11286,17 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85NzJ3eVdvX2Y0ZGk0UTVIZXMyRDAzT2xKUjdQMnVOb01ZQUFwalgxU2l0SnhzVzcxVS1xcUhURE5DWEFyVEJsMlZNREJPRnZ3Ymk5cHoyMlctRTZPZm5GVHpzQzg?oc=5",
    "published": "2026-11-27T07:38:19Z",
    "outlet": "Yahoo Finance Singapore",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "0c2f91c37981e602",
+   "company": "Lundbeck",
+   "title": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” - MedWatch",
+   "summary": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” MedWatch",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00T3dPcVNUc1UyXzMwOTNCeVhQYnFQY0FQOW9MVXNGSTZrc2J4M3lEa2E1emdOUUQ0RzNPRXNOYzNiYW9zWFgtM1d0ZlcxbXR6aXZwSWdxWDZXTmYzOHl0bFJxOWlSZnJiTWZjVkNTTQ?oc=5",
+   "published": "2026-11-27T07:18:14Z",
+   "outlet": "MedWatch",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -20460,6 +20504,17 @@
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbE1GRWh1N3lidTNYNnEzVGNnbTdDYUZaSlJpZEVLWU15dGpzMXRvYVVuQ0xRck13RTNPbHFOMWIxNFpyajF6MzVwdUlWcER0VU00eVp6cXhfYkxsNmo0TmM2SGN3YkpCd1hkQy1hdHNjZDZ1SlBDSlZrekpGcmN2M1lPbjlxdTJSa0swMUs5UWd3WWo2MVVBN042R1k2emp0?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "AJMC",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "367a5e9fc1ac4f93",
+   "company": "Neuphoria Therapeutics",
+   "title": "With research and development spending at $0, Neuphoria (NEUP) narrows its quarterly loss. - StockTitan",
+   "summary": "With research and development spending at $0, Neuphoria (NEUP) narrows its quarterly loss. StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdmpoTUZ6czFGLURaNWZOcVdRZWR3UTVrcmNwRGRoYTJJVTJZMUJCUGNhYWpSYXBEb2ZzXzBRcHhteUdYQl8wOGRyZERIdnJiVHdJdzAwNl9yVThZVHhsUnhraG1XNHBGc2FmbGxWWEk0aWwyTlRhczE2X1NWbC04NmxKNUlCQ0VTbzVuVHlVREVlUGx1OHlJRjlnT0dHWWVsQzZEX2RLTmFxQl9DMkszLWZ2dHk5ZFE5UVNn?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
