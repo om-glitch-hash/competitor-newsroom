@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:45:20Z",
+ "updated": "2026-12-10T04:53:18Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -4910,17 +4910,6 @@
    "first_seen": null
   },
   {
-   "id": "a29c1064fe507aa4",
-   "company": "Alkermes",
-   "title": "Alkermes PLC (8AK.DU) stock price, news, quote and history - Yahoo Finance UK",
-   "summary": "Alkermes PLC (8AK.DU) stock price, news, quote and history Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90SjBVWHNwYVNWNWZIb1VWbHlnZGNldDRjOEpOLVdGY1NuazNibk14UWljbGFkN0ZHODhtN0xfRUdzT0p3UmJGMDRhdkl1UmVEX0lMM1g5d0dQY0FPZU5YUmNFNjg?oc=5",
-   "published": "2026-12-04T13:32:47Z",
-   "outlet": "Yahoo Finance UK",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "3e98463debeeb731",
    "company": "Roche",
    "title": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... - ForPatients",
@@ -5282,6 +5271,17 @@
    "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T08:16:39Z"
+  },
+  {
+   "id": "a29c1064fe507aa4",
+   "company": "Alkermes",
+   "title": "Alkermes PLC (8AK.DU) stock price, news, quote and history - Yahoo Finance UK",
+   "summary": "Alkermes PLC (8AK.DU) stock price, news, quote and history Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90SjBVWHNwYVNWNWZIb1VWbHlnZGNldDRjOEpOLVdGY1NuazNibk14UWljbGFkN0ZHODhtN0xfRUdzT0p3UmJGMDRhdkl1UmVEX0lMM1g5d0dQY0FPZU5YUmNFNjg?oc=5",
+   "published": "2026-12-04T05:32:47Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "8705a1a80789b664",
@@ -6943,6 +6943,17 @@
    "outlet": "Benzinga",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T16:16:40Z"
+  },
+  {
+   "id": "f0f7e2b1a550339c",
+   "company": "Rapport Therapeutics",
+   "title": "Rapport Therapeutics Analyst Encouraged After Seizure Data Despite Early Study Limits - TradingView",
+   "summary": "Rapport Therapeutics Analyst Encouraged After Seizure Data Despite Early Study Limits TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMXpqeFd4UEhvMUh4b0pTU0FobjdIWFd6QmJrQ3VKS05aVmR0WVltNmxDRmFmMWp2Z20ySkpFd2JzNjg4UDh3cG9VWXVEM0tub2YwZVVDWmhPSVdTbEpLSGhJNzF1WnR4aVBuTHlPTEgzVTE0ajdrNXg5V3VjZXpiRERjMlFGLWwzZFY0RUVCbi03Xy1va214VjJPT01WR3JkTGRsc2FkaEEySXJSUW5GYllLblpRRzZTbWJ6eXg5cGFxVkdzR3NZRkp4eVR2V0NBeGhYbmZrNEo1QTUx?oc=5",
+   "published": "2026-12-02T14:59:47Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "b2ad1e48eb9f3c94",
@@ -10630,17 +10641,6 @@
    "first_seen": null
   },
   {
-   "id": "0c2f91c37981e602",
-   "company": "Lundbeck",
-   "title": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” - MedWatch",
-   "summary": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” MedWatch",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00T3dPcVNUc1UyXzMwOTNCeVhQYnFQY0FQOW9MVXNGSTZrc2J4M3lEa2E1emdOUUQ0RzNPRXNOYzNiYW9zWFgtM1d0ZlcxbXR6aXZwSWdxWDZXTmYzOHl0bFJxOWlSZnJiTWZjVkNTTQ?oc=5",
-   "published": "2026-11-27T08:00:00Z",
-   "outlet": "MedWatch",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9b8dd0472d3a07c3",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Pharmaceuticals SpA (NP5.HM) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
@@ -10648,6 +10648,17 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85NzJ3eVdvX2Y0ZGk0UTVIZXMyRDAzT2xKUjdQMnVOb01ZQUFwalgxU2l0SnhzVzcxVS1xcUhURE5DWEFyVEJsMlZNREJPRnZ3Ymk5cHoyMlctRTZPZm5GVHpzQzg?oc=5",
    "published": "2026-11-27T07:38:19Z",
    "outlet": "Yahoo Finance Singapore",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "0c2f91c37981e602",
+   "company": "Lundbeck",
+   "title": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” - MedWatch",
+   "summary": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” MedWatch",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00T3dPcVNUc1UyXzMwOTNCeVhQYnFQY0FQOW9MVXNGSTZrc2J4M3lEa2E1emdOUUQ0RzNPRXNOYzNiYW9zWFgtM1d0ZlcxbXR6aXZwSWdxWDZXTmYzOHl0bFJxOWlSZnJiTWZjVkNTTQ?oc=5",
+   "published": "2026-11-27T07:18:14Z",
+   "outlet": "MedWatch",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -11774,6 +11785,17 @@
    "first_seen": "2026-11-27T19:44:14Z"
   },
   {
+   "id": "3b06d9626c1b705a",
+   "company": "Usona Institute",
+   "title": "Pα+ Psychedelic Bulletin #235: Canada Outpaces U.S. on Ibogaine; Usona Pledges No Sales Reps; A Third of Spravato Prescribers Drive 80% of Volume; Will the VA Be Ready? - Psychedelic Alpha",
+   "summary": "Pα+ Psychedelic Bulletin #235: Canada Outpaces U.S. on Ibogaine; Usona Pledges No Sales Reps; A Third of Spravato Prescribers Drive 80% of Volume; Will the VA Be Ready? Psychedelic Alpha",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOUFp4MTRManVKNWd2NG83YzhQR2dzT1VLUTNrN0hQaVE5eDQtbHpuMzZZVk9udWswelZyQjlXMkd1d2FHeWNuZ0JhYmJUb25qSEV6RHdZUGJRbTZCRFZxLUNOLW93MGF5eS1nLU1oeHIxQkRGT0xaMDlPQ2J4V1dWOEp3NkNzclQzblNNdW9rYUlRMXctWHZXLUlxZngwa0xxbUZTX3VmQ19pbnU5amt2aG0wVUtBUmpGMGJMUzNKWWpobVZCV1ViZlRmQ3UtNjZCM0V1YnJJTEowc3B3d1E1Mlg3MU03RWx4bHRyN18ycFBoQk5MVjBuZVV4UWlNY0ZFRUZZUUlqclo0SUhyRzg2T05TdU4yOGN2NVAyN2pZYUxTcThhUmc?oc=5",
+   "published": "2026-11-25T09:32:11Z",
+   "outlet": "Psychedelic Alpha",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T09:33:49Z"
+  },
+  {
    "id": "29ed259f8c9ed173",
    "company": "Axsome Therapeutics",
    "title": "19X.HM Interactive Stock Chart | Axsome Therapeutics Inc. R Stock - Yahoo Finance",
@@ -11847,17 +11869,6 @@
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMWV3TFliekd6ajlXUHk2RVVQX1Mza2FUNURWUkpSeElfTDY2X0RMNGJ4THJnend5RjQ5VVVBRjFYQWZFUFYxeV83ejYyb08tM2J0RmE3VW9FSUxjOUw0RGpfd3FOaXN0VXRnempqQzQzQWFXdTRZX0VvREpudm9hMGdod25LdTd0c1c5Wmw5YTJ3eW9kRzF4VDFvam0zMzNmZVE2Vm5HX2dPY0MtNWJadzczLXJFS0Q3c2c5aXFoTXJMUDJ3OW1qUEs1NXczMW1BNDVDNnN1b04yY3JCeC1IQ2hRaDlsSW5JdlpzNU12Q01JVTRv0gH6AUFVX3lxTE9jZVJwbDJRTndqUk9nRk5ybUtJcGN4dzc3dTl2eFNOMjNlblJfX2Ewem80dm9Ob0ZlNkMzSEtZU2lsRExzWEVFLXhaZ0p3TF9tTk04NklqTWN3VDF2azM4VE4tRGEtbkNXdnNuUzhudzB3TFhlWFI4Mm1FOXhjaVlyQm5QSk5kWU1RcnRCaS1ibUh3ZUdBcV9FcFRmQWhXaFlodjc1YXQyaGNLaHlqX0tKcmFXX0NWdGhCbWp4eVE3Y0NpdjRWQzU2SHBzRGZlbk9HX0RHeW5neGhjckMzU29hajBYUDRNMUxPbGYwYTZ3eFVqRV93ck5ES2c?oc=5",
    "published": "2026-11-25T08:11:15Z",
    "outlet": "Simply Wall St",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T09:33:49Z"
-  },
-  {
-   "id": "3b06d9626c1b705a",
-   "company": "Usona Institute",
-   "title": "Pα+ Psychedelic Bulletin #235: Canada Outpaces U.S. on Ibogaine; Usona Pledges No Sales Reps; A Third of Spravato Prescribers Drive 80% of Volume; Will the VA Be Ready? - Psychedelic Alpha",
-   "summary": "Pα+ Psychedelic Bulletin #235: Canada Outpaces U.S. on Ibogaine; Usona Pledges No Sales Reps; A Third of Spravato Prescribers Drive 80% of Volume; Will the VA Be Ready? Psychedelic Alpha",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOUFp4MTRManVKNWd2NG83YzhQR2dzT1VLUTNrN0hQaVE5eDQtbHpuMzZZVk9udWswelZyQjlXMkd1d2FHeWNuZ0JhYmJUb25qSEV6RHdZUGJRbTZCRFZxLUNOLW93MGF5eS1nLU1oeHIxQkRGT0xaMDlPQ2J4V1dWOEp3NkNzclQzblNNdW9rYUlRMXctWHZXLUlxZngwa0xxbUZTX3VmQ19pbnU5amt2aG0wVUtBUmpGMGJMUzNKWWpobVZCV1ViZlRmQ3UtNjZCM0V1YnJJTEowc3B3d1E1Mlg3MU03RWx4bHRyN18ycFBoQk5MVjBuZVV4UWlNY0ZFRUZZUUlqclo0SUhyRzg2T05TdU4yOGN2NVAyN2pZYUxTcThhUmc?oc=5",
-   "published": "2026-11-25T08:00:00Z",
-   "outlet": "Psychedelic Alpha",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T09:33:49Z"
   },

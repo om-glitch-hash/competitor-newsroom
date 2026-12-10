@@ -18,10 +18,10 @@
   "checked": "2026-12-10T03:15:20Z"
  },
  "Abbott": {
-  "feed": "https://news.google.com/rss/search?q=%22Abbott%22+%28%22Parkinson%22+OR+%22DBS%22+OR+%22deep+brain%22+OR+%22Liberta%22+OR+%22Infinity%22+OR+%22neuromodulation%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aabbott.mediaroom.com+%28%22Parkinson%22+OR+%22DBS%22+OR+%22deep+brain%22+OR+%22Liberta%22+OR+%22Infinity%22+OR+%22neuromodulation%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://abbott.mediaroom.com/\", null, null, [\"Parkinson\", \"DBS\", \"deep brain\", \"Liberta\", \"Infinity\", \"neuromodulation\"]]",
-  "checked": "2026-12-10T02:00:29Z"
+  "checked": "2026-12-10T04:53:18Z"
  },
  "BlueRock Therapeutics": {
   "feed": "https://www.bluerocktx.com/feed/",
@@ -102,10 +102,10 @@
   "checked": "2026-12-09T22:17:07Z"
  },
  "Vertero": {
-  "feed": "https://news.google.com/rss/search?q=Vertero+VT-5006&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Avertero.com&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://vertero.com/news\", null, \"Vertero VT-5006\", null]",
-  "checked": "2026-12-09T21:00:39Z"
+  "checked": "2026-12-10T04:53:18Z"
  },
  "IRLAB Therapeutics": {
   "feed": "https://irlab.se/feed/",
@@ -147,7 +147,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Kyowa+Kirin%22+%28%22Nourianz%22+OR+%22istradefylline%22+OR+%22Parkinson%22%29&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.kyowakirin.com/media_center/news_releases/\", null, null, [\"Nourianz\", \"istradefylline\", \"Parkinson\"]]",
-  "checked": "2026-12-09T21:00:39Z"
+  "checked": "2026-12-10T04:53:18Z"
  },
  "NRG Therapeutics": {
   "feed": "https://www.nrgtherapeutics.com/feed/",
@@ -226,7 +226,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Xinzhi%22+Parkinson&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"Xinzhi\\\" Parkinson\", null]",
-  "checked": "2026-12-10T04:45:20Z"
+  "checked": "2026-12-10T04:53:18Z"
  },
  "Zambon": {
   "feed": "https://news.google.com/rss/search?q=site%3Azambon.com+%28%22Hopledo%22+OR+%22Crexont%22+OR+%22Parkinson%22+OR+%22levodopa%22+OR+%22Xadago%22+OR+%22safinamide%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -280,7 +280,7 @@
   "feed": "https://news.google.com/rss/search?q=Aprix+PSX-001&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Aprix PSX-001\", null]",
-  "checked": "2026-12-10T04:45:20Z"
+  "checked": "2026-12-10T04:53:18Z"
  },
  "NeuroDerm": {
   "feed": "https://news.google.com/rss/search?q=site%3Aneuroderm.com&hl=en-US&gl=US&ceid=US:en",
@@ -392,10 +392,10 @@
   "checked": "2026-12-09T21:00:39Z"
  },
  "Boehringer Ingelheim": {
-  "feed": "https://news.google.com/rss/search?q=%22Boehringer+Ingelheim%22+%28%22BI+1358894%22+OR+%22BI-1358894%22+OR+%22BI+1569912%22+OR+%22PTSD%22+OR+%22schizophrenia%22+OR+%22depression%22+OR+%22psychiatry%22+OR+%22iclepertin%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aboehringer-ingelheim.com+%28%22BI+1358894%22+OR+%22BI-1358894%22+OR+%22BI+1569912%22+OR+%22PTSD%22+OR+%22schizophrenia%22+OR+%22depression%22+OR+%22psychiatry%22+OR+%22iclepertin%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.boehringer-ingelheim.com/media/press-releases\", null, null, [\"BI 1358894\", \"BI-1358894\", \"BI 1569912\", \"PTSD\", \"schizophrenia\", \"depression\", \"psychiatr\", \"iclepertin\"]]",
-  "checked": "2026-12-09T21:00:39Z"
+  "checked": "2026-12-10T04:53:18Z"
  },
  "Protagenic Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22Protagenic+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
@@ -413,7 +413,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Neurala+Biosciences%22+OR+%22NBX-100%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.neurala.co/news\", null, \"\\\"Neurala Biosciences\\\" OR \\\"NBX-100\\\"\", null]",
-  "checked": "2026-12-10T04:45:20Z"
+  "checked": "2026-12-10T04:53:18Z"
  },
  "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
   "feed": "https://news.google.com/rss/search?q=site%3Atanabe-pharma.com+%28%22ND0612%22+OR+%22Onerji%22+OR+%22NeuroDerm%22+OR+%22Parkinson%22+OR+%22levodopa%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -608,10 +608,10 @@
   "checked": "2026-12-09T21:00:39Z"
  },
  "AC Immune": {
-  "feed": "https://news.google.com/rss/search?q=%22AC+Immune%22+%28%22ACI-7104%22+OR+%22AC-7104%22+OR+%22Parkinson%22+OR+%22synuclein%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aacimmune.com+%28%22ACI-7104%22+OR+%22AC-7104%22+OR+%22Parkinson%22+OR+%22synuclein%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.acimmune.com/news/\", null, null, [\"ACI-7104\", \"AC-7104\", \"Parkinson\", \"synuclein\"]]",
-  "checked": "2026-12-09T21:00:39Z"
+  "checked": "2026-12-10T04:53:18Z"
  },
  "LB Pharmaceuticals": {
   "feed": "https://news.google.com/rss/search?q=%22LB+Pharmaceuticals%22&hl=en-US&gl=US&ceid=US:en",
