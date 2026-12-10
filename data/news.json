@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:30:24Z",
+ "updated": "2026-12-10T20:45:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "29c6d4d117eae303",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda rejects Bausch Health takeover bid, adopts poison pill - Reuters",
+   "summary": "Vanda rejects Bausch Health takeover bid, adopts poison pill Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdU1iRlJRSTVxeWNYOHhVWWdHYjdpdVpnbVRpR0J2bUhrbkFlSi1HRC1iRmllODJQWERZUFoteFRoc2FmZEJVTEZfZGlEQVVIZkpMaEhuSWhqZGcwWWdaUElRTWVpWWFodG5wZXYtQVBNN2FNa2ItbG9PT3NpSnlvQ1ZBQ0hQM0Z5Z1BrZnlMYlRnc2lCY3JRckNkMDBmaHdTd2tZcG15RXVHc2lh?oc=5",
+   "published": "2026-12-10T19:42:32Z",
+   "outlet": "Reuters",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T19:00:38Z"
+  },
+  {
    "id": "37cf1c1bff819192",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda rejects Bausch Health takeover bid, adopts poison pill - Yahoo Finance",
@@ -1696,17 +1707,6 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T19:45:21Z"
-  },
-  {
-   "id": "29c6d4d117eae303",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda rejects Bausch Health takeover bid, adopts poison pill - Reuters",
-   "summary": "Vanda rejects Bausch Health takeover bid, adopts poison pill Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdU1iRlJRSTVxeWNYOHhVWWdHYjdpdVpnbVRpR0J2bUhrbkFlSi1HRC1iRmllODJQWERZUFoteFRoc2FmZEJVTEZfZGlEQVVIZkpMaEhuSWhqZGcwWWdaUElRTWVpWWFodG5wZXYtQVBNN2FNa2ItbG9PT3NpSnlvQ1ZBQ0hQM0Z5Z1BrZnlMYlRnc2lCY3JRckNkMDBmaHdTd2tZcG15RXVHc2lh?oc=5",
-   "published": "2026-12-10T18:22:41Z",
-   "outlet": "Reuters",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T19:00:38Z"
   },
   {
    "id": "a20231935559bdea",
@@ -2699,6 +2699,17 @@
    "first_seen": "2026-12-10T02:00:29Z"
   },
   {
+   "id": "d56da9b6d1f9b120",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
+   "published": "2026-12-09T20:40:08Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T04:28:09Z"
+  },
+  {
    "id": "c27c1f2e53387955",
    "company": "Annovis Bio",
    "title": "Annovis Bio (NYSE:ANVS) Races Toward A Make-Or-Break Alzheimer’s Trial Moment - Kalkine Media",
@@ -3359,6 +3370,17 @@
    "first_seen": "2026-12-09T23:45:20Z"
   },
   {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-08T19:46:48Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
+  },
+  {
    "id": "9d12526b2500f34c",
    "company": "Seaport Therapeutics",
    "title": "SPTX | Seaport Therapeutics, Inc. Common Analyst Forecasts - Quiver Quantitative",
@@ -3467,17 +3489,6 @@
    "outlet": "Oz Arab Media",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-08T14:25:07Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "f05ebbddb2180b0b",
@@ -8749,6 +8760,17 @@
    "first_seen": null
   },
   {
+   "id": "cbaee76bb3253983",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma dips as co prices 15.625M-share offering at $8/share - TradingView",
+   "summary": "Helus Pharma dips as co prices 15.625M-share offering at $8/share TradingView",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQODFySEdpTkxITmh0bDhpOHlqOXd1cWViS3AzZDd3Yk4tdHc1YTRCTC1WeWRsQ0txVGVLdTFqWWVRVmJxN19nbXNEQU9MZGpyTzh1SjQxUXA2aUItQmlFR2U0eTJSWHRySU5BX2VXMkpZaHozaVBnbVVvemVnbUtkenNEdG9zQlVsMVo5NzJ6NGVkNnM0Q0pxQS1vSUczV19TTUoxQ0lHSnVpb01FTUJXV1h5azJENDFyWWxjajJVR2owQWpuQ0E?oc=5",
+   "published": "2026-12-02T05:52:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "f8f267789f047431",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - Wed, 12/02/2026 - 00:25 - Helus Pharma",
@@ -9065,17 +9087,6 @@
    "published": "2026-12-01T21:10:24Z",
    "outlet": "Boston Scientific",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "e27478ad3374cf75",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma announces proposed public offering - TradingView",
-   "summary": "Helus Pharma announces proposed public offering TradingView",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVnV6a1FXRXpKRGlBV0ZUcVA3RDNhbEhQOFQ3V2xqWlN1ektOR2E5VURSYkRkMG43WExZb25GSDYyN1QyMUdMNDNYME93VnQ3NUtDXy1qaWNOMGZ4bW01QjMwZTBpNmxyVnktblhjblFmajdqWTF3SGRveXlYaHJDRmpPZnpJdFVqTGR2dXp1QW8yVWVOb1BDNV9RSURvaG1GcEs5bWVROGNEZ3JOV1M0?oc=5",
-   "published": "2026-12-01T21:10:02Z",
-   "outlet": "TradingView",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -9882,6 +9893,17 @@
    "first_seen": "2026-12-01T20:37:51Z"
   },
   {
+   "id": "e27478ad3374cf75",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma announces proposed public offering - TradingView",
+   "summary": "Helus Pharma announces proposed public offering TradingView",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVnV6a1FXRXpKRGlBV0ZUcVA3RDNhbEhQOFQ3V2xqWlN1ektOR2E5VURSYkRkMG43WExZb25GSDYyN1QyMUdMNDNYME93VnQ3NUtDXy1qaWNOMGZ4bW01QjMwZTBpNmxyVnktblhjblFmajdqWTF3SGRveXlYaHJDRmpPZnpJdFVqTGR2dXp1QW8yVWVOb1BDNV9RSURvaG1GcEs5bWVROGNEZ3JOV1M0?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "a2915b84d257f933",
    "company": "Minerva Neurosciences",
    "title": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know - Yahoo Finance",
@@ -9889,17 +9911,6 @@
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZfT18yX1F3R0c2Q0kzM2ZPUXNZaEpQaWpzRXdFdl9BWE8wcE8yUDQ5ZC1DaWxDRHdQSFItMnNMUlo2Z1pCaE4zcmxIVzlxd2ZfTUlWaW9nWkNCckdJMk5NelpMSnI2am5ZZmY3bEM4UXkyS2xzbGxGMFdWeUZiR2JJbndVWUNHM2pOazRJVU1UN1hpejFqc29zX3VxVnpOaF9FcTVBbw?oc=5",
    "published": "2026-12-01T08:00:00Z",
    "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "cbaee76bb3253983",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma dips as co prices 15.625M-share offering at $8/share - TradingView",
-   "summary": "Helus Pharma dips as co prices 15.625M-share offering at $8/share TradingView",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQODFySEdpTkxITmh0bDhpOHlqOXd1cWViS3AzZDd3Yk4tdHc1YTRCTC1WeWRsQ0txVGVLdTFqWWVRVmJxN19nbXNEQU9MZGpyTzh1SjQxUXA2aUItQmlFR2U0eTJSWHRySU5BX2VXMkpZaHozaVBnbVVvemVnbUtkenNEdG9zQlVsMVo5NzJ6NGVkNnM0Q0pxQS1vSUczV19TTUoxQ0lHSnVpb01FTUJXV1h5azJENDFyWWxjajJVR2owQWpuQ0E?oc=5",
-   "published": "2026-12-01T08:00:00Z",
-   "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -11796,17 +11807,6 @@
    "first_seen": null
   },
   {
-   "id": "0c2f91c37981e602",
-   "company": "Lundbeck",
-   "title": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” - MedWatch",
-   "summary": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” MedWatch",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00T3dPcVNUc1UyXzMwOTNCeVhQYnFQY0FQOW9MVXNGSTZrc2J4M3lEa2E1emdOUUQ0RzNPRXNOYzNiYW9zWFgtM1d0ZlcxbXR6aXZwSWdxWDZXTmYzOHl0bFJxOWlSZnJiTWZjVkNTTQ?oc=5",
-   "published": "2026-11-27T08:00:00Z",
-   "outlet": "MedWatch",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9b8dd0472d3a07c3",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Pharmaceuticals SpA (NP5.HM) Seasonal returns chart - Yahoo Finance - Yahoo Finance Singapore",
@@ -11814,6 +11814,17 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85NzJ3eVdvX2Y0ZGk0UTVIZXMyRDAzT2xKUjdQMnVOb01ZQUFwalgxU2l0SnhzVzcxVS1xcUhURE5DWEFyVEJsMlZNREJPRnZ3Ymk5cHoyMlctRTZPZm5GVHpzQzg?oc=5",
    "published": "2026-11-27T07:38:19Z",
    "outlet": "Yahoo Finance Singapore",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "0c2f91c37981e602",
+   "company": "Lundbeck",
+   "title": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” - MedWatch",
+   "summary": "Lundbeck faces pivotal epilepsy readout that could be a ”game changer” MedWatch",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00T3dPcVNUc1UyXzMwOTNCeVhQYnFQY0FQOW9MVXNGSTZrc2J4M3lEa2E1emdOUUQ0RzNPRXNOYzNiYW9zWFgtM1d0ZlcxbXR6aXZwSWdxWDZXTmYzOHl0bFJxOWlSZnJiTWZjVkNTTQ?oc=5",
+   "published": "2026-11-27T07:18:14Z",
+   "outlet": "MedWatch",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -17916,7 +17927,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -23289,17 +23300,6 @@
    "outlet": "MarketBeat",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
-  },
-  {
-   "id": "d56da9b6d1f9b120",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-11-10T08:00:00Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "0b2e7af62290a524",
