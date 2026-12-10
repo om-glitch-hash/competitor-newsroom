@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:45:17Z",
+ "updated": "2026-12-10T06:00:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1692,7 +1692,7 @@
    "title": "Rapport Therapeutics, Inc. (RAPP) Stock Price, News, Quote & History - Yahoo Finance",
    "summary": "Rapport Therapeutics, Inc. (RAPP) Stock Price, News, Quote & History Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TYkdaXzE3VnFhTU1yWGQ2UmtlMjNGWTg2c3UxTHl2ZFUya3FEYVllMU9WZXEzT1k1b0R2SXJVQUVrcElLWkhuOGNGWGwydw?oc=5",
-   "published": "2026-12-10T01:50:36Z",
+   "published": "2026-12-10T01:16:58Z",
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T15:29:13Z"
@@ -2710,6 +2710,17 @@
    "first_seen": "2026-12-09T23:45:20Z"
   },
   {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-08T04:06:34Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
+  },
+  {
    "id": "fa0850e650c64383",
    "company": "BioVie",
    "title": "BioVie (BIVI) Stock Chart & Technical Analysis - Stock Titan",
@@ -2730,17 +2741,6 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T20:29:10Z"
-  },
-  {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-08T03:02:46Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "a6fefa273f6e2bd7",
@@ -4932,17 +4932,6 @@
    "first_seen": null
   },
   {
-   "id": "a29c1064fe507aa4",
-   "company": "Alkermes",
-   "title": "Alkermes PLC (8AK.DU) stock price, news, quote and history - Yahoo Finance UK",
-   "summary": "Alkermes PLC (8AK.DU) stock price, news, quote and history Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90SjBVWHNwYVNWNWZIb1VWbHlnZGNldDRjOEpOLVdGY1NuazNibk14UWljbGFkN0ZHODhtN0xfRUdzT0p3UmJGMDRhdkl1UmVEX0lMM1g5d0dQY0FPZU5YUmNFNjg?oc=5",
-   "published": "2026-12-04T13:32:47Z",
-   "outlet": "Yahoo Finance UK",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "3e98463debeeb731",
    "company": "Roche",
    "title": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... - ForPatients",
@@ -5304,6 +5293,17 @@
    "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T08:16:39Z"
+  },
+  {
+   "id": "a29c1064fe507aa4",
+   "company": "Alkermes",
+   "title": "Alkermes PLC (8AK.DU) stock price, news, quote and history - Yahoo Finance UK",
+   "summary": "Alkermes PLC (8AK.DU) stock price, news, quote and history Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90SjBVWHNwYVNWNWZIb1VWbHlnZGNldDRjOEpOLVdGY1NuazNibk14UWljbGFkN0ZHODhtN0xfRUdzT0p3UmJGMDRhdkl1UmVEX0lMM1g5d0dQY0FPZU5YUmNFNjg?oc=5",
+   "published": "2026-12-04T05:32:47Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "8705a1a80789b664",
@@ -22598,6 +22598,17 @@
    "first_seen": null
   },
   {
+   "id": "143ddc7cd437f2fe",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "SEC Filings - Helus Pharma",
+   "summary": "SEC Filings Helus Pharma",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSFJYMEtFR3hUcHRENGgyWHZYVnZYak9YZVFES3lzTXdKNGNnMk0xRkZLZDFLVmJjWHlNQXYteTVabmY1TDBaZGs1eGhrVEJteF9IWjRRaHEweURLZVRkUzdUOWlxNDF4Y3ZuQVZidTJrYnJJRlpfblJ1UnNNV3A2U3FsVHdsa0hNOXpFd0I3TDBpR2VXTlFjY2laMXFhbmREd1hVZFJnWmtXMmFEOU5YV3BZR0lzSDRNMHBydzQ0RXNOTXM2WEk3Y1kwS1lDZHgtNGFmcHFSWW5kV01iaWNmS0dHbVBqQklhMFhQYXdodWE0RWxvZGRNTw?oc=5",
+   "published": "2026-11-09T23:11:10Z",
+   "outlet": "Helus Pharma",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "d5f4a9e53a6ec4f3",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Pharmaceuticals: Q3 Earnings Snapshot - kare11.com",
@@ -30943,6 +30954,17 @@
    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hZ1Q4WmlOeTFYU2JjMUZybm9Ha1U5SXYwR2ZoOElPVDViTTR2T3lrSVVLNGdsWGNqT190SEFvWkE2U185bGo4YUtxMzk?oc=5",
    "published": "2026-10-17T15:23:32Z",
    "outlet": "LB Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "665f112c18984b56",
+   "company": "Medtronic",
+   "title": "SenSight™ Directional Lead - Medtronic",
+   "summary": "SenSight™ Directional Lead Medtronic",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc2d4ZFZ3emVZNVNrZzRwSXBnc25Mb1BLZlNBRXNLMWMycmplU2M3RmNDclBQd3MxaGx3OWNQNUNLSmp5bXF5NE94dDJhNnd1Y3BwS0trVF9hR19xVV9jT1BGbGQ3cVRyVi1SS3BZQlQwOS0xb05qXy14OUcyRW10M3hVZThIY21OVmFGczE2Zjc3bDJEc21YM0dULVlLckFzcjRPQVZuZDgydWVUM0dmZDdueGI2Nk81S2hDX2RHOHZoQjd1OUFnempNT3poS1RoYWlvSm1FZFdQa2hOMnBDZ3JGQUg?oc=5",
+   "published": "2026-10-17T13:40:47Z",
+   "outlet": "Medtronic",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -47803,7 +47825,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions - Eli Lilly",
    "summary": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS280WDZmcXhMU2J5MmdnQ0hKejh0X1prSWN3MDJUTko1NG1lSENxWXlLN1lfUGNVMDUtQktXYzVLd0p1c3A2WjdCUW9jUWw0OWhIek5DdlR2WTBCYmtXYWpOTTFWMnBCZjRDNzduTl9BTDlWWlJPdWc4eUd2emlJNnYzUmc3VUd5NU5OZmwxajlRMXdwTTdpZXNYUDFXeTctMTVmWnBnXzhlMk5yTjBwbFh1SF82b3BSM29tMnVhNTYyeFU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92T3ZmNng2MVhya3ZjX1EwZUNDMWlsLWI0Tmd0cEJFU3A4N3FRWjdWTnpoZVpRc3NIWU5ISDNkSzMzSHVKekFxdFNnRktsV0UyanhN?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
@@ -52525,17 +52547,6 @@
    "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1mRHZoa2JiTnlXdlNNQ2s2MV9KbTVYRDd5bG14Szg3THQ2dERNVjE0bm1uOGE0ckNQMHhiTURVOEFvVXZ1?oc=5",
    "published": "2026-06-12T04:08:27Z",
    "outlet": "Remepy",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "fce751edce6c9c04",
-   "company": "Gain Therapeutics",
-   "title": "GAIN THERAPEUTICS - Gain Therapeutics",
-   "summary": "GAIN THERAPEUTICS Gain Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeXhMc2lJaXMxNWM2TmR1UW1Femd5SkgtR0lOMWtqNk9YRlRpZzhnbXY2OWV5bElXVDFDajVuSXNuTHUyVG11Qm5xSDZXWXE4bFFMc0FSM2RXeGlxTzVWaWxHVmVRNVZ4TDBaejRTMGFfY0txTW1UZXBfNE1zOGtNaVgxV1ZmTGJ4c2Q0Xzhjc3FzdWM?oc=5",
-   "published": "2026-06-11T23:49:23Z",
-   "outlet": "Gain Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -59365,7 +59376,7 @@
    "title": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s - Roche",
    "summary": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s Roche",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5acnhmWHFLc09TQWI0YWJGdjVTUFVFRzRkZ1ZpWkZNdFc4MHF2MHk1RDh2R0R3aHN2ZjFRYm1zRllkOTlCUmJoNkdNODY0dWdka0N5MFUtbEVscVlldFJ1aTNDcDNKNGI4Zy00aDJ5eHVoNDJQcnZKNQ?oc=5",
-   "published": "2026-04-21T09:05:27Z",
+   "published": "2026-04-21T07:00:00Z",
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
@@ -60136,17 +60147,6 @@
    "summary": "PC neurostimulator with BrainSense Medtronic",
    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPYS1XWklGYk1kVlluOEpYMUZlSVNBaVB3N0pqYkhDZFcySTQ2T1luamg0Ul9fUnZLNEliS2c2QU45d1VhWE9kUWlzMjh4TmdkUDcyLXhjS2RrVWVkdWtsbHlXODhkXzNSWnoyUHJMT192Wk5zZ0VucjNCRG9aejZzVHczVmNTUkdqVWM2cEFLdWRfNEJtR08yTXZHUV9QRHZZZUMwaDJySzZVZFlsaHR3YVhjOFREdjZDSmRrSTNFZG5GbWlXd2JHdUVQWW1jcGFLTDFLb3BaNUYxTW1fTlFFeXVrdUpObFlFMXZsOUxVZ01BTnVyQVRn?oc=5",
    "published": "2026-04-13T01:20:51Z",
-   "outlet": "Medtronic",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "665f112c18984b56",
-   "company": "Medtronic",
-   "title": "SenSight™ Directional Lead - Medtronic",
-   "summary": "SenSight™ Directional Lead Medtronic",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM2VNVVF4X2dSa2w1MmpPbU1Bd2ZMV3NDVkFZQlEtQUpQLW9qVHhOSkFlTmxVbzU2TGV3bHRSQUZrZHJmWkV3ZThuQU9wRFJwbGxKX0syZVE2eURteEhtUE9SS0tGc256M0N0T0k2UmtIUEczWnFfM3NSVUk3N0tzNEN6VFNSTGxpX0ZOcURxbVBMcEVXdzM1SHdjMHdMaldJOXp0aU4wRFh1WVFPcVpOSmtOal9ySktReExMY3I4SVdtal9IRHlacnNadGd6VU1YenNIQUxKRXNOZ2NqZnJibXNuYVY?oc=5",
-   "published": "2026-04-13T00:47:50Z",
    "outlet": "Medtronic",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
@@ -61280,17 +61280,6 @@
    "summary": "Financials Helus Pharma",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5oUVI5UDB2YkNHa1JBZE5aaS1QNGN1VGpoMW1kQWtwY19nV1RoV1hmR0g0WkNqdjIweHJBa3Qwc3E4YzZZMWZLY3draWo5a1VTN1p6WTlyeWk4Z19kX1E?oc=5",
    "published": "2026-03-31T01:49:05Z",
-   "outlet": "Helus Pharma",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "143ddc7cd437f2fe",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "SEC Filings - Helus Pharma",
-   "summary": "SEC Filings Helus Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIMmQyaDBUYmlaR0VacHBGb0RVU09iRDFMWEpSSWV6RUNyNVFNMHNxSTR1WDZNQUVGRFpGaEZHUHFpeDFFcnZNbEt0R3R4N21YdEZqdFpB?oc=5",
-   "published": "2026-03-31T01:49:04Z",
    "outlet": "Helus Pharma",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
@@ -63581,6 +63570,17 @@
    "published": "2026-03-09T07:00:00Z",
    "outlet": "newswire.com",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "fce751edce6c9c04",
+   "company": "Gain Therapeutics",
+   "title": "GAIN THERAPEUTICS - Gain Therapeutics",
+   "summary": "GAIN THERAPEUTICS Gain Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHI1SEN6VFNXV3gtZERTRWpMS1A1b3JCNDhjbkJZeUJUMm1pdTF5WEVyRWl1SnlSQjJ3N3hScU9EcEpjNWlJbjFqdmRNcXBTNk1zbHQtdklNYkwxc183SFVoQ3lGTEZwOGN6eVVFMi1LREVnbjZOazd3b2JoOWxHR0UwYzBqZDZsWlBFRmY5OVVFc1lG?oc=5",
+   "published": "2026-03-09T06:23:56Z",
+   "outlet": "Gain Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
