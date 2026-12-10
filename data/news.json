@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:45:19Z",
+ "updated": "2026-12-10T01:00:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1929,6 +1929,17 @@
    "first_seen": "2026-12-09T10:15:21Z"
   },
   {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-09T09:25:57Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
+  },
+  {
    "id": "2e1d35b3c5fc3971",
    "company": "Supernus",
    "title": "Supernus, Inc. (SUPN) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -2763,17 +2774,6 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-07T23:45:17Z"
-  },
-  {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-07T22:53:59Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "d757a0e48a7f0871",
@@ -14502,6 +14502,17 @@
    "first_seen": "2026-11-21T01:26:11Z"
   },
   {
+   "id": "905267d166b60c13",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic - StreetInsider",
+   "summary": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUo1UngyTDdzLWJ2aExNNnl0ZzNhU21VQWxzM2wybERkU290T1gyMzNmdy1KME9TN2ZicVRpSFRrVG5BVkV2VFBQLXRrWDE1cDdpMWs5QVZKc3BISkN0cDNUT3NsV1U1bUE3RkZwVzFLc2cyWjZlU1NiU0NwNlhMN1VqZ1ZDaC1MZGphWEF4dlE2SWtOWXFWcjhtNmt3RFFoOFJaUjU5c0ZJbXF1M1VJZE5YU0RiUmtSLThLMjZVUXZudzZFaUE?oc=5",
+   "published": "2026-11-20T12:29:03Z",
+   "outlet": "StreetInsider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T01:26:11Z"
+  },
+  {
    "id": "edc57f198dd3515c",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda Pharmaceuticals settles patent litigation with MSN over HETLIOZ LQ generic - Investing.com Canada",
@@ -14566,17 +14577,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-20T11:07:16Z"
-  },
-  {
-   "id": "905267d166b60c13",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic - StreetInsider",
-   "summary": "Vanda Pharmaceuticals settles patent dispute over Hetlioz LQ generic StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYUo1UngyTDdzLWJ2aExNNnl0ZzNhU21VQWxzM2wybERkU290T1gyMzNmdy1KME9TN2ZicVRpSFRrVG5BVkV2VFBQLXRrWDE1cDdpMWs5QVZKc3BISkN0cDNUT3NsV1U1bUE3RkZwVzFLc2cyWjZlU1NiU0NwNlhMN1VqZ1ZDaC1MZGphWEF4dlE2SWtOWXFWcjhtNmt3RFFoOFJaUjU5c0ZJbXF1M1VJZE5YU0RiUmtSLThLMjZVUXZudzZFaUE?oc=5",
-   "published": "2026-11-20T08:00:00Z",
-   "outlet": "StreetInsider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T01:26:11Z"
   },
   {
    "id": "7e6bdf058635be55",
@@ -16607,7 +16607,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -24171,17 +24171,6 @@
    "first_seen": null
   },
   {
-   "id": "85c3cd5d905f4924",
-   "company": "Minerva Neurosciences",
-   "title": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia - Investing News Network",
-   "summary": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia Investing News Network",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb1NNbkxiLTVaaXdfS1BMbjl0Ul8tUDVEN0djMmtUY2ZLanNQNEhKdFNmMk1jNFRMOXZkbjZRMWtveVlkUnFjZUtzdm5VdXZsOEh3aHo3ZEc5c1dBTmxGZXJJZlpkSGVrbFVTek94Nmhob0dQSzlBTk9zYVhXSFU3RHhRYVVMQ3lzMVZrc29Oek5ZVV9rZ2d5QWtCSTREOW1fN2FxbjdZcWsyeGhRTEVUZG45TTZqMU9jeG5Fc0tvZ1hDcVVFdXB4MjE1S3FiQ1JXSXpFMXd3?oc=5",
-   "published": "2026-11-05T21:31:29Z",
-   "outlet": "Investing News Network",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "5c22e9ada5452190",
    "company": "Compass Pathways",
    "title": "Compass Pathways Announces New Employee Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
@@ -27831,6 +27820,17 @@
    "published": "2026-10-28T10:30:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "85c3cd5d905f4924",
+   "company": "Minerva Neurosciences",
+   "title": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia - Investing News Network",
+   "summary": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb1NNbkxiLTVaaXdfS1BMbjl0Ul8tUDVEN0djMmtUY2ZLanNQNEhKdFNmMk1jNFRMOXZkbjZRMWtveVlkUnFjZUtzdm5VdXZsOEh3aHo3ZEc5c1dBTmxGZXJJZlpkSGVrbFVTek94Nmhob0dQSzlBTk9zYVhXSFU3RHhRYVVMQ3lzMVZrc29Oek5ZVV9rZ2d5QWtCSTREOW1fN2FxbjdZcWsyeGhRTEVUZG45TTZqMU9jeG5Fc0tvZ1hDcVVFdXB4MjE1S3FiQ1JXSXpFMXd3?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -31570,6 +31570,17 @@
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxON2VMcENwRGRpcXhsTEJpTzNNZUh2STJ2WGRiX2ROamFMZzl4X0VYRUNwWUlPWHk5cS1DRnlBeDZmQ1l5TUgwUXcyclNsY25wQTc0R0RkSzhub3FteEs1YjdXQzBOQU1XYU5wSjZZLTZESEVpeHpjdlFEYnR3bnRidjZkTUVnYmZJVC1HMVdFOTZXamM3TUNvTU1CX2I1MnpiWWdUeGhDN2FlV1Njem42bDFGWjl3R3FjUWswZGI2bHRZVWxwc2swY05qYW9jblZKY0NBbC1iR2o3U2d5N280SWs0bw?oc=5",
    "published": "2026-10-14T07:00:00Z",
    "outlet": "newswire.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "170200b2c44101bd",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences Appoints Annette Grimaldi, Former Head of Life Sciences Investment Banking at BMO Capital Markets, to Board of Directors - Yahoo Finance",
+   "summary": "Lobe Sciences Appoints Annette Grimaldi, Former Head of Life Sciences Investment Banking at BMO Capital Markets, to Board of Directors Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGxBREozY1ZFdUExZHUySDMyaktFVjFkZTlDSmsxanhSVXhaSGhtVlY4R3NzUFp5M1FuMFFPSnQzaUxHLUY4Tjgtck1yNFdNTnhlSmQ1bkVtOWR5blhuN1M2MFg0ZUtrQzMyNFZINmppR3JtN09JVE9tZWRHUmZERklCdUROYlZTdHo0TTg2NXRlTnF1Um5VanN5QWt0YzJob3c?oc=5",
+   "published": "2026-10-14T07:00:00Z",
+   "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
