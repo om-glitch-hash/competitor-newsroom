@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:30:35Z",
+ "updated": "2026-12-10T10:45:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "c1ad2bc908c761cd",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals: Clinical Uncertainty And Asymmetric Upside - Seeking Alpha",
+   "summary": "Xenon Pharmaceuticals: Clinical Uncertainty And Asymmetric Upside Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0w0NmxSSWJDRGVYX3lWcmh5MlB6TDNuZHNlc1dqa1hzaDFGTFJfNEVBOThqTndrd2NEVDZvV21BbFQ3UmFzazFSTm9PaVdTbHpjS2FOaHJJZjZleXRjdG5PcUNnOUtKTmZ1MnpjODZCWG53YjNqZEZibndER0phVXFtSmZ3Z3l6QXV5YkpKa3RHYUNFMTA4dzRSdEhyNDd6SjJxZXNSYm8?oc=5",
+   "published": "2026-12-10T10:32:36Z",
+   "outlet": "Seeking Alpha",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T10:45:22Z"
+  },
+  {
    "id": "a00f090e6964540d",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma Inc. (CN:HELP) Prices US$125 Million Public Offering to Advance HLP003 and HLP004 - kalkine.ca",
@@ -1725,7 +1736,7 @@
    "title": "Rapport Therapeutics, Inc. (RAPP) Stock Price, News, Quote & History - Yahoo Finance",
    "summary": "Rapport Therapeutics, Inc. (RAPP) Stock Price, News, Quote & History Yahoo Finance",
    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5TYkdaXzE3VnFhTU1yWGQ2UmtlMjNGWTg2c3UxTHl2ZFUya3FEYVllMU9WZXEzT1k1b0R2SXJVQUVrcElLWkhuOGNGWGwydw?oc=5",
-   "published": "2026-12-10T01:16:58Z",
+   "published": "2026-12-10T01:38:30Z",
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T15:29:13Z"
@@ -2699,17 +2710,6 @@
    "first_seen": "2026-12-09T21:15:20Z"
   },
   {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-08T09:25:42Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
-  },
-  {
    "id": "fe5f8fad483a58e8",
    "company": "Supernus",
    "title": "Supernus, Inc. (SUPN) stock price, news, quote and history - Yahoo Finance Singapore",
@@ -2730,6 +2730,17 @@
    "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T16:30:24Z"
+  },
+  {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-08T08:22:27Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "adaa80a621fe441a",
@@ -6376,7 +6387,7 @@
    "id": "955309f7965801bc",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's - FirstWord Pharma",
-   "summary": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's FirstWord PHARMA",
+   "summary": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's FirstWord Pharma",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSTHVLVXlTZnE2aHNPdTR2dFJsWG93dmRyVEJESmxuc0w1SEVlNHFaaG9qLTlQR2p2cHlUZlpYSDFtZldjMER2YlJWTnpjNXhsQ0ln?oc=5",
    "published": "2026-12-03T02:56:04Z",
    "outlet": "FirstWord Pharma",
@@ -8287,6 +8298,17 @@
    "first_seen": "2026-12-01T16:28:11Z"
   },
   {
+   "id": "a2915b84d257f933",
+   "company": "Minerva Neurosciences",
+   "title": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know - Yahoo Finance",
+   "summary": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZfT18yX1F3R0c2Q0kzM2ZPUXNZaEpQaWpzRXdFdl9BWE8wcE8yUDQ5ZC1DaWxDRHdQSFItMnNMUlo2Z1pCaE4zcmxIVzlxd2ZfTUlWaW9nWkNCckdJMk5NelpMSnI2am5ZZmY3bEM4UXkyS2xzbGxGMFdWeUZiR2JJbndVWUNHM2pOazRJVU1UN1hpejFqc29zX3VxVnpOaF9FcTVBbw?oc=5",
+   "published": "2026-12-01T16:00:03Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "c1af0c421f2cd685",
    "company": "Neurocrine Biosciences",
    "title": "Neurocrine Biosciences, Inc. (NBIX) stock price, news, quote and history - Yahoo Finance UK",
@@ -8857,17 +8879,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-01T20:37:51Z"
-  },
-  {
-   "id": "a2915b84d257f933",
-   "company": "Minerva Neurosciences",
-   "title": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know - Yahoo Finance",
-   "summary": "Minerva Neurosciences (NERV) Upgraded to Buy: Here's What You Should Know Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPc3ZfT18yX1F3R0c2Q0kzM2ZPUXNZaEpQaWpzRXdFdl9BWE8wcE8yUDQ5ZC1DaWxDRHdQSFItMnNMUlo2Z1pCaE4zcmxIVzlxd2ZfTUlWaW9nWkNCckdJMk5NelpMSnI2am5ZZmY3bEM4UXkyS2xzbGxGMFdWeUZiR2JJbndVWUNHM2pOazRJVU1UN1hpejFqc29zX3VxVnpOaF9FcTVBbw?oc=5",
-   "published": "2026-12-01T08:00:00Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "29b8424196498bef",
@@ -16882,7 +16893,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -17263,6 +17274,17 @@
    "first_seen": null
   },
   {
+   "id": "e09a7a5f515b6a89",
+   "company": "Teva",
+   "title": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder - Dealroom",
+   "summary": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSktaZjIyWVFOQ1NVQV9GeTc0UUJnX19QRTFxNmR5S05ka08yR2g0eGo0QkVaYy1ERG9iRFlvckk4SVY5YlJGVGJ1cTRwdmtGZFd1b25iYTh6ZloxbkNxNHhIYVJOZEFkT2ZpQl9rWEdlOFhUYWFSQWRqQ3hRSDRLZE5OV2hlWjNyaWcwLXp0UTMxWmdVUTl1N3JQYmNaeEpMNXNRR1RIeWRVZVk4SW1DVWFLMzA2THkwNVROZEp0dUdXR1JiLUtka0R2NW5qZw?oc=5",
+   "published": "2026-11-17T16:55:06Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "58b19e1c27b6e743",
    "company": "NRx Pharmaceuticals (Hope Therapeutics)",
    "title": "NRX Pharmaceuticals earnings beat by $0.18, revenue fell short of estimates - Investing.com Nigeria",
@@ -17292,17 +17314,6 @@
    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOE9DMmZ6NmVJLVg0SUJ1dWlBLUxmWDBrejVISGRoRG92bTNfd0taS3hGR1RxcVhESjB0U2wwbWpNS2dPd1VPdnZQTkVYbjNNREZHd0FjWnd0REpkTTJrb1hubTR5WjExN1RoRXIySWtqYm9SbGxpMWJ6cmkwT1VZcWxtTng0NERVX0hLR05oVHRNal9QYVVEMTR1NWVwSnhGM1ZuUGh1UGstaTRpV0VMVUVmc1RhS2trZkZndDNDSmxvRHp0QlZBREZfLS03blFxQ0FMeTdINUQ?oc=5",
    "published": "2026-11-17T16:41:20Z",
    "outlet": "Investing.com Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "e09a7a5f515b6a89",
-   "company": "Teva",
-   "title": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder - Dealroom",
-   "summary": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSktaZjIyWVFOQ1NVQV9GeTc0UUJnX19QRTFxNmR5S05ka08yR2g0eGo0QkVaYy1ERG9iRFlvckk4SVY5YlJGVGJ1cTRwdmtGZFd1b25iYTh6ZloxbkNxNHhIYVJOZEFkT2ZpQl9rWEdlOFhUYWFSQWRqQ3hRSDRLZE5OV2hlWjNyaWcwLXp0UTMxWmdVUTl1N3JQYmNaeEpMNXNRR1RIeWRVZVk4SW1DVWFLMzA2THkwNVROZEp0dUdXR1JiLUtka0R2NW5qZw?oc=5",
-   "published": "2026-11-17T16:35:05Z",
-   "outlet": "Dealroom",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -43503,7 +43514,7 @@
    "title": "ACIU Stock Heads For Best Day In Over 10 Months On FDA Fast Track Nod For Parkinson’s Disease Therapy – Retail Sees ‘Breakout Soon’ - Stocktwits",
    "summary": "ACIU Stock Heads For Best Day In Over 10 Months On FDA Fast Track Nod For Parkinson’s Disease Therapy – Retail Sees ‘Breakout Soon’ Stocktwits",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSzVvZU5pd2E1R1B1U2hONGpUV05jdmF2eGUxdmVLMldhV0lOek9lZE5ZS1FmWnpBcHZ0UDJkWjlEZlhqQzNWWGFDdTdjZnVzWVJCLWdnSGpvcktIbV9sT29xTDhCZV80OHM2T05aQmZfa1pzc2VCQjZHaFRaNVMwZUotNGlJaEFOOFpBTWIwaHhzbzlmN29XREdBdw?oc=5",
-   "published": "2026-08-11T07:00:00Z",
+   "published": "2026-08-11T16:22:57Z",
    "outlet": "Stocktwits",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
@@ -46541,6 +46552,17 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYVkzU2JFRTAwQWhYdWUxRUxtbjJ0bV9lQlFhWEc5MV9pTE9LU00wVTk5aTRaLTBoTmhEVldjTG8zX05pc2NHRlI2TWJFdEUwV2Rib1dVNmxYdUp0Uk91RGdOTF9ZUGJUUFlBWTNnREdmNDA4ZU05YXhmQ1NYQ1Z6TzFZR1lnOUNJVHpaU0xkZTl1Ym03NVp5cEVieXRfTV9TNWljQlYwOWxVUi1oTVE1RQ?oc=5",
    "published": "2026-07-28T07:00:00Z",
    "outlet": "The Pharma Letter",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "0d279d14c8c8b553",
+   "company": "Supernus",
+   "title": "Supernus Pharmaceuticals (SUPN) Could Be 25% Undervalued On Rising Earnings Expectations - Yahoo Finance",
+   "summary": "Supernus Pharmaceuticals (SUPN) Could Be 25% Undervalued On Rising Earnings Expectations Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNemdyOXdWMTVRcHkzTlJIRHlOX0Nsa2hHdGR3dU9zMkZQc1lWQm1LY1JiTS1QY295UEFuem5USl90MGhCN2pYTTY5YWxkbFlISFhYWDd2aTdlR3dpbVpzUzdsT3dCLVluM3FtVUtnZlhRMkV2TmlvX00wXzlIM3VLUTkxMnpZNmltYmZOcVFXdUpSSk5mMWd4czVoQzk3ZlNpUko1aFdB?oc=5",
+   "published": "2026-07-28T07:00:00Z",
+   "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -59596,7 +59618,7 @@
    "title": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s - Roche",
    "summary": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s Roche",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5acnhmWHFLc09TQWI0YWJGdjVTUFVFRzRkZ1ZpWkZNdFc4MHF2MHk1RDh2R0R3aHN2ZjFRYm1zRllkOTlCUmJoNkdNODY0dWdka0N5MFUtbEVscVlldFJ1aTNDcDNKNGI4Zy00aDJ5eHVoNDJQcnZKNQ?oc=5",
-   "published": "2026-04-21T07:00:00Z",
+   "published": "2026-04-21T09:05:27Z",
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
