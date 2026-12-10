@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:30:34Z",
+ "updated": "2026-12-10T02:45:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -4833,17 +4833,6 @@
    "first_seen": null
   },
   {
-   "id": "a29c1064fe507aa4",
-   "company": "Alkermes",
-   "title": "Alkermes PLC (8AK.DU) stock price, news, quote and history - Yahoo Finance UK",
-   "summary": "Alkermes PLC (8AK.DU) stock price, news, quote and history Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90SjBVWHNwYVNWNWZIb1VWbHlnZGNldDRjOEpOLVdGY1NuazNibk14UWljbGFkN0ZHODhtN0xfRUdzT0p3UmJGMDRhdkl1UmVEX0lMM1g5d0dQY0FPZU5YUmNFNjg?oc=5",
-   "published": "2026-12-04T13:32:47Z",
-   "outlet": "Yahoo Finance UK",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "fd1d8a2c3683c36a",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Announces New Data at AES 2026 Highlighting Efficacy and Safety Profile for Azetukalner in Focal Seizures - Xenon Pharmaceuticals Inc.",
@@ -5205,6 +5194,17 @@
    "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T08:16:39Z"
+  },
+  {
+   "id": "a29c1064fe507aa4",
+   "company": "Alkermes",
+   "title": "Alkermes PLC (8AK.DU) stock price, news, quote and history - Yahoo Finance UK",
+   "summary": "Alkermes PLC (8AK.DU) stock price, news, quote and history Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90SjBVWHNwYVNWNWZIb1VWbHlnZGNldDRjOEpOLVdGY1NuazNibk14UWljbGFkN0ZHODhtN0xfRUdzT0p3UmJGMDRhdkl1UmVEX0lMM1g5d0dQY0FPZU5YUmNFNjg?oc=5",
+   "published": "2026-12-04T05:32:47Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "8705a1a80789b664",
@@ -7935,17 +7935,6 @@
    "first_seen": null
   },
   {
-   "id": "29b8424196498bef",
-   "company": "Xenon Pharmaceuticals",
-   "title": "Xenon Announces FDA Acceptance of New Drug Application for Azetukalner as a Treatment for Focal Seizures - Xenon Pharmaceuticals Inc.",
-   "summary": "Xenon Announces FDA Acceptance of New Drug Application for Azetukalner as a Treatment for Focal Seizures Xenon Pharmaceuticals Inc.",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb0hCUWI3QkJ2MmtQWDZtdUJBS1ZnZ1VwMU12MXZ0dDhUQTlOSzAwaTR0cTNrVXBBa1h2eTN1QzdjcDFfczQ4MHlncWlxZkNJT3RaRFZvVWFVTEE0Z0U0Z2VyR2lWTGNYYkhNRDl5cVNQcnFoOHFoc2Italpnbnh2eEx2OUNhdTdSUXozYkYtZ0xhdmxHNDRfUWxod0JMeXY3Q3JrY2VVUWlwNWdoZ0dZOFJidlFDMFFjUm5XYnVqZHk1clpjTmlQdkw5Vm4?oc=5",
-   "published": "2026-12-01T21:02:10Z",
-   "outlet": "Xenon Pharmaceuticals Inc.",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-02T18:13:21Z"
-  },
-  {
    "id": "296965ed9aa27362",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma Announces Proposed Public Offering of Common Shares and Pre-Funded Warrants - Tue, 12/01/2026 - 16:01 - Helus Pharma",
@@ -8703,6 +8692,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-01T20:37:51Z"
+  },
+  {
+   "id": "29b8424196498bef",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Announces FDA Acceptance of New Drug Application for Azetukalner as a Treatment for Focal Seizures - Xenon Pharmaceuticals Inc.",
+   "summary": "Xenon Announces FDA Acceptance of New Drug Application for Azetukalner as a Treatment for Focal Seizures Xenon Pharmaceuticals Inc.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQb0hCUWI3QkJ2MmtQWDZtdUJBS1ZnZ1VwMU12MXZ0dDhUQTlOSzAwaTR0cTNrVXBBa1h2eTN1QzdjcDFfczQ4MHlncWlxZkNJT3RaRFZvVWFVTEE0Z0U0Z2VyR2lWTGNYYkhNRDl5cVNQcnFoOHFoc2Italpnbnh2eEx2OUNhdTdSUXozYkYtZ0xhdmxHNDRfUWxod0JMeXY3Q3JrY2VVUWlwNWdoZ0dZOFJidlFDMFFjUm5XYnVqZHk1clpjTmlQdkw5Vm4?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "Xenon Pharmaceuticals Inc.",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-02T18:13:21Z"
   },
   {
    "id": "7f35995606d2f27d",
@@ -11697,17 +11697,6 @@
    "first_seen": "2026-11-27T19:44:14Z"
   },
   {
-   "id": "3b06d9626c1b705a",
-   "company": "Usona Institute",
-   "title": "Pα+ Psychedelic Bulletin #235: Canada Outpaces U.S. on Ibogaine; Usona Pledges No Sales Reps; A Third of Spravato Prescribers Drive 80% of Volume; Will the VA Be Ready? - Psychedelic Alpha",
-   "summary": "Pα+ Psychedelic Bulletin #235: Canada Outpaces U.S. on Ibogaine; Usona Pledges No Sales Reps; A Third of Spravato Prescribers Drive 80% of Volume; Will the VA Be Ready? Psychedelic Alpha",
-   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOUFp4MTRManVKNWd2NG83YzhQR2dzT1VLUTNrN0hQaVE5eDQtbHpuMzZZVk9udWswelZyQjlXMkd1d2FHeWNuZ0JhYmJUb25qSEV6RHdZUGJRbTZCRFZxLUNOLW93MGF5eS1nLU1oeHIxQkRGT0xaMDlPQ2J4V1dWOEp3NkNzclQzblNNdW9rYUlRMXctWHZXLUlxZngwa0xxbUZTX3VmQ19pbnU5amt2aG0wVUtBUmpGMGJMUzNKWWpobVZCV1ViZlRmQ3UtNjZCM0V1YnJJTEowc3B3d1E1Mlg3MU03RWx4bHRyN18ycFBoQk5MVjBuZVV4UWlNY0ZFRUZZUUlqclo0SUhyRzg2T05TdU4yOGN2NVAyN2pZYUxTcThhUmc?oc=5",
-   "published": "2026-11-25T09:32:11Z",
-   "outlet": "Psychedelic Alpha",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T09:33:49Z"
-  },
-  {
    "id": "29ed259f8c9ed173",
    "company": "Axsome Therapeutics",
    "title": "19X.HM Interactive Stock Chart | Axsome Therapeutics Inc. R Stock - Yahoo Finance",
@@ -11781,6 +11770,17 @@
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQMWV3TFliekd6ajlXUHk2RVVQX1Mza2FUNURWUkpSeElfTDY2X0RMNGJ4THJnend5RjQ5VVVBRjFYQWZFUFYxeV83ejYyb08tM2J0RmE3VW9FSUxjOUw0RGpfd3FOaXN0VXRnempqQzQzQWFXdTRZX0VvREpudm9hMGdod25LdTd0c1c5Wmw5YTJ3eW9kRzF4VDFvam0zMzNmZVE2Vm5HX2dPY0MtNWJadzczLXJFS0Q3c2c5aXFoTXJMUDJ3OW1qUEs1NXczMW1BNDVDNnN1b04yY3JCeC1IQ2hRaDlsSW5JdlpzNU12Q01JVTRv0gH6AUFVX3lxTE9jZVJwbDJRTndqUk9nRk5ybUtJcGN4dzc3dTl2eFNOMjNlblJfX2Ewem80dm9Ob0ZlNkMzSEtZU2lsRExzWEVFLXhaZ0p3TF9tTk04NklqTWN3VDF2azM4VE4tRGEtbkNXdnNuUzhudzB3TFhlWFI4Mm1FOXhjaVlyQm5QSk5kWU1RcnRCaS1ibUh3ZUdBcV9FcFRmQWhXaFlodjc1YXQyaGNLaHlqX0tKcmFXX0NWdGhCbWp4eVE3Y0NpdjRWQzU2SHBzRGZlbk9HX0RHeW5neGhjckMzU29hajBYUDRNMUxPbGYwYTZ3eFVqRV93ck5ES2c?oc=5",
    "published": "2026-11-25T08:11:15Z",
    "outlet": "Simply Wall St",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T09:33:49Z"
+  },
+  {
+   "id": "3b06d9626c1b705a",
+   "company": "Usona Institute",
+   "title": "Pα+ Psychedelic Bulletin #235: Canada Outpaces U.S. on Ibogaine; Usona Pledges No Sales Reps; A Third of Spravato Prescribers Drive 80% of Volume; Will the VA Be Ready? - Psychedelic Alpha",
+   "summary": "Pα+ Psychedelic Bulletin #235: Canada Outpaces U.S. on Ibogaine; Usona Pledges No Sales Reps; A Third of Spravato Prescribers Drive 80% of Volume; Will the VA Be Ready? Psychedelic Alpha",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOUFp4MTRManVKNWd2NG83YzhQR2dzT1VLUTNrN0hQaVE5eDQtbHpuMzZZVk9udWswelZyQjlXMkd1d2FHeWNuZ0JhYmJUb25qSEV6RHdZUGJRbTZCRFZxLUNOLW93MGF5eS1nLU1oeHIxQkRGT0xaMDlPQ2J4V1dWOEp3NkNzclQzblNNdW9rYUlRMXctWHZXLUlxZngwa0xxbUZTX3VmQ19pbnU5amt2aG0wVUtBUmpGMGJMUzNKWWpobVZCV1ViZlRmQ3UtNjZCM0V1YnJJTEowc3B3d1E1Mlg3MU03RWx4bHRyN18ycFBoQk5MVjBuZVV4UWlNY0ZFRUZZUUlqclo0SUhyRzg2T05TdU4yOGN2NVAyN2pZYUxTcThhUmc?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "Psychedelic Alpha",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T09:33:49Z"
   },
@@ -24226,6 +24226,17 @@
    "first_seen": null
   },
   {
+   "id": "85c3cd5d905f4924",
+   "company": "Minerva Neurosciences",
+   "title": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia - Investing News Network",
+   "summary": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb1NNbkxiLTVaaXdfS1BMbjl0Ul8tUDVEN0djMmtUY2ZLanNQNEhKdFNmMk1jNFRMOXZkbjZRMWtveVlkUnFjZUtzdm5VdXZsOEh3aHo3ZEc5c1dBTmxGZXJJZlpkSGVrbFVTek94Nmhob0dQSzlBTk9zYVhXSFU3RHhRYVVMQ3lzMVZrc29Oek5ZVV9rZ2d5QWtCSTREOW1fN2FxbjdZcWsyeGhRTEVUZG45TTZqMU9jeG5Fc0tvZ1hDcVVFdXB4MjE1S3FiQ1JXSXpFMXd3?oc=5",
+   "published": "2026-11-05T21:31:29Z",
+   "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "5c22e9ada5452190",
    "company": "Compass Pathways",
    "title": "Compass Pathways Announces New Employee Inducement Grants Under Nasdaq Listing Rule 5635(c)(4)",
@@ -27875,17 +27886,6 @@
    "published": "2026-10-28T10:30:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "85c3cd5d905f4924",
-   "company": "Minerva Neurosciences",
-   "title": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia - Investing News Network",
-   "summary": "Minerva Neurosciences to Host In-Person KOL Event to Discuss Roluperidone for Negative Symptoms of Schizophrenia Investing News Network",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOb1NNbkxiLTVaaXdfS1BMbjl0Ul8tUDVEN0djMmtUY2ZLanNQNEhKdFNmMk1jNFRMOXZkbjZRMWtveVlkUnFjZUtzdm5VdXZsOEh3aHo3ZEc5c1dBTmxGZXJJZlpkSGVrbFVTek94Nmhob0dQSzlBTk9zYVhXSFU3RHhRYVVMQ3lzMVZrc29Oek5ZVV9rZ2d5QWtCSTREOW1fN2FxbjdZcWsyeGhRTEVUZG45TTZqMU9jeG5Fc0tvZ1hDcVVFdXB4MjE1S3FiQ1JXSXpFMXd3?oc=5",
-   "published": "2026-10-28T07:00:00Z",
-   "outlet": "Investing News Network",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -44253,6 +44253,17 @@
    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQzA5ZllFS2VBcUdTeXBleDBCeHU1TjI5eVdaMkNZUk1UNjJSU2o2bm5rQkt1QUQyY1owV1hBeUFSek9ldktTajA0RGNTOWw1TUkzMEtfek5KMXNNQUhRc2ZKa2NtbVNVUElGdjlQd1NiQ3JHQWJuWDBwcHV4dmpKejRvYWo0czNreFZUYjdjWFVwa2NfS2ZBdlVqYjZkaUpvRERWZ1dnUFdGR3VhOTVVZEtZWVVBajB4aWJxY2FiSQ?oc=5",
    "published": "2026-08-07T07:00:00Z",
    "outlet": "citybiz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "87c31dd55df2c20a",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio Inc expected to post a loss of 45 cents a share - Earnings Preview - TradingView",
+   "summary": "Annovis Bio Inc expected to post a loss of 45 cents a share - Earnings Preview TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOU2g2UDJ0NGk4VzdLM2w1dXVvaktiUms4dVh4ZG5peDFtUlFfUzJOYVkyQ2NHR1JzWFExam1pTGc5aEhxVDA4R1NIUGFrQ2hxWDZ3QlF4VVVqR01PMmh4b09WWE5sTzZwNWE1NzV4UzRuU3dRdk1lRjdxRV9PeERXYXhqMzZEUlJZU0RsVEhvRHktc3FtLVFjTy02OGlLQ0dNM0pSTVdybHpValdFZFRrcS1NN0Q2QW45OC1sZm53bTB2WlFGYkZ6MzhmaHJwVE1YaDMxRUp4SEpucEF6VjQ0?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
