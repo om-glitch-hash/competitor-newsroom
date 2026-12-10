@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:00:26Z",
+ "updated": "2026-12-10T04:15:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,12 +1665,23 @@
  },
  "items": [
   {
+   "id": "a9e83057aa718eb8",
+   "company": "BioVie",
+   "title": "BioVie Board OKs $2M Buyback Program - Briefs Finance",
+   "summary": "BioVie Board OKs $2M Buyback Program Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSXQwZUUzelA4YjFnVnJWNjJrV0dfYnkzRkpvbVRpb3dLWEhIRmxKbm84eGp3bE1WWnN4aUNfTjgybXRpOW9fSURQR29vdURoTGVPZkxoSmctenUyWGE1S0psNDNlREJCcWx1dERHX3N1SXlOMFQtU21hNFI1Z0lkMDd2SF9qdTktaHpodl9RWVhGQQ?oc=5",
+   "published": "2026-12-10T04:01:00Z",
+   "outlet": "Briefs Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T04:15:26Z"
+  },
+  {
    "id": "d56da9b6d1f9b120",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
    "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-12-10T02:19:22Z",
+   "published": "2026-12-10T03:49:39Z",
    "outlet": "Yahoo! Finance Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-22T04:28:09Z"
@@ -1751,6 +1762,17 @@
    "outlet": "AllSci",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T22:00:34Z"
+  },
+  {
+   "id": "8c0f534a4c0388ea",
+   "company": "Supernus",
+   "title": "0001356576-26-000050 | 8-K | iXBRL Viewer - Supernus Pharmaceuticals",
+   "summary": "0001356576-26-000050 | 8-K | iXBRL Viewer Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Ub0IweDRfcEpab0FYd2lPU29RMGhmRjdGR1AwTW1TU1ZRUnIzcG9HV2h4cE0zRTZBZU5BczFrQkloaHpRWUlfdU4wWWJBSWZ5QjVpSDFNTWVtcTQ?oc=5",
+   "published": "2026-12-09T16:59:09Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-10T04:15:26Z"
   },
   {
    "id": "a08c661705d5579f",
@@ -2677,6 +2699,17 @@
    "first_seen": "2026-12-09T23:45:20Z"
   },
   {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-08T04:06:34Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
+  },
+  {
    "id": "fa0850e650c64383",
    "company": "BioVie",
    "title": "BioVie (BIVI) Stock Chart & Technical Analysis - Stock Titan",
@@ -2697,17 +2730,6 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T20:29:10Z"
-  },
-  {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-08T03:02:46Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "a6fefa273f6e2bd7",
@@ -16695,7 +16717,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -24886,17 +24908,6 @@
    "first_seen": null
   },
   {
-   "id": "3439e394fc186c23",
-   "company": "Supernus",
-   "title": "SEC Filings - Supernus Pharmaceuticals",
-   "summary": "SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQVFlJYnpBLVBuQnp0QWxpYWxWYWZlYWduYlVSNVlSRHE1cEpycXk3bnNDYzkxRk1ZLUExMTNLMGt3TW5hcndjSmVYS1ZodGh4Y3YwZmoyTFJSUzdxeEdmaU04OWQzYmtISGZsNU1NOVZTSW1QLTVQZFI4bFUyb1c3VXVaQUNMUmZ6SWtDMHFBNVJmS1hEVFBjakdRWFhuVUhLQnE2SW5tOWl3MlpnMHRfUlMxY05uWXVBTUswSVE0Qi1xN0dxcjE5ZEJhdE91c01Pa3kyZFpwLUZVRFRfQm5mVHoweUdlYkVoaXE3Q09FbWpCczZaRWE3N2lWeF9xSXhRV0ZSMjliLUtXcEtwQ1k2ZDRTeXcxZ3kzbVU5VDNJOG9ZbXN0Z0pHMHZLbF93Y1VrLVdybE9DZFRBNEJIdFkwcU84RFlycVRrWER1a205MA?oc=5",
-   "published": "2026-11-04T08:00:00Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "ec16f0597847b4e6",
    "company": "BioVie",
    "title": "Small cap wrap: Fox Tungsten, BioVie, Medicus Pharma, Graphene Manufacturing Group... - Proactive financial news",
@@ -25486,6 +25497,17 @@
    "summary": "Supernus Pharmaceuticals Legacy Events Supernus Pharmaceuticals",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BWG1hYzhkVktXSWFMcTlmNUZYVHNVN19ySnd2d0gtVnVMd1J5VUNDc0dZbXJjZnAwVU1oLWJsbTZ6bzF2MUZheUpUYnoxNHA0VXp0bVhwczNCYmhhYndfTTZRSElaZFk0NlEzMkdraw?oc=5",
    "published": "2026-11-03T08:10:20Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "3439e394fc186c23",
+   "company": "Supernus",
+   "title": "SEC Filings - Supernus Pharmaceuticals",
+   "summary": "SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPallSblVsOXJvUm11Nkw0THk2b0Z5OXZ5X085NThxNTZjYTlEYWZGaFVzeGlJcklaelREb1R1NDhDVVpIVUw2M2VtWTVoeFlIVW5MSlBYZXVKVGtmNnhDSGttU2RQMVJKRnFLSF9DZkFhd0lIdEpEb0FzUnFTdWVXUnZZVFdXaHlBNTZxOUJkVDJzUGhRT1UyaktIMEp3ZVdkRmtCelIxVVh3QVV2LVFPMDNzWE5tTDAwSTBwRXQ4SXBfZmlubFo3dTlNcDBYeVB1c2lJbnFSQTJPb0NqUXV3VnF6ZktaWTNBNFZ1YkY5NktET2lp?oc=5",
+   "published": "2026-11-03T08:00:00Z",
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
@@ -30892,17 +30914,6 @@
    "first_seen": null
   },
   {
-   "id": "665f112c18984b56",
-   "company": "Medtronic",
-   "title": "SenSight™ Directional Lead - Medtronic",
-   "summary": "SenSight™ Directional Lead Medtronic",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPc2d4ZFZ3emVZNVNrZzRwSXBnc25Mb1BLZlNBRXNLMWMycmplU2M3RmNDclBQd3MxaGx3OWNQNUNLSmp5bXF5NE94dDJhNnd1Y3BwS0trVF9hR19xVV9jT1BGbGQ3cVRyVi1SS3BZQlQwOS0xb05qXy14OUcyRW10M3hVZThIY21OVmFGczE2Zjc3bDJEc21YM0dULVlLckFzcjRPQVZuZDgydWVUM0dmZDdueGI2Nk81S2hDX2RHOHZoQjd1OUFnempNT3poS1RoYWlvSm1FZFdQa2hOMnBDZ3JGQUg?oc=5",
-   "published": "2026-10-17T13:40:47Z",
-   "outlet": "Medtronic",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "d41555379fc7af64",
    "company": "LB Pharmaceuticals",
    "title": "Our Pipeline - LB Pharmaceuticals",
@@ -31669,6 +31680,17 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGxBREozY1ZFdUExZHUySDMyaktFVjFkZTlDSmsxanhSVXhaSGhtVlY4R3NzUFp5M1FuMFFPSnQzaUxHLUY4Tjgtck1yNFdNTnhlSmQ1bkVtOWR5blhuN1M2MFg0ZUtrQzMyNFZINmppR3JtN09JVE9tZWRHUmZERklCdUROYlZTdHo0TTg2NXRlTnF1Um5VanN5QWt0YzJob3c?oc=5",
    "published": "2026-10-14T07:00:00Z",
    "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "044611b3ea3c5d10",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "psilocin, patented, depression, psilocybin, addiction, PTSD, - ACCESS Newswire",
+   "summary": "psilocin, patented, depression, psilocybin, addiction, PTSD, ACCESS Newswire",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTjFKTjRhYmRicWFRZnNxZlZJVWxIQUEtR2hQUzduaXdxUE9XcmtBdmd0MHN2bXgtZHMyWHk2aDE1XzNtcG9vZ0daaG56OF9zSzg4dURHOEctMGExOUpVUGlYZ09PQzJMZ3FfZnRlZkJSRlpLTjZoNTBFZFFLY2VVY3F6TVlFSG5vU2RlbUNZSmVFeGtJd0lWekxyUEVCdGswSmlEdmRsTEpQRXllbFBtdGg1U2FIV01mTlBEQlk2VENpcnNDR2tLbHUxQ1dESXFoSF95MWgtaTRuMlN4UE45aVVHdEQ?oc=5",
+   "published": "2026-10-14T07:00:00Z",
+   "outlet": "ACCESS Newswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -52452,6 +52474,17 @@
    "first_seen": null
   },
   {
+   "id": "fce751edce6c9c04",
+   "company": "Gain Therapeutics",
+   "title": "GAIN THERAPEUTICS - Gain Therapeutics",
+   "summary": "GAIN THERAPEUTICS Gain Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeXhMc2lJaXMxNWM2TmR1UW1Femd5SkgtR0lOMWtqNk9YRlRpZzhnbXY2OWV5bElXVDFDajVuSXNuTHUyVG11Qm5xSDZXWXE4bFFMc0FSM2RXeGlxTzVWaWxHVmVRNVZ4TDBaejRTMGFfY0txTW1UZXBfNE1zOGtNaVgxV1ZmTGJ4c2Q0Xzhjc3FzdWM?oc=5",
+   "published": "2026-06-11T23:49:23Z",
+   "outlet": "Gain Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "4bcb6bcb6d085707",
    "company": "AC Immune",
    "title": "AC Immune to Receive Research Grant from Goradia Family for Development of ACI-7104 in Parkinson’s Disease - AC Immune SA",
@@ -60053,6 +60086,17 @@
    "first_seen": null
   },
   {
+   "id": "665f112c18984b56",
+   "company": "Medtronic",
+   "title": "SenSight™ Directional Lead - Medtronic",
+   "summary": "SenSight™ Directional Lead Medtronic",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNM2VNVVF4X2dSa2w1MmpPbU1Bd2ZMV3NDVkFZQlEtQUpQLW9qVHhOSkFlTmxVbzU2TGV3bHRSQUZrZHJmWkV3ZThuQU9wRFJwbGxKX0syZVE2eURteEhtUE9SS0tGc256M0N0T0k2UmtIUEczWnFfM3NSVUk3N0tzNEN6VFNSTGxpX0ZOcURxbVBMcEVXdzM1SHdjMHdMaldJOXp0aU4wRFh1WVFPcVpOSmtOal9ySktReExMY3I4SVdtal9IRHlacnNadGd6VU1YenNIQUxKRXNOZ2NqZnJibXNuYVY?oc=5",
+   "published": "2026-04-13T00:47:50Z",
+   "outlet": "Medtronic",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "9e4bb750ee4cb278",
    "company": "Neumora Therapeutics",
    "title": "Neumora Therapeutics (NMRA) Is Among the Best Penny Stocks Set to Explode - Yahoo Finance",
@@ -63471,17 +63515,6 @@
    "published": "2026-03-09T07:00:00Z",
    "outlet": "newswire.com",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "fce751edce6c9c04",
-   "company": "Gain Therapeutics",
-   "title": "GAIN THERAPEUTICS - Gain Therapeutics",
-   "summary": "GAIN THERAPEUTICS Gain Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHI1SEN6VFNXV3gtZERTRWpMS1A1b3JCNDhjbkJZeUJUMm1pdTF5WEVyRWl1SnlSQjJ3N3hScU9EcEpjNWlJbjFqdmRNcXBTNk1zbHQtdklNYkwxc183SFVoQ3lGTEZwOGN6eVVFMi1LREVnbjZOazd3b2JoOWxHR0UwYzBqZDZsWlBFRmY5OVVFc1lG?oc=5",
-   "published": "2026-03-09T06:23:56Z",
-   "outlet": "Gain Therapeutics",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
