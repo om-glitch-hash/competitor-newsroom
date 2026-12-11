@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:15:17Z",
+ "updated": "2026-12-11T21:30:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1753,17 +1753,6 @@
    "first_seen": "2026-12-10T23:45:19Z"
   },
   {
-   "id": "0bf211bef8e08bfc",
-   "company": "AC Immune",
-   "title": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio - AC Immune SA",
-   "summary": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio AC Immune SA",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaVGJPZmNkNmY2WUh4RllQX2RiZDE2MmlfOHFjdVZZRWN1Z1FYbEFPcXdvVTlwN1B3cXVHbm1rZEpEdHVrNnNkaGg2TlZtbXBVcTlVZ0FEelRfRk5wSldjakpfUy1Ld0hlMVFlOUVzQmIzRmJ3YWFkNk5BT0ZWUQ?oc=5",
-   "published": "2026-12-10T21:34:44Z",
-   "outlet": "AC Immune SA",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-11T10:45:19Z"
-  },
-  {
    "id": "7d3dc9adbf6c0c10",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda rejects Bausch Health's $7 per-share takeover offer - grafa.com",
@@ -2323,6 +2312,17 @@
    "outlet": "PR Newswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T14:00:33Z"
+  },
+  {
+   "id": "0bf211bef8e08bfc",
+   "company": "AC Immune",
+   "title": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio - AC Immune SA",
+   "summary": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio AC Immune SA",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0lWSFVXQkdSNEJQeFF4bHo5cThfRnh1dVdNbHhJOGQ4UEt0RFdvMFB1YXdwdW05a2x2d05QU3hJMUJHN3Y2dDRGMTdPRVpRbjl5RDIwQzkyWU1KUnl4c0tMMXQ0TFhCZUp3OXloV01wdllrbC1Rd2VXNUNyLWFqVDJSczFwaFY0UFZsRUlEN3VLNFE0cXBRM3ZpT1dFTXEtbUQ2VEJCWmpELVJ6V3ptMHRSbVZPTHFCLTBkQTFSUDE?oc=5",
+   "published": "2026-12-10T12:30:53Z",
+   "outlet": "AC Immune SA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-11T10:45:19Z"
   },
   {
    "id": "e2a2507e31cf6e4b",
@@ -9611,7 +9611,7 @@
    "company": "MapLight Therapeutics",
    "title": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... - Quantisnow",
    "summary": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmtiSHNSMDNJUlBvWnRnckNISFd4S3lHZ3FiT3Z3aGIzXzZDbVBqNmFORm1TY19wN3JDRG9Ycmc1bU4zU0lZZEczVVpGaDloR2VybXl1em9vVmU3NElFWlRob3h3NmYtdTZSVnZ5TWNyZnVtbnlid1FndlpEc1BUV2JlSF9VaUgwajVIci1LcWdKdFItVHNKT21ucHpiamdHR3Z5NmlwY1FNUU56bXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FoVkFZYUd5Skxjem5wbE42ZjBEbi1UZ0xFTjJWRUpNOW1IOUJWSlRVNGd3Sks0SDFQSzN6Y2lHN3hIc2hCVkFKMGlhN01aYUVla1BpdjdIX0REUWlhT1dNMGFKWERtMnQ0ZWlnQWZwX2s3aURLTE8zRXNFT1kyQjFEcFBkWTM0cVNXN1RtSk0xSkR0MXQ5dGVNeW1vbWYyTzB1TWNMS2o?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
@@ -11257,17 +11257,6 @@
    "first_seen": null
   },
   {
-   "id": "02c9dd56b4db4966",
-   "company": "Gain Therapeutics",
-   "title": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration - Gain Therapeutics",
-   "summary": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration Gain Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOeE44Rndfd1FsbE5fVVk0YVNKNGlnZW1kb2JqcXNHM0pLc2F2bUI5RTBfVzFFc0VYNE11UjB6c05LNTdDa1o0ZE5MejNKMW1zQjhzRjhna21xaTFVUHBuZlFNMVZLeTBtUFExR0FneTJzeW5DQ3U2RG42N1Y2clBJQUNRZGhFSWFyc1lKV1ZkRzN0RWd1TXlFNU5MelBKVl91S2pteDNvQ2t0akYyT0V4LXlxNGRtZjQ3WWJWa3M3OGlGWEpvTWtWbV9wRk9aMjBaaVBxUnlsRGZTdEw2eWtRRkFTTmgta2lSVEFnOTFWTUE4UnhuNWV2MkJxY3E0dVB0U3RFdEpkY3FMdlNwMEZLeVl4Z3FHTUQwdXkzZEhOa2RIbXFsSm9SZ3g5alFiMlhnaHA4S1dJYTRCTW1NdHdnQUdFQzh6M3V2dnprbnZjaV85eUhQSXhZTW1Qa01fV2k4NEl1UXJEVjVJeVVfdlE?oc=5",
-   "published": "2026-11-10T08:00:00Z",
-   "outlet": "Gain Therapeutics",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "524ef39b0bbeae5f",
    "company": "Xenon Pharmaceuticals",
    "title": "Form 8-K for Xenon Pharmaceuticals INC filed 11/09/2026 - Xenon Pharmaceuticals",
@@ -12133,6 +12122,17 @@
    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lOXVZX3h2X0tLeGFTd0l3bWZuNWE1d0dHUm5aRk1NdmotdDRrbFNiMW9Id3FpVWxjTDVKQlFMUmUyVlJZWFZkMHg0Y2lJQUxCR3JRVkkzb2ZncjIyS0NVekE3UzdBYWJfd291Mw?oc=5",
    "published": "2026-11-06T08:00:00Z",
    "outlet": "StreetInsider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "b6063fa60e72b552",
+   "company": "BioVie",
+   "title": "BioVie Inc. Announces Pricing of $4.74 Million Registered Direct Offering and Concurrent Private Placement - Nasdaq",
+   "summary": "BioVie Inc. Announces Pricing of $4.74 Million Registered Direct Offering and Concurrent Private Placement Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmpmWGNyZXNoLVB5bmRiRElkcVkwTExGSV9ITmhvTUkxQmJEdzhVcUlzZXZMblR0S0lQWkdUb0hEbzhzRWpPSVFVcnd1UE9RUG5hRl9WR1lJTElPb25ITzVheVNFVjJaZmVuTmRIY05qVFczeEtwNzBvdWRrUFpQSWZwZFR2UU1LSXRjbkl0WHNQNUk4N1VZcjB5U3J4a3JoYWFMTTZDY0wwa2Etb3o4RTI5UzVDbnIyUlhNelAxcw?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -17996,6 +17996,17 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53Z1hnUUJVX1JoR3VTRFpiODZUOWF4V0hGSUVQUVVuTlAxT0gxRU4xSXVoNWRzaHA0T3FnWHhlcFBTRlk3TjBBR3lpTWdadW9HUG1kOTFKVlY4OGVQeUpJYjZZeU5WMlhJYWtFM3AxZm01QXNzTEVB?oc=5",
    "published": "2026-10-01T18:07:40Z",
    "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "02c9dd56b4db4966",
+   "company": "Gain Therapeutics",
+   "title": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration - Gain Therapeutics",
+   "summary": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration Gain Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOeE44Rndfd1FsbE5fVVk0YVNKNGlnZW1kb2JqcXNHM0pLc2F2bUI5RTBfVzFFc0VYNE11UjB6c05LNTdDa1o0ZE5MejNKMW1zQjhzRjhna21xaTFVUHBuZlFNMVZLeTBtUFExR0FneTJzeW5DQ3U2RG42N1Y2clBJQUNRZGhFSWFyc1lKV1ZkRzN0RWd1TXlFNU5MelBKVl91S2pteDNvQ2t0akYyT0V4LXlxNGRtZjQ3WWJWa3M3OGlGWEpvTWtWbV9wRk9aMjBaaVBxUnlsRGZTdEw2eWtRRkFTTmgta2lSVEFnOTFWTUE4UnhuNWV2MkJxY3E0dVB0U3RFdEpkY3FMdlNwMEZLeVl4Z3FHTUQwdXkzZEhOa2RIbXFsSm9SZ3g5alFiMlhnaHA4S1dJYTRCTW1NdHdnQUdFQzh6M3V2dnprbnZjaV85eUhQSXhZTW1Qa01fV2k4NEl1UXJEVjVJeVVfdlE?oc=5",
+   "published": "2026-10-01T14:28:28Z",
+   "outlet": "Gain Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -26203,17 +26214,6 @@
    "published": "2026-07-24T07:00:00Z",
    "outlet": "Sleep Review",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "24842ab76f03bac2",
-   "company": "Roche",
-   "title": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm - Roche",
-   "summary": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm Roche",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14Q2ZDMlZTay1MRzA4MlZRMEtwU2hTbk5Bbk9oZ3ltaEVlZGREMnE2NTJ4akFiY0hZS2tTWmN3TVdjX3FMMks2MzdsM2t0aFpzU3VBS2ZvQjhRNm1WTHBoMGJLN2tNazJhWEI1SjlR?oc=5",
-   "published": "2026-07-23T09:38:46Z",
-   "outlet": "Roche",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -41251,6 +41251,17 @@
    "published": "2026-01-30T08:00:00Z",
    "outlet": "Yahoo Health",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "24842ab76f03bac2",
+   "company": "Roche",
+   "title": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm - Roche",
+   "summary": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm Roche",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0SEl0WWpXbEdtbnZ5R2JpVnBXNHNqOVFnaVA1ajNNWGZjaWNnZ04xcFRReFc1WUhrOFhCbWQ3RHU0YWFGcEwzak5Zd2xsUnUzQ19qZTliT1o0OEQyRWJGSUtvZnF3N0M3RzdoTWJn?oc=5",
+   "published": "2026-01-29T10:15:29Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
