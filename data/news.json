@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:15:19Z",
+ "updated": "2026-12-11T11:30:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "94105a5c81fae9a9",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda soars on news of takeover bid from Bausch Health - The Pharma Letter",
+   "summary": "Vanda soars on news of takeover bid from Bausch Health The Pharma Letter",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSFRMamR5dDYyMVJic3RfMzlOWEJyYnJiNmNBNDRRdldWc2ZDZ2ZiTllwNVRjMXB2S0phWDNZbllPNFI0cG9VVTNjNzA1N2p3bXU5MjN5dmtwbDV5TkVoSnhMSk5jNUZZeG83eHJaOXN2R1d2aVIyczM0X2ZtdU0tdFE1QVpIVGhFb081QWhFRmczZ3VIZ0NLel8xTVpJX1E?oc=5",
+   "published": "2026-12-11T09:34:16Z",
+   "outlet": "The Pharma Letter",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
    "id": "d56da9b6d1f9b120",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -1685,6 +1696,17 @@
    "outlet": "Kalkine",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T10:00:25Z"
+  },
+  {
+   "id": "ce55a642fca46313",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals Inc (VNDA) Share Price Today, Live Chart and News - TechGraph",
+   "summary": "Vanda Pharmaceuticals Inc (VNDA) Share Price Today, Live Chart and News TechGraph",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9EWTVqbXRyZ2hfSkc3RUpZMDZpV0hVb2hJR0lnNWpwM1BXOGxlVjZWa3JySmctZ1hPQjI4ZlpKWmlxYm1pUTBFTGJSWGZlWEN1VXRLVDNRTy0?oc=5",
+   "published": "2026-12-11T06:06:10Z",
+   "outlet": "TechGraph",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T11:30:23Z"
   },
   {
    "id": "aaa765b53eea0367",
@@ -1720,6 +1742,17 @@
    "first_seen": "2026-12-10T23:45:19Z"
   },
   {
+   "id": "7d3dc9adbf6c0c10",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda rejects Bausch Health's $7 per-share takeover offer - grafa.com",
+   "summary": "Vanda rejects Bausch Health's $7 per-share takeover offer grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOExrdjZyZWZtX3piYk9qcFZZQzBwTTJkQkVpaUxrX2NRdGRiQ1EtWTc3Y0ZjNEkyQnQ1bTdueXBOSUdWS2tVTmd0TEU4a0J1Y3NxU3JzeGxzSFZPMUJyMVlnVlhBS1RLWnNTZ0FhWlB0R2htN2pLZ2lNU1BVN29aZVZKLUczODkzSzFiVTBqNHFxaExHMjB1ZHRZd08wSVRhVTUxdC0yQ05QSUE?oc=5",
+   "published": "2026-12-10T21:31:00Z",
+   "outlet": "grafa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:45:19Z"
+  },
+  {
    "id": "a384ea4c65f64f1a",
    "company": "Novartis",
    "title": "Associate Director, AI Product Owner - Novartis",
@@ -1740,17 +1773,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-11T06:00:26Z"
-  },
-  {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-10T19:44:04Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "29c6d4d117eae303",
@@ -1797,6 +1819,28 @@
    "first_seen": "2026-11-20T00:26:37Z"
   },
   {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-10T19:19:31Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
+  },
+  {
+   "id": "c96a2b7755181601",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Bausch Health offers $7 a share in cash for Vanda Pharmaceuticals - MLQ.ai",
+   "summary": "Bausch Health offers $7 a share in cash for Vanda Pharmaceuticals MLQ.ai",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUVhVdW5pUFhWcDhLdER4bVZGMHc2NnBFWnF2ZURkSmR2Z0JtRnZwX1MzM2VFRnFSX3VTU1B4T0hrWUV4U1FtTlQ5YnUyY1Q2Y3Fmb25LQWV0cFd0Q0t0QVFlWnVianFzOWxRNEFKai1RWE5BV004SlIyQTBidHh4b1N0SDZ3OGlCOUNiakpB?oc=5",
+   "published": "2026-12-10T19:12:28Z",
+   "outlet": "MLQ.ai",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
    "id": "dcb4bd79380517e2",
    "company": "BioVie",
    "title": "BioVie outlines Phase 3 clinical trial plans for 2027 - Proactive financial news",
@@ -1828,6 +1872,17 @@
    "outlet": "kalkine.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T21:15:23Z"
+  },
+  {
+   "id": "3cea7349d56c6577",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Top 3 Deal and Divestiture Movers in Thursday Trading: Vanda Pharmaceuticals (NASDAQ:VNDA), American Bitcoin (NASDAQ:ABTC), BWX Technologies (NYSE:BWXT), Which Deal Matters Most? - kalkine.com",
+   "summary": "Top 3 Deal and Divestiture Movers in Thursday Trading: Vanda Pharmaceuticals (NASDAQ:VNDA), American Bitcoin (NASDAQ:ABTC), BWX Technologies (NYSE:BWXT), Which Deal Matters Most? kalkine.com",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPQ1BtZjh1aFd1Y3JsTTFaMnBGbE9Kb0xFUy0wc0JRMVpjNjh3TXVYd0dpLU5FYjMtSFdWOTFpZ3VUa243LTM2QW9RTXRnc1ZwblRRdV8zRjlOMkFhZ0RnUlpBdlhkcGlOR0J6cy1POUlFVHpBVGhkNGFlQmRtb3Z2MFZQTDF0VFotaVhKNzhseXhFWlBpSThyT1FOQURNQWwwWDhZdlVZbWFKQ05lTGMtSXdaa3U3OTdNZ0RfckJPeE1yMkdjRVZzVEU0bnBTOF9YMVpIMGxGeXpSZFFlbDQtVTdoS2tpN1IycWVGek9DTjB6MzlyVXRseURtbHFyWFpCcXBlX09BWF9kN2lXS3BUeVRKbFFoNkxLS3BfaU8tTEpEX1NRRnhRNFdsaGJSeUZXX2pqUFpaSHVBUHR5cUJOWmp3aEFvZw?oc=5",
+   "published": "2026-12-10T18:16:00Z",
+   "outlet": "kalkine.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T11:30:23Z"
   },
   {
    "id": "a20231935559bdea",
@@ -1929,6 +1984,17 @@
    "first_seen": "2026-12-10T17:30:32Z"
   },
   {
+   "id": "be290174c1425040",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals rejects Bausch Health's US$7‑a‑share proposal and adopts rights plan - Mugglehead Investment Magazine",
+   "summary": "Vanda Pharmaceuticals rejects Bausch Health's US$7‑a‑share proposal and adopts rights plan Mugglehead Investment Magazine",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkxjRE1USWV4eXJEc0dPY3NYQTR4NUdaZzJXb1pZdEtFNTZOVnd1eHFUSVA3azMybGl3dmlfczlIUzFsRGxqbXZWLWQ5cG14dXk0bDVRX0x2ZXVlWDRJTTVacWl1eHEyOWdQVUNQZXRDazA0LUh1bWJvR01VcVBjbEJKam9XR0FJdnNMcHBwZWtIdw?oc=5",
+   "published": "2026-12-10T17:04:45Z",
+   "outlet": "Mugglehead Investment Magazine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
    "id": "4ef876052b26a783",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda Pharmaceuticals Rejects Bausch’s Buyout Deal Ahead Of FDA Decision On Skin Disease Drug - Yahoo Finance",
@@ -1938,6 +2004,17 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T18:30:37Z"
+  },
+  {
+   "id": "a05118e80f5c6650",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals rejects Bausch Health's $7-per-share buyout bid - StreetInsider",
+   "summary": "Vanda Pharmaceuticals rejects Bausch Health's $7-per-share buyout bid StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUlFuSGs5a2VBTHl4M1RpakM1WDhNb0swWGhXa2ltVVNpaGt2V0lDUkQyalEzWFVQMW1aVDdQb0F1OTQzSWZmcTNyTnZsTzlxb1h3WlRyM0VGeGtjMlJ3a3hwZ0YwbHlONmxzbDc2OWlMMTNHdDZpWXQ5S0EyY2hfeFZLdXZqX0VjeXhxN19zY2p6Tkh0bndNdkpUUVBXNXRMN0dtS0JBVHBMZXlFNURaY2RsWFVNTFFVcWVjSTEzZURlZWV1NUtwZw?oc=5",
+   "published": "2026-12-10T16:54:06Z",
+   "outlet": "StreetInsider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:00:26Z"
   },
   {
    "id": "f65f744aefffa25e",
@@ -1987,23 +2064,12 @@
    "id": "f08565a858077bcf",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan - WSJ",
-   "summary": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan WSJ",
+   "summary": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan WSJ Bausch Health Is Said to Make Hostile Vanda Bid at 64% Premium Bloomberg.com Bausch Health Announces Proposal to Acquire Vanda Pharmaceuticals for $7.00 Per Share in an All-Cash Transaction Yahoo Finance Vanda rejects Bausch Health takeover b…",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
    "published": "2026-12-10T16:43:00Z",
    "outlet": "WSJ",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T17:15:19Z"
-  },
-  {
-   "id": "7d3dc9adbf6c0c10",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda rejects Bausch Health's $7 per-share takeover offer - grafa.com",
-   "summary": "Vanda rejects Bausch Health's $7 per-share takeover offer grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGxQbTBScmNJRFJaWmd6X3AxSHNoSEt0VDQ1VU54TGZXdFNackIybWhkN0x4bndpeWdCamMyOVJtOGVCSUdKbnpDS0I2NXFlbDFfSUpkMG9yMWVnTnlMVy1Cb2ZOOTVQLS1LZDVEY0JHQktRZjY1UThhWm9zVHpDamp1dUF1VnUyNFZUMVQ0WTNFa1VrME1HNnFmY1QxVDFvaFZqdXVqNA?oc=5",
-   "published": "2026-12-10T16:39:52Z",
-   "outlet": "grafa.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T16:45:19Z"
   },
   {
    "id": "e21daa72ea78d1f2",
@@ -2037,6 +2103,17 @@
    "outlet": "Seeking Alpha",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T14:15:31Z"
+  },
+  {
+   "id": "44b6f0a5cd85d25c",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals jumps after hostile bid from Bausch Health (update) - TradingView",
+   "summary": "Vanda Pharmaceuticals jumps after hostile bid from Bausch Health (update) TradingView",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFVKM3pqTTc3aXhpWmgwN1B5NE1remdDYjdHdW9YekhFTlB2U1dPUXFDVzl2d0g0dVBkZnk1TzdiaWlhNFpUamdXYnZCaDEzZjFmVVpfYjhVazZ2RkltcV9KM0w1cVhGaVZmQWdsM2lid0hKcktkdlhPUjR0azNtZTZ0YnBVTmdQLWJqd3pCbHJtZ1oyN240c0pFc0owUWY0LUdlZV80ZlE2cmpnbUxnU0RYN1ZhSEU2dTZYZ2NxeG1zUkc2T0hTVDF1R3dYN1k?oc=5",
+   "published": "2026-12-10T16:26:04Z",
+   "outlet": "TradingView",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T11:30:23Z"
   },
   {
    "id": "cc6302eacff22dd7",
@@ -2109,22 +2186,11 @@
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda Pharmaceuticals rejects acquisition proposal from Bausch Health - TipRanks",
    "summary": "Vanda Pharmaceuticals rejects acquisition proposal from Bausch Health TipRanks",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUWIzMHpjZVNNWEc1M0ZOaHNVdTJGVVMtLXV3RnFXdGQ1bnlLVXVjcl80QWlMWElRWE50MzkyeUlMXzV6cHM5TTdxQ3pvU2RHdFRxcFhtXzdmVWZhWEk1V2ZDXzRyS0J3RTRMdF9aR3o5X3g1SG9IMUZuTmpUaTZuS2FZT1BQY1RCUGJWbW9CS3Q2RTBldm5yWTBsaUd0NjM0ZTVkcERESXBHTDJGdHJpNkdEd2FTM0RNNW8wdF9oWTR3ZGt5X2pyRlVJUDdlVG8yMWx0b1p6QkRlUVQ0NGlWajNLb3QtVEp4d2pXRi11MnlzbEp0N2lpU3dn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNX2ZaM1dsejZCVTZoT1MtSGYzdUotcUpzdE10NG1Pckw2RDZ3SThCSHFLc25yRWV2U3pYWUxjMEZ3NUdmQm9aSTBmTHByblNhSmVibUFZcVktVkZ0NDI3ckExSldNMk0wcXBVM2pIaWI1akRRcXkwRFkzMDExQU9mUGFTeFV4YzdQcERaMUU1clp4YWR0WDBJcUFWNkZjYXpZVWN6ZE54X3lra3VyTlNRZmo3U1JvR194T2lJ?oc=5",
    "published": "2026-12-10T15:55:31Z",
    "outlet": "TipRanks",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T21:00:35Z"
-  },
-  {
-   "id": "a05118e80f5c6650",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals rejects Bausch Health's $7-per-share buyout bid - StreetInsider",
-   "summary": "Vanda Pharmaceuticals rejects Bausch Health's $7-per-share buyout bid StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUlFuSGs5a2VBTHl4M1RpakM1WDhNb0swWGhXa2ltVVNpaGt2V0lDUkQyalEzWFVQMW1aVDdQb0F1OTQzSWZmcTNyTnZsTzlxb1h3WlRyM0VGeGtjMlJ3a3hwZ0YwbHlONmxzbDc2OWlMMTNHdDZpWXQ5S0EyY2hfeFZLdXZqX0VjeXhxN19zY2p6Tkh0bndNdkpUUVBXNXRMN0dtS0JBVHBMZXlFNURaY2RsWFVNTFFVcWVjSTEzZURlZWV1NUtwZw?oc=5",
-   "published": "2026-12-10T15:54:27Z",
-   "outlet": "StreetInsider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T16:00:26Z"
   },
   {
    "id": "880fd2389ecbd8ab",
@@ -2147,6 +2213,17 @@
    "outlet": "Morningstar",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T16:45:19Z"
+  },
+  {
+   "id": "8a0701b2fe442351",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Bausch Health makes takeover bid for drugmaker Vanda - SRN News",
+   "summary": "Bausch Health makes takeover bid for drugmaker Vanda SRN News",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTzFCaEFUT1g4Vk1aWHcxVVJmLXNSTkdDd0dUUXFyQUx1UHFxX09yWWFJcnExQmtNYmpvbGdndUlmaWFNSThQT2lTbkt4NHpmQmpnbWVFTUhjaEhKXzlwVXdldnZuWVctU2FxcVhLV0pYV3JoRTdPeVB2UDREeXJ6VDZUeEQ1QQ?oc=5",
+   "published": "2026-12-10T15:50:25Z",
+   "outlet": "SRN News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T11:30:23Z"
   },
   {
    "id": "37461134b8ec7378",
@@ -2246,6 +2323,17 @@
    "outlet": "Pharmaceutical Executive",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T15:00:27Z"
+  },
+  {
+   "id": "15119b2412315629",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Roundup: Bristol Myers Squibb Acquires Halia Therapeutics, Bausch Health Submits Bid to Acquire Vanda Pharmaceuticals - PharmExec.com",
+   "summary": "Roundup: Bristol Myers Squibb Acquires Halia Therapeutics, Bausch Health Submits Bid to Acquire Vanda Pharmaceuticals PharmExec.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNM2xSVWhXOURsX1JYeUE5Smk4OEVxMHdPbkZNdE9KQ1V1a2kzME00UDlqMy1jY2NnQ0ZHTTJQX1luOTNjMTJQY3UzM0NoODdhZXE2UFp5YmcteVlJMnpyNGJtdFduSXFLOUlMZHRhZUxzc2xYR3FTbXFpOUNKNEhsMVUyanp0TDNwLTZoZGY2MVNjVFRrYldyQUc4Q2lmazlSWXE2ZDQ3TkRMY0dEMjd2bUE0NDRDWFlfYlIwMWxqT0FvdW1kVGd3?oc=5",
+   "published": "2026-12-10T14:43:05Z",
+   "outlet": "PharmExec.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T11:30:23Z"
   },
   {
    "id": "88fa16c62ff65cad",
@@ -2589,6 +2677,17 @@
    "first_seen": "2026-12-10T13:15:23Z"
   },
   {
+   "id": "ecd52f6956f48012",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda rejects Bausch Health takeover bid, adopts poison pill - Hilton Head Island Packet",
+   "summary": "Vanda rejects Bausch Health takeover bid, adopts poison pill Hilton Head Island Packet",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9lRGRxMWxvVmhOTFozYVRrYWw1MDhoQ2k4WjQ5Q3ZlVzdJZnZJYnY4V1hBbTNrX0JqU0t1YUwzWjZSMEZFc1l5dERHd0JTalZhdnBvMGlwdzVIeEl3dHhqTXJqUUcwYTN3SnhvYWk1TEtodw?oc=5",
+   "published": "2026-12-10T13:09:00Z",
+   "outlet": "Hilton Head Island Packet",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
    "id": "ae81e7efdb9b2626",
    "company": "Neumora Therapeutics",
    "title": "Neumora raises $30M, cuts 66% of staff to focus on NLRP3 drug - Investing.com Canada",
@@ -2631,6 +2730,17 @@
    "outlet": "Investing.com UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T13:30:27Z"
+  },
+  {
+   "id": "19549043757530ff",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Bausch Health proposes to acquire Vanda Pharmaceuticals for $7.00 per share cash - TipRanks",
+   "summary": "Bausch Health proposes to acquire Vanda Pharmaceuticals for $7.00 per share cash TipRanks",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ21QQktMeTVOYzNkZ3paV0ptUHJKZGNPdzRJYVE5STdJaE0zZU53ZUxUNEpsbTNCSTZQSlRXbGlRT09fd3RUN3pfT2psOXk3MURiZk1TTmthaDVwaVhWYWRWcHY2WVpDNWd6aHo3TzU4X0Q3b2dfM2dLa29UVEhrZzFUNVcxbmJtLS0zQngtcTg3N2psOGVjRGFWVVlGVHRuLVQyV0FLVEpjaGEtSjc2YXpLZ2lPS2E4cTBsblBzOXBjQmQyWnRFcw?oc=5",
+   "published": "2026-12-10T13:05:55Z",
+   "outlet": "TipRanks",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T11:30:23Z"
   },
   {
    "id": "bada897b3963af62",
@@ -4195,6 +4305,17 @@
    "first_seen": null
   },
   {
+   "id": "dba55f65da807efc",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals Stock Price Forecast. Should You Buy VNDA? - StockInvest.us",
+   "summary": "Vanda Pharmaceuticals Stock Price Forecast. Should You Buy VNDA? StockInvest.us",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQVlJkZUpnYlVlRkV3YnJZTUJKdGtrZVBvTWJpSFU5a2VYbmFmNXhGUXhRbEJ2R2NvMFk2LWNJRk9QQ0gzQ2NLbA?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "outlet": "StockInvest.us",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "adaa80a621fe441a",
    "company": "Alterity Therapeutics",
    "title": "Alterity Therapeutics Limited (ASX:ATH) Opens a New Chapter Through an ownership disclosure - Kalkine Media",
@@ -5064,17 +5185,6 @@
    "first_seen": "2026-11-28T19:12:14Z"
   },
   {
-   "id": "dba55f65da807efc",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals Stock Price Forecast. Should You Buy VNDA? - StockInvest.us",
-   "summary": "Vanda Pharmaceuticals Stock Price Forecast. Should You Buy VNDA? StockInvest.us",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQVlJkZUpnYlVlRkV3YnJZTUJKdGtrZVBvTWJpSFU5a2VYbmFmNXhGUXhRbEJ2R2NvMFk2LWNJRk9QQ0gzQ2NLbA?oc=5",
-   "published": "2026-12-07T08:00:00Z",
-   "outlet": "StockInvest.us",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "07b9f1397da4b75b",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma Inc (R7E0.HA) Options Chain - Yahoo Finance - Yahoo! Finance Canada",
@@ -5669,17 +5779,6 @@
    "first_seen": "2026-12-08T04:30:21Z"
   },
   {
-   "id": "e83a12a1079e9d2e",
-   "company": "Novartis",
-   "title": "Therapeutic Area Representative (Neuroscience) - Novartis",
-   "summary": "Therapeutic Area Representative (Neuroscience) Novartis",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUE1MUGZGOFI1S3hGNEFIWWp4T0JpMFBTWnZGYzk4dVloWjF1WnhINTcycHBTNndrN2FZNWhQTkhlQWZESVZTalZ3ZkRDVXBIY2o4MzQxWXh4Ujh0cjhaaURnVHNnTnJwY0Z6STg5cjNVVk5VNkIwakF1SFJSTVNNUHUzaHFldnJMV3lMQkl5VGQ5eTBuN3ZXbVVEbjFWNDhjT2R2NldmR0NxUFVOdTl1UzRDeWFpR2JsMGZWSk95TQ?oc=5",
-   "published": "2026-12-05T10:38:34Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-03T19:15:33Z"
-  },
-  {
    "id": "1b5a932b92a7b138",
    "company": "Annovis Bio",
    "title": "Pharma Co. Publishes Parkinson's Data, Faces Further Funding Concerns - Streetwise Reports",
@@ -5821,6 +5920,17 @@
    "outlet": "Investing.com UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-05T16:06:03Z"
+  },
+  {
+   "id": "e83a12a1079e9d2e",
+   "company": "Novartis",
+   "title": "Therapeutic Area Representative (Neuroscience) - Novartis",
+   "summary": "Therapeutic Area Representative (Neuroscience) Novartis",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa05OSWNyRzVjaUxpbTFNbDE3ckNGUFdmLVdSWGxhdHFyRWdUT2xOVktCYnFIU0pubnBSUVg0cEYzZUE1ajJxMnZvQzgxdWE5Y292SzJsaGdGQkxsQXJ6S01iNkVORzBKbFAtVTJmZHU0eW1VYW1oVHRFdEswOFBMalNvX2ZiUmhXT3dtajkyd2RpZmthSm1mLUk2RDB0cUJCODlUNXUwTklULTRWcTJESHZ0Uy1sY2hkS2R3N0Vicw?oc=5",
+   "published": "2026-12-05T02:55:18Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T19:15:33Z"
   },
   {
    "id": "a33144fe18eccbaa",
@@ -18356,7 +18466,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -69308,7 +69418,7 @@
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Lilly acquires inflammatory firm Ventyx Biosciences for $1.2bn deal | News - European Pharmaceutical Review",
    "summary": "Lilly acquires inflammatory firm Ventyx Biosciences for $1.2bn deal | News European Pharmaceutical Review",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRm1SRGRtTTlDRi16THJXc1FnNURWQy1EMUM1dDNjX0paSExfM2FSZTUxNGhVQkstN243TkgzQXZXUmNXaW1sYVpzcXlYbjF6LVdyQ3VXOGZtQzJaNERPQjh2WTZCZjhwWURxNXdRTVA4TnZKMVBSLV9OODFkN1RnZnIzSHp5QlQ0aWJ4cU9nMGVZNnNUZWtCdmtfcTRhc3Q0QS1jOWwwZW1nTmNjUzF2ekxXTVo3c21oQkRwMmtNNEF4amVBSFR6S3Nn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1FQS19yVndZRGxrQmp4Y0RNNmRLNnBOMHRicXV2QWE0VWZmSDFVYUdZWl9IUkxNR3dLN293X2tEdUR5X085Q3JWa3E5VnUtVmRPWEd1YlA3d1lrSzR6UF9adU9HNUFZSXR6WXRnVmdDZTN4NGhRUC1ZT0lWQ3l2Q1hTMGRlYUxkY0pSS3NRVkQ4MFRpazFwZW5UNjZ6ZWdMbUdObTZidW5jdklROWZKMFQ3UkpBMXFzNDlpakRiZUZlU0RaeERVV1E5Yw?oc=5",
    "published": "2026-01-08T08:00:00Z",
    "outlet": "European Pharmaceutical Review",
    "method": "news search (no newsroom found)",
