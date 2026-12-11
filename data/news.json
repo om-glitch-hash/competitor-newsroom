@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:15:19Z",
+ "updated": "2026-12-11T15:17:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1775,6 +1775,17 @@
    "first_seen": "2026-12-10T23:45:19Z"
   },
   {
+   "id": "0bf211bef8e08bfc",
+   "company": "AC Immune",
+   "title": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio - AC Immune SA",
+   "summary": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio AC Immune SA",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaVGJPZmNkNmY2WUh4RllQX2RiZDE2MmlfOHFjdVZZRWN1Z1FYbEFPcXdvVTlwN1B3cXVHbm1rZEpEdHVrNnNkaGg2TlZtbXBVcTlVZ0FEelRfRk5wSldjakpfUy1Ld0hlMVFlOUVzQmIzRmJ3YWFkNk5BT0ZWUQ?oc=5",
+   "published": "2026-12-10T21:34:44Z",
+   "outlet": "AC Immune SA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-11T10:45:19Z"
+  },
+  {
    "id": "7d3dc9adbf6c0c10",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda rejects Bausch Health's $7 per-share takeover offer - grafa.com",
@@ -2895,17 +2906,6 @@
    "outlet": "Quiver Quantitative",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T13:00:33Z"
-  },
-  {
-   "id": "0bf211bef8e08bfc",
-   "company": "AC Immune",
-   "title": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio - AC Immune SA",
-   "summary": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio AC Immune SA",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0lWSFVXQkdSNEJQeFF4bHo5cThfRnh1dVdNbHhJOGQ4UEt0RFdvMFB1YXdwdW05a2x2d05QU3hJMUJHN3Y2dDRGMTdPRVpRbjl5RDIwQzkyWU1KUnl4c0tMMXQ0TFhCZUp3OXloV01wdllrbC1Rd2VXNUNyLWFqVDJSczFwaFY0UFZsRUlEN3VLNFE0cXBRM3ZpT1dFTXEtbUQ2VEJCWmpELVJ6V3ptMHRSbVZPTHFCLTBkQTFSUDE?oc=5",
-   "published": "2026-12-10T12:30:53Z",
-   "outlet": "AC Immune SA",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-11T10:45:19Z"
   },
   {
    "id": "e2a2507e31cf6e4b",
@@ -8683,17 +8683,6 @@
    "first_seen": "2026-12-02T16:16:40Z"
   },
   {
-   "id": "8d2551ff905ec444",
-   "company": "Amneal",
-   "title": "Trial primary completion changed 2027-12 → 2032-01-15: Real-Time Levodopa Monitoring in Parkinson Disease",
-   "summary": "NCT04735627 · N/A · Recruiting · University of California, San Diego · Parkinson Disease · also tracked under Merz Therapeutics (Inbrija, ex-Acorda)",
-   "link": "https://clinicaltrials.gov/study/NCT04735627",
-   "published": "2026-12-02T13:59:11Z",
-   "outlet": "",
-   "method": "ClinicalTrials.gov",
-   "first_seen": "2026-12-02T13:59:11Z"
-  },
-  {
    "id": "e1e51f6ea79ead68",
    "company": "TG Therapeutics",
    "title": "Trial primary completion changed 2026-10-31 → 2026-09-17: A Study to Evaluate the Pharmacokinetics, Pharmacodynamics, Safety, Radiological and Clinical Effects of Subcutaneous Ublituximab in Participants With Relapsing Multiple Sclerosis (RMS)",
@@ -8890,17 +8879,6 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
-  },
-  {
-   "id": "91c1ea2f008f5eb8",
-   "company": "Amneal",
-   "title": "New trial registered: Clinical Study to Compare Safety and Efficacy of Doxycycline in Patients With Parkinson's Disease",
-   "summary": "NCT07970989 · Ph 2, Ph 3 · Not yet recruiting · Tanta University · PARKINSON DISEASE (Disorder) · also tracked under Merz Therapeutics (Inbrija, ex-Acorda)",
-   "link": "https://clinicaltrials.gov/study/NCT07970989",
-   "published": "2026-12-02T12:00:00Z",
-   "outlet": "",
-   "method": "ClinicalTrials.gov",
-   "first_seen": "2026-12-02T13:59:11Z"
   },
   {
    "id": "d3fdafd4a463fe86",
@@ -11224,17 +11202,6 @@
    "first_seen": "2026-12-02T06:52:25Z"
   },
   {
-   "id": "eb17a9bade52b374",
-   "company": "Amneal",
-   "title": "Trial status changed Active not recruiting → Unknown: Project 1 Aim 2, Adaptations of the Brain in Chronic Pain With Opioid Exposure",
-   "summary": "NCT05463367 · Ph 2 · Unknown · Northwestern University · Opioid Use, Opioid Dependence, Opioid-use Disorder · also tracked under Merz Therapeutics (Inbrija, ex-Acorda)",
-   "link": "https://clinicaltrials.gov/study/NCT05463367",
-   "published": "2026-11-30T13:53:46Z",
-   "outlet": "",
-   "method": "ClinicalTrials.gov",
-   "first_seen": "2026-11-30T13:53:46Z"
-  },
-  {
    "id": "e329926f0f0132ee",
    "company": "UCB",
    "title": "Trial status changed Recruiting → Unknown: A Phase 3 Study of Rotigotine in Combination with Rivastigmine in Mild to Moderate Alzheimer's Disease",
@@ -11397,17 +11364,6 @@
    "published": "2026-11-30T12:25:00Z",
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-30T13:53:46Z"
-  },
-  {
-   "id": "96de1b61dedc65cb",
-   "company": "Amneal",
-   "title": "New trial registered: Effects of Device Aided Therapies on Chronic Pain and Impulse Control Behaviours in Patients With Parkinson's Disease",
-   "summary": "NCT07964008 · Recruiting · Insel Gruppe AG, University Hospital Bern · Parkinsons Disease, Device-assisted Therapies · also tracked under Merz Therapeutics (Inbrija, ex-Acorda)",
-   "link": "https://clinicaltrials.gov/study/NCT07964008",
-   "published": "2026-11-30T12:00:00Z",
-   "outlet": "",
-   "method": "ClinicalTrials.gov",
    "first_seen": "2026-11-30T13:53:46Z"
   },
   {
@@ -12134,28 +12090,6 @@
    "published": "2026-11-27T12:43:51Z",
    "outlet": "WSJ",
    "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-27T14:27:56Z"
-  },
-  {
-   "id": "6a79ed751a66f4ad",
-   "company": "Supernus",
-   "title": "New trial registered: Effect of Adding Cerebrolysin Versus Cerebrolysin With Citicoline to Amantadine Sulfate on Outcomes of Traumatic Brain Injury's Patients",
-   "summary": "NCT07961876 · N/A · Completed · Zagazig University · TBI",
-   "link": "https://clinicaltrials.gov/study/NCT07961876",
-   "published": "2026-11-27T12:00:00Z",
-   "outlet": "",
-   "method": "ClinicalTrials.gov",
-   "first_seen": "2026-11-27T14:27:56Z"
-  },
-  {
-   "id": "fd7cb39ef1934946",
-   "company": "Supernus",
-   "title": "New trial registered: A Long-Term Study of Patient-Reported Changes in Depression, Anxiety, and Other Symptoms in People With Postpartum Depression (PPD) Starting Zuranolone",
-   "summary": "NCT07962799 · Recruiting · Biogen · Postpartum Depression",
-   "link": "https://clinicaltrials.gov/study/NCT07962799",
-   "published": "2026-11-27T12:00:00Z",
-   "outlet": "",
-   "method": "ClinicalTrials.gov",
    "first_seen": "2026-11-27T14:27:56Z"
   },
   {
@@ -22411,17 +22345,6 @@
    "first_seen": null
   },
   {
-   "id": "0861621c2f70d72e",
-   "company": "Merz Therapeutics (Inbrija, ex-Acorda)",
-   "title": "New trial registered: Advanced Imaging-Guided Standard Versus Dose-Intensified Radiation Therapy for the Treatment of Newly Diagnosed Glioblastoma, SAGA 2.0 Trial",
-   "summary": "NCT07935889 · Ph 3 · Recruiting · Mayo Clinic · Glioblastoma, IDH-Wildtype",
-   "link": "https://clinicaltrials.gov/study/NCT07935889",
-   "published": "2026-11-13T12:00:00Z",
-   "outlet": "",
-   "method": "ClinicalTrials.gov",
-   "first_seen": "2026-11-23T19:02:25Z"
-  },
-  {
    "id": "8085cde203a9e238",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "0001104659-26-126356 | SCHEDULE 13G/A - Helus Pharma",
@@ -24597,17 +24520,6 @@
    "published": "2026-11-09T12:00:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "ff717631098b2811",
-   "company": "Merz Therapeutics (Inbrija, ex-Acorda)",
-   "title": "New trial registered: Magnetic-Resonance Guided Focused Ultrasound Pallidothalamic Tractotomy for Parkinson's Disease",
-   "summary": "NCT07925086 · N/A · Not yet recruiting · Research Center of Neurology, Russia · Parkinson Disease (PD)",
-   "link": "https://clinicaltrials.gov/study/NCT07925086",
-   "published": "2026-11-09T12:00:00Z",
-   "outlet": "",
-   "method": "ClinicalTrials.gov",
    "first_seen": null
   },
   {
