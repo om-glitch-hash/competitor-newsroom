@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:30:22Z",
+ "updated": "2026-12-11T22:45:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -6131,6 +6131,17 @@
    "first_seen": null
   },
   {
+   "id": "6a44cabf22e1e54b",
+   "company": "Novartis",
+   "title": "Principal Scientist, Neuroscience - Novartis",
+   "summary": "Principal Scientist, Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaE9SU0JSYWY2X21tTF9aY3Z4RDU5LUFrR3RVRWR4X3A1V3FSd2FYZzRicGdVSk4xUU8tS0tZcnR2YmR5eG5EeVpid0tJTHpaQTNaOHRITWFndW1mWVlXbUw4c3BvejItVnZGZWdYaE1Rel96RElsMVE1WU9zaWFQU1doQWJVR2NPUlhHSGlaQkIxY0VaV0VuZEw5bXBMZXY3dGNHc2dRTFlPQ25iOGhF?oc=5",
+   "published": "2026-11-28T11:09:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-11-30T17:05:26Z"
+  },
+  {
    "id": "47e06252ff89938b",
    "company": "Zambon",
    "title": "Parkinson’s, Balsamo (Zambon): “8 out of 10 patients experience motor fluctuations” - jiji press",
@@ -6327,17 +6338,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-26T08:39:49Z"
-  },
-  {
-   "id": "6a44cabf22e1e54b",
-   "company": "Novartis",
-   "title": "Principal Scientist, Neuroscience - Novartis",
-   "summary": "Principal Scientist, Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORVE5bXZqNkVUWkdfcHAtVGxPakM0RmZUR0ZoRUt4MW5wc0pqd3NNYlZ4dXF0Q0tiazNKX2wyLXV6UWtoU1VNQVpucjlGY2IycUg5REFEbXR3cDExQ0NTSGVmTklidUZIamFRTzZLdDhsck5xLV9idlIwS1hYUDhhbVhZM0JxNlJJWVZLY1pWUnVCanVGbE5rOEJXbjg4NU5PSWp4aTRCaw?oc=5",
-   "published": "2026-11-27T08:00:00Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-11-30T17:05:26Z"
   },
   {
    "id": "1bf71a360b21bb35",
@@ -9622,7 +9622,7 @@
    "company": "MapLight Therapeutics",
    "title": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... - Quantisnow",
    "summary": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FoVkFZYUd5Skxjem5wbE42ZjBEbi1UZ0xFTjJWRUpNOW1IOUJWSlRVNGd3Sks0SDFQSzN6Y2lHN3hIc2hCVkFKMGlhN01aYUVla1BpdjdIX0REUWlhT1dNMGFKWERtMnQ0ZWlnQWZwX2s3aURLTE8zRXNFT1kyQjFEcFBkWTM0cVNXN1RtSk0xSkR0MXQ5dGVNeW1vbWYyTzB1TWNMS2o?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmtiSHNSMDNJUlBvWnRnckNISFd4S3lHZ3FiT3Z3aGIzXzZDbVBqNmFORm1TY19wN3JDRG9Ycmc1bU4zU0lZZEczVVpGaDloR2VybXl1em9vVmU3NElFWlRob3h3NmYtdTZSVnZ5TWNyZnVtbnlid1FndlpEc1BUV2JlSF9VaUgwajVIci1LcWdKdFItVHNKT21ucHpiamdHR3Z5NmlwY1FNUU56bXc?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
@@ -11261,10 +11261,21 @@
    "company": "MapLight Therapeutics",
    "title": "MapLight Therapeutics to Participate in Upcoming Investor Conference - The Manila Times",
    "summary": "MapLight Therapeutics to Participate in Upcoming Investor Conference The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnpUeEZiSjdWX0U1MjlkRmY2SnlhMHpFQ0s2X01ZU1VWU3dHQzhBQTB0MnVFSFMxdFRqWHNnd2JkOHZ3S0tYS04yOHg0TXdkbDZmWXZkOTVMNU1SY1A3d0gtRDhibElPSE1pR0xpNlpVbjZaclZfQjBCNEg4TTVtNWZiZllDdkdtRDlfMERQc3Y5cWFyV0h5VjJvNmxfV1lUdkJHN1ZUdkVjd2RrRXRWZG9oXzVTNzZHX0JKMTNNdFdLdFhDUVFZbHhzaUV2dzkzNVEydk1nWmxadw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnpUeEZiSjdWX0U1MjlkRmY2SnlhMHpFQ0s2X01ZU1VWU3dHQzhBQTB0MnVFSFMxdFRqWHNnd2JkOHZ3S0tYS04yOHg0TXdkbDZmWXZkOTVMNU1SY1A3d0gtRDhibElPSE1pR0xpNlpVbjZaclZfQjBCNEg4TTVtNWZiZllDdkdtRDlfMERQc3Y5cWFyV0h5VjJvNmxfV1lUdkJHN1ZUdkVjd2RrRXRWZG9oXzVTNzZHX0JKMTNNdFdLdFhDUVFZbHhzaUV2dzkzNVEydk1nWmxad9IB3wFBVV95cUxOd1habV9sUGNJZkxrNlhhcWQ3V1N3T0k5U2FxTUxTbjJHakV5NHBrZF9aaGtqa3dYNEhHZzhNTGtQRWZWTThjMGdWOWw2WWNrRm5rZmRYY2FYOHRQWEtVOUs1dnZCWGdXY0FNRGhieTRyWi03XzBfc3g2YjVjSndCUDZESmthV3VLeElLWjRaMEMtLWdSa0dUcmFxZkpjT3FqOXlpeEJNZjR5Q0YtUFZuT1piQmRxYXZOMC1sdDA4eUczbGttbWJlYW52V0hHam12b254S0liVnhXNkk1a1pV?oc=5",
    "published": "2026-11-10T08:00:00Z",
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "02c9dd56b4db4966",
+   "company": "Gain Therapeutics",
+   "title": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration - Gain Therapeutics",
+   "summary": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration Gain Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOeE44Rndfd1FsbE5fVVk0YVNKNGlnZW1kb2JqcXNHM0pLc2F2bUI5RTBfVzFFc0VYNE11UjB6c05LNTdDa1o0ZE5MejNKMW1zQjhzRjhna21xaTFVUHBuZlFNMVZLeTBtUFExR0FneTJzeW5DQ3U2RG42N1Y2clBJQUNRZGhFSWFyc1lKV1ZkRzN0RWd1TXlFNU5MelBKVl91S2pteDNvQ2t0akYyT0V4LXlxNGRtZjQ3WWJWa3M3OGlGWEpvTWtWbV9wRk9aMjBaaVBxUnlsRGZTdEw2eWtRRkFTTmgta2lSVEFnOTFWTUE4UnhuNWV2MkJxY3E0dVB0U3RFdEpkY3FMdlNwMEZLeVl4Z3FHTUQwdXkzZEhOa2RIbXFsSm9SZ3g5alFiMlhnaHA4S1dJYTRCTW1NdHdnQUdFQzh6M3V2dnprbnZjaV85eUhQSXhZTW1Qa01fV2k4NEl1UXJEVjVJeVVfdlE?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "outlet": "Gain Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -18007,17 +18018,6 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53Z1hnUUJVX1JoR3VTRFpiODZUOWF4V0hGSUVQUVVuTlAxT0gxRU4xSXVoNWRzaHA0T3FnWHhlcFBTRlk3TjBBR3lpTWdadW9HUG1kOTFKVlY4OGVQeUpJYjZZeU5WMlhJYWtFM3AxZm01QXNzTEVB?oc=5",
    "published": "2026-10-01T18:07:40Z",
    "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "02c9dd56b4db4966",
-   "company": "Gain Therapeutics",
-   "title": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration - Gain Therapeutics",
-   "summary": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration Gain Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOeE44Rndfd1FsbE5fVVk0YVNKNGlnZW1kb2JqcXNHM0pLc2F2bUI5RTBfVzFFc0VYNE11UjB6c05LNTdDa1o0ZE5MejNKMW1zQjhzRjhna21xaTFVUHBuZlFNMVZLeTBtUFExR0FneTJzeW5DQ3U2RG42N1Y2clBJQUNRZGhFSWFyc1lKV1ZkRzN0RWd1TXlFNU5MelBKVl91S2pteDNvQ2t0akYyT0V4LXlxNGRtZjQ3WWJWa3M3OGlGWEpvTWtWbV9wRk9aMjBaaVBxUnlsRGZTdEw2eWtRRkFTTmgta2lSVEFnOTFWTUE4UnhuNWV2MkJxY3E0dVB0U3RFdEpkY3FMdlNwMEZLeVl4Z3FHTUQwdXkzZEhOa2RIbXFsSm9SZ3g5alFiMlhnaHA4S1dJYTRCTW1NdHdnQUdFQzh6M3V2dnprbnZjaV85eUhQSXhZTW1Qa01fV2k4NEl1UXJEVjVJeVVfdlE?oc=5",
-   "published": "2026-10-01T14:28:28Z",
-   "outlet": "Gain Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
