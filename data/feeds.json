@@ -63,7 +63,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Abiogen.com+%28%22BIIB122%22+OR+%22DNL151%22+OR+%22LRRK2%22+OR+%22Parkinson%22%29&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://investors.biogen.com/news-releases\", null, null, [\"BIIB122\", \"DNL151\", \"LRRK2\", \"Parkinson\"]]",
-  "checked": "2026-12-10T22:00:25Z"
+  "checked": "2026-12-11T01:41:09Z"
  },
  "Cerevance": {
   "feed": "https://news.google.com/rss/search?q=site%3Acerevance.com&hl=en-US&gl=US&ceid=US:en",
@@ -205,10 +205,10 @@
   "checked": "2026-12-10T00:11:13Z"
  },
  "Gain Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=%22Gain+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Againtherapeutics.com&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://gaintherapeutics.com/investors-media/news-events/\", null, null, null]",
-  "checked": "2026-12-10T09:00:37Z"
+  "checked": "2026-12-11T01:41:09Z"
  },
  "iCamuno": {
   "feed": "https://news.google.com/rss/search?q=iCamuno&hl=en-US&gl=US&ceid=US:en",
@@ -226,7 +226,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Xinzhi%22+Parkinson&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"Xinzhi\\\" Parkinson\", null]",
-  "checked": "2026-12-11T01:30:22Z"
+  "checked": "2026-12-11T01:41:09Z"
  },
  "Zambon": {
   "feed": "https://news.google.com/rss/search?q=site%3Azambon.com+%28%22Hopledo%22+OR+%22Crexont%22+OR+%22Parkinson%22+OR+%22levodopa%22+OR+%22Xadago%22+OR+%22safinamide%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -235,10 +235,10 @@
   "checked": "2026-12-10T21:00:35Z"
  },
  "Oryon Cell Therapies": {
-  "feed": "https://news.google.com/rss/search?q=%22Oryon+Cell%22+OR+%22Oryon+Cell+Therapies%22&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://oryoncelltherapies.com/category/news/feed/",
+  "method": "rss (configured)",
   "sig": "[\"https://oryoncelltherapies.com/category/news/\", \"https://oryoncelltherapies.com/category/news/feed/\", \"\\\"Oryon Cell\\\" OR \\\"Oryon Cell Therapies\\\"\", null]",
-  "checked": "2026-12-10T17:30:32Z"
+  "checked": "2026-12-11T01:41:09Z"
  },
  "Prevail Therapeutics (Lilly)": {
   "feed": "https://news.google.com/rss/search?q=%22Prevail+Therapeutics%22+OR+%22PR001%22+OR+%22LY3884961%22&hl=en-US&gl=US&ceid=US:en",
@@ -280,7 +280,7 @@
   "feed": "https://news.google.com/rss/search?q=Aprix+PSX-001&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Aprix PSX-001\", null]",
-  "checked": "2026-12-11T01:30:22Z"
+  "checked": "2026-12-11T01:41:09Z"
  },
  "NeuroDerm": {
   "feed": "https://news.google.com/rss/search?q=site%3Aneuroderm.com&hl=en-US&gl=US&ceid=US:en",
@@ -413,7 +413,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Neurala+Biosciences%22+OR+%22NBX-100%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.neurala.co/news\", null, \"\\\"Neurala Biosciences\\\" OR \\\"NBX-100\\\"\", null]",
-  "checked": "2026-12-10T13:15:23Z"
+  "checked": "2026-12-11T01:41:09Z"
  },
  "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
   "feed": "https://news.google.com/rss/search?q=site%3Atanabe-pharma.com+%28%22ND0612%22+OR+%22Onerji%22+OR+%22NeuroDerm%22+OR+%22Parkinson%22+OR+%22levodopa%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -467,7 +467,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Reunion+Neuroscience%22&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://reunionneuro.com/news/\", null, null, null]",
-  "checked": "2026-12-10T11:15:20Z"
+  "checked": "2026-12-11T01:41:09Z"
  },
  "Alkermes": {
   "feed": "https://news.google.com/rss/search?q=site%3Aalkermes.com&hl=en-US&gl=US&ceid=US:en",
@@ -494,16 +494,16 @@
   "checked": "2026-12-10T19:29:05Z"
  },
  "Xenon Pharmaceuticals": {
-  "feed": "https://news.google.com/rss/search?q=%22Xenon+Pharmaceuticals%22&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Axenon-pharma.com&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://investor.xenon-pharma.com/news-releases\", null, null, null]",
-  "checked": "2026-12-10T09:00:37Z"
+  "checked": "2026-12-11T01:41:09Z"
  },
  "Vanda Pharmaceuticals": {
   "feed": "https://news.google.com/rss/search?q=site%3Avandapharmaceuticalsinc.gcs-web.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://vandapharmaceuticalsinc.gcs-web.com/news-releases\", null, null, null]",
-  "checked": "2026-12-10T22:00:25Z"
+  "checked": "2026-12-11T01:41:09Z"
  },
  "Filament Health": {
   "feed": "https://news.google.com/rss/search?q=site%3Afilament.health&hl=en-US&gl=US&ceid=US:en",

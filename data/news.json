@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:30:22Z",
+ "updated": "2026-12-11T01:41:09Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1709,6 +1709,17 @@
    "first_seen": "2026-12-10T21:15:23Z"
   },
   {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-10T19:31:36Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
+  },
+  {
    "id": "7abba44b21cccf86",
    "company": "BioVie",
    "title": "BioVie Inc. (BIVI) stock price, news, quote and history - Yahoo Finance UK",
@@ -1718,17 +1729,6 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-20T00:26:37Z"
-  },
-  {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-10T19:15:41Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "dcb4bd79380517e2",
@@ -7484,6 +7484,17 @@
    "first_seen": null
   },
   {
+   "id": "838e77d1cdaae0de",
+   "company": "Xenon Pharmaceuticals",
+   "title": "0001193125-26-487545 | 4 - Xenon Pharmaceuticals Inc.",
+   "summary": "0001193125-26-487545 | 4 Xenon Pharmaceuticals Inc.",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQkdmMzVfUDF5eTRnNm1WNGtMaWxCUlI3N25wc1lmMWVJaHJKRi03QkJFTXpUWmZZQ2E5TE9kb2pCTE9kcElUbURxQ1k3S0pxMlRBYTFFeW8wZG4tazB4bklaU2RMRlNQSUstVXBXMThvZkVFZVZrSl9wYUNDZzBPcVpDOVNRUQ?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "outlet": "Xenon Pharmaceuticals Inc.",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "a5b2f27553882e11",
    "company": "Neurocrine Biosciences",
    "title": "Neurocrine Biosciences officer Julie Cooke sells $954,399 in stock By Investing.com - Investing.com India",
@@ -7559,17 +7570,6 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T19:15:33Z"
-  },
-  {
-   "id": "955309f7965801bc",
-   "company": "Boehringer Ingelheim",
-   "title": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's - FirstWord Pharma",
-   "summary": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's FirstWord Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSTHVLVXlTZnE2aHNPdTR2dFJsWG93dmRyVEJESmxuc0w1SEVlNHFaaG9qLTlQR2p2cHlUZlpYSDFtZldjMER2YlJWTnpjNXhsQ0ln?oc=5",
-   "published": "2026-12-03T02:56:04Z",
-   "outlet": "FirstWord Pharma",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-05T20:31:45Z"
   },
   {
    "id": "e609c449014370dc",
@@ -8714,6 +8714,17 @@
    "outlet": "Pluang",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T16:16:40Z"
+  },
+  {
+   "id": "955309f7965801bc",
+   "company": "Boehringer Ingelheim",
+   "title": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's - FirstWord Pharma",
+   "summary": "Boehringer leads €41M effort to probe links across obesity, depression and Alzheimer's FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSTHVLVXlTZnE2aHNPdTR2dFJsWG93dmRyVEJESmxuc0w1SEVlNHFaaG9qLTlQR2p2cHlUZlpYSDFtZldjMER2YlJWTnpjNXhsQ0ln?oc=5",
+   "published": "2026-12-02T08:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-05T20:31:45Z"
   },
   {
    "id": "226637eaef003168",
@@ -54113,17 +54124,6 @@
    "first_seen": null
   },
   {
-   "id": "fce751edce6c9c04",
-   "company": "Gain Therapeutics",
-   "title": "GAIN THERAPEUTICS - Gain Therapeutics",
-   "summary": "GAIN THERAPEUTICS Gain Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeXhMc2lJaXMxNWM2TmR1UW1Femd5SkgtR0lOMWtqNk9YRlRpZzhnbXY2OWV5bElXVDFDajVuSXNuTHUyVG11Qm5xSDZXWXE4bFFMc0FSM2RXeGlxTzVWaWxHVmVRNVZ4TDBaejRTMGFfY0txTW1UZXBfNE1zOGtNaVgxV1ZmTGJ4c2Q0Xzhjc3FzdWM?oc=5",
-   "published": "2026-06-11T23:49:23Z",
-   "outlet": "Gain Therapeutics",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "4bcb6bcb6d085707",
    "company": "AC Immune",
    "title": "AC Immune to Receive Research Grant from Goradia Family for Development of ACI-7104 in Parkinson’s Disease - AC Immune SA",
@@ -65212,6 +65212,17 @@
    "first_seen": null
   },
   {
+   "id": "fce751edce6c9c04",
+   "company": "Gain Therapeutics",
+   "title": "GAIN THERAPEUTICS - Gain Therapeutics",
+   "summary": "GAIN THERAPEUTICS Gain Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRHI1SEN6VFNXV3gtZERTRWpMS1A1b3JCNDhjbkJZeUJUMm1pdTF5WEVyRWl1SnlSQjJ3N3hScU9EcEpjNWlJbjFqdmRNcXBTNk1zbHQtdklNYkwxc183SFVoQ3lGTEZwOGN6eVVFMi1LREVnbjZOazd3b2JoOWxHR0UwYzBqZDZsWlBFRmY5OVVFc1lG?oc=5",
+   "published": "2026-03-09T06:23:56Z",
+   "outlet": "Gain Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "181a522182b2b217",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon to Announce Topline Results from Phase 3 X-TOLE2 Study of Azetukalner in Focal Onset Seizures on Monday, March 9, 2026 - Xenon Pharmaceuticals Inc.",
@@ -67175,7 +67186,7 @@
    "title": "Boston Scientific Exec on $533M Nalu Medical Acquisition - Medical Device and Diagnostic industry",
    "summary": "Boston Scientific Exec on $533M Nalu Medical Acquisition Medical Device and Diagnostic industry",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV1BmXzYweEtaZmllMC02Nmp6dzNmZlpPRGpGWVQtc3VCdmViX2wyTlpyNUpiM2RuUXpjTng5QVhtaDF0a3pKaFdXRHNwSHp6X2ZERnlNWHJNdzM2bjRqODRqT1BWaWNSRjFxaEM2bDN2bVk3MFBTbm5aZXlLM0ltOGpIdTZHWWd2UWVNcDA1b2xwaUJ5dWhST1BsQjBPSEl5Z1h3azFOQTZTeDRydjMzOVV5RXRta1Y1NGMzQmwwbkkzS05UT0IyUg?oc=5",
-   "published": "2026-02-06T08:00:00Z",
+   "published": "2026-02-06T19:56:35Z",
    "outlet": "Medical Device and Diagnostic industry",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
@@ -69220,7 +69231,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases - Eli Lilly",
    "summary": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjdwYWFSNE1WN3JMRkFzUnk5NGk4cWo3N05TMGhrdHphaFJDajVYeUZDRnR3TG43Q0ZXUm1lZXN6QXM4LURmWldsX1NkaWgyY3R5VWpjd2Z4RmZOY1ZuZWZ3NjNYLUVYUm5NdHg0dFVURlpMbnY1dU5mUVJtV0lOLUVlNEk2U0RDMklxSXNrcEVIUW8yUWNYeE05TUZQOWhVMXhvaFZfaWdwbXJYUlVOUGZ4Z2h3UXA5?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MHZlRnFhQUVIclZpX19KdS00Rk1kX2R5SERTa3ZqT3FhMDNWc083ckYtRnZsaWt4eTM1ZDlHZWdjUi1GazVwTlJnZHdEdjNKMUk0?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
