@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:15:18Z",
+ "updated": "2026-12-11T09:30:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1731,6 +1731,17 @@
    "first_seen": "2026-12-11T06:00:26Z"
   },
   {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-10T19:44:04Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
+  },
+  {
    "id": "29c6d4d117eae303",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda rejects Bausch Health takeover bid, adopts poison pill - Reuters",
@@ -1773,17 +1784,6 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-20T00:26:37Z"
-  },
-  {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-10T19:13:19Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "dcb4bd79380517e2",
@@ -13853,17 +13853,6 @@
    "first_seen": null
   },
   {
-   "id": "5ac9f50db7b9da1f",
-   "company": "MapLight Therapeutics",
-   "title": "MapLight Therapeutics soars 22% as health care stocks gain momentum (MPLT:NASDAQ) - Seeking Alpha",
-   "summary": "MapLight Therapeutics soars 22% as health care stocks gain momentum (MPLT:NASDAQ) Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNzFsQlRfTlVEWXk2YWJqc3hWczJEaU1zeDViOC1RMXBvbjZZWjlDd3hCNmM2VWZfVUp2QTZUSHZPb1NqRTRCLVh2c053UkJVdThkRy10WkVKM1FyUm9RRGIxN2p4eEhGU3FuNk1ZMHRJQWpMM3lqUFZub2ROZHVudlB5VTFKZU1wSDluOE1BNDQ4WlpibmlvMExfS2Vwb1JlVXlUV3JBYw?oc=5",
-   "published": "2026-11-24T18:22:34Z",
-   "outlet": "Seeking Alpha",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T18:36:38Z"
-  },
-  {
    "id": "ad41c712c925a9c3",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics stock hits 52-week high at 68.03 USD - Investing.com",
@@ -14368,6 +14357,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
+  },
+  {
+   "id": "5ac9f50db7b9da1f",
+   "company": "MapLight Therapeutics",
+   "title": "MapLight Therapeutics soars 22% as health care stocks gain momentum (MPLT:NASDAQ) - Seeking Alpha",
+   "summary": "MapLight Therapeutics soars 22% as health care stocks gain momentum (MPLT:NASDAQ) Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNzFsQlRfTlVEWXk2YWJqc3hWczJEaU1zeDViOC1RMXBvbjZZWjlDd3hCNmM2VWZfVUp2QTZUSHZPb1NqRTRCLVh2c053UkJVdThkRy10WkVKM1FyUm9RRGIxN2p4eEhGU3FuNk1ZMHRJQWpMM3lqUFZub2ROZHVudlB5VTFKZU1wSDluOE1BNDQ4WlpibmlvMExfS2Vwb1JlVXlUV3JBYw?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "Seeking Alpha",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T18:36:38Z"
   },
   {
    "id": "b0dc6488ba3a609d",
@@ -17560,6 +17560,17 @@
    "first_seen": "2026-11-19T18:09:55Z"
   },
   {
+   "id": "0abf3ccee26bc66f",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push - Investing.com",
+   "summary": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnZkaXl2bGFQeEFWYWZ6bVE0Z3FXQWFCMV9OOWw1TzVaaWZoU1o2MzlJdFpyTWI0R3lKY2I0eXNqb2JYWWlRQ3JHeDVjSFZ5RUlha3F2Ri1ZNGNZbU95MVp1UjRSaGw2LVJDSGZ6YURMSXR0Nm42OHR6SEhLUEdETjM1dU9DVjFIMy1KZ2lsdjA2alRlajNKdk1xS1g4YlJuOWdnMjltb2FrX1FQUDBDV2ltZVZNcndna1kzVmNhZnkxQlZrcGhueg?oc=5",
+   "published": "2026-11-19T01:40:22Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-19T21:13:01Z"
+  },
+  {
    "id": "8ab2b4090111e315",
    "company": "Alterity Therapeutics",
    "title": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push By Investing.com - Investing.com UK",
@@ -17954,17 +17965,6 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
-  },
-  {
-   "id": "0abf3ccee26bc66f",
-   "company": "Alterity Therapeutics",
-   "title": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push - Investing.com",
-   "summary": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnZkaXl2bGFQeEFWYWZ6bVE0Z3FXQWFCMV9OOWw1TzVaaWZoU1o2MzlJdFpyTWI0R3lKY2I0eXNqb2JYWWlRQ3JHeDVjSFZ5RUlha3F2Ri1ZNGNZbU95MVp1UjRSaGw2LVJDSGZ6YURMSXR0Nm42OHR6SEhLUEdETjM1dU9DVjFIMy1KZ2lsdjA2alRlajNKdk1xS1g4YlJuOWdnMjltb2FrX1FQUDBDV2ltZVZNcndna1kzVmNhZnkxQlZrcGhueg?oc=5",
-   "published": "2026-11-18T08:00:00Z",
-   "outlet": "Investing.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-19T21:13:01Z"
   },
   {
    "id": "76d4bd80e0f810c5",
@@ -23966,7 +23966,7 @@
    "company": "MapLight Therapeutics",
    "title": "MapLight Therapeutics to Participate in Upcoming Investor Conference - The Manila Times",
    "summary": "MapLight Therapeutics to Participate in Upcoming Investor Conference The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnpUeEZiSjdWX0U1MjlkRmY2SnlhMHpFQ0s2X01ZU1VWU3dHQzhBQTB0MnVFSFMxdFRqWHNnd2JkOHZ3S0tYS04yOHg0TXdkbDZmWXZkOTVMNU1SY1A3d0gtRDhibElPSE1pR0xpNlpVbjZaclZfQjBCNEg4TTVtNWZiZllDdkdtRDlfMERQc3Y5cWFyV0h5VjJvNmxfV1lUdkJHN1ZUdkVjd2RrRXRWZG9oXzVTNzZHX0JKMTNNdFdLdFhDUVFZbHhzaUV2dzkzNVEydk1nWmxadw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnpUeEZiSjdWX0U1MjlkRmY2SnlhMHpFQ0s2X01ZU1VWU3dHQzhBQTB0MnVFSFMxdFRqWHNnd2JkOHZ3S0tYS04yOHg0TXdkbDZmWXZkOTVMNU1SY1A3d0gtRDhibElPSE1pR0xpNlpVbjZaclZfQjBCNEg4TTVtNWZiZllDdkdtRDlfMERQc3Y5cWFyV0h5VjJvNmxfV1lUdkJHN1ZUdkVjd2RrRXRWZG9oXzVTNzZHX0JKMTNNdFdLdFhDUVFZbHhzaUV2dzkzNVEydk1nWmxad9IB3wFBVV95cUxOd1habV9sUGNJZkxrNlhhcWQ3V1N3T0k5U2FxTUxTbjJHakV5NHBrZF9aaGtqa3dYNEhHZzhNTGtQRWZWTThjMGdWOWw2WWNrRm5rZmRYY2FYOHRQWEtVOUs1dnZCWGdXY0FNRGhieTRyWi03XzBfc3g2YjVjSndCUDZESmthV3VLeElLWjRaMEMtLWdSa0dUcmFxZkpjT3FqOXlpeEJNZjR5Q0YtUFZuT1piQmRxYXZOMC1sdDA4eUczbGttbWJlYW52V0hHam12b254S0liVnhXNkk1a1pV?oc=5",
    "published": "2026-11-10T08:00:00Z",
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
@@ -41445,7 +41445,7 @@
    "company": "TG Therapeutics",
    "title": "TG Therapeutics to Participate in the Cantor Global Healthcare Conference - TG Therapeutics",
    "summary": "TG Therapeutics to Participate in the Cantor Global Healthcare Conference TG Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObHJwZmVSZVhvNEIyRzhHbGFzTW91STVYYkhyR3c0dmtfRmVIcEV6ZlhrejE4QUlHQV95ZzNpVkV1SmJzbzVXb2Z1STVQQmdzbzBDNmtrWWFwcFM5bkY1VFJ2UEhlNUQwTVVWSHZqSHNNTVFFdTRMN2ZfYjdSczVMQksxZHJlSkNSQm8tdGwwQ3kyYUNIaWoweDlxcmVDTGtESTE3bWxoR08tUkRQNnRiSlhyRFpZd3hxQmlr?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FLWpQOUduX1BuOUw4aXJfZVd1eXRUcDZ6S2sxZi0wbkpCNHhqWDRjSnctWi1PMHRMaDl5RFFHQXhiYzJyWUVfTEFnUU1FNmkxUDBOOUxzOA?oc=5",
    "published": "2026-09-03T07:00:00Z",
    "outlet": "TG Therapeutics",
    "method": "newsroom via Google News (site:)",
@@ -69473,7 +69473,7 @@
    "company": "TG Therapeutics",
    "title": "TG Therapeutics to Participate in the 44th Annual J.P. Morgan Healthcare Conference - TG Therapeutics",
    "summary": "TG Therapeutics to Participate in the 44th Annual J.P. Morgan Healthcare Conference TG Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVENhT1FWTVFLSG5IWnRRbTd5QXpIbGU4QkZQSDVJek1CV1Z4YTVKMU10ckk1bWN5Y21jZWUzamU5bUxLanZ3YVlpMlp0SjQ0UUNHSlFsY3BRVUxqRmg2eDVMSjRXMXpwT0dEa2Q3MTJ6YTcyc3lhNVkwVFZXOVVkcHVZT2xyb0oyNjJLaHdfbGJXd2lIb215WU1yTmZQTXBKRm0xYmI2NTRXUEczMjdUd2dwLXBLRUhzVVY2cVBUeUtEXzg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43cUpJQ0hxNi1DRmZ5QTVvODRMaElBbE1jQWx0UG1WTXU0WnZwTnIyMG1SLXc5OVlMc2l1OW4wSlZ6MVRnTFY5QTFOZ0h3TXZnMHZxZkZrOA?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "TG Therapeutics",
    "method": "newsroom via Google News (site:)",
