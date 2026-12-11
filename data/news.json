@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:00:31Z",
+ "updated": "2026-12-11T00:15:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "d56da9b6d1f9b120",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
+   "published": "2026-12-11T00:14:13Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T04:28:09Z"
+  },
+  {
    "id": "a4130b9be36871db",
    "company": "Otsuka",
    "title": "Otsuka Provides Update on Phase 3 Trial for Ulotaront in Adults with Schizophrenia",
@@ -1802,7 +1813,7 @@
    "title": "FDA grants RMAT designation to Parkinson’s stem cell therapy XS411 - Parkinson's News Today",
    "summary": "FDA grants RMAT designation to Parkinson’s stem cell therapy XS411 Parkinson's News Today",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWG82V0xhdUFSemY5Z0NNdjF1S3liYUU3MXkxaGFIRTVPUFpSX2VaZnBLY3hsYXpNdkVEb25MN0l4VEFZSVlRSTlVNWExR2hKZndiWnEyOUJTM2ZhUUhSdUhMb0hqY0VXbUxqa1pKOWNwMG5rT0J6cGtDY241T1c4ZHBrNGhFOWluYWJ1dWJ3OGZnZUJrYm5ZYmlR?oc=5",
-   "published": "2026-12-10T18:00:00Z",
+   "published": "2026-12-10T18:01:17Z",
    "outlet": "Parkinson's News Today",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T16:15:22Z"
@@ -2807,17 +2818,6 @@
    "outlet": "Yahoo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T02:00:29Z"
-  },
-  {
-   "id": "d56da9b6d1f9b120",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-12-09T23:11:54Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "c398bbf9e8982d34",
@@ -7792,17 +7792,6 @@
    "first_seen": null
   },
   {
-   "id": "226637eaef003168",
-   "company": "Serina Therapeutics",
-   "title": "Serina Therapeutics Appoints Edward A. Sturchio as General Counsel and Corporate Secretary - Yahoo Finance",
-   "summary": "Serina Therapeutics Appoints Edward A. Sturchio as General Counsel and Corporate Secretary Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFRrNm5HLUhxbGRwOEg0NWUza2JhN0tUSTlvaUxyNE13UGpiRG1ySHA0enlVMkVUMTY5YTJILS1QWmdRMERnbm9oNThjR1o0U1VqcExCSTY2S2NqYU5nSFlJa1RGRVljNnlKZFdqQWxUWExMZl83UTRNWnBDSHZSaVNycjRtdk9qZW9tdkxhcUt2dTZYeWhyT014OUxwQVZnMy1zeGREQjc?oc=5",
-   "published": "2026-12-02T21:16:00Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-02T22:10:57Z"
-  },
-  {
    "id": "631a585be3b2e21c",
    "company": "Serina Therapeutics",
    "title": "Serina Therapeutics Appoints Edward A. Sturchio as General Counsel and Corporate Secretary - GlobeNewswire",
@@ -8714,6 +8703,17 @@
    "outlet": "Pluang",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T16:16:40Z"
+  },
+  {
+   "id": "226637eaef003168",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics Appoints Edward A. Sturchio as General Counsel and Corporate Secretary - Yahoo Finance",
+   "summary": "Serina Therapeutics Appoints Edward A. Sturchio as General Counsel and Corporate Secretary Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFRrNm5HLUhxbGRwOEg0NWUza2JhN0tUSTlvaUxyNE13UGpiRG1ySHA0enlVMkVUMTY5YTJILS1QWmdRMERnbm9oNThjR1o0U1VqcExCSTY2S2NqYU5nSFlJa1RGRVljNnlKZFdqQWxUWExMZl83UTRNWnBDSHZSaVNycjRtdk9qZW9tdkxhcUt2dTZYeWhyT014OUxwQVZnMy1zeGREQjc?oc=5",
+   "published": "2026-12-02T08:00:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-02T22:10:57Z"
   },
   {
    "id": "c026f9b6bf989ce5",
