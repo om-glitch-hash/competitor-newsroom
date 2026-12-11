@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:45:20Z",
+ "updated": "2026-12-11T15:47:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,50 @@
  },
  "items": [
   {
+   "id": "6fe31e6342dd783e",
+   "company": "XellSmart",
+   "title": "Trial status changed Not yet recruiting → Recruiting: The Safety, Tolerability, and Efficacy of Dopaminergic Neural Progenitor Cells (XS411CN Cell Injection) for the Treatment of Multiple System Atrophy Parkinsonian Variant (MSA-P).",
+   "summary": "NCT07617012 · Ph 1 · Recruiting · XellSmart Therapeutics (Shanghai) Co., Ltd. · the Treatment of Multiple System Atrophy Parkinsonian Variant (MSA-P)",
+   "link": "https://clinicaltrials.gov/study/NCT07617012",
+   "published": "2026-12-11T15:47:25Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-11T15:47:25Z"
+  },
+  {
+   "id": "8fda53f0bd216665",
+   "company": "XellSmart",
+   "title": "Trial primary completion changed 2026-08-30 → 2027-06-30: The Safety, Tolerability, and Efficacy of Dopaminergic Neural Progenitor Cells (XS411CN Cell Injection) for the Treatment of Multiple System Atrophy Parkinsonian Variant (MSA-P).",
+   "summary": "NCT07617012 · Ph 1 · Recruiting · XellSmart Therapeutics (Shanghai) Co., Ltd. · the Treatment of Multiple System Atrophy Parkinsonian Variant (MSA-P)",
+   "link": "https://clinicaltrials.gov/study/NCT07617012",
+   "published": "2026-12-11T15:47:25Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-11T15:47:25Z"
+  },
+  {
+   "id": "e67980b934fb5f03",
+   "company": "Resilient Pharmaceuticals (ex-Lykos)",
+   "title": "Trial status changed Enrolling by invitation → Active not recruiting: MDMA Plus Exposure Therapy for PTSD",
+   "summary": "NCT05746572 · Ph 2 · Active not recruiting · Emory University · PTSD",
+   "link": "https://clinicaltrials.gov/study/NCT05746572",
+   "published": "2026-12-11T15:47:25Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-11T15:47:25Z"
+  },
+  {
+   "id": "20be1bb566036399",
+   "company": "Resilient Pharmaceuticals (ex-Lykos)",
+   "title": "Trial primary completion changed 2026-10-31 → 2026-10-12: MDMA Plus Exposure Therapy for PTSD",
+   "summary": "NCT05746572 · Ph 2 · Active not recruiting · Emory University · PTSD",
+   "link": "https://clinicaltrials.gov/study/NCT05746572",
+   "published": "2026-12-11T15:47:25Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-11T15:47:25Z"
+  },
+  {
    "id": "ef52ebd80a0d02d6",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda raises guards against Bausch’s unsolicited $423M bid - BioSpace",
@@ -1707,17 +1751,6 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-10T23:45:19Z"
-  },
-  {
-   "id": "0bf211bef8e08bfc",
-   "company": "AC Immune",
-   "title": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio - AC Immune SA",
-   "summary": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio AC Immune SA",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaVGJPZmNkNmY2WUh4RllQX2RiZDE2MmlfOHFjdVZZRWN1Z1FYbEFPcXdvVTlwN1B3cXVHbm1rZEpEdHVrNnNkaGg2TlZtbXBVcTlVZ0FEelRfRk5wSldjakpfUy1Ld0hlMVFlOUVzQmIzRmJ3YWFkNk5BT0ZWUQ?oc=5",
-   "published": "2026-12-10T21:34:44Z",
-   "outlet": "AC Immune SA",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-11T10:45:19Z"
   },
   {
    "id": "7d3dc9adbf6c0c10",
@@ -2279,6 +2312,17 @@
    "outlet": "PR Newswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T14:00:33Z"
+  },
+  {
+   "id": "0bf211bef8e08bfc",
+   "company": "AC Immune",
+   "title": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio - AC Immune SA",
+   "summary": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio AC Immune SA",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0lWSFVXQkdSNEJQeFF4bHo5cThfRnh1dVdNbHhJOGQ4UEt0RFdvMFB1YXdwdW05a2x2d05QU3hJMUJHN3Y2dDRGMTdPRVpRbjl5RDIwQzkyWU1KUnl4c0tMMXQ0TFhCZUp3OXloV01wdllrbC1Rd2VXNUNyLWFqVDJSczFwaFY0UFZsRUlEN3VLNFE0cXBRM3ZpT1dFTXEtbUQ2VEJCWmpELVJ6V3ptMHRSbVZPTHFCLTBkQTFSUDE?oc=5",
+   "published": "2026-12-10T12:30:53Z",
+   "outlet": "AC Immune SA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-11T10:45:19Z"
   },
   {
    "id": "e2a2507e31cf6e4b",
@@ -6228,6 +6272,17 @@
    "outlet": "",
    "method": "ClinicalTrials.gov",
    "first_seen": "2026-11-27T14:27:56Z"
+  },
+  {
+   "id": "fd7cb39ef1934946",
+   "company": "Supernus",
+   "title": "New trial registered: A Long-Term Study of Patient-Reported Changes in Depression, Anxiety, and Other Symptoms in People With Postpartum Depression (PPD) Starting Zuranolone",
+   "summary": "NCT07962799 · Recruiting · Biogen · Postpartum Depression",
+   "link": "https://clinicaltrials.gov/study/NCT07962799",
+   "published": "2026-11-27T12:00:00Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": null
   },
   {
    "id": "73f586a3f1ead737",
@@ -11166,17 +11221,6 @@
    "published": "2026-11-10T08:00:00Z",
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "02c9dd56b4db4966",
-   "company": "Gain Therapeutics",
-   "title": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration - Gain Therapeutics",
-   "summary": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration Gain Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOeE44Rndfd1FsbE5fVVk0YVNKNGlnZW1kb2JqcXNHM0pLc2F2bUI5RTBfVzFFc0VYNE11UjB6c05LNTdDa1o0ZE5MejNKMW1zQjhzRjhna21xaTFVUHBuZlFNMVZLeTBtUFExR0FneTJzeW5DQ3U2RG42N1Y2clBJQUNRZGhFSWFyc1lKV1ZkRzN0RWd1TXlFNU5MelBKVl91S2pteDNvQ2t0akYyT0V4LXlxNGRtZjQ3WWJWa3M3OGlGWEpvTWtWbV9wRk9aMjBaaVBxUnlsRGZTdEw2eWtRRkFTTmgta2lSVEFnOTFWTUE4UnhuNWV2MkJxY3E0dVB0U3RFdEpkY3FMdlNwMEZLeVl4Z3FHTUQwdXkzZEhOa2RIbXFsSm9SZ3g5alFiMlhnaHA4S1dJYTRCTW1NdHdnQUdFQzh6M3V2dnprbnZjaV85eUhQSXhZTW1Qa01fV2k4NEl1UXJEVjVJeVVfdlE?oc=5",
-   "published": "2026-11-10T08:00:00Z",
-   "outlet": "Gain Therapeutics",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -17897,6 +17941,17 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53Z1hnUUJVX1JoR3VTRFpiODZUOWF4V0hGSUVQUVVuTlAxT0gxRU4xSXVoNWRzaHA0T3FnWHhlcFBTRlk3TjBBR3lpTWdadW9HUG1kOTFKVlY4OGVQeUpJYjZZeU5WMlhJYWtFM3AxZm01QXNzTEVB?oc=5",
    "published": "2026-10-01T18:07:40Z",
    "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "02c9dd56b4db4966",
+   "company": "Gain Therapeutics",
+   "title": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration - Gain Therapeutics",
+   "summary": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration Gain Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOeE44Rndfd1FsbE5fVVk0YVNKNGlnZW1kb2JqcXNHM0pLc2F2bUI5RTBfVzFFc0VYNE11UjB6c05LNTdDa1o0ZE5MejNKMW1zQjhzRjhna21xaTFVUHBuZlFNMVZLeTBtUFExR0FneTJzeW5DQ3U2RG42N1Y2clBJQUNRZGhFSWFyc1lKV1ZkRzN0RWd1TXlFNU5MelBKVl91S2pteDNvQ2t0akYyT0V4LXlxNGRtZjQ3WWJWa3M3OGlGWEpvTWtWbV9wRk9aMjBaaVBxUnlsRGZTdEw2eWtRRkFTTmgta2lSVEFnOTFWTUE4UnhuNWV2MkJxY3E0dVB0U3RFdEpkY3FMdlNwMEZLeVl4Z3FHTUQwdXkzZEhOa2RIbXFsSm9SZ3g5alFiMlhnaHA4S1dJYTRCTW1NdHdnQUdFQzh6M3V2dnprbnZjaV85eUhQSXhZTW1Qa01fV2k4NEl1UXJEVjVJeVVfdlE?oc=5",
+   "published": "2026-10-01T14:28:28Z",
+   "outlet": "Gain Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -42193,7 +42248,7 @@
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Lilly acquires inflammatory firm Ventyx Biosciences for $1.2bn deal | News - European Pharmaceutical Review",
    "summary": "Lilly acquires inflammatory firm Ventyx Biosciences for $1.2bn deal | News European Pharmaceutical Review",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRm1SRGRtTTlDRi16THJXc1FnNURWQy1EMUM1dDNjX0paSExfM2FSZTUxNGhVQkstN243TkgzQXZXUmNXaW1sYVpzcXlYbjF6LVdyQ3VXOGZtQzJaNERPQjh2WTZCZjhwWURxNXdRTVA4TnZKMVBSLV9OODFkN1RnZnIzSHp5QlQ0aWJ4cU9nMGVZNnNUZWtCdmtfcTRhc3Q0QS1jOWwwZW1nTmNjUzF2ekxXTVo3c21oQkRwMmtNNEF4amVBSFR6S3Nn?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1FQS19yVndZRGxrQmp4Y0RNNmRLNnBOMHRicXV2QWE0VWZmSDFVYUdZWl9IUkxNR3dLN293X2tEdUR5X085Q3JWa3E5VnUtVmRPWEd1YlA3d1lrSzR6UF9adU9HNUFZSXR6WXRnVmdDZTN4NGhRUC1ZT0lWQ3l2Q1hTMGRlYUxkY0pSS3NRVkQ4MFRpazFwZW5UNjZ6ZWdMbUdObTZidW5jdklROWZKMFQ3UkpBMXFzNDlpakRiZUZlU0RaeERVV1E5Yw?oc=5",
    "published": "2026-01-08T08:00:00Z",
    "outlet": "European Pharmaceutical Review",
    "method": "news search (no newsroom found)",
