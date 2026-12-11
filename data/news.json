@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:45:19Z",
+ "updated": "2026-12-11T22:00:28Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1753,6 +1753,17 @@
    "first_seen": "2026-12-10T23:45:19Z"
   },
   {
+   "id": "0bf211bef8e08bfc",
+   "company": "AC Immune",
+   "title": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio - AC Immune SA",
+   "summary": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio AC Immune SA",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaVGJPZmNkNmY2WUh4RllQX2RiZDE2MmlfOHFjdVZZRWN1Z1FYbEFPcXdvVTlwN1B3cXVHbm1rZEpEdHVrNnNkaGg2TlZtbXBVcTlVZ0FEelRfRk5wSldjakpfUy1Ld0hlMVFlOUVzQmIzRmJ3YWFkNk5BT0ZWUQ?oc=5",
+   "published": "2026-12-10T21:34:44Z",
+   "outlet": "AC Immune SA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-11T10:45:19Z"
+  },
+  {
    "id": "7d3dc9adbf6c0c10",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda rejects Bausch Health's $7 per-share takeover offer - grafa.com",
@@ -2312,17 +2323,6 @@
    "outlet": "PR Newswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T14:00:33Z"
-  },
-  {
-   "id": "0bf211bef8e08bfc",
-   "company": "AC Immune",
-   "title": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio - AC Immune SA",
-   "summary": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio AC Immune SA",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0lWSFVXQkdSNEJQeFF4bHo5cThfRnh1dVdNbHhJOGQ4UEt0RFdvMFB1YXdwdW05a2x2d05QU3hJMUJHN3Y2dDRGMTdPRVpRbjl5RDIwQzkyWU1KUnl4c0tMMXQ0TFhCZUp3OXloV01wdllrbC1Rd2VXNUNyLWFqVDJSczFwaFY0UFZsRUlEN3VLNFE0cXBRM3ZpT1dFTXEtbUQ2VEJCWmpELVJ6V3ptMHRSbVZPTHFCLTBkQTFSUDE?oc=5",
-   "published": "2026-12-10T12:30:53Z",
-   "outlet": "AC Immune SA",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-11T10:45:19Z"
   },
   {
    "id": "e2a2507e31cf6e4b",
@@ -9611,7 +9611,7 @@
    "company": "MapLight Therapeutics",
    "title": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... - Quantisnow",
    "summary": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmtiSHNSMDNJUlBvWnRnckNISFd4S3lHZ3FiT3Z3aGIzXzZDbVBqNmFORm1TY19wN3JDRG9Ycmc1bU4zU0lZZEczVVpGaDloR2VybXl1em9vVmU3NElFWlRob3h3NmYtdTZSVnZ5TWNyZnVtbnlid1FndlpEc1BUV2JlSF9VaUgwajVIci1LcWdKdFItVHNKT21ucHpiamdHR3Z5NmlwY1FNUU56bXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FoVkFZYUd5Skxjem5wbE42ZjBEbi1UZ0xFTjJWRUpNOW1IOUJWSlRVNGd3Sks0SDFQSzN6Y2lHN3hIc2hCVkFKMGlhN01aYUVla1BpdjdIX0REUWlhT1dNMGFKWERtMnQ0ZWlnQWZwX2s3aURLTE8zRXNFT1kyQjFEcFBkWTM0cVNXN1RtSk0xSkR0MXQ5dGVNeW1vbWYyTzB1TWNMS2o?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
@@ -11250,21 +11250,10 @@
    "company": "MapLight Therapeutics",
    "title": "MapLight Therapeutics to Participate in Upcoming Investor Conference - The Manila Times",
    "summary": "MapLight Therapeutics to Participate in Upcoming Investor Conference The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnpUeEZiSjdWX0U1MjlkRmY2SnlhMHpFQ0s2X01ZU1VWU3dHQzhBQTB0MnVFSFMxdFRqWHNnd2JkOHZ3S0tYS04yOHg0TXdkbDZmWXZkOTVMNU1SY1A3d0gtRDhibElPSE1pR0xpNlpVbjZaclZfQjBCNEg4TTVtNWZiZllDdkdtRDlfMERQc3Y5cWFyV0h5VjJvNmxfV1lUdkJHN1ZUdkVjd2RrRXRWZG9oXzVTNzZHX0JKMTNNdFdLdFhDUVFZbHhzaUV2dzkzNVEydk1nWmxadw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZnpUeEZiSjdWX0U1MjlkRmY2SnlhMHpFQ0s2X01ZU1VWU3dHQzhBQTB0MnVFSFMxdFRqWHNnd2JkOHZ3S0tYS04yOHg0TXdkbDZmWXZkOTVMNU1SY1A3d0gtRDhibElPSE1pR0xpNlpVbjZaclZfQjBCNEg4TTVtNWZiZllDdkdtRDlfMERQc3Y5cWFyV0h5VjJvNmxfV1lUdkJHN1ZUdkVjd2RrRXRWZG9oXzVTNzZHX0JKMTNNdFdLdFhDUVFZbHhzaUV2dzkzNVEydk1nWmxad9IB3wFBVV95cUxOd1habV9sUGNJZkxrNlhhcWQ3V1N3T0k5U2FxTUxTbjJHakV5NHBrZF9aaGtqa3dYNEhHZzhNTGtQRWZWTThjMGdWOWw2WWNrRm5rZmRYY2FYOHRQWEtVOUs1dnZCWGdXY0FNRGhieTRyWi03XzBfc3g2YjVjSndCUDZESmthV3VLeElLWjRaMEMtLWdSa0dUcmFxZkpjT3FqOXlpeEJNZjR5Q0YtUFZuT1piQmRxYXZOMC1sdDA4eUczbGttbWJlYW52V0hHam12b254S0liVnhXNkk1a1pV?oc=5",
    "published": "2026-11-10T08:00:00Z",
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "02c9dd56b4db4966",
-   "company": "Gain Therapeutics",
-   "title": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration - Gain Therapeutics",
-   "summary": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration Gain Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOeE44Rndfd1FsbE5fVVk0YVNKNGlnZW1kb2JqcXNHM0pLc2F2bUI5RTBfVzFFc0VYNE11UjB6c05LNTdDa1o0ZE5MejNKMW1zQjhzRjhna21xaTFVUHBuZlFNMVZLeTBtUFExR0FneTJzeW5DQ3U2RG42N1Y2clBJQUNRZGhFSWFyc1lKV1ZkRzN0RWd1TXlFNU5MelBKVl91S2pteDNvQ2t0akYyT0V4LXlxNGRtZjQ3WWJWa3M3OGlGWEpvTWtWbV9wRk9aMjBaaVBxUnlsRGZTdEw2eWtRRkFTTmgta2lSVEFnOTFWTUE4UnhuNWV2MkJxY3E0dVB0U3RFdEpkY3FMdlNwMEZLeVl4Z3FHTUQwdXkzZEhOa2RIbXFsSm9SZ3g5alFiMlhnaHA4S1dJYTRCTW1NdHdnQUdFQzh6M3V2dnprbnZjaV85eUhQSXhZTW1Qa01fV2k4NEl1UXJEVjVJeVVfdlE?oc=5",
-   "published": "2026-11-10T08:00:00Z",
-   "outlet": "Gain Therapeutics",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -18011,6 +18000,17 @@
    "first_seen": null
   },
   {
+   "id": "02c9dd56b4db4966",
+   "company": "Gain Therapeutics",
+   "title": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration - Gain Therapeutics",
+   "summary": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration Gain Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOeE44Rndfd1FsbE5fVVk0YVNKNGlnZW1kb2JqcXNHM0pLc2F2bUI5RTBfVzFFc0VYNE11UjB6c05LNTdDa1o0ZE5MejNKMW1zQjhzRjhna21xaTFVUHBuZlFNMVZLeTBtUFExR0FneTJzeW5DQ3U2RG42N1Y2clBJQUNRZGhFSWFyc1lKV1ZkRzN0RWd1TXlFNU5MelBKVl91S2pteDNvQ2t0akYyT0V4LXlxNGRtZjQ3WWJWa3M3OGlGWEpvTWtWbV9wRk9aMjBaaVBxUnlsRGZTdEw2eWtRRkFTTmgta2lSVEFnOTFWTUE4UnhuNWV2MkJxY3E0dVB0U3RFdEpkY3FMdlNwMEZLeVl4Z3FHTUQwdXkzZEhOa2RIbXFsSm9SZ3g5alFiMlhnaHA4S1dJYTRCTW1NdHdnQUdFQzh6M3V2dnprbnZjaV85eUhQSXhZTW1Qa01fV2k4NEl1UXJEVjVJeVVfdlE?oc=5",
+   "published": "2026-10-01T14:28:28Z",
+   "outlet": "Gain Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "eb9c2fd4b9a13cb7",
    "company": "Arvinas",
    "title": "Arvinas to Present Novel Biomarker Data from the Phase 1 Clinical Trial for ARV-102, a PROTAC LRRK2 Degrader, at the 2026 International Congress of Parkinson’s Disease and Movement Disorders - Arvinas",
@@ -21766,7 +21766,7 @@
    "company": "TG Therapeutics",
    "title": "TG Therapeutics to Participate in the Cantor Global Healthcare Conference - TG Therapeutics",
    "summary": "TG Therapeutics to Participate in the Cantor Global Healthcare Conference TG Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObHJwZmVSZVhvNEIyRzhHbGFzTW91STVYYkhyR3c0dmtfRmVIcEV6ZlhrejE4QUlHQV95ZzNpVkV1SmJzbzVXb2Z1STVQQmdzbzBDNmtrWWFwcFM5bkY1VFJ2UEhlNUQwTVVWSHZqSHNNTVFFdTRMN2ZfYjdSczVMQksxZHJlSkNSQm8tdGwwQ3kyYUNIaWoweDlxcmVDTGtESTE3bWxoR08tUkRQNnRiSlhyRFpZd3hxQmlr?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FLWpQOUduX1BuOUw4aXJfZVd1eXRUcDZ6S2sxZi0wbkpCNHhqWDRjSnctWi1PMHRMaDl5RFFHQXhiYzJyWUVfTEFnUU1FNmkxUDBOOUxzOA?oc=5",
    "published": "2026-09-03T07:00:00Z",
    "outlet": "TG Therapeutics",
    "method": "newsroom via Google News (site:)",
@@ -26214,6 +26214,17 @@
    "published": "2026-07-24T07:00:00Z",
    "outlet": "Sleep Review",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "24842ab76f03bac2",
+   "company": "Roche",
+   "title": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm - Roche",
+   "summary": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm Roche",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14Q2ZDMlZTay1MRzA4MlZRMEtwU2hTbk5Bbk9oZ3ltaEVlZGREMnE2NTJ4akFiY0hZS2tTWmN3TVdjX3FMMks2MzdsM2t0aFpzU3VBS2ZvQjhRNm1WTHBoMGJLN2tNazJhWEI1SjlR?oc=5",
+   "published": "2026-07-23T09:38:46Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -41254,17 +41265,6 @@
    "first_seen": null
   },
   {
-   "id": "24842ab76f03bac2",
-   "company": "Roche",
-   "title": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm - Roche",
-   "summary": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm Roche",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0SEl0WWpXbEdtbnZ5R2JpVnBXNHNqOVFnaVA1ajNNWGZjaWNnZ04xcFRReFc1WUhrOFhCbWQ3RHU0YWFGcEwzak5Zd2xsUnUzQ19qZTliT1o0OEQyRWJGSUtvZnF3N0M3RzdoTWJn?oc=5",
-   "published": "2026-01-29T10:15:29Z",
-   "outlet": "Roche",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "c2f1023df802267b",
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Lilly Establishes up to $1.9B Repertoire Deal in Second Immune Play of 2026 - BioSpace",
@@ -42666,7 +42666,7 @@
    "company": "TG Therapeutics",
    "title": "TG Therapeutics to Participate in the 44th Annual J.P. Morgan Healthcare Conference - TG Therapeutics",
    "summary": "TG Therapeutics to Participate in the 44th Annual J.P. Morgan Healthcare Conference TG Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVENhT1FWTVFLSG5IWnRRbTd5QXpIbGU4QkZQSDVJek1CV1Z4YTVKMU10ckk1bWN5Y21jZWUzamU5bUxLanZ3YVlpMlp0SjQ0UUNHSlFsY3BRVUxqRmg2eDVMSjRXMXpwT0dEa2Q3MTJ6YTcyc3lhNVkwVFZXOVVkcHVZT2xyb0oyNjJLaHdfbGJXd2lIb215WU1yTmZQTXBKRm0xYmI2NTRXUEczMjdUd2dwLXBLRUhzVVY2cVBUeUtEXzg?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43cUpJQ0hxNi1DRmZ5QTVvODRMaElBbE1jQWx0UG1WTXU0WnZwTnIyMG1SLXc5OVlMc2l1OW4wSlZ6MVRnTFY5QTFOZ0h3TXZnMHZxZkZrOA?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "TG Therapeutics",
    "method": "newsroom via Google News (site:)",
@@ -44100,17 +44100,6 @@
    "published": "2025-12-12T04:46:36Z",
    "outlet": "Abbott",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "964e4f7b9af48934",
-   "company": "Biogen",
-   "title": "Partner - Biogen",
-   "summary": "Partner Biogen",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jSTRSS0ZuWnNYWERCampzekZSZXVGSzBxYWd5bUVVU0Vwd2JKMnVuSGMzcVhGbjFlVXc5UXc5ZUFDVDZhbnBGWkVQYWJDWnY1cUZjaTAtbDdXWHM?oc=5",
-   "published": "2025-12-11T21:51:15Z",
-   "outlet": "Biogen",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   }
  ]
