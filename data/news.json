@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:44:11Z",
+ "updated": "2026-12-11T05:45:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2785,17 +2785,6 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-10T22:30:32Z"
-  },
-  {
-   "id": "d56da9b6d1f9b120",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-12-10T04:32:18Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "a9e83057aa718eb8",
@@ -8529,6 +8518,17 @@
    "first_seen": "2026-12-04T05:45:35Z"
   },
   {
+   "id": "35f854fda5e87b22",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics director buys $7,107 in common stock - Investing.com",
+   "summary": "Serina Therapeutics director buys $7,107 in common stock Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaEZWT1pHWHVaaS10Q2JjbHJZVTYyU0dMcU1QV2hPbVRlSTl3NFIzN3JlWkZfSG5neV9vOEV6a0trZ1Q4LUFfekZGZVpTRnUtVnh3MlFWMnctclN0d2I1eVAxbDNMTWdsMHJwNFllaDMxT1BIaURCbmZSaEpHeG9UbFlxa2RKOWpobk9ETkYzMmtXZHVmUXp0YlZlanNGdngwUVV5d0d3ODRlMld1a2NxUG84WGN0TjhqS19r?oc=5",
+   "published": "2026-12-02T11:47:23Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-02T11:50:00Z"
+  },
+  {
    "id": "afdd64ca32435c01",
    "company": "Axsome Therapeutics",
    "title": "Oppenheimer reiterates Axsome Therapeutics stock rating ahead of 2027 growth - Investing.com Canada",
@@ -8725,17 +8725,6 @@
    "outlet": "Pluang",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T16:16:40Z"
-  },
-  {
-   "id": "35f854fda5e87b22",
-   "company": "Serina Therapeutics",
-   "title": "Serina Therapeutics director buys $7,107 in common stock - Investing.com",
-   "summary": "Serina Therapeutics director buys $7,107 in common stock Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaEZWT1pHWHVaaS10Q2JjbHJZVTYyU0dMcU1QV2hPbVRlSTl3NFIzN3JlWkZfSG5neV9vOEV6a0trZ1Q4LUFfekZGZVpTRnUtVnh3MlFWMnctclN0d2I1eVAxbDNMTWdsMHJwNFllaDMxT1BIaURCbmZSaEpHeG9UbFlxa2RKOWpobk9ETkYzMmtXZHVmUXp0YlZlanNGdngwUVV5d0d3ODRlMld1a2NxUG84WGN0TjhqS19r?oc=5",
-   "published": "2026-12-02T08:00:00Z",
-   "outlet": "Investing.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-02T11:50:00Z"
   },
   {
    "id": "955309f7965801bc",
@@ -23498,6 +23487,17 @@
    "outlet": "MarketBeat",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "d56da9b6d1f9b120",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "0b2e7af62290a524",
