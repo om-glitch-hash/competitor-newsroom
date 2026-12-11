@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:45:21Z",
+ "updated": "2026-12-11T14:00:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "ef52ebd80a0d02d6",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda raises guards against Bausch’s unsolicited $423M bid - BioSpace",
+   "summary": "Vanda raises guards against Bausch’s unsolicited $423M bid BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMFdOSkRTMVp6SGdaV2lYaEM5cGVIWGZJcy1Ja1lkc2VPRnZlTjExLWg1dV9VMnBIeEwzQ0lzU3k2Z1BJU1ZDNFp6YXpMeno0Y0YwcWtRYXVYRDF4eXpvTEVNVi1WYWF2QWlPYjZKWWRkX29kdDJxRHVZSXNLOXdQSF9RTVNqaGpqYkdrbXZsQ2M0LXhC?oc=5",
+   "published": "2026-12-11T13:52:54Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T14:00:33Z"
+  },
+  {
    "id": "8966ac98e05ceee3",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health Companies Inc. (TSX:BHC) discloses USD 7.00-per-share cash proposal for Vanda Pharmaceuticals - kalkine.ca",
@@ -1762,6 +1773,17 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-10T23:45:19Z"
+  },
+  {
+   "id": "0bf211bef8e08bfc",
+   "company": "AC Immune",
+   "title": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio - AC Immune SA",
+   "summary": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio AC Immune SA",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBaVGJPZmNkNmY2WUh4RllQX2RiZDE2MmlfOHFjdVZZRWN1Z1FYbEFPcXdvVTlwN1B3cXVHbm1rZEpEdHVrNnNkaGg2TlZtbXBVcTlVZ0FEelRfRk5wSldjakpfUy1Ld0hlMVFlOUVzQmIzRmJ3YWFkNk5BT0ZWUQ?oc=5",
+   "published": "2026-12-10T21:34:44Z",
+   "outlet": "AC Immune SA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-11T10:45:19Z"
   },
   {
    "id": "7d3dc9adbf6c0c10",
@@ -2884,17 +2906,6 @@
    "outlet": "Quiver Quantitative",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T13:00:33Z"
-  },
-  {
-   "id": "0bf211bef8e08bfc",
-   "company": "AC Immune",
-   "title": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio - AC Immune SA",
-   "summary": "AC Immune Announces Exclusive Global Licensing Agreement with Kiniksa Pharmaceuticals for NLRP3 Inhibitor Portfolio AC Immune SA",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU0lWSFVXQkdSNEJQeFF4bHo5cThfRnh1dVdNbHhJOGQ4UEt0RFdvMFB1YXdwdW05a2x2d05QU3hJMUJHN3Y2dDRGMTdPRVpRbjl5RDIwQzkyWU1KUnl4c0tMMXQ0TFhCZUp3OXloV01wdllrbC1Rd2VXNUNyLWFqVDJSczFwaFY0UFZsRUlEN3VLNFE0cXBRM3ZpT1dFTXEtbUQ2VEJCWmpELVJ6V3ptMHRSbVZPTHFCLTBkQTFSUDE?oc=5",
-   "published": "2026-12-10T12:30:53Z",
-   "outlet": "AC Immune SA",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-11T10:45:19Z"
   },
   {
    "id": "e2a2507e31cf6e4b",
@@ -10553,6 +10564,17 @@
    "first_seen": "2026-12-04T03:16:51Z"
   },
   {
+   "id": "e85e4f20113a1863",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Selective Potentiation of NaV1.1 Channels by Small Molecule XPC-837 in Dravet Mice Suppresses Spontaneous Seizures, Prevents SUDEP, Increases Long-Term Potentiation, and Normalizes Gene Expression - Xenon Pharmaceuticals Inc.",
+   "summary": "Selective Potentiation of NaV1.1 Channels by Small Molecule XPC-837 in Dravet Mice Suppresses Spontaneous Seizures, Prevents SUDEP, Increases Long-Term Potentiation, and Normalizes Gene Expression Xenon Pharmaceuticals Inc.",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYkRyTUhCQ1lGTXZNbEVFeWFnN1V4bGpycU9yLTRrbk1hcGptY2xUbm85LUQyeTh3ck1vV0tZTmFpdzFpY3RxOVFiTWdYZWhQRElNTWUyak05dXNfSTRyQ3RMQndIR0Q4MVFSSGJfS21VN3c4bUlULXJqaEVHbEU2Y2FicXFrVGFFUk5WVVRzLS1IeGFOVzBDajFtaFZNcFBNdjk3TmZlU3FfM2VES25mUGFlbGlrV180UmVXMTVHNEROVlcxdE9wYy1wcw?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "Xenon Pharmaceuticals Inc.",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "dec447b653553d58",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics Inc (19X.HA) valuation measures and financial statistics - Yahoo Finance UK",
@@ -14216,17 +14238,6 @@
    "first_seen": null
   },
   {
-   "id": "5ac9f50db7b9da1f",
-   "company": "MapLight Therapeutics",
-   "title": "MapLight Therapeutics soars 22% as health care stocks gain momentum (MPLT:NASDAQ) - Seeking Alpha",
-   "summary": "MapLight Therapeutics soars 22% as health care stocks gain momentum (MPLT:NASDAQ) Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNzFsQlRfTlVEWXk2YWJqc3hWczJEaU1zeDViOC1RMXBvbjZZWjlDd3hCNmM2VWZfVUp2QTZUSHZPb1NqRTRCLVh2c053UkJVdThkRy10WkVKM1FyUm9RRGIxN2p4eEhGU3FuNk1ZMHRJQWpMM3lqUFZub2ROZHVudlB5VTFKZU1wSDluOE1BNDQ4WlpibmlvMExfS2Vwb1JlVXlUV3JBYw?oc=5",
-   "published": "2026-11-24T18:22:34Z",
-   "outlet": "Seeking Alpha",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-24T18:36:38Z"
-  },
-  {
    "id": "ad41c712c925a9c3",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics stock hits 52-week high at 68.03 USD - Investing.com",
@@ -14731,6 +14742,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
+  },
+  {
+   "id": "5ac9f50db7b9da1f",
+   "company": "MapLight Therapeutics",
+   "title": "MapLight Therapeutics soars 22% as health care stocks gain momentum (MPLT:NASDAQ) - Seeking Alpha",
+   "summary": "MapLight Therapeutics soars 22% as health care stocks gain momentum (MPLT:NASDAQ) Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNzFsQlRfTlVEWXk2YWJqc3hWczJEaU1zeDViOC1RMXBvbjZZWjlDd3hCNmM2VWZfVUp2QTZUSHZPb1NqRTRCLVh2c053UkJVdThkRy10WkVKM1FyUm9RRGIxN2p4eEhGU3FuNk1ZMHRJQWpMM3lqUFZub2ROZHVudlB5VTFKZU1wSDluOE1BNDQ4WlpibmlvMExfS2Vwb1JlVXlUV3JBYw?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "Seeking Alpha",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-24T18:36:38Z"
   },
   {
    "id": "b0dc6488ba3a609d",
@@ -24355,6 +24377,17 @@
    "published": "2026-11-10T08:00:00Z",
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "02c9dd56b4db4966",
+   "company": "Gain Therapeutics",
+   "title": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration - Gain Therapeutics",
+   "summary": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration Gain Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOeE44Rndfd1FsbE5fVVk0YVNKNGlnZW1kb2JqcXNHM0pLc2F2bUI5RTBfVzFFc0VYNE11UjB6c05LNTdDa1o0ZE5MejNKMW1zQjhzRjhna21xaTFVUHBuZlFNMVZLeTBtUFExR0FneTJzeW5DQ3U2RG42N1Y2clBJQUNRZGhFSWFyc1lKV1ZkRzN0RWd1TXlFNU5MelBKVl91S2pteDNvQ2t0akYyT0V4LXlxNGRtZjQ3WWJWa3M3OGlGWEpvTWtWbV9wRk9aMjBaaVBxUnlsRGZTdEw2eWtRRkFTTmgta2lSVEFnOTFWTUE4UnhuNWV2MkJxY3E0dVB0U3RFdEpkY3FMdlNwMEZLeVl4Z3FHTUQwdXkzZEhOa2RIbXFsSm9SZ3g5alFiMlhnaHA4S1dJYTRCTW1NdHdnQUdFQzh6M3V2dnprbnZjaV85eUhQSXhZTW1Qa01fV2k4NEl1UXJEVjVJeVVfdlE?oc=5",
+   "published": "2026-11-10T08:00:00Z",
+   "outlet": "Gain Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -36003,17 +36036,6 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53Z1hnUUJVX1JoR3VTRFpiODZUOWF4V0hGSUVQUVVuTlAxT0gxRU4xSXVoNWRzaHA0T3FnWHhlcFBTRlk3TjBBR3lpTWdadW9HUG1kOTFKVlY4OGVQeUpJYjZZeU5WMlhJYWtFM3AxZm01QXNzTEVB?oc=5",
    "published": "2026-10-01T18:07:40Z",
    "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "02c9dd56b4db4966",
-   "company": "Gain Therapeutics",
-   "title": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration - Gain Therapeutics",
-   "summary": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration Gain Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxOeE44Rndfd1FsbE5fVVk0YVNKNGlnZW1kb2JqcXNHM0pLc2F2bUI5RTBfVzFFc0VYNE11UjB6c05LNTdDa1o0ZE5MejNKMW1zQjhzRjhna21xaTFVUHBuZlFNMVZLeTBtUFExR0FneTJzeW5DQ3U2RG42N1Y2clBJQUNRZGhFSWFyc1lKV1ZkRzN0RWd1TXlFNU5MelBKVl91S2pteDNvQ2t0akYyT0V4LXlxNGRtZjQ3WWJWa3M3OGlGWEpvTWtWbV9wRk9aMjBaaVBxUnlsRGZTdEw2eWtRRkFTTmgta2lSVEFnOTFWTUE4UnhuNWV2MkJxY3E0dVB0U3RFdEpkY3FMdlNwMEZLeVl4Z3FHTUQwdXkzZEhOa2RIbXFsSm9SZ3g5alFiMlhnaHA4S1dJYTRCTW1NdHdnQUdFQzh6M3V2dnprbnZjaV85eUhQSXhZTW1Qa01fV2k4NEl1UXJEVjVJeVVfdlE?oc=5",
-   "published": "2026-10-01T14:28:28Z",
-   "outlet": "Gain Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -69484,7 +69506,7 @@
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Lilly acquires inflammatory firm Ventyx Biosciences for $1.2bn deal | News - European Pharmaceutical Review",
    "summary": "Lilly acquires inflammatory firm Ventyx Biosciences for $1.2bn deal | News European Pharmaceutical Review",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1FQS19yVndZRGxrQmp4Y0RNNmRLNnBOMHRicXV2QWE0VWZmSDFVYUdZWl9IUkxNR3dLN293X2tEdUR5X085Q3JWa3E5VnUtVmRPWEd1YlA3d1lrSzR6UF9adU9HNUFZSXR6WXRnVmdDZTN4NGhRUC1ZT0lWQ3l2Q1hTMGRlYUxkY0pSS3NRVkQ4MFRpazFwZW5UNjZ6ZWdMbUdObTZidW5jdklROWZKMFQ3UkpBMXFzNDlpakRiZUZlU0RaeERVV1E5Yw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRm1SRGRtTTlDRi16THJXc1FnNURWQy1EMUM1dDNjX0paSExfM2FSZTUxNGhVQkstN243TkgzQXZXUmNXaW1sYVpzcXlYbjF6LVdyQ3VXOGZtQzJaNERPQjh2WTZCZjhwWURxNXdRTVA4TnZKMVBSLV9OODFkN1RnZnIzSHp5QlQ0aWJ4cU9nMGVZNnNUZWtCdmtfcTRhc3Q0QS1jOWwwZW1nTmNjUzF2ekxXTVo3c21oQkRwMmtNNEF4amVBSFR6S3Nn?oc=5",
    "published": "2026-01-08T08:00:00Z",
    "outlet": "European Pharmaceutical Review",
    "method": "news search (no newsroom found)",
@@ -69792,7 +69814,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases - Eli Lilly",
    "summary": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MHZlRnFhQUVIclZpX19KdS00Rk1kX2R5SERTa3ZqT3FhMDNWc083ckYtRnZsaWt4eTM1ZDlHZWdjUi1GazVwTlJnZHdEdjNKMUk0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjdwYWFSNE1WN3JMRkFzUnk5NGk4cWo3N05TMGhrdHphaFJDajVYeUZDRnR3TG43Q0ZXUm1lZXN6QXM4LURmWldsX1NkaWgyY3R5VWpjd2Z4RmZOY1ZuZWZ3NjNYLUVYUm5NdHg0dFVURlpMbnY1dU5mUVJtV0lOLUVlNEk2U0RDMklxSXNrcEVIUW8yUWNYeE05TUZQOWhVMXhvaFZfaWdwbXJYUlVOUGZ4Z2h3UXA5?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
