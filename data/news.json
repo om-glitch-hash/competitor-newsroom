@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:15:21Z",
+ "updated": "2026-12-11T10:30:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5658,17 +5658,6 @@
    "first_seen": "2026-12-08T04:30:21Z"
   },
   {
-   "id": "e83a12a1079e9d2e",
-   "company": "Novartis",
-   "title": "Therapeutic Area Representative (Neuroscience) - Novartis",
-   "summary": "Therapeutic Area Representative (Neuroscience) Novartis",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUE1MUGZGOFI1S3hGNEFIWWp4T0JpMFBTWnZGYzk4dVloWjF1WnhINTcycHBTNndrN2FZNWhQTkhlQWZESVZTalZ3ZkRDVXBIY2o4MzQxWXh4Ujh0cjhaaURnVHNnTnJwY0Z6STg5cjNVVk5VNkIwakF1SFJSTVNNUHUzaHFldnJMV3lMQkl5VGQ5eTBuN3ZXbVVEbjFWNDhjT2R2NldmR0NxUFVOdTl1UzRDeWFpR2JsMGZWSk95TQ?oc=5",
-   "published": "2026-12-05T10:38:34Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-03T19:15:33Z"
-  },
-  {
    "id": "1b5a932b92a7b138",
    "company": "Annovis Bio",
    "title": "Pharma Co. Publishes Parkinson's Data, Faces Further Funding Concerns - Streetwise Reports",
@@ -5810,6 +5799,17 @@
    "outlet": "Investing.com UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-05T16:06:03Z"
+  },
+  {
+   "id": "e83a12a1079e9d2e",
+   "company": "Novartis",
+   "title": "Therapeutic Area Representative (Neuroscience) - Novartis",
+   "summary": "Therapeutic Area Representative (Neuroscience) Novartis",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa05OSWNyRzVjaUxpbTFNbDE3ckNGUFdmLVdSWGxhdHFyRWdUT2xOVktCYnFIU0pubnBSUVg0cEYzZUE1ajJxMnZvQzgxdWE5Y292SzJsaGdGQkxsQXJ6S01iNkVORzBKbFAtVTJmZHU0eW1VYW1oVHRFdEswOFBMalNvX2ZiUmhXT3dtajkyd2RpZmthSm1mLUk2RDB0cUJCODlUNXUwTklULTRWcTJESHZ0Uy1sY2hkS2R3N0Vicw?oc=5",
+   "published": "2026-12-05T02:55:18Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T19:15:33Z"
   },
   {
    "id": "a33144fe18eccbaa",
@@ -17736,17 +17736,6 @@
    "first_seen": "2026-11-19T18:09:55Z"
   },
   {
-   "id": "0abf3ccee26bc66f",
-   "company": "Alterity Therapeutics",
-   "title": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push - Investing.com",
-   "summary": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnZkaXl2bGFQeEFWYWZ6bVE0Z3FXQWFCMV9OOWw1TzVaaWZoU1o2MzlJdFpyTWI0R3lKY2I0eXNqb2JYWWlRQ3JHeDVjSFZ5RUlha3F2Ri1ZNGNZbU95MVp1UjRSaGw2LVJDSGZ6YURMSXR0Nm42OHR6SEhLUEdETjM1dU9DVjFIMy1KZ2lsdjA2alRlajNKdk1xS1g4YlJuOWdnMjltb2FrX1FQUDBDV2ltZVZNcndna1kzVmNhZnkxQlZrcGhueg?oc=5",
-   "published": "2026-11-19T01:40:22Z",
-   "outlet": "Investing.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-19T21:13:01Z"
-  },
-  {
    "id": "8ab2b4090111e315",
    "company": "Alterity Therapeutics",
    "title": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push By Investing.com - Investing.com UK",
@@ -18143,6 +18132,17 @@
    "first_seen": null
   },
   {
+   "id": "0abf3ccee26bc66f",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push - Investing.com",
+   "summary": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnZkaXl2bGFQeEFWYWZ6bVE0Z3FXQWFCMV9OOWw1TzVaaWZoU1o2MzlJdFpyTWI0R3lKY2I0eXNqb2JYWWlRQ3JHeDVjSFZ5RUlha3F2Ri1ZNGNZbU95MVp1UjRSaGw2LVJDSGZ6YURMSXR0Nm42OHR6SEhLUEdETjM1dU9DVjFIMy1KZ2lsdjA2alRlajNKdk1xS1g4YlJuOWdnMjltb2FrX1FQUDBDV2ltZVZNcndna1kzVmNhZnkxQlZrcGhueg?oc=5",
+   "published": "2026-11-18T08:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-19T21:13:01Z"
+  },
+  {
    "id": "76d4bd80e0f810c5",
    "company": "BioVie",
    "title": "Biovie CEO Cuong V Do buys $2,492 in company stock - Investing.com",
@@ -18345,7 +18345,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -23595,6 +23595,17 @@
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNd2hKT0RFRHFJYi1vNC1ITnV4VElELXRrOTdqVXExMzZWQklHNS02cnFoYVY4azAxVlN3NEhiOE44VG1mZUhua2VCdERMenFvd0UwZmQ3TUpvRWVvZ2wwT3VsZmNKaHhlRm9lR0JxS2VQNEh5Vy1zaVctNm9wbnZtQWF2aE53TnFZbWR6MHl6cllNVnNMbHhuUVpCZU5wUURtUWJySWZZS1ltWWwyN3ZSazRsQ2pTaGx3Vi1jX1ZvaXYtQkpFci1kOUdERzd5NFM3b0h5YU9MdTFVdnpQeVJ2Sk5aZUs4aXhSbTdfMFRNMDVwQ1hkUTRPVnJiSDk4QQ?oc=5",
    "published": "2026-11-11T08:00:00Z",
    "outlet": "Business Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "13073afcf90897fb",
+   "company": "Protagenic Therapeutics",
+   "title": "Protagenic Therapeutics Announces Private Placement of Up to $5 Million to Advance PT00114 into Its First U.S. Clinical Trial in Generalized Anxiety Disorder - News-Press NOW",
+   "summary": "Protagenic Therapeutics Announces Private Placement of Up to $5 Million to Advance PT00114 into Its First U.S. Clinical Trial in Generalized Anxiety Disorder News-Press NOW",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxONGJ3V0Z4bUZwalEyNmVTdzlVNmdRUmhELVFmVHZLUWNqYktIa2FjdUVOcVdtY3M4QWN0cHNIZWdETUprWnRKbFJDZTh0dkIwNGloS1BJMGJabzFJc0Jzc0tQYnBoYk5JQkNESEpmdHVvaGVyWmROcHp4amw4SHlYVHVJNDRlY2xldUFickMyblIyU2NFVVB6ekhyZE1wNWFDclVIOG9rWFFjUk1WTUlyZ1lUNDhBUzllc3BCOXFCUi16NUxTUUlFNmtYcTVzaGxXOFFLQXIwNkxpOXFEblVlcEZNSnFMOG0tOU80Y2Y0UXlUR3JMalNoQ0szQjJoM20wTTNQQjAweWx4dFpmdFFQMzZ2QWNqYzZ4?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "outlet": "News-Press NOW",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
