@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:15:20Z",
+ "updated": "2026-12-11T13:30:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1808,17 +1808,6 @@
    "first_seen": "2026-12-11T06:00:26Z"
   },
   {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-10T19:44:04Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
-  },
-  {
    "id": "29c6d4d117eae303",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda rejects Bausch Health takeover bid, adopts poison pill - Reuters",
@@ -1850,6 +1839,17 @@
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T21:15:23Z"
+  },
+  {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-10T19:25:06Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "7abba44b21cccf86",
@@ -1993,6 +1993,17 @@
    "outlet": "Bloomberg",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T17:30:32Z"
+  },
+  {
+   "id": "b52e7e3291638990",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill - Bloomberg",
+   "summary": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill Bloomberg Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan WSJ Bausch Health Announces Proposal to Acquire Vanda Pharmaceuticals for $7.00 Per Share in an All-Cash Transaction PR Newswire Bausch Health Proposes To Acquire Vanda Phar…",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHdMSjVBT0JFTlYtWUhncmNmd0RYUlo5UHBEWE15RzNSNHAxSzdZWTZXLVhwR1dKbElMQUxhbjhlZHRWeGE1QWViVU9YQVkyUWliNmNKNVlWMlJYY2tFS2FWNXl4ZWE1NHJsQ2NnV0hNQmVSRHM3SGFrMktjVmNJZ1VUQkVKY01XcHNkZW1UR0syVTVXdjF3eWZIMExOVUdNLTVoOF9jNXZJRExjRmRLU0FB?oc=5",
+   "published": "2026-12-10T17:36:48Z",
+   "outlet": "Bloomberg",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T13:30:27Z"
   },
   {
    "id": "46b610eb9d2fbf47",
@@ -5227,6 +5238,17 @@
    "outlet": "StockInvest.us",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-28T19:12:14Z"
+  },
+  {
+   "id": "b2c3403e0f9f9f7a",
+   "company": "BioVie",
+   "title": "BioVie (BIVI) Stock Analysis Report | Financials & Insights - Benzinga",
+   "summary": "BioVie (BIVI) Stock Analysis Report | Financials & Insights Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nTkVIUFQyX2dLdDZfcVNKbi1Gb1hpM0pVWE80N3ZuZjZ2VkZETUdWanF6OGpqZWtRZkwwZXpCdFZIcXBLckpTVy1FLWk4UQ?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "outlet": "Benzinga",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "07b9f1397da4b75b",
@@ -17197,17 +17219,6 @@
    "first_seen": "2026-11-21T11:58:34Z"
   },
   {
-   "id": "525bbe136dea6119",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals at Jefferies conference: launch plans and growth bets - Investing.com",
-   "summary": "Vanda Pharmaceuticals at Jefferies conference: launch plans and growth bets Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNXzhWLW9mZVBvdzNmS3dPUGFXNTI4UEo3aHhUTnlHZ0NxR1pYY28tUVJ5aC01bzhaQktHd20yS3lFUTJHaGh3T1VpdjYwTnJtX0RRV1pWZWdqb1B3dFloOGtRTFFBMHRFYm41NHBCSzNjVWVtUWprbzdYeFItZ0ZCSFJnVjBBS2VZaTN0c05KaFNlOVlZcm5xR1l2blhENklkNHFXMDdsRUJCUVd3SUg3WFZVOFpCR0hBdXBoUWJPZjhuWlJtdER3YWln?oc=5",
-   "published": "2026-11-19T15:27:52Z",
-   "outlet": "Investing.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-21T01:26:11Z"
-  },
-  {
    "id": "572b904103aca27c",
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Johnson & Johnson stock: CAPLYTA filing seeks bipolar mania use - ad-hoc-news.de",
@@ -17547,6 +17558,17 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-21T11:58:34Z"
+  },
+  {
+   "id": "525bbe136dea6119",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals at Jefferies conference: launch plans and growth bets - Investing.com",
+   "summary": "Vanda Pharmaceuticals at Jefferies conference: launch plans and growth bets Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNXzhWLW9mZVBvdzNmS3dPUGFXNTI4UEo3aHhUTnlHZ0NxR1pYY28tUVJ5aC01bzhaQktHd20yS3lFUTJHaGh3T1VpdjYwTnJtX0RRV1pWZWdqb1B3dFloOGtRTFFBMHRFYm41NHBCSzNjVWVtUWprbzdYeFItZ0ZCSFJnVjBBS2VZaTN0c05KaFNlOVlZcm5xR1l2blhENklkNHFXMDdsRUJCUVd3SUg3WFZVOFpCR0hBdXBoUWJPZjhuWlJtdER3YWln?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-21T01:26:11Z"
   },
   {
    "id": "7c6efaa3c6731dce",
@@ -69462,7 +69484,7 @@
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Lilly acquires inflammatory firm Ventyx Biosciences for $1.2bn deal | News - European Pharmaceutical Review",
    "summary": "Lilly acquires inflammatory firm Ventyx Biosciences for $1.2bn deal | News European Pharmaceutical Review",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1FQS19yVndZRGxrQmp4Y0RNNmRLNnBOMHRicXV2QWE0VWZmSDFVYUdZWl9IUkxNR3dLN293X2tEdUR5X085Q3JWa3E5VnUtVmRPWEd1YlA3d1lrSzR6UF9adU9HNUFZSXR6WXRnVmdDZTN4NGhRUC1ZT0lWQ3l2Q1hTMGRlYUxkY0pSS3NRVkQ4MFRpazFwZW5UNjZ6ZWdMbUdObTZidW5jdklROWZKMFQ3UkpBMXFzNDlpakRiZUZlU0RaeERVV1E5Yw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRm1SRGRtTTlDRi16THJXc1FnNURWQy1EMUM1dDNjX0paSExfM2FSZTUxNGhVQkstN243TkgzQXZXUmNXaW1sYVpzcXlYbjF6LVdyQ3VXOGZtQzJaNERPQjh2WTZCZjhwWURxNXdRTVA4TnZKMVBSLV9OODFkN1RnZnIzSHp5QlQ0aWJ4cU9nMGVZNnNUZWtCdmtfcTRhc3Q0QS1jOWwwZW1nTmNjUzF2ekxXTVo3c21oQkRwMmtNNEF4amVBSFR6S3Nn?oc=5",
    "published": "2026-01-08T08:00:00Z",
    "outlet": "European Pharmaceutical Review",
    "method": "news search (no newsroom found)",
@@ -69770,7 +69792,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases - Eli Lilly",
    "summary": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjdwYWFSNE1WN3JMRkFzUnk5NGk4cWo3N05TMGhrdHphaFJDajVYeUZDRnR3TG43Q0ZXUm1lZXN6QXM4LURmWldsX1NkaWgyY3R5VWpjd2Z4RmZOY1ZuZWZ3NjNYLUVYUm5NdHg0dFVURlpMbnY1dU5mUVJtV0lOLUVlNEk2U0RDMklxSXNrcEVIUW8yUWNYeE05TUZQOWhVMXhvaFZfaWdwbXJYUlVOUGZ4Z2h3UXA5?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MHZlRnFhQUVIclZpX19KdS00Rk1kX2R5SERTa3ZqT3FhMDNWc083ckYtRnZsaWt4eTM1ZDlHZWdjUi1GazVwTlJnZHdEdjNKMUk0?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
