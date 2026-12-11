@@ -75,7 +75,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Aannovisbio.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.annovisbio.com/press-releases\", null, null, null]",
-  "checked": "2026-12-10T23:30:22Z"
+  "checked": "2026-12-11T07:45:18Z"
  },
  "Denali Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=site%3Adenalitherapeutics.com+%28%22BIIB122%22+OR+%22DNL151%22+OR+%22LRRK2%22+OR+%22Parkinson%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -99,7 +99,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Anewronika.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://newronika.com/news\", null, null, null]",
-  "checked": "2026-12-10T13:45:20Z"
+  "checked": "2026-12-11T07:45:18Z"
  },
  "Vertero": {
   "feed": "https://news.google.com/rss/search?q=site%3Avertero.com&hl=en-US&gl=US&ceid=US:en",
@@ -226,7 +226,7 @@
   "feed": "https://news.google.com/rss/search?q=%22Xinzhi%22+Parkinson&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"\\\"Xinzhi\\\" Parkinson\", null]",
-  "checked": "2026-12-11T07:30:23Z"
+  "checked": "2026-12-11T07:45:18Z"
  },
  "Zambon": {
   "feed": "https://news.google.com/rss/search?q=site%3Azambon.com+%28%22Hopledo%22+OR+%22Crexont%22+OR+%22Parkinson%22+OR+%22levodopa%22+OR+%22Xadago%22+OR+%22safinamide%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -280,7 +280,7 @@
   "feed": "https://news.google.com/rss/search?q=Aprix+PSX-001&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"Aprix PSX-001\", null]",
-  "checked": "2026-12-11T07:30:23Z"
+  "checked": "2026-12-11T07:45:18Z"
  },
  "NeuroDerm": {
   "feed": "https://news.google.com/rss/search?q=site%3Aneuroderm.com&hl=en-US&gl=US&ceid=US:en",
@@ -377,7 +377,7 @@
   "feed": "https://news.google.com/rss/search?q=Palisades+Therapeutics+PT-150&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://poptestllc.com/\", null, \"Palisades Therapeutics PT-150\", null]",
-  "checked": "2026-12-10T11:30:27Z"
+  "checked": "2026-12-11T07:45:18Z"
  },
  "Honeybrains Biotech": {
   "feed": "https://news.google.com/rss/search?q=%22Honeybrains%22+OR+%22HB-1+PTSD%22&hl=en-US&gl=US&ceid=US:en",
@@ -590,10 +590,10 @@
   "checked": "2026-12-11T06:30:22Z"
  },
  "Minerva Neurosciences": {
-  "feed": "https://news.google.com/rss/search?q=%22Minerva+Neurosciences%22&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aminervaneurosciences.com&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://ir.minervaneurosciences.com/news-releases\", null, null, null]",
-  "checked": "2026-12-10T09:00:37Z"
+  "checked": "2026-12-11T07:45:18Z"
  },
  "Suven Pharmaceuticals": {
   "feed": "https://news.google.com/rss/search?q=site%3Asuven.com+%28%22ropanicant%22+OR+%22SUVN-911%22+OR+%22depression%22+OR+%22CNS%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
