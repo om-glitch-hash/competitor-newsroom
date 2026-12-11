@@ -266,6 +266,30 @@ def process(company: dict, cache: dict) -> tuple[list[dict], dict]:
     return build_items(company, entries, choice)
 
 
+# ------------------------------------------------------------------ noise filter
+# Financial-press noise (stock quotes, price moves, analyst ratings) comes in through the Google
+# News searches. The rules live in companies.yaml under `noise:`; these are the defaults.
+NOISE = {
+    "drop_outlets": [],
+    "drop_titles": [],
+    "keep_titles": [],
+}
+
+
+def is_noise(title: str, outlet: str, method: str) -> bool:
+    """True for a Google News item that is market chatter rather than company news."""
+    if "rss" in method or "scraped" in method or method == "ClinicalTrials.gov":
+        return False                       # company's own newsroom / trials: never filtered
+    t, o = (title or "").lower(), (outlet or "").lower()
+    # the outlet is also the last " - Outlet" part of a Google News title
+    tail = t.rsplit(" - ", 1)[-1] if " - " in t else ""
+    if any(x.lower() in o or (tail and x.lower() in tail) for x in NOISE["drop_outlets"]):
+        return True
+    if any(re.search(p, t) for p in NOISE["keep_titles"]):
+        return False
+    return any(re.search(p, t) for p in NOISE["drop_titles"])
+
+
 def build_items(company: dict, entries: list[dict] | None, choice: dict) -> tuple[list[dict], dict]:
     name = company["name"]
     status = {"company": name, "site": company.get("site"), "feed": choice["feed"],
@@ -285,6 +309,8 @@ def build_items(company: dict, entries: list[dict] | None, choice: dict) -> tupl
         if not title:
             continue
         if direct and not matches(company.get("keywords"), f"{title} {summary}"):
+            continue
+        if is_noise(title, e.get("outlet", ""), choice["method"]):
             continue
         published = e.get("published_dt")
         if published and published < now - timedelta(days=KEEP_DAYS):
@@ -381,10 +407,12 @@ def update_trials(companies: list[dict]) -> list[dict]:
 
     for name, t in cfg.items():
         queries = []
+        # condition narrows the sponsor search when there is one; otherwise it narrows the drug terms
+        term_cond = t.get("condition") if not t.get("sponsor") else None
         for term in t.get("terms", []):
             q = {"query.intr": term}
-            if t.get("condition"):
-                q["query.cond"] = t["condition"]
+            if term_cond:
+                q["query.cond"] = term_cond
             queries.append((term, q))
         if t.get("sponsor"):
             q = {"query.spons": t["sponsor"]}
@@ -460,7 +488,10 @@ def update_trials(companies: list[dict]) -> list[dict]:
 
 def main() -> int:
     DATA.mkdir(exist_ok=True)
-    companies = yaml.safe_load((ROOT / "companies.yaml").read_text(encoding="utf-8"))["companies"]
+    config = yaml.safe_load((ROOT / "companies.yaml").read_text(encoding="utf-8"))
+    companies = config["companies"]
+    for key in NOISE:
+        NOISE[key] = [str(x) for x in (config.get("noise") or {}).get(key, [])]
     cache = load_json(FEEDS_FILE, {})
     old = load_json(NEWS_FILE, {"items": []})
     existing = {i["id"]: i for i in old.get("items", [])}
@@ -493,8 +524,14 @@ def main() -> int:
 
     cutoff = iso(now - timedelta(days=KEEP_DAYS))
     known = {c["name"] for c in companies}
+    # drop trial items for trials no longer matched (e.g. after a search term is changed)
+    tracked = set(load_json(TRIALS_FILE, {}).get("trials", {}))
+    def still_tracked(i):
+        return i.get("method") != "ClinicalTrials.gov" or not tracked or i["link"].rsplit("/", 1)[-1] in tracked
     items = [i for i in existing.values()
-             if i["company"] in known and (i["published"] or i.get("first_seen") or stamp) >= cutoff]
+             if i["company"] in known and still_tracked(i)
+             and not is_noise(i["title"], i.get("outlet", ""), i.get("method", ""))
+             and (i["published"] or i.get("first_seen") or stamp) >= cutoff]
     items.sort(key=lambda i: i["published"] or i.get("first_seen") or "", reverse=True)
 
     meta = {c["name"]: {"site": c.get("site"), "lists": c.get("lists", []),
