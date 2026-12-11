@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:30:23Z",
+ "updated": "2026-12-11T00:45:24Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1718,6 +1718,17 @@
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T21:15:23Z"
+  },
+  {
+   "id": "7abba44b21cccf86",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) stock price, news, quote and history - Yahoo Finance UK",
+   "summary": "BioVie Inc. (BIVI) stock price, news, quote and history Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wZV9md256RWdTcGVmcF9UbE5UaTJjci1uZ0cwVXo4NGs5eEZ3THNkWVhiMDlFRXRYakg5d2lOTE9PVFV5cEFGUjdwejF4cGpxSnc?oc=5",
+   "published": "2026-12-10T19:23:39Z",
+   "outlet": "Yahoo Finance UK",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-20T00:26:37Z"
   },
   {
    "id": "ce8f312e54c31171",
@@ -3810,17 +3821,6 @@
    "first_seen": "2026-12-08T11:03:19Z"
   },
   {
-   "id": "7abba44b21cccf86",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) stock price, news, quote and history - Yahoo Finance UK",
-   "summary": "BioVie Inc. (BIVI) stock price, news, quote and history Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0wZV9md256RWdTcGVmcF9UbE5UaTJjci1uZ0cwVXo4NGs5eEZ3THNkWVhiMDlFRXRYakg5d2lOTE9PVFV5cEFGUjdwejF4cGpxSnc?oc=5",
-   "published": "2026-12-08T10:40:44Z",
-   "outlet": "Yahoo Finance UK",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-20T00:26:37Z"
-  },
-  {
    "id": "e144cd36aed0017e",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Mizuho initiates Helus Pharma stock with Outperform on psychedelics momentum - Investing.com",
@@ -3896,6 +3896,17 @@
    "outlet": "Simply Wall St",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-29T03:02:02Z"
+  },
+  {
+   "id": "789310b4db3aacc1",
+   "company": "MapLight Therapeutics",
+   "title": "MapLight Therapeutics (Nasdaq:MPLT) - Stock Analysis - Simply Wall St",
+   "summary": "MapLight Therapeutics (Nasdaq:MPLT) - Stock Analysis Simply Wall St",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON2JiLVZ6d0tMU2FrbWRzS3QzZmdXZlFzcVVSNHM4VmhTeUhpUFVRN3Nxak1GUmdZOGtUdUFNWDZhQW1tN2F4UjJUVl9oU0NKMkZuaklLaWxZVEdSVktJaEQ3MEpWVGNnTkdkQnRNNzh6LVo3YmlNcGI5UlJScHVvdUMyUDdLZWk3bDM3NmEwcUszSXc?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "outlet": "Simply Wall St",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "adaa80a621fe441a",
@@ -7803,6 +7814,17 @@
    "first_seen": "2026-12-03T00:09:07Z"
   },
   {
+   "id": "226637eaef003168",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics Appoints Edward A. Sturchio as General Counsel and Corporate Secretary - Yahoo Finance",
+   "summary": "Serina Therapeutics Appoints Edward A. Sturchio as General Counsel and Corporate Secretary Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFRrNm5HLUhxbGRwOEg0NWUza2JhN0tUSTlvaUxyNE13UGpiRG1ySHA0enlVMkVUMTY5YTJILS1QWmdRMERnbm9oNThjR1o0U1VqcExCSTY2S2NqYU5nSFlJa1RGRVljNnlKZFdqQWxUWExMZl83UTRNWnBDSHZSaVNycjRtdk9qZW9tdkxhcUt2dTZYeWhyT014OUxwQVZnMy1zeGREQjc?oc=5",
+   "published": "2026-12-02T21:16:00Z",
+   "outlet": "Yahoo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-02T22:10:57Z"
+  },
+  {
    "id": "29dbb1d8eb903ca6",
    "company": "Supernus",
    "title": "Form 8-K Supernus, Inc. For: Dec 02 - StreetInsider",
@@ -8703,17 +8725,6 @@
    "outlet": "FirstWord Pharma",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-05T20:31:45Z"
-  },
-  {
-   "id": "226637eaef003168",
-   "company": "Serina Therapeutics",
-   "title": "Serina Therapeutics Appoints Edward A. Sturchio as General Counsel and Corporate Secretary - Yahoo Finance",
-   "summary": "Serina Therapeutics Appoints Edward A. Sturchio as General Counsel and Corporate Secretary Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcFRrNm5HLUhxbGRwOEg0NWUza2JhN0tUSTlvaUxyNE13UGpiRG1ySHA0enlVMkVUMTY5YTJILS1QWmdRMERnbm9oNThjR1o0U1VqcExCSTY2S2NqYU5nSFlJa1RGRVljNnlKZFdqQWxUWExMZl83UTRNWnBDSHZSaVNycjRtdk9qZW9tdkxhcUt2dTZYeWhyT014OUxwQVZnMy1zeGREQjc?oc=5",
-   "published": "2026-12-02T08:00:00Z",
-   "outlet": "Yahoo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-02T22:10:57Z"
   },
   {
    "id": "c026f9b6bf989ce5",
@@ -16227,17 +16238,6 @@
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T01:52:08Z"
-  },
-  {
-   "id": "789310b4db3aacc1",
-   "company": "MapLight Therapeutics",
-   "title": "MapLight Therapeutics (Nasdaq:MPLT) - Stock Analysis - Simply Wall St",
-   "summary": "MapLight Therapeutics (Nasdaq:MPLT) - Stock Analysis Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON2JiLVZ6d0tMU2FrbWRzS3QzZmdXZlFzcVVSNHM4VmhTeUhpUFVRN3Nxak1GUmdZOGtUdUFNWDZhQW1tN2F4UjJUVl9oU0NKMkZuaklLaWxZVEdSVktJaEQ3MEpWVGNnTkdkQnRNNzh6LVo3YmlNcGI5UlJScHVvdUMyUDdLZWk3bDM3NmEwcUszSXc?oc=5",
-   "published": "2026-11-20T08:00:00Z",
-   "outlet": "Simply Wall St",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "ed4fd9d7882aec9a",
@@ -51484,6 +51484,17 @@
    "first_seen": null
   },
   {
+   "id": "46a4089442dc3fba",
+   "company": "AtaiBeckley (Atai Beckley)",
+   "title": "AtaiBeckley Doses Last Patient in VLS-01 Phase 2b TRD Study; Plans Phase 3 in Major Depressive Disorder - Investing News Network",
+   "summary": "AtaiBeckley Doses Last Patient in VLS-01 Phase 2b TRD Study; Plans Phase 3 in Major Depressive Disorder Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxORW12N3RWSmRaOFAtMndPanNHU3VqTkhjVjN0MXNkWW1KOERUaGpPWXJiLXJfOEJBZ1g2NVF0X1BTR05Ha1NwaWlFUFBrNXJjOVpTM19JT3pLOFVBS1NVb1BhZ2pScjhDV3J5bjB3VHRfMjVYZmVUNUQ3bmVIUThtZlV5bjZEdHpob0I2aERWNzhuODhlOXRCaXpoeDY2ZnUzVlo0V3k4cW0tOGgwRUx0U2ZicTBKb0V5ZklOeTlaMXM2ODlDME13Tg?oc=5",
+   "published": "2026-07-06T07:00:00Z",
+   "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "dff5c6136aed88b3",
    "company": "Incannex Healthcare",
    "title": "Price to earnings forward of Incannex Healthcare Inc. – NASDAQ:IXHL - TradingView",
@@ -67153,7 +67164,7 @@
    "title": "Boston Scientific Exec on $533M Nalu Medical Acquisition - Medical Device and Diagnostic industry",
    "summary": "Boston Scientific Exec on $533M Nalu Medical Acquisition Medical Device and Diagnostic industry",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV1BmXzYweEtaZmllMC02Nmp6dzNmZlpPRGpGWVQtc3VCdmViX2wyTlpyNUpiM2RuUXpjTng5QVhtaDF0a3pKaFdXRHNwSHp6X2ZERnlNWHJNdzM2bjRqODRqT1BWaWNSRjFxaEM2bDN2bVk3MFBTbm5aZXlLM0ltOGpIdTZHWWd2UWVNcDA1b2xwaUJ5dWhST1BsQjBPSEl5Z1h3azFOQTZTeDRydjMzOVV5RXRta1Y1NGMzQmwwbkkzS05UT0IyUg?oc=5",
-   "published": "2026-02-06T19:56:35Z",
+   "published": "2026-02-06T08:00:00Z",
    "outlet": "Medical Device and Diagnostic industry",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
