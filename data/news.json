@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:43:18Z",
+ "updated": "2026-12-11T03:45:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1720,17 +1720,6 @@
    "first_seen": "2026-12-10T21:15:23Z"
   },
   {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-10T19:31:36Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
-  },
-  {
    "id": "7abba44b21cccf86",
    "company": "BioVie",
    "title": "BioVie Inc. (BIVI) stock price, news, quote and history - Yahoo Finance UK",
@@ -1740,6 +1729,17 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-20T00:26:37Z"
+  },
+  {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-10T19:10:41Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "dcb4bd79380517e2",
@@ -48261,6 +48261,17 @@
    "first_seen": null
   },
   {
+   "id": "677a6e5a6fc76f44",
+   "company": "MapLight Therapeutics",
+   "title": "Biotech And AI Stocks Got Hit On Mixed News - Finimize",
+   "summary": "Biotech And AI Stocks Got Hit On Mixed News Finimize",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCTXNiZzBZRzJ3TWRIUkxVelZFalZXUkYwMlN1NzRfYVJ3WVhXVDRVYTlyOTZkeENjdnVLN3VqSjEzZ2dfZGFkOHp3VGwxNHlUUHdhSEtZaS1kSk85bnp0SGMwTWlDcHZNTWpnMXczYkRNQmJfYXVqRDlxQWI?oc=5",
+   "published": "2026-07-27T07:00:00Z",
+   "outlet": "Finimize",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "87694f328265335c",
    "company": "Alkermes",
    "title": "Alkermes plc Lobbying Profile, 2026 - OpenSecrets",
@@ -70499,6 +70510,17 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJZ041M05NRGtaWlRLdE9IdEs5SGMzSUhLclJPbVhHMkIzc3MxTHhXbzRUUUx2OHhuOHd2SDJxY3pDSDh3ZExieEF4dy1fdzRUaG5NbFo2S3dtV2ZjSnhzZg?oc=5",
    "published": "2025-12-19T17:15:47Z",
    "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "83d14a124379e0f2",
+   "company": "Eli Lilly",
+   "title": "What are the stages of Alzheimer's disease? - Eli Lilly and Company",
+   "summary": "What are the stages of Alzheimer's disease? Eli Lilly and Company",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJZ041M05NRGtaWlRLdE9IdEs5SGMzSUhLclJPbVhHMkIzc3MxTHhXbzRUUUx2OHhuOHd2SDJxY3pDSDh3ZExieEF4dy1fdzRUaG5NbFo2S3dtV2ZjSnhzZg?oc=5",
+   "published": "2025-12-19T17:15:47Z",
+   "outlet": "Eli Lilly and Company",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
