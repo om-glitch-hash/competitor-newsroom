@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:15:21Z",
+ "updated": "2026-12-11T07:30:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -8573,17 +8573,6 @@
    "first_seen": "2026-12-04T05:45:35Z"
   },
   {
-   "id": "35f854fda5e87b22",
-   "company": "Serina Therapeutics",
-   "title": "Serina Therapeutics director buys $7,107 in common stock - Investing.com",
-   "summary": "Serina Therapeutics director buys $7,107 in common stock Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaEZWT1pHWHVaaS10Q2JjbHJZVTYyU0dMcU1QV2hPbVRlSTl3NFIzN3JlWkZfSG5neV9vOEV6a0trZ1Q4LUFfekZGZVpTRnUtVnh3MlFWMnctclN0d2I1eVAxbDNMTWdsMHJwNFllaDMxT1BIaURCbmZSaEpHeG9UbFlxa2RKOWpobk9ETkYzMmtXZHVmUXp0YlZlanNGdngwUVV5d0d3ODRlMld1a2NxUG84WGN0TjhqS19r?oc=5",
-   "published": "2026-12-02T11:47:23Z",
-   "outlet": "Investing.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-02T11:50:00Z"
-  },
-  {
    "id": "afdd64ca32435c01",
    "company": "Axsome Therapeutics",
    "title": "Oppenheimer reiterates Axsome Therapeutics stock rating ahead of 2027 growth - Investing.com Canada",
@@ -8780,6 +8769,17 @@
    "outlet": "Pluang",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T16:16:40Z"
+  },
+  {
+   "id": "35f854fda5e87b22",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics director buys $7,107 in common stock - Investing.com",
+   "summary": "Serina Therapeutics director buys $7,107 in common stock Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaEZWT1pHWHVaaS10Q2JjbHJZVTYyU0dMcU1QV2hPbVRlSTl3NFIzN3JlWkZfSG5neV9vOEV6a0trZ1Q4LUFfekZGZVpTRnUtVnh3MlFWMnctclN0d2I1eVAxbDNMTWdsMHJwNFllaDMxT1BIaURCbmZSaEpHeG9UbFlxa2RKOWpobk9ETkYzMmtXZHVmUXp0YlZlanNGdngwUVV5d0d3ODRlMld1a2NxUG84WGN0TjhqS19r?oc=5",
+   "published": "2026-12-02T08:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-02T11:50:00Z"
   },
   {
    "id": "955309f7965801bc",
@@ -48569,6 +48569,17 @@
    "first_seen": null
   },
   {
+   "id": "24842ab76f03bac2",
+   "company": "Roche",
+   "title": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm - Roche",
+   "summary": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm Roche",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14Q2ZDMlZTay1MRzA4MlZRMEtwU2hTbk5Bbk9oZ3ltaEVlZGREMnE2NTJ4akFiY0hZS2tTWmN3TVdjX3FMMks2MzdsM2t0aFpzU3VBS2ZvQjhRNm1WTHBoMGJLN2tNazJhWEI1SjlR?oc=5",
+   "published": "2026-07-23T09:38:46Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "cbddd078a7b989f3",
    "company": "Neurocrine Biosciences",
    "title": "Neurocrine Biosciences Announces Key Leadership Hiring, Promotions - neurocrine.gcs-web.com",
@@ -67827,17 +67838,6 @@
    "published": "2026-01-30T08:00:00Z",
    "outlet": "Yahoo Health",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "24842ab76f03bac2",
-   "company": "Roche",
-   "title": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm - Roche",
-   "summary": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm Roche",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0SEl0WWpXbEdtbnZ5R2JpVnBXNHNqOVFnaVA1ajNNWGZjaWNnZ04xcFRReFc1WUhrOFhCbWQ3RHU0YWFGcEwzak5Zd2xsUnUzQ19qZTliT1o0OEQyRWJGSUtvZnF3N0M3RzdoTWJn?oc=5",
-   "published": "2026-01-29T10:15:29Z",
-   "outlet": "Roche",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
