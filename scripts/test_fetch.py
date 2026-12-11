@@ -42,14 +42,17 @@ def test_unsafe_links_dropped():
     assert [i["link"] for i in items] == ["", "https://x.com/b"]
 
 
-def test_empty_feed_is_working():
+def test_empty_configured_feed_falls_back():
+    # A site that blocks GitHub's servers may answer with a valid but empty feed: that must not
+    # count as working, or the Google News fallback never runs and the company's news goes missing.
     empty = b'<?xml version="1.0"?><rss version="2.0"><channel><title>t</title></channel></rss>'
     real_get = fetch.get
     fetch.get = lambda url: SimpleNamespace(headers={"content-type": "application/rss+xml"}, content=empty)
     try:
-        assert fetch.parse_feed("https://x") is not None
+        choice = fetch.discover({"name": "X", "rss": "https://x/feed", "site": None})
     finally:
         fetch.get = real_get
+    assert choice["method"] != "rss (configured)"
 
 
 def study(status):

@@ -89,7 +89,7 @@ def parse_feed(url: str):
     if "html" in ctype and b"<rss" not in body[:2000] and b"<feed" not in body[:2000]:
         return None
     fp = feedparser.parse(body)
-    if fp.entries or fp.version:          # version set = valid feed, even with no items
+    if fp.entries:                        # empty counts as broken: blocked sites often send a valid empty feed
         return fp
     return None
 
@@ -251,7 +251,9 @@ def process(company: dict, cache: dict) -> tuple[list[dict], dict]:
     choice = dict(cached) if fresh else discover(company)
 
     fp = parse_feed(choice["feed"])
-    if fp is None and reused:                # cached feed broke: rediscover once
+    # cached feed broke: rediscover once. A last-resort news search has nothing to fall back to,
+    # so it waits for the weekly re-check instead of re-crawling the site every run.
+    if fp is None and reused and not choice["method"].startswith("news search"):
         choice, reused = discover(company), False
         fp = parse_feed(choice["feed"])
 
