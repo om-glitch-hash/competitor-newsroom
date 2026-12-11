@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:15:32Z",
+ "updated": "2026-12-11T08:30:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "d56da9b6d1f9b120",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
+   "published": "2026-12-11T08:07:51Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-22T04:28:09Z"
+  },
+  {
    "id": "aaa765b53eea0367",
    "company": "Alterity Therapeutics",
    "title": "What Does Phase 3 Planning Mean for Alterity Therapeutics (ASX:ATH)? - Kalkine",
@@ -2785,17 +2796,6 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-10T07:15:19Z"
-  },
-  {
-   "id": "d56da9b6d1f9b120",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "TG Therapeutics, Inc. (TGTX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xY3BHR2xQck1GNlZTNy13VXBaMEpWNHlZUkxMLW1pelYwWlgySkpYZVBKN2FhV1hpN0lvZEs3TEVzM3ZIX3hUX2ZUdEZZNHR6U1E?oc=5",
-   "published": "2026-12-10T06:42:43Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-22T04:28:09Z"
   },
   {
    "id": "9b1cab7760b63e86",
