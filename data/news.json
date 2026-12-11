@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T02:45:20Z",
+ "updated": "2026-12-11T03:00:36Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2191,6 +2191,17 @@
    "outlet": "Yahoo Finance Australia",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T17:40:02Z"
+  },
+  {
+   "id": "662867c6ed9aeb99",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Pharmaceuticals(NP5.DE) Expects Three Phase 3 Data Readouts For Evenamide In 2027 - Nasdaq",
+   "summary": "Newron Pharmaceuticals(NP5.DE) Expects Three Phase 3 Data Readouts For Evenamide In 2027 Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYmVacW94U2h4UldLZnJINkZkOWtDYzNJeFFHSnRYb3M1S3RTTFhsVElaVDVvMElyc1pmVlJRejVpdEptVWlCRU5hbXlvaGMxMnZPOVZPVEdKU2tjWThrMzY5V19nb09ybWo5T1didndEbTFCX1M0dTN3RTNuX092VmxlWlYtSFhLY2R5MVMwWkt1NzBmb1hJX3VIV0w5MllMdndWbVV1VmlZT1MzZklv?oc=5",
+   "published": "2026-12-10T14:39:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T03:00:36Z"
   },
   {
    "id": "bc29913173507b3d",
@@ -11266,6 +11277,17 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-29T11:21:11Z"
+  },
+  {
+   "id": "a45e594caf1928f9",
+   "company": "AtaiBeckley (Atai Beckley)",
+   "title": "Lilly Enters Psychedelic Drug Race With up to $3.8 Billion AtaiBeckley Deal - Mad In America",
+   "summary": "Lilly Enters Psychedelic Drug Race With up to $3.8 Billion AtaiBeckley Deal Mad In America",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdkw3NlFEVzk3SS12NkM4NjRwYlF4UDdwZllFR0Z5Zzh3d3ZONnp2SEw0X2hiYm5hLVlPTkh5UjdoR05fUmpid1NBMkQwRnE4eTk4MGU3MUJ0Qm5PYXYxQXV4cFlfWkdZSXdIeVVsSzZYZzlhMWtsY2VSSEQ5d2dGV2VPbUNfNkg2ZkJaRmx4MmlCdG5TblRkMGt6ZmxIM1RncklYY1loS3o0ZlYtUmdYVWRB?oc=5",
+   "published": "2026-11-29T08:00:00Z",
+   "outlet": "Mad In America",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "6ce950cc2f17e5a9",
@@ -48448,17 +48470,6 @@
    "first_seen": null
   },
   {
-   "id": "24842ab76f03bac2",
-   "company": "Roche",
-   "title": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm - Roche",
-   "summary": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm Roche",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14Q2ZDMlZTay1MRzA4MlZRMEtwU2hTbk5Bbk9oZ3ltaEVlZGREMnE2NTJ4akFiY0hZS2tTWmN3TVdjX3FMMks2MzdsM2t0aFpzU3VBS2ZvQjhRNm1WTHBoMGJLN2tNazJhWEI1SjlR?oc=5",
-   "published": "2026-07-23T09:38:46Z",
-   "outlet": "Roche",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "cbddd078a7b989f3",
    "company": "Neurocrine Biosciences",
    "title": "Neurocrine Biosciences Announces Key Leadership Hiring, Promotions - neurocrine.gcs-web.com",
@@ -67709,6 +67720,17 @@
    "first_seen": null
   },
   {
+   "id": "24842ab76f03bac2",
+   "company": "Roche",
+   "title": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm - Roche",
+   "summary": "Roche Group development pipeline Marketed products development programmes Roche Pharma global development programmes Roche Pharm Roche",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA0SEl0WWpXbEdtbnZ5R2JpVnBXNHNqOVFnaVA1ajNNWGZjaWNnZ04xcFRReFc1WUhrOFhCbWQ3RHU0YWFGcEwzak5Zd2xsUnUzQ19qZTliT1o0OEQyRWJGSUtvZnF3N0M3RzdoTWJn?oc=5",
+   "published": "2026-01-29T10:15:29Z",
+   "outlet": "Roche",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "c2f1023df802267b",
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Lilly Establishes up to $1.9B Repertoire Deal in Second Immune Play of 2026 - BioSpace",
@@ -69231,7 +69253,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases - Eli Lilly",
    "summary": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjdwYWFSNE1WN3JMRkFzUnk5NGk4cWo3N05TMGhrdHphaFJDajVYeUZDRnR3TG43Q0ZXUm1lZXN6QXM4LURmWldsX1NkaWgyY3R5VWpjd2Z4RmZOY1ZuZWZ3NjNYLUVYUm5NdHg0dFVURlpMbnY1dU5mUVJtV0lOLUVlNEk2U0RDMklxSXNrcEVIUW8yUWNYeE05TUZQOWhVMXhvaFZfaWdwbXJYUlVOUGZ4Z2h3UXA5?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MHZlRnFhQUVIclZpX19KdS00Rk1kX2R5SERTa3ZqT3FhMDNWc083ckYtRnZsaWt4eTM1ZDlHZWdjUi1GazVwTlJnZHdEdjNKMUk0?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
