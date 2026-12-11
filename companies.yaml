@@ -14,6 +14,32 @@
 #
 # To add a company: copy a block, edit it, commit. The next run (within 15 min) picks it up.
 
+noise:
+  # Applies only to items found through Google News, never to a company's own newsroom or to trials.
+  # An item is dropped if it comes from one of these outlets...
+  drop_outlets: [Yahoo Finance, Yahoo! Finance, TechGraph, Kalkine, MarketBeat, Simply Wall St, Zacks,
+                 Seeking Alpha, Benzinga, Motley Fool, The Globe and Mail, Investing.com, TipRanks,
+                 GuruFocus, Insider Monkey, Defense World, ETF Daily News, Ticker Report,
+                 American Banking News, MarketScreener, AInvest, Stocks Telegraph, Intellectia,
+                 InvestorsObserver, Quiver Quantitative, Sahm,
+                 MarketWatch, Barron's, Morningstar, Webull, Moomoo, Public.com, TradingView]
+  # ...or its title matches one of these patterns (regular expressions, case-insensitive)...
+  drop_titles:
+    - 'stock price|share price|stock quote|live chart|price target|market cap'
+    - '\b(stock|shares?)\b.*\b(soar|soars|jump|jumps|surge|surges|rise|rises|rally|rallies|climb|climbs|gain|gains|fall|falls|drop|drops|sink|sinks|slide|slides|tumble|tumbles|plunge|plunges|dip|dips|slump|slumps)\b'
+    - '\b(soar|soars|jump|jumps|surge|surges|rally|rallies|plunge|plunges|tumble|tumbles|slump|slumps)\b'
+    - 'analyst|upgrade|downgrade|outperform|underperform|overweight|underweight|buy rating|sell rating|hold rating|reiterate'
+    - 'short interest|options? (activity|traffic|volume)|unusual options|insider (buy|sell|trad)|institutional|13f|stake in|position in|holdings in|shares (bought|sold|acquired)'
+    - 'is it (a|time to) buy|should you buy|buy or sell|stock forecast|price prediction|undervalued|overvalued|technical analysis|52-week|all-time high|premarket|pre-market|after-hours|trading volume'
+    - '\((nasdaq|nyse|nyse american|tsx|tsxv|asx|lse|six|otc|otcqb|cboe ca)\s*:'
+    - 'earnings call transcript|q[1-4] earnings preview|eps estimate|revenue estimate'
+  # ...unless the title matches one of these. Deal news about a tracked company (a takeover bid,
+  # an acquisition, a licensing deal) is kept even from financial outlets that aren't blocked above.
+  # Delete these lines to drop deal coverage from the press too.
+  keep_titles:
+    - 'acqui|takeover|merger|buyout|tender offer|\bbid\b|licens|partnership|collaborat'
+    - 'fda|approv|phase [1-3i]|trial|topline|data|crl|complete response'
+
 companies:
 
 # ---------------- Polyamine: List A ----------------
