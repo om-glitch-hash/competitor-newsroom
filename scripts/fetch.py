@@ -15,6 +15,7 @@ Feed health per company goes to data/status.json (shown on the dashboard's Sourc
 """
 from __future__ import annotations
 
+import calendar
 import hashlib
 import html
 import json
@@ -88,7 +89,7 @@ def parse_feed(url: str):
     if "html" in ctype and b"<rss" not in body[:2000] and b"<feed" not in body[:2000]:
         return None
     fp = feedparser.parse(body)
-    if fp.entries:
+    if fp.entries or fp.version:          # version set = valid feed, even with no items
         return fp
     return None
 
@@ -187,7 +188,7 @@ def entry_time(e) -> datetime | None:
     for key in ("published_parsed", "updated_parsed", "created_parsed"):
         t = e.get(key)
         if t:
-            return datetime.fromtimestamp(time.mktime(t), tz=timezone.utc)
+            return datetime.fromtimestamp(calendar.timegm(t), tz=timezone.utc)
     return None
 
 
@@ -290,6 +291,24 @@ def is_noise(title: str, outlet: str, method: str) -> bool:
     return any(re.search(p, t) for p in NOISE["drop_titles"])
 
 
+# ------------------------------------------------------------------ key events
+# Headlines that matter most (trial readouts, regulatory decisions, programs stopped, deals, new
+# trials) get a `flag` that the page highlights and that alert.py sends to Teams / email.
+# Categories and patterns live in companies.yaml under `highlight:`; the first match wins.
+HIGHLIGHT: list[dict] = []
+ALERTS_FILE = DATA / "alerts.json"
+
+
+def classify(title: str) -> dict | None:
+    t = (title or "").lower()
+    for cat in HIGHLIGHT:
+        if any(re.search(x, t) for x in cat.get("except", [])):
+            continue
+        if any(re.search(x, t) for x in cat.get("titles", [])):
+            return {"flag": cat["name"], "flag_label": cat.get("label", cat["name"])}
+    return None
+
+
 def build_items(company: dict, entries: list[dict] | None, choice: dict) -> tuple[list[dict], dict]:
     name = company["name"]
     status = {"company": name, "site": company.get("site"), "feed": choice["feed"],
@@ -315,12 +334,15 @@ def build_items(company: dict, entries: list[dict] | None, choice: dict) -> tupl
         published = e.get("published_dt")
         if published and published < now - timedelta(days=KEEP_DAYS):
             continue
+        link = e.get("link", "")
+        if not link.lower().startswith(("http://", "https://")):
+            link = ""                      # blocks javascript: and other schemes from third-party feeds
         items.append({
             "id": hashlib.sha1(f"{name}|{title.lower()}".encode()).hexdigest()[:16],
             "company": name,
             "title": title,
             "summary": summary if summary.lower() != title.lower() else "",
-            "link": e.get("link", ""),
+            "link": link,
             "published": iso(published) if published else None,
             "outlet": e.get("outlet", ""),
             "method": choice["method"],
@@ -492,6 +514,7 @@ def main() -> int:
     companies = config["companies"]
     for key in NOISE:
         NOISE[key] = [str(x) for x in (config.get("noise") or {}).get(key, [])]
+    HIGHLIGHT[:] = [c for c in (config.get("highlight") or []) if c.get("name")]
     cache = load_json(FEEDS_FILE, {})
     old = load_json(NEWS_FILE, {"items": []})
     existing = {i["id"]: i for i in old.get("items", [])}
@@ -533,6 +556,14 @@ def main() -> int:
              and not is_noise(i["title"], i.get("outlet", ""), i.get("method", ""))
              and (i["published"] or i.get("first_seen") or stamp) >= cutoff]
     items.sort(key=lambda i: i["published"] or i.get("first_seen") or "", reverse=True)
+
+    # flag key events (re-applied to every item, so edits to the patterns take effect at once)
+    for i in items:
+        i.pop("flag", None); i.pop("flag_label", None)
+        i.update(classify(i["title"]) or {})
+    alerts = [i for i in items if i.get("flag") and i.get("first_seen") == stamp]
+    ALERTS_FILE.write_text(json.dumps({"run": stamp, "items": alerts}, ensure_ascii=False, indent=1),
+                           encoding="utf-8")
 
     meta = {c["name"]: {"site": c.get("site"), "lists": c.get("lists", []),
                         "keywords": c.get("keywords")} for c in companies}
