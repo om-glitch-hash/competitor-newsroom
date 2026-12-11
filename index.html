@@ -434,15 +434,15 @@ td .sub { color: var(--color-muted); }
 
   function renderAll(){ renderTiles(); renderFeed(); renderCompanies(); renderSources(); }
 
-  async function load(first){
+  async function load(){
     try{
       const bust = '?t=' + Date.now();
       const [n, s] = await Promise.all([fetch('data/news.json'+bust).then(r=>r.json()), fetch('data/status.json'+bust).then(r=>r.json()).catch(()=>({sources:[]}))]);
       NEWS = n; STATUS = s;
       const tr = await fetch('data/trials.json'+bust).then(r=>r.ok?r.json():null).catch(()=>null);
-      if (tr) { TRIALS = tr; if (first) populateTrialFilters(); renderTrials(); }
+      if (tr) { TRIALS = tr; populateTrialFilters(); renderTrials(); }
       $('#updated').textContent = `Updated ${rel(NEWS.updated)} (${new Date(NEWS.updated).toLocaleString()}). Updates automatically.`;
-      if (first) populateFilters();
+      populateFilters();   // every load: picks up new companies, and recovers if the first load failed
       renderAll();
     }catch(e){
       $('#updated').textContent = 'Could not load data/news.json. Check that the update workflow has run at least once.';
@@ -483,13 +483,16 @@ td .sub { color: var(--color-muted); }
   $('#export').onclick = () => {
     const rows = filtered();
     const cols = ['published','company','programs','title','summary','link','method'];
+    downloadCsv('competitor-news', cols, rows.map(i => [i.published, i.company,
+      listsFor(i.company).map(l=>`${l.program} ${l.list} ${PRIO[l.priority]||''}`).join('; '), i.title, i.summary, i.link, i.method]));
+  };
+  function downloadCsv(name, cols, rows){
     const q = v => `"${String(v??'').replace(/"/g,'""')}"`;
-    const csv = [cols.join(',')].concat(rows.map(i => [i.published, i.company,
-      listsFor(i.company).map(l=>`${l.program} ${l.list} ${PRIO[l.priority]||''}`).join('; '), i.title, i.summary, i.link, i.method].map(q).join(','))).join('\n');
+    const csv = [cols, ...rows].map(r => r.map(q).join(',')).join('\n');
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob(['﻿'+csv], {type:'text/csv'}));
-    a.download = `competitor-news-${new Date().toISOString().slice(0,10)}.csv`; a.click();
-  };
+    a.download = `${name}-${new Date().toISOString().slice(0,10)}.csv`; a.click();
+  }
 
 
   // ---------------- Trials
@@ -550,25 +553,23 @@ td .sub { color: var(--color-muted); }
     }).join('') || '<tr><td colspan="8" class="muted">No trials match these filters.</td></tr>';
   }
   function populateTrialFilters(){
-    const cos = [...new Set(Object.values(TRIALS.trials||{}).flatMap(t => t.companies))].sort();
+    const cos = [...new Set(Object.values(TRIALS.trials||{}).flatMap(t => t.companies))].sort(), cur = $('#tr-company').value;
     $('#tr-company').innerHTML = '<option value="">All companies</option>' + cos.map(c=>`<option>${esc(c)}</option>`).join('');
+    $('#tr-company').value = cur;
     if (TRIALS.since) $('#tr-since').textContent = TRIALS.since;
   }
   ['#tr-program','#tr-company','#tr-status','#tr-recent'].forEach(id => $(id).addEventListener('change', renderTrials));
   $('#tr-q').addEventListener('input', renderTrials);
   $('#tr-export').onclick = () => {
-    const q = v => `"${String(v??'').replace(/"/g,'""')}"`;
     const cols = ['nct','title','companies','matched','phase','status','what_changed','sponsor','conditions','enrollment','start','primary_completion','first_posted','last_update','url'];
     const val = (t, c) => c==='what_changed' ? (t.changes||[]).map(ch => `${shortDate(ch.date)}: ${fmtChange(ch)}`).join('; ')
                          : Array.isArray(t[c]) ? t[c].join('; ') : t[c];
-    const csv = [cols.join(',')].concat(trialRows().map(t => cols.map(c => q(val(t, c))).join(','))).join('\n');
-    const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob(['\ufeff'+csv], {type:'text/csv'}));
-    a.download = `competitor-trials-${new Date().toISOString().slice(0,10)}.csv`; a.click();
+    downloadCsv('competitor-trials', cols, trialRows().map(t => cols.map(c => val(t, c))));
   };
-  load(true);
-  setInterval(() => load(false), 5*60_000);   // pick up new runs without a page reload
+  load();
+  setInterval(load, 5*60_000);   // pick up new runs without a page reload
 })();
 </script>
+<script src="highlight.js"></script>
 </body>
 </html>
