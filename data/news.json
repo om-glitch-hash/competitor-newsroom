@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:00:26Z",
+ "updated": "2026-12-11T04:15:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -8518,17 +8518,6 @@
    "first_seen": "2026-12-04T05:45:35Z"
   },
   {
-   "id": "35f854fda5e87b22",
-   "company": "Serina Therapeutics",
-   "title": "Serina Therapeutics director buys $7,107 in common stock - Investing.com",
-   "summary": "Serina Therapeutics director buys $7,107 in common stock Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaEZWT1pHWHVaaS10Q2JjbHJZVTYyU0dMcU1QV2hPbVRlSTl3NFIzN3JlWkZfSG5neV9vOEV6a0trZ1Q4LUFfekZGZVpTRnUtVnh3MlFWMnctclN0d2I1eVAxbDNMTWdsMHJwNFllaDMxT1BIaURCbmZSaEpHeG9UbFlxa2RKOWpobk9ETkYzMmtXZHVmUXp0YlZlanNGdngwUVV5d0d3ODRlMld1a2NxUG84WGN0TjhqS19r?oc=5",
-   "published": "2026-12-02T11:47:23Z",
-   "outlet": "Investing.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-02T11:50:00Z"
-  },
-  {
    "id": "afdd64ca32435c01",
    "company": "Axsome Therapeutics",
    "title": "Oppenheimer reiterates Axsome Therapeutics stock rating ahead of 2027 growth - Investing.com Canada",
@@ -8725,6 +8714,17 @@
    "outlet": "Pluang",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T16:16:40Z"
+  },
+  {
+   "id": "35f854fda5e87b22",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics director buys $7,107 in common stock - Investing.com",
+   "summary": "Serina Therapeutics director buys $7,107 in common stock Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaEZWT1pHWHVaaS10Q2JjbHJZVTYyU0dMcU1QV2hPbVRlSTl3NFIzN3JlWkZfSG5neV9vOEV6a0trZ1Q4LUFfekZGZVpTRnUtVnh3MlFWMnctclN0d2I1eVAxbDNMTWdsMHJwNFllaDMxT1BIaURCbmZSaEpHeG9UbFlxa2RKOWpobk9ETkYzMmtXZHVmUXp0YlZlanNGdngwUVV5d0d3ODRlMld1a2NxUG84WGN0TjhqS19r?oc=5",
+   "published": "2026-12-02T08:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-02T11:50:00Z"
   },
   {
    "id": "955309f7965801bc",
@@ -17494,6 +17494,17 @@
    "first_seen": "2026-11-19T18:09:55Z"
   },
   {
+   "id": "0abf3ccee26bc66f",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push - Investing.com",
+   "summary": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnZkaXl2bGFQeEFWYWZ6bVE0Z3FXQWFCMV9OOWw1TzVaaWZoU1o2MzlJdFpyTWI0R3lKY2I0eXNqb2JYWWlRQ3JHeDVjSFZ5RUlha3F2Ri1ZNGNZbU95MVp1UjRSaGw2LVJDSGZ6YURMSXR0Nm42OHR6SEhLUEdETjM1dU9DVjFIMy1KZ2lsdjA2alRlajNKdk1xS1g4YlJuOWdnMjltb2FrX1FQUDBDV2ltZVZNcndna1kzVmNhZnkxQlZrcGhueg?oc=5",
+   "published": "2026-11-19T01:40:22Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-19T21:13:01Z"
+  },
+  {
    "id": "8ab2b4090111e315",
    "company": "Alterity Therapeutics",
    "title": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push By Investing.com - Investing.com UK",
@@ -17888,17 +17899,6 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
-  },
-  {
-   "id": "0abf3ccee26bc66f",
-   "company": "Alterity Therapeutics",
-   "title": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push - Investing.com",
-   "summary": "Alterity Therapeutics at Bell Potter Healthcare Conference: phase iii push Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnZkaXl2bGFQeEFWYWZ6bVE0Z3FXQWFCMV9OOWw1TzVaaWZoU1o2MzlJdFpyTWI0R3lKY2I0eXNqb2JYWWlRQ3JHeDVjSFZ5RUlha3F2Ri1ZNGNZbU95MVp1UjRSaGw2LVJDSGZ6YURMSXR0Nm42OHR6SEhLUEdETjM1dU9DVjFIMy1KZ2lsdjA2alRlajNKdk1xS1g4YlJuOWdnMjltb2FrX1FQUDBDV2ltZVZNcndna1kzVmNhZnkxQlZrcGhueg?oc=5",
-   "published": "2026-11-18T08:00:00Z",
-   "outlet": "Investing.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-19T21:13:01Z"
   },
   {
    "id": "76d4bd80e0f810c5",
@@ -19474,6 +19474,17 @@
    "first_seen": null
   },
   {
+   "id": "6561b3d67d3a47e7",
+   "company": "Biogen",
+   "title": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 - Biogen",
+   "summary": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 Biogen",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoczRESnJac1FyV2M3ZlkzaVVCYXZ6T1RrM3liMGl0SnBUeWtpZjhyNklYd3JWWnVkS3ZCdFM2dHZFZVJqN1RUWXVZUGdRRU53clhzZHpB?oc=5",
+   "published": "2026-11-17T00:55:53Z",
+   "outlet": "Biogen",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-11-19T17:11:01Z"
+  },
+  {
    "id": "5bfd1837338d4db0",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Pharmaceuticals SpA (NP5.HA) Stock Forum & Discussion - Yahoo Finance - Yahoo! Finance Canada",
@@ -20330,17 +20341,6 @@
    "outlet": "TradingView",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
-  },
-  {
-   "id": "6561b3d67d3a47e7",
-   "company": "Biogen",
-   "title": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 - Biogen",
-   "summary": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 Biogen",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZm1kZ0otbW1OVzlwMWdxQlR1VzVzajlxRWtlTUJEY0EtY3dfSEZQZlhSWEM1ZVVwTlZMTGxCYS1rNWdrMXRCZnYxUWRWcUpieU1Ec0VzUDQzYVRHY3lUTjZMcTFlSjFYcDh3ZnBLOUo4c1dQd0Y4cUdQeDNYNzYtdTJEMWxlQmJkWXpxM1k2SjVlTVpGNjRvcjFZVWRKcTZoeERoNEhJQXNrZmJYakFZb1k0QzRQZFVINGF3?oc=5",
-   "published": "2026-11-16T08:00:00Z",
-   "outlet": "Biogen",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-11-19T17:11:01Z"
   },
   {
    "id": "f4b9833e6ae2155b",
@@ -21729,17 +21729,6 @@
    "first_seen": null
   },
   {
-   "id": "dd359d86190e407a",
-   "company": "Supernus",
-   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
-   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQMFlBVzJ5SmU0RV9GOXhPLVZ2eHZmZVNOS2NrX05QeDI4NU5rVU9mZXdoMExFcmxrb0lVeUFhd3pwN2Rka1BvUXEtM0pGNFNORVl5dTBxdlBxWEZDd2dWYWFMQXp4QTNpRFNldmNGUXRYVk4yempoODJmZVlGS0czd1dtUnFrTDV4S2otWGgyek1pdTFURnNQUnh2c3pIcDV5UTRTdFI1QW1YWkFfX1VURzYzLTRYOVQzb04wS0V5MDdJQUVhLU5wLTFHZUJPTll3Sk4tb2NuM29sWDgyc1l5ZTBMME9uc3hJVm9NSjR6S2ZIQWpLb3cteW0xaHNlY1VoYS1CN0Jia09hTTloN1ZnZVNZVmpEZnVxS1BTeGNOM1Q?oc=5",
-   "published": "2026-11-14T16:55:00Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "a5486d2014ad0c72",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics vs. Moderna: Which Biotech Innovator Stock Is a Better Buy for 2027? - Yahoo Finance",
@@ -22804,6 +22793,17 @@
    "published": "2026-11-11T21:00:00Z",
    "outlet": "Yahoo Finance Singapore",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "dd359d86190e407a",
+   "company": "Supernus",
+   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
+   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPXzJpam5hem16TXo0dExpek16dXc2eHR5cENHY0xWV2dEV3JpeTA5b0JPZGZfX0tyeG02bkpObzBtOEhDMXJ1cFF1bUZ1V2gwelRycGw3ZC0zbFZOLUxUZ2hVRUVyeUhhZS1oVjFZWThQSWR1VWdYN2l1ZkJ5akgyN1NaYUZYVlUyWFVuYThmT1NqSnBtdnpHYktsdzdWckRpMWs1X1ZUY1d1WXltaVZxbzZPTHpncUhPUlF3RVVvS1l5SkloaXFtRnlhR01NUHk2ZEJPWWpIRW1RdC1IS0lVS0l2VnFkX1JJQ3ZXNG9mQ0IySGlZeXBEX1ROQ2pVcWZRbVRFT3Q3U3lzdnVfdEM1V2lGY2o5UlhNV3BHT2xNaw?oc=5",
+   "published": "2026-11-11T20:38:59Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -69275,7 +69275,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases - Eli Lilly",
    "summary": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MHZlRnFhQUVIclZpX19KdS00Rk1kX2R5SERTa3ZqT3FhMDNWc083ckYtRnZsaWt4eTM1ZDlHZWdjUi1GazVwTlJnZHdEdjNKMUk0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjdwYWFSNE1WN3JMRkFzUnk5NGk4cWo3N05TMGhrdHphaFJDajVYeUZDRnR3TG43Q0ZXUm1lZXN6QXM4LURmWldsX1NkaWgyY3R5VWpjd2Z4RmZOY1ZuZWZ3NjNYLUVYUm5NdHg0dFVURlpMbnY1dU5mUVJtV0lOLUVlNEk2U0RDMklxSXNrcEVIUW8yUWNYeE05TUZQOWhVMXhvaFZfaWdwbXJYUlVOUGZ4Z2h3UXA5?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
