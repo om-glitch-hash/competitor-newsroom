@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:00:27Z",
+ "updated": "2026-12-11T08:15:32Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1742,17 +1742,6 @@
    "first_seen": "2026-12-10T21:15:23Z"
   },
   {
-   "id": "ce8f312e54c31171",
-   "company": "BioVie",
-   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
-   "published": "2026-12-10T19:32:56Z",
-   "outlet": "Yahoo! Finance Canada",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-03T02:40:27Z"
-  },
-  {
    "id": "7abba44b21cccf86",
    "company": "BioVie",
    "title": "BioVie Inc. (BIVI) stock price, news, quote and history - Yahoo Finance UK",
@@ -1762,6 +1751,17 @@
    "outlet": "Yahoo Finance UK",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-20T00:26:37Z"
+  },
+  {
+   "id": "ce8f312e54c31171",
+   "company": "BioVie",
+   "title": "BioVie Inc. (BIVI) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "summary": "BioVie Inc. (BIVI) Stock Price, News, Quote & History Yahoo! Finance Canada",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OVkdIeEV2RU96aFRoVThPbExDVV93Q0hqSzlac1lFZ0RlcHd1amYtU3pXZWlUTU9PSzh0bW1LdWUwUzlmODhfeC0xTUQ1UTlrWFE?oc=5",
+   "published": "2026-12-10T19:13:19Z",
+   "outlet": "Yahoo! Finance Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-03T02:40:27Z"
   },
   {
    "id": "dcb4bd79380517e2",
@@ -8573,17 +8573,6 @@
    "first_seen": "2026-12-04T05:45:35Z"
   },
   {
-   "id": "35f854fda5e87b22",
-   "company": "Serina Therapeutics",
-   "title": "Serina Therapeutics director buys $7,107 in common stock - Investing.com",
-   "summary": "Serina Therapeutics director buys $7,107 in common stock Investing.com",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaEZWT1pHWHVaaS10Q2JjbHJZVTYyU0dMcU1QV2hPbVRlSTl3NFIzN3JlWkZfSG5neV9vOEV6a0trZ1Q4LUFfekZGZVpTRnUtVnh3MlFWMnctclN0d2I1eVAxbDNMTWdsMHJwNFllaDMxT1BIaURCbmZSaEpHeG9UbFlxa2RKOWpobk9ETkYzMmtXZHVmUXp0YlZlanNGdngwUVV5d0d3ODRlMld1a2NxUG84WGN0TjhqS19r?oc=5",
-   "published": "2026-12-02T11:47:23Z",
-   "outlet": "Investing.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-02T11:50:00Z"
-  },
-  {
    "id": "afdd64ca32435c01",
    "company": "Axsome Therapeutics",
    "title": "Oppenheimer reiterates Axsome Therapeutics stock rating ahead of 2027 growth - Investing.com Canada",
@@ -8780,6 +8769,17 @@
    "outlet": "Pluang",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T16:16:40Z"
+  },
+  {
+   "id": "35f854fda5e87b22",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics director buys $7,107 in common stock - Investing.com",
+   "summary": "Serina Therapeutics director buys $7,107 in common stock Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaEZWT1pHWHVaaS10Q2JjbHJZVTYyU0dMcU1QV2hPbVRlSTl3NFIzN3JlWkZfSG5neV9vOEV6a0trZ1Q4LUFfekZGZVpTRnUtVnh3MlFWMnctclN0d2I1eVAxbDNMTWdsMHJwNFllaDMxT1BIaURCbmZSaEpHeG9UbFlxa2RKOWpobk9ETkYzMmtXZHVmUXp0YlZlanNGdngwUVV5d0d3ODRlMld1a2NxUG84WGN0TjhqS19r?oc=5",
+   "published": "2026-12-02T08:00:00Z",
+   "outlet": "Investing.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-02T11:50:00Z"
   },
   {
    "id": "955309f7965801bc",
@@ -18158,7 +18158,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
