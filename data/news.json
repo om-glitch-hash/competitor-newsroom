@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:45:20Z",
+ "updated": "2026-12-12T13:00:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1764,17 +1764,6 @@
    "first_seen": "2026-12-11T15:47:25Z"
   },
   {
-   "id": "148c0f7f9f6274c1",
-   "company": "Xenon Pharmaceuticals",
-   "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
-   "summary": "XENE - Xenon Pharmaceuticals Inc Dilution Finviz",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmUWQ2RGZnalFpV3dDck44US1VWU95SVVxTlNGOFlxZ3dlWXVqcmItRGdMYkItdDFXZ1ViRGFYVk43NWJGUXRpT05TNWJVbmVxZTBVNVhVWXpCcXBaTHFN?oc=5",
-   "published": "2026-12-11T14:00:05Z",
-   "outlet": "Finviz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-12T08:45:16Z"
-  },
-  {
    "id": "ef52ebd80a0d02d6",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda raises guards against Bausch’s unsolicited $423M bid - BioSpace",
@@ -1784,6 +1773,17 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T14:00:33Z"
+  },
+  {
+   "id": "148c0f7f9f6274c1",
+   "company": "Xenon Pharmaceuticals",
+   "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
+   "summary": "XENE - Xenon Pharmaceuticals Inc Dilution Finviz",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tcHVKdkJVRDJtdU9ONEhBbEN1SU1feGcwREtmRUg1QmNBSjJhaWpWcGJFYXlBNy1kX21wVkRKME5jV3hlNnNBTnh5a3dPOTd1SnAyeTMxUklPTm9CLVhpRDJOYXE1dw?oc=5",
+   "published": "2026-12-11T13:29:05Z",
+   "outlet": "Finviz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-12T08:45:16Z"
   },
   {
    "id": "22ddb9ff44ba068a",
@@ -1938,17 +1938,6 @@
    "outlet": "Parkinson's News Today",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T16:15:22Z"
-  },
-  {
-   "id": "a55f7e37e384c561",
-   "company": "AC Immune",
-   "title": "AC Immune secures CHF 58.5 million from Kiniksa deal - grafa.com",
-   "summary": "AC Immune secures CHF 58.5 million from Kiniksa deal grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODNiV0Q5UmVoQ2pxdXp6YjFvRWVwdEFJV1NKSEstb1JjcWt2bXdzTEhuSTVLaUowSnY5QjdrWUZkUmZMZmlLcDY2VG4xM2ZORTQ1WGtBZmJvMXRrMGNXMEhnSWdSS2tuWFdGSTlLUmtkOE9KMDlzSW53dTBmUkVPcXlIMmUxdHNHcExaRVpZSkprZw?oc=5",
-   "published": "2026-12-10T17:45:00Z",
-   "outlet": "grafa.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T13:00:33Z"
   },
   {
    "id": "3b2f9669faddcade",
@@ -2422,6 +2411,17 @@
    "outlet": "PR Newswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T14:00:33Z"
+  },
+  {
+   "id": "a55f7e37e384c561",
+   "company": "AC Immune",
+   "title": "AC Immune secures CHF 58.5 million from Kiniksa deal - grafa.com",
+   "summary": "AC Immune secures CHF 58.5 million from Kiniksa deal grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcGNzLTJCQXNlYldqN2FwYkY5bE5WU3B2Zl9PWDhRN1dZUGZsdHdpX01CSnB0RlJWWFhLcjJZZDh2VV9iMTVkMDlkam1PQ3BzWHF6U25nRlRVYnc5dzF1YXR6WWRpMnVLelhhcVcydTlrQ1oyRGl3aW1oWVhOUWxNb0hYZ1RKX3ozaUFpd2hR?oc=5",
+   "published": "2026-12-10T12:49:46Z",
+   "outlet": "grafa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T13:00:33Z"
   },
   {
    "id": "78c39ee79794530c",
@@ -18118,6 +18118,17 @@
    "published": "2026-10-03T07:02:10Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "99a921c49e84a0e9",
+   "company": "Brenig Therapeutics",
+   "title": "Remepy - Medicine Meets Therapeutic Software - yespress.io",
+   "summary": "Remepy - Medicine Meets Therapeutic Software yespress.io",
+   "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE40ZmhfT0RpTDJHYnprNzdVOTkwSGcwLWFGUTAwdTRSUVY0VmRHQ1lvaWg4ZHhiYnNwRDc2QVR5SQ?oc=5",
+   "published": "2026-10-03T07:00:00Z",
+   "outlet": "yespress.io",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
