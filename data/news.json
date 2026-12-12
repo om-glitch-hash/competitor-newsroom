@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:30:22Z",
+ "updated": "2026-12-12T03:31:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -7055,17 +7055,6 @@
    "first_seen": null
   },
   {
-   "id": "d57e933f08450f28",
-   "company": "Supernus",
-   "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - Supernus Pharmaceuticals",
-   "summary": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdGxoNzNzMXc5cU5uREQ5U1hVTXE4MXFzRkZhVmFWSFBoRDNiaThJRFdBYUtmY3g3UDJOZ0NsM3pZWnk1VnA4VUtUcEtaZEg3SUVVVTJ2a2tOTlJ6R1J6emswb25SeVZBb1Z6ZFdsb1BNNmQwNG80RlNaUzUzbEpsbzZFRWp4Q3pZZmRnUDRVVWlBVXlpcExJLTZIbllsNU5MeHVjLW1ibVotOHRoOG1Vdnppeld1emFfWFpqVg?oc=5",
-   "published": "2026-11-24T13:30:35Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "a71cf1c65b2f3567",
    "company": "Supernus",
    "title": "You can hear Supernus CEO Jack Khattar’s conference chat live, then find a replay online for 60 days. - Stock Titan",
@@ -7262,6 +7251,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
+  },
+  {
+   "id": "d57e933f08450f28",
+   "company": "Supernus",
+   "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - Supernus Pharmaceuticals",
+   "summary": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nOVhCSmpYSmNZZVlId2paTU5YUXZKT2lHWE9HQzZjYnQxYkM3OHVSTmoyV3BqdUVvb2s1YzFZTDBlSXFiOXJaVVhmYTVwc2c?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "b6ad07ecb6776bd4",
@@ -9310,6 +9310,17 @@
    "first_seen": null
   },
   {
+   "id": "dd359d86190e407a",
+   "company": "Supernus",
+   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
+   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNTFN5LUVpek10ZUhwRk0wZmpHSkwtYW9NZTZPeFJkSkVjMXplb3ZQbk14SXhLNXByQXpCN0R6RF8zTjFEc0laSG44MU1VSzFTLUh5WFR4NlJzbk5CTUREdXhpQmNKT1ItdzkybXNEV3o3R0xCY0IzVkktVlRpV0RiVHloRXMwSnN6YzVKa2I4RlpjZmNDcG4ydlNOLVV6REFsS2otYko1bTctcWx5akdJSll0YjlLd0Y4cWNFeDVFbWdvVkNHNTFuWXRDN2lHQk41WGJkQzNaZUJxVkhlT0RlZEpROUxCWjJFMm83RGRTU0x4VDlsVjRSYWhSUUY5SWk5S2kwNktvT1FwVnFfdVBOdThHQ3R2ZWVVaUxHR2Y0SUhUZw?oc=5",
+   "published": "2026-11-16T20:27:45Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "9ea0f599f6883d53",
    "company": "Zambon",
    "title": "Parkinson's Disease Therapeutics Market Forecast to Reach - openPR.com",
@@ -10187,17 +10198,6 @@
    "published": "2026-11-14T17:20:09Z",
    "outlet": "Traders Union",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "dd359d86190e407a",
-   "company": "Supernus",
-   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
-   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQMFlBVzJ5SmU0RV9GOXhPLVZ2eHZmZVNOS2NrX05QeDI4NU5rVU9mZXdoMExFcmxrb0lVeUFhd3pwN2Rka1BvUXEtM0pGNFNORVl5dTBxdlBxWEZDd2dWYWFMQXp4QTNpRFNldmNGUXRYVk4yempoODJmZVlGS0czd1dtUnFrTDV4S2otWGgyek1pdTFURnNQUnh2c3pIcDV5UTRTdFI1QW1YWkFfX1VURzYzLTRYOVQzb04wS0V5MDdJQUVhLU5wLTFHZUJPTll3Sk4tb2NuM29sWDgyc1l5ZTBMME9uc3hJVm9NSjR6S2ZIQWpLb3cteW0xaHNlY1VoYS1CN0Jia09hTTloN1ZnZVNZVmpEZnVxS1BTeGNOM1Q?oc=5",
-   "published": "2026-11-14T16:55:00Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -42633,7 +42633,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases - Eli Lilly",
    "summary": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MHZlRnFhQUVIclZpX19KdS00Rk1kX2R5SERTa3ZqT3FhMDNWc083ckYtRnZsaWt4eTM1ZDlHZWdjUi1GazVwTlJnZHdEdjNKMUk0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjdwYWFSNE1WN3JMRkFzUnk5NGk4cWo3N05TMGhrdHphaFJDajVYeUZDRnR3TG43Q0ZXUm1lZXN6QXM4LURmWldsX1NkaWgyY3R5VWpjd2Z4RmZOY1ZuZWZ3NjNYLUVYUm5NdHg0dFVURlpMbnY1dU5mUVJtV0lOLUVlNEk2U0RDMklxSXNrcEVIUW8yUWNYeE05TUZQOWhVMXhvaFZfaWdwbXJYUlVOUGZ4Z2h3UXA5?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",

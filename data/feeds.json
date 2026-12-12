@@ -220,7 +220,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Aremepy.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.remepy.com/news\", null, null, null]",
-  "checked": "2026-12-11T15:41:07Z"
+  "checked": "2026-12-12T03:31:21Z"
  },
  "Shanghai Xinzhi": {
   "feed": "https://news.google.com/rss/search?q=%22Xinzhi%22+Parkinson&hl=en-US&gl=US&ceid=US:en",
@@ -286,7 +286,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Aneuroderm.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://neuroderm.com/our-company/news-and-events/\", null, null, null]",
-  "checked": "2026-12-11T09:54:22Z"
+  "checked": "2026-12-12T03:31:21Z"
  },
  "Otsuka": {
   "feed": "https://www.otsuka.co.jp/en/company/newsreleases/release.xml",
@@ -557,13 +557,13 @@
   "feed": "https://news.google.com/rss/search?q=site%3Atgtherapeutics.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://ir.tgtherapeutics.com/news-releases\", null, null, null]",
-  "checked": "2026-12-11T09:30:23Z"
+  "checked": "2026-12-12T03:31:21Z"
  },
  "Spinogenix": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aspinogenix.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Spinogenix%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://spinogenix.com/media/in-the-news/\", null, null, null]",
-  "checked": "2026-12-11T16:30:26Z"
+  "checked": "2026-12-12T03:31:21Z"
  },
  "Autobahn Therapeutics": {
   "feed": "https://autobahntx.com/news/feed",
@@ -575,7 +575,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Aidorsia.com+%28%22daridorexant%22+OR+%22PTSD%22+OR+%22Quviviq%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.idorsia.com/media/news/news-archive?page=1&limit=20\", null, null, [\"daridorexant\", \"PTSD\", \"Quviviq\", \"psychiatr\"]]",
-  "checked": "2026-12-11T15:17:19Z"
+  "checked": "2026-12-12T03:31:21Z"
  },
  "Teva": {
   "feed": "https://news.google.com/rss/search?q=%22Teva%22+%28%22Uzedy%22+OR+%22olanzapine%22+OR+%22TEV-749%22+OR+%22Igalmi%22+OR+%22BXCL501%22+OR+%22schizophrenia%22+OR+%22bipolar%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -677,6 +677,6 @@
   "feed": "https://news.google.com/rss/search?q=site%3Alobesciences.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://lobesciences.com/investors/press/\", null, \"\\\"Lobe Sciences\\\" OR \\\"Cynaptec\\\" OR \\\"L-130\\\"\", null]",
-  "checked": "2026-12-11T18:45:20Z"
+  "checked": "2026-12-12T03:31:21Z"
  }
 }
