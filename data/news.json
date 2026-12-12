@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:30:25Z",
+ "updated": "2026-12-12T08:45:16Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1751,6 +1751,17 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T14:00:33Z"
+  },
+  {
+   "id": "148c0f7f9f6274c1",
+   "company": "Xenon Pharmaceuticals",
+   "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
+   "summary": "XENE - Xenon Pharmaceuticals Inc Dilution Finviz",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tcHVKdkJVRDJtdU9ONEhBbEN1SU1feGcwREtmRUg1QmNBSjJhaWpWcGJFYXlBNy1kX21wVkRKME5jV3hlNnNBTnh5a3dPOTd1SnAyeTMxUklPTm9CLVhpRDJOYXE1dw?oc=5",
+   "published": "2026-12-11T13:29:05Z",
+   "outlet": "Finviz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-12T08:45:16Z"
   },
   {
    "id": "22ddb9ff44ba068a",
@@ -12786,6 +12797,17 @@
    "first_seen": null
   },
   {
+   "id": "3439e394fc186c23",
+   "company": "Supernus",
+   "title": "SEC Filings - Supernus Pharmaceuticals",
+   "summary": "SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPVy1aLVVSek8xY3NWOXZsdUVqdTlVQWtaT0V6Yk13MWhBU25MUEhjZ0lnVlFrR2ZESjlRM1ZKTW5ZNGlYU1JJcjR6cWVOU2RXenN0TkVKMVdSSlBtbGw2NEFva2ZGMHpfeFBYTmVpbktlNEFtUDR2OUducUdSekoxZXZKcUhqSHFvTklVYUNXbnUtTVEtUHdSdDNERElpMDA3dFlPQ3JJbW1CTDhWdDllbkdlUllBRV93LWJIZEUtX0tjTUJ2dHEwNWduSEc3U2hsZ3NqdVp2NmRzYjFHd0tpN0ZJTTQzMkxOMVpkUnlBM3lDMGJ6bEdSZDZiRkdPUXl0Sko5alhmUmZ2andoWElQZkhZdkNNN2dDMWxWa0IxT1ZMa212aE9HZm5teUxvSV82R0tfay1B?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "aa94d8a73b860333",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma to Participate in the Guggenheim Healthcare Innovation Conference - Helus Pharma",
@@ -12924,17 +12946,6 @@
    "summary": "Supernus Pharmaceuticals Legacy Events Supernus Pharmaceuticals",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BWG1hYzhkVktXSWFMcTlmNUZYVHNVN19ySnd2d0gtVnVMd1J5VUNDc0dZbXJjZnAwVU1oLWJsbTZ6bzF2MUZheUpUYnoxNHA0VXp0bVhwczNCYmhhYndfTTZRSElaZFk0NlEzMkdraw?oc=5",
    "published": "2026-11-03T08:10:20Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "3439e394fc186c23",
-   "company": "Supernus",
-   "title": "SEC Filings - Supernus Pharmaceuticals",
-   "summary": "SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPallSblVsOXJvUm11Nkw0THk2b0Z5OXZ5X085NThxNTZjYTlEYWZGaFVzeGlJcklaelREb1R1NDhDVVpIVUw2M2VtWTVoeFlIVW5MSlBYZXVKVGtmNnhDSGttU2RQMVJKRnFLSF9DZkFhd0lIdEpEb0FzUnFTdWVXUnZZVFdXaHlBNTZxOUJkVDJzUGhRT1UyaktIMEp3ZVdkRmtCelIxVVh3QVV2LVFPMDNzWE5tTDAwSTBwRXQ4SXBfZmlubFo3dTlNcDBYeVB1c2lJbnFSQTJPb0NqUXV3VnF6ZktaWTNBNFZ1YkY5NktET2lp?oc=5",
-   "published": "2026-11-03T08:00:00Z",
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
@@ -26947,7 +26958,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions - Eli Lilly",
    "summary": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92T3ZmNng2MVhya3ZjX1EwZUNDMWlsLWI0Tmd0cEJFU3A4N3FRWjdWTnpoZVpRc3NIWU5ISDNkSzMzSHVKekFxdFNnRktsV0UyanhN?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS280WDZmcXhMU2J5MmdnQ0hKejh0X1prSWN3MDJUTko1NG1lSENxWXlLN1lfUGNVMDUtQktXYzVLd0p1c3A2WjdCUW9jUWw0OWhIek5DdlR2WTBCYmtXYWpOTTFWMnBCZjRDNzduTl9BTDlWWlJPdWc4eUd2emlJNnYzUmc3VUd5NU5OZmwxajlRMXdwTTdpZXNYUDFXeTctMTVmWnBnXzhlMk5yTjBwbFh1SF82b3BSM29tMnVhNTYyeFU?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
