@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:30:22Z",
+ "updated": "2026-12-12T14:45:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "54bea227c12b8545",
+   "company": "BioVie",
+   "title": "BioVie targets two Phase 3 clinical trial launches in 2027 – ICYMI - Proactive financial news",
+   "summary": "BioVie targets two Phase 3 clinical trial launches in 2027 – ICYMI Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOVY1RVlTa3Q2WmVIdEdndmV6NFBwTVBObnQ2NUdYX3JZcHdhY1JTa2pCdFdFMWxzQ205V1BzZmRucFAyM1NWTGZMOXNLTVJaUzZCdmpGMEg3aHZtbmhUTXRlVUF0MHU0TThOQ2laWUlNN1gtZjJpZkNOOFhZam1EX2tTY0pKOThVaWh1ekdMeHNueUtCUkp1YXQtb3dzdGd2R2Y3dGRTYWJiVUVTTjRET0VYc3IwOGJSQ3NJU3lLSjhjSFUxeWJhaGhTTHRkUHRB?oc=5",
+   "published": "2026-12-12T14:28:00Z",
+   "outlet": "Proactive financial news",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-12T14:45:19Z"
+  },
+  {
    "id": "4cce967b6eaedb00",
    "company": "Supernus",
    "title": "Form S-8 for Supernus INC filed 12/11/2026 - Supernus Pharmaceuticals",
@@ -1764,17 +1775,6 @@
    "first_seen": "2026-12-11T15:47:25Z"
   },
   {
-   "id": "148c0f7f9f6274c1",
-   "company": "Xenon Pharmaceuticals",
-   "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
-   "summary": "XENE - Xenon Pharmaceuticals Inc Dilution Finviz",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmUWQ2RGZnalFpV3dDck44US1VWU95SVVxTlNGOFlxZ3dlWXVqcmItRGdMYkItdDFXZ1ViRGFYVk43NWJGUXRpT05TNWJVbmVxZTBVNVhVWXpCcXBaTHFN?oc=5",
-   "published": "2026-12-11T14:00:05Z",
-   "outlet": "Finviz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-12T08:45:16Z"
-  },
-  {
    "id": "ef52ebd80a0d02d6",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda raises guards against Bausch’s unsolicited $423M bid - BioSpace",
@@ -1784,6 +1784,17 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T14:00:33Z"
+  },
+  {
+   "id": "148c0f7f9f6274c1",
+   "company": "Xenon Pharmaceuticals",
+   "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
+   "summary": "XENE - Xenon Pharmaceuticals Inc Dilution Finviz",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tcHVKdkJVRDJtdU9ONEhBbEN1SU1feGcwREtmRUg1QmNBSjJhaWpWcGJFYXlBNy1kX21wVkRKME5jV3hlNnNBTnh5a3dPOTd1SnAyeTMxUklPTm9CLVhpRDJOYXE1dw?oc=5",
+   "published": "2026-12-11T13:29:05Z",
+   "outlet": "Finviz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-12T08:45:16Z"
   },
   {
    "id": "22ddb9ff44ba068a",
@@ -2950,6 +2961,17 @@
    "outlet": "Stocktwits",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T22:00:34Z"
+  },
+  {
+   "id": "3e98463debeeb731",
+   "company": "Roche",
+   "title": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... - ForPatients",
+   "summary": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... ForPatients",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUWlkWlpLODZQenQ0bjU2bzd6eE1oMUViczFHbWxtUXZlNkJBWDdtbVJWRTdIZmkwQmt1VURGYmlyeXV6QU9ER0MzVmRGUzZhcm9vTE5FSXJyRWh5eFh0SDRfUXdiOXkxM2hwdzBFSEVxNC1ZTk9EcGFuNHBPSEtqMGFxRWZ1eUlYQVdYVWNFZTlUcm5GZmRUSXAyVmpUM1UyV2EtcjlVOUNvSHFzYWZtb0gtTHNDU0tvSFpTMy13dE9USGp3Sjg5dU9sSC03OU1LZmc?oc=5",
+   "published": "2026-12-09T02:21:55Z",
+   "outlet": "ForPatients",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "7da14b5ef722db0f",
@@ -4248,17 +4270,6 @@
    "outlet": "",
    "method": "ClinicalTrials.gov",
    "first_seen": "2026-12-04T14:12:52Z"
-  },
-  {
-   "id": "3e98463debeeb731",
-   "company": "Roche",
-   "title": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... - ForPatients",
-   "summary": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... ForPatients",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPazVhbFpHdkFBM2lxUk9HZEQ0X2dRSWZta0syUVFIYzc4UHRObEVOV1VGaUVvYldvWDlqUTJ1MG1Wb050R2M1Nnl2ZG1TUzBNU1AwZ0RsWHdRM2ZLTHZwR1hzNVFFT1JncnJ1akxZaTRrekNRM1NmYkVaNVhDcHpWV0xNSlZrNXBQdnhxSUExZzEtQm5Mc2Vkc090T2pQZUYwNUdyMF9UVEdFZTFHYjBVUE51UXlnZmxxY3ZYOTJfQ1NaMkVraXd4Y2VTaFVKa3AwVGJ3?oc=5",
-   "published": "2026-12-04T13:03:23Z",
-   "outlet": "ForPatients",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "74bdd3b3d4bad10c",
