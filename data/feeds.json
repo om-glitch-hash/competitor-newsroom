@@ -69,7 +69,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Acerevance.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.cerevance.com/news\", null, null, null]",
-  "checked": "2026-12-12T11:10:21Z"
+  "checked": "2026-12-12T12:15:20Z"
  },
  "Annovis Bio": {
   "feed": "https://news.google.com/rss/search?q=site%3Aannovisbio.com&hl=en-US&gl=US&ceid=US:en",
@@ -455,7 +455,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Anrxpharma.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://ir.nrxpharma.com/news-events/press-releases\", null, null, null]",
-  "checked": "2026-12-11T14:30:23Z"
+  "checked": "2026-12-12T12:15:20Z"
  },
  "Neumora Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=site%3Aneumoratx.com&hl=en-US&gl=US&ceid=US:en",
@@ -509,7 +509,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Afilament.health&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.filament.health/news\", null, null, null]",
-  "checked": "2026-12-10T12:00:30Z"
+  "checked": "2026-12-12T12:15:20Z"
  },
  "Bristol Myers Squibb (Karuna)": {
   "feed": "https://news.bms.com/rss/pressrelease.aspx",
@@ -653,7 +653,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Amerztherapeutics.com+%28%22Inbrija%22+OR+%22Parkinson%22+OR+%22levodopa%22%29&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://merztherapeutics.com/news-media/\", null, null, [\"Inbrija\", \"Parkinson\", \"levodopa\"]]",
-  "checked": "2026-12-12T06:45:18Z"
+  "checked": "2026-12-12T12:15:20Z"
  },
  "Ventyx Biosciences (acquired by Lilly, Mar 2026)": {
   "feed": "https://news.google.com/rss/search?q=%22VTX3232%22+OR+%22VTX-3232%22+OR+%22Ventyx%22&hl=en-US&gl=US&ceid=US:en",

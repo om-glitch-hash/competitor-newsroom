@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:00:27Z",
+ "updated": "2026-12-12T12:15:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2952,17 +2952,6 @@
    "first_seen": "2026-12-09T22:00:34Z"
   },
   {
-   "id": "3e98463debeeb731",
-   "company": "Roche",
-   "title": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... - ForPatients",
-   "summary": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... ForPatients",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUWlkWlpLODZQenQ0bjU2bzd6eE1oMUViczFHbWxtUXZlNkJBWDdtbVJWRTdIZmkwQmt1VURGYmlyeXV6QU9ER0MzVmRGUzZhcm9vTE5FSXJyRWh5eFh0SDRfUXdiOXkxM2hwdzBFSEVxNC1ZTk9EcGFuNHBPSEtqMGFxRWZ1eUlYQVdYVWNFZTlUcm5GZmRUSXAyVmpUM1UyV2EtcjlVOUNvSHFzYWZtb0gtTHNDU0tvSFpTMy13dE9USGp3Sjg5dU9sSC03OU1LZmc?oc=5",
-   "published": "2026-12-09T02:21:55Z",
-   "outlet": "ForPatients",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "7da14b5ef722db0f",
    "company": "BioVie",
    "title": "BioVie Inc. Announces Board Approval of Stock Repurchase Program - Nasdaq",
@@ -4259,6 +4248,17 @@
    "outlet": "",
    "method": "ClinicalTrials.gov",
    "first_seen": "2026-12-04T14:12:52Z"
+  },
+  {
+   "id": "3e98463debeeb731",
+   "company": "Roche",
+   "title": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... - ForPatients",
+   "summary": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... ForPatients",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPazVhbFpHdkFBM2lxUk9HZEQ0X2dRSWZta0syUVFIYzc4UHRObEVOV1VGaUVvYldvWDlqUTJ1MG1Wb050R2M1Nnl2ZG1TUzBNU1AwZ0RsWHdRM2ZLTHZwR1hzNVFFT1JncnJ1akxZaTRrekNRM1NmYkVaNVhDcHpWV0xNSlZrNXBQdnhxSUExZzEtQm5Mc2Vkc090T2pQZUYwNUdyMF9UVEdFZTFHYjBVUE51UXlnZmxxY3ZYOTJfQ1NaMkVraXd4Y2VTaFVKa3AwVGJ3?oc=5",
+   "published": "2026-12-04T13:03:23Z",
+   "outlet": "ForPatients",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "74bdd3b3d4bad10c",
@@ -9409,6 +9409,17 @@
    "first_seen": null
   },
   {
+   "id": "dd359d86190e407a",
+   "company": "Supernus",
+   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
+   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNTFN5LUVpek10ZUhwRk0wZmpHSkwtYW9NZTZPeFJkSkVjMXplb3ZQbk14SXhLNXByQXpCN0R6RF8zTjFEc0laSG44MU1VSzFTLUh5WFR4NlJzbk5CTUREdXhpQmNKT1ItdzkybXNEV3o3R0xCY0IzVkktVlRpV0RiVHloRXMwSnN6YzVKa2I4RlpjZmNDcG4ydlNOLVV6REFsS2otYko1bTctcWx5akdJSll0YjlLd0Y4cWNFeDVFbWdvVkNHNTFuWXRDN2lHQk41WGJkQzNaZUJxVkhlT0RlZEpROUxCWjJFMm83RGRTU0x4VDlsVjRSYWhSUUY5SWk5S2kwNktvT1FwVnFfdVBOdThHQ3R2ZWVVaUxHR2Y0SUhUZw?oc=5",
+   "published": "2026-11-16T20:27:45Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "9ea0f599f6883d53",
    "company": "Zambon",
    "title": "Parkinson's Disease Therapeutics Market Forecast to Reach - openPR.com",
@@ -10297,17 +10308,6 @@
    "published": "2026-11-14T17:20:09Z",
    "outlet": "Traders Union",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "dd359d86190e407a",
-   "company": "Supernus",
-   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
-   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNRURYSDJkTzhHTm9HOGVXQVBvY0c3ZVZmdlVqV3lNTHlMY3gxMGpaMWkyZThvbTNxNFZaR3J2MlotY2JSMlU5SzFUTmJRaXJKbTdEMXFhVWU1UkprMlBxa1NzcUF0VnNqWHhxWF9OajJ4SlhmQUh4eHJod01wM3ZZVmpPYlNkdkl4MGVOSEtSWGpXdlB6b3VsaXZoall5ZjRKYTFqQXN2YlRMQUo0SDhwbjFtX2R6ZWc0aVByanBUbEVZNUhDZ0tHaTZiUkV2dktVNlE3MVFQdGk4V2dOZ01aNjNfWkg1TTJxT3U3TEJ1dlUydEJabVVWd3RNcWMxUkp0S3ZSZ1lKUlhPZXBYQ3hUTU9hVV9zWkplVl9DaGRwcDhidw?oc=5",
-   "published": "2026-11-14T12:29:03Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -12885,17 +12885,6 @@
    "first_seen": null
   },
   {
-   "id": "3439e394fc186c23",
-   "company": "Supernus",
-   "title": "SEC Filings - Supernus Pharmaceuticals",
-   "summary": "SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPVy1aLVVSek8xY3NWOXZsdUVqdTlVQWtaT0V6Yk13MWhBU25MUEhjZ0lnVlFrR2ZESjlRM1ZKTW5ZNGlYU1JJcjR6cWVOU2RXenN0TkVKMVdSSlBtbGw2NEFva2ZGMHpfeFBYTmVpbktlNEFtUDR2OUducUdSekoxZXZKcUhqSHFvTklVYUNXbnUtTVEtUHdSdDNERElpMDA3dFlPQ3JJbW1CTDhWdDllbkdlUllBRV93LWJIZEUtX0tjTUJ2dHEwNWduSEc3U2hsZ3NqdVp2NmRzYjFHd0tpN0ZJTTQzMkxOMVpkUnlBM3lDMGJ6bEdSZDZiRkdPUXl0Sko5alhmUmZ2andoWElQZkhZdkNNN2dDMWxWa0IxT1ZMa212aE9HZm5teUxvSV82R0tfay1B?oc=5",
-   "published": "2026-11-04T08:00:00Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "aa94d8a73b860333",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma to Participate in the Guggenheim Healthcare Innovation Conference - Helus Pharma",
@@ -13034,6 +13023,17 @@
    "summary": "Supernus Pharmaceuticals Legacy Events Supernus Pharmaceuticals",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BWG1hYzhkVktXSWFMcTlmNUZYVHNVN19ySnd2d0gtVnVMd1J5VUNDc0dZbXJjZnAwVU1oLWJsbTZ6bzF2MUZheUpUYnoxNHA0VXp0bVhwczNCYmhhYndfTTZRSElaZFk0NlEzMkdraw?oc=5",
    "published": "2026-11-03T08:10:20Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "3439e394fc186c23",
+   "company": "Supernus",
+   "title": "SEC Filings - Supernus Pharmaceuticals",
+   "summary": "SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPallSblVsOXJvUm11Nkw0THk2b0Z5OXZ5X085NThxNTZjYTlEYWZGaFVzeGlJcklaelREb1R1NDhDVVpIVUw2M2VtWTVoeFlIVW5MSlBYZXVKVGtmNnhDSGttU2RQMVJKRnFLSF9DZkFhd0lIdEpEb0FzUnFTdWVXUnZZVFdXaHlBNTZxOUJkVDJzUGhRT1UyaktIMEp3ZVdkRmtCelIxVVh3QVV2LVFPMDNzWE5tTDAwSTBwRXQ4SXBfZmlubFo3dTlNcDBYeVB1c2lJbnFSQTJPb0NqUXV3VnF6ZktaWTNBNFZ1YkY5NktET2lp?oc=5",
+   "published": "2026-11-03T08:00:00Z",
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
