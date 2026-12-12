@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:15:18Z",
+ "updated": "2026-12-12T15:30:24Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2963,17 +2963,6 @@
    "first_seen": "2026-12-09T22:00:34Z"
   },
   {
-   "id": "3e98463debeeb731",
-   "company": "Roche",
-   "title": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... - ForPatients",
-   "summary": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... ForPatients",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUWlkWlpLODZQenQ0bjU2bzd6eE1oMUViczFHbWxtUXZlNkJBWDdtbVJWRTdIZmkwQmt1VURGYmlyeXV6QU9ER0MzVmRGUzZhcm9vTE5FSXJyRWh5eFh0SDRfUXdiOXkxM2hwdzBFSEVxNC1ZTk9EcGFuNHBPSEtqMGFxRWZ1eUlYQVdYVWNFZTlUcm5GZmRUSXAyVmpUM1UyV2EtcjlVOUNvSHFzYWZtb0gtTHNDU0tvSFpTMy13dE9USGp3Sjg5dU9sSC03OU1LZmc?oc=5",
-   "published": "2026-12-09T02:21:55Z",
-   "outlet": "ForPatients",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "7da14b5ef722db0f",
    "company": "BioVie",
    "title": "BioVie Inc. Announces Board Approval of Stock Repurchase Program - Nasdaq",
@@ -4270,6 +4259,17 @@
    "outlet": "",
    "method": "ClinicalTrials.gov",
    "first_seen": "2026-12-04T14:12:52Z"
+  },
+  {
+   "id": "3e98463debeeb731",
+   "company": "Roche",
+   "title": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... - ForPatients",
+   "summary": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... ForPatients",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPazVhbFpHdkFBM2lxUk9HZEQ0X2dRSWZta0syUVFIYzc4UHRObEVOV1VGaUVvYldvWDlqUTJ1MG1Wb050R2M1Nnl2ZG1TUzBNU1AwZ0RsWHdRM2ZLTHZwR1hzNVFFT1JncnJ1akxZaTRrekNRM1NmYkVaNVhDcHpWV0xNSlZrNXBQdnhxSUExZzEtQm5Mc2Vkc090T2pQZUYwNUdyMF9UVEdFZTFHYjBVUE51UXlnZmxxY3ZYOTJfQ1NaMkVraXd4Y2VTaFVKa3AwVGJ3?oc=5",
+   "published": "2026-12-04T13:03:23Z",
+   "outlet": "ForPatients",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "74bdd3b3d4bad10c",
@@ -6604,6 +6604,17 @@
    "first_seen": "2026-11-27T16:35:40Z"
   },
   {
+   "id": "2a07c59074780af1",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 - Quantisnow",
+   "summary": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2FqV2tBNzluUHpoMVBNeUpZR05Jd1FiaXZkMGNQMGpTZTg4bGZxZUNwMS1fYVhGTktSSWtyNnB0S1JXWnk4Y2FoOVVXck9WTG9FWkxMb3hUeDJKVWdMX3dselFySk9vcFlHLS15TzZiYWNxSG5jYUt6ZlJJNmNYMkowdzEwNE10NjE0VUJoZ2U2eFhsT1JkQU82ejNnWVVFWFBHQWZ4UnRkUzQ?oc=5",
+   "published": "2026-11-26T01:05:14Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-26T01:52:54Z"
+  },
+  {
    "id": "32876902d3d6621a",
    "company": "Serina Therapeutics",
    "title": "In two November trades, Gregory Bailey buys 10,105 common shares of Serina Therapeutics (SER). - Stock Titan",
@@ -6866,17 +6877,6 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
-  },
-  {
-   "id": "2a07c59074780af1",
-   "company": "Serina Therapeutics",
-   "title": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 - Quantisnow",
-   "summary": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2FqV2tBNzluUHpoMVBNeUpZR05Jd1FiaXZkMGNQMGpTZTg4bGZxZUNwMS1fYVhGTktSSWtyNnB0S1JXWnk4Y2FoOVVXck9WTG9FWkxMb3hUeDJKVWdMX3dselFySk9vcFlHLS15TzZiYWNxSG5jYUt6ZlJJNmNYMkowdzEwNE10NjE0VUJoZ2U2eFhsT1JkQU82ejNnWVVFWFBHQWZ4UnRkUzQ?oc=5",
-   "published": "2026-11-25T08:00:00Z",
-   "outlet": "Quantisnow",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-26T01:52:54Z"
   },
   {
    "id": "3b06d9626c1b705a",
@@ -8885,7 +8885,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -9776,7 +9776,7 @@
    "company": "MapLight Therapeutics",
    "title": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... - Quantisnow",
    "summary": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmtiSHNSMDNJUlBvWnRnckNISFd4S3lHZ3FiT3Z3aGIzXzZDbVBqNmFORm1TY19wN3JDRG9Ycmc1bU4zU0lZZEczVVpGaDloR2VybXl1em9vVmU3NElFWlRob3h3NmYtdTZSVnZ5TWNyZnVtbnlid1FndlpEc1BUV2JlSF9VaUgwajVIci1LcWdKdFItVHNKT21ucHpiamdHR3Z5NmlwY1FNUU56bXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FoVkFZYUd5Skxjem5wbE42ZjBEbi1UZ0xFTjJWRUpNOW1IOUJWSlRVNGd3Sks0SDFQSzN6Y2lHN3hIc2hCVkFKMGlhN01aYUVla1BpdjdIX0REUWlhT1dNMGFKWERtMnQ0ZWlnQWZwX2s3aURLTE8zRXNFT1kyQjFEcFBkWTM0cVNXN1RtSk0xSkR0MXQ5dGVNeW1vbWYyTzB1TWNMS2o?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
@@ -12005,6 +12005,17 @@
    "first_seen": null
   },
   {
+   "id": "1b475964ea282c5c",
+   "company": "Protagenic Therapeutics",
+   "title": "Protagenic Therapeutics takes $250K bridge note at 1% interest - Dealroom",
+   "summary": "Protagenic Therapeutics takes $250K bridge note at 1% interest Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONGMxS2czTDJUcDdUNUREbmxINjFBSGNKTkVaOWFPVnlPbmc1aFFabkVJOU5IUnVSc2gweHhJS1FKNDhBZ2hET1lsMVcycUFGcWQ5QmJrMTA5Q1VQcUxrdlhXTHFOanhjNk1KUTVvdEpXc2FkS0Y3TzVZZHM2a2Nja1BoSUVyUlJDeFNmMmtBVHlpcDQ4dmVhLW1R?oc=5",
+   "published": "2026-11-07T12:12:12Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "dbf315926ff3c552",
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "(icotrokinra) delivers significant improvement in psoriatic arthritis disease activity among biologic-naive patients with once-daily targeted oral peptide - Johnson & Johnson",
@@ -12709,17 +12720,6 @@
    "first_seen": null
   },
   {
-   "id": "1b475964ea282c5c",
-   "company": "Protagenic Therapeutics",
-   "title": "Protagenic Therapeutics takes $250K bridge note at 1% interest - Dealroom",
-   "summary": "Protagenic Therapeutics takes $250K bridge note at 1% interest Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONGMxS2czTDJUcDdUNUREbmxINjFBSGNKTkVaOWFPVnlPbmc1aFFabkVJOU5IUnVSc2gweHhJS1FKNDhBZ2hET1lsMVcycUFGcWQ5QmJrMTA5Q1VQcUxrdlhXTHFOanhjNk1KUTVvdEpXc2FkS0Y3TzVZZHM2a2Nja1BoSUVyUlJDeFNmMmtBVHlpcDQ4dmVhLW1R?oc=5",
-   "published": "2026-11-04T08:00:00Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "ec16f0597847b4e6",
    "company": "BioVie",
    "title": "Small cap wrap: Fox Tungsten, BioVie, Medicus Pharma, Graphene Manufacturing Group... - Proactive financial news",
@@ -12896,6 +12896,17 @@
    "first_seen": null
   },
   {
+   "id": "3439e394fc186c23",
+   "company": "Supernus",
+   "title": "SEC Filings - Supernus Pharmaceuticals",
+   "summary": "SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPVy1aLVVSek8xY3NWOXZsdUVqdTlVQWtaT0V6Yk13MWhBU25MUEhjZ0lnVlFrR2ZESjlRM1ZKTW5ZNGlYU1JJcjR6cWVOU2RXenN0TkVKMVdSSlBtbGw2NEFva2ZGMHpfeFBYTmVpbktlNEFtUDR2OUducUdSekoxZXZKcUhqSHFvTklVYUNXbnUtTVEtUHdSdDNERElpMDA3dFlPQ3JJbW1CTDhWdDllbkdlUllBRV93LWJIZEUtX0tjTUJ2dHEwNWduSEc3U2hsZ3NqdVp2NmRzYjFHd0tpN0ZJTTQzMkxOMVpkUnlBM3lDMGJ6bEdSZDZiRkdPUXl0Sko5alhmUmZ2andoWElQZkhZdkNNN2dDMWxWa0IxT1ZMa212aE9HZm5teUxvSV82R0tfay1B?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "aa94d8a73b860333",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma to Participate in the Guggenheim Healthcare Innovation Conference - Helus Pharma",
@@ -13034,17 +13045,6 @@
    "summary": "Supernus Pharmaceuticals Legacy Events Supernus Pharmaceuticals",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BWG1hYzhkVktXSWFMcTlmNUZYVHNVN19ySnd2d0gtVnVMd1J5VUNDc0dZbXJjZnAwVU1oLWJsbTZ6bzF2MUZheUpUYnoxNHA0VXp0bVhwczNCYmhhYndfTTZRSElaZFk0NlEzMkdraw?oc=5",
    "published": "2026-11-03T08:10:20Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "3439e394fc186c23",
-   "company": "Supernus",
-   "title": "SEC Filings - Supernus Pharmaceuticals",
-   "summary": "SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPallSblVsOXJvUm11Nkw0THk2b0Z5OXZ5X085NThxNTZjYTlEYWZGaFVzeGlJcklaelREb1R1NDhDVVpIVUw2M2VtWTVoeFlIVW5MSlBYZXVKVGtmNnhDSGttU2RQMVJKRnFLSF9DZkFhd0lIdEpEb0FzUnFTdWVXUnZZVFdXaHlBNTZxOUJkVDJzUGhRT1UyaktIMEp3ZVdkRmtCelIxVVh3QVV2LVFPMDNzWE5tTDAwSTBwRXQ4SXBfZmlubFo3dTlNcDBYeVB1c2lJbnFSQTJPb0NqUXV3VnF6ZktaWTNBNFZ1YkY5NktET2lp?oc=5",
-   "published": "2026-11-03T08:00:00Z",
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
@@ -41536,6 +41536,17 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjc0djeEI3empPRHFqRDRXODVoN3F1X3FXdlFldXdrVnhrYVlsS0RLQndBcGdWamRSYmNPXzQzNjJZV1hwdW9kNTdBd1pvYWZBVFp2dU94WFJYSnBSTGtXbG1odUZSWVdkWmxLMzlqWQ?oc=5",
    "published": "2026-01-29T08:00:00Z",
    "outlet": "MedWatch",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "8a9623f4231bec48",
+   "company": "Lundbeck",
+   "title": "This is how Lundbeck's price negotiations in the US will proceed - medwatch.com",
+   "summary": "This is how Lundbeck's price negotiations in the US will proceed medwatch.com",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TczVJajRyZ3Q3VWRRRDRLMkR6QXpZc05nTjY4OTRJck9GWlVINUIyRzZ3bU1SZVVaUGFFT1JFdWJqVVhJb1IwOFJ5NENMZDJxUWh0c05udXA0TkFlMTlUU002QW1CV3h3bm4xQUhjbw?oc=5",
+   "published": "2026-01-29T08:00:00Z",
+   "outlet": "medwatch.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
