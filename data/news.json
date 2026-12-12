@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:00:26Z",
+ "updated": "2026-12-12T06:15:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -9321,6 +9321,17 @@
    "first_seen": null
   },
   {
+   "id": "dd359d86190e407a",
+   "company": "Supernus",
+   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
+   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNTFN5LUVpek10ZUhwRk0wZmpHSkwtYW9NZTZPeFJkSkVjMXplb3ZQbk14SXhLNXByQXpCN0R6RF8zTjFEc0laSG44MU1VSzFTLUh5WFR4NlJzbk5CTUREdXhpQmNKT1ItdzkybXNEV3o3R0xCY0IzVkktVlRpV0RiVHloRXMwSnN6YzVKa2I4RlpjZmNDcG4ydlNOLVV6REFsS2otYko1bTctcWx5akdJSll0YjlLd0Y4cWNFeDVFbWdvVkNHNTFuWXRDN2lHQk41WGJkQzNaZUJxVkhlT0RlZEpROUxCWjJFMm83RGRTU0x4VDlsVjRSYWhSUUY5SWk5S2kwNktvT1FwVnFfdVBOdThHQ3R2ZWVVaUxHR2Y0SUhUZw?oc=5",
+   "published": "2026-11-16T20:27:45Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "9ea0f599f6883d53",
    "company": "Zambon",
    "title": "Parkinson's Disease Therapeutics Market Forecast to Reach - openPR.com",
@@ -10198,17 +10209,6 @@
    "published": "2026-11-14T17:20:09Z",
    "outlet": "Traders Union",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "dd359d86190e407a",
-   "company": "Supernus",
-   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
-   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQMFlBVzJ5SmU0RV9GOXhPLVZ2eHZmZVNOS2NrX05QeDI4NU5rVU9mZXdoMExFcmxrb0lVeUFhd3pwN2Rka1BvUXEtM0pGNFNORVl5dTBxdlBxWEZDd2dWYWFMQXp4QTNpRFNldmNGUXRYVk4yempoODJmZVlGS0czd1dtUnFrTDV4S2otWGgyek1pdTFURnNQUnh2c3pIcDV5UTRTdFI1QW1YWkFfX1VURzYzLTRYOVQzb04wS0V5MDdJQUVhLU5wLTFHZUJPTll3Sk4tb2NuM29sWDgyc1l5ZTBMME9uc3hJVm9NSjR6S2ZIQWpLb3cteW0xaHNlY1VoYS1CN0Jia09hTTloN1ZnZVNZVmpEZnVxS1BTeGNOM1Q?oc=5",
-   "published": "2026-11-14T16:55:00Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -44122,39 +44122,6 @@
    "published": "2025-12-12T11:08:05Z",
    "outlet": "Usona Institute",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "95618a3bfe0c506f",
-   "company": "Abbott",
-   "title": "Neuromodulation Advancements and Chronic Pain | Newsroom - Abbott",
-   "summary": "Neuromodulation Advancements and Chronic Pain | Newsroom Abbott",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaV9mdDZaYi01aTItSThKRngyU3JCQmRjNlU3ekVScDN4YVVvcWdKZjk3Z2pfaDJYandQVThtQW9qRC1rU2FkYVBVWDBrUHRkUHlMTTQwVHRQcWVZYnh1YnhpOVl1bWpNLU5rYXNaUHZ5ODNHQ3dRVndIMzBMTXd0a2pkYk1XM2dVMkhVRnY1elVKak9EX2EwNUVWa0VLY0RDVzZ1ejRqcEI4cnpMbEtnQmFxUWZFQkFiVm1lWWpGMjRtcWlU?oc=5",
-   "published": "2025-12-12T06:10:50Z",
-   "outlet": "Abbott",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "5e51f23a2bbf0eca",
-   "company": "Abbott",
-   "title": "Survey: Telehealth improves access to parkinson's care - Abbott",
-   "summary": "Survey: Telehealth improves access to parkinson's care Abbott",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVHdQay1BOU5RTmgxdFR2c1M5TzBhUW5ITnR5MXpnOXFTZUxKZGxqNDU4NUNDUWswZ29WUFVfMlZ3MUUwNFpoVnRFZWY4Sk1ySnpZTWpzemhRUTB4WF9RS0t5MlNndkxMSm9pVFJYRS1fNlJRa043bHFLSWFrMlh0OXU1bUIzSlRrVllKU1k3cDNBYkNJVEVCZVZKbXdHb2F4MmtYdlRxaWNGNkNSc3pqdWN3?oc=5",
-   "published": "2025-12-12T06:09:15Z",
-   "outlet": "Abbott",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "e3c6a06d29960b57",
-   "company": "Abbott",
-   "title": "Telehealth and COVID-19 | Products and Innovation | Newsroom - Abbott",
-   "summary": "Telehealth and COVID-19 | Products and Innovation | Newsroom Abbott",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY3V5aFI5VUVxNlU4OHFHY2FmTVljTEdDeWQ4YVlRd0dxcy1WWEhobGF0NVFqb19LZjRxZ0c5QTJQOUpremFGc2NLemdwQ0RaRmtFV3dNSkpiaXZZMWZjWnVzUnlPTml6TXVQZmVMRm1RakFqVXhmSFJsby1rVFlQR1ZfbHpaZjc2TkIyVw?oc=5",
-   "published": "2025-12-12T06:03:48Z",
-   "outlet": "Abbott",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   }
  ]
