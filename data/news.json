@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:45:19Z",
+ "updated": "2026-12-12T18:00:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2974,6 +2974,17 @@
    "first_seen": "2026-12-09T22:00:34Z"
   },
   {
+   "id": "3e98463debeeb731",
+   "company": "Roche",
+   "title": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... - ForPatients",
+   "summary": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... ForPatients",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUWlkWlpLODZQenQ0bjU2bzd6eE1oMUViczFHbWxtUXZlNkJBWDdtbVJWRTdIZmkwQmt1VURGYmlyeXV6QU9ER0MzVmRGUzZhcm9vTE5FSXJyRWh5eFh0SDRfUXdiOXkxM2hwdzBFSEVxNC1ZTk9EcGFuNHBPSEtqMGFxRWZ1eUlYQVdYVWNFZTlUcm5GZmRUSXAyVmpUM1UyV2EtcjlVOUNvSHFzYWZtb0gtTHNDU0tvSFpTMy13dE9USGp3Sjg5dU9sSC03OU1LZmc?oc=5",
+   "published": "2026-12-09T02:21:55Z",
+   "outlet": "ForPatients",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "7da14b5ef722db0f",
    "company": "BioVie",
    "title": "BioVie Inc. Announces Board Approval of Stock Repurchase Program - Nasdaq",
@@ -4270,17 +4281,6 @@
    "outlet": "",
    "method": "ClinicalTrials.gov",
    "first_seen": "2026-12-04T14:12:52Z"
-  },
-  {
-   "id": "3e98463debeeb731",
-   "company": "Roche",
-   "title": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... - ForPatients",
-   "summary": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... ForPatients",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPazVhbFpHdkFBM2lxUk9HZEQ0X2dRSWZta0syUVFIYzc4UHRObEVOV1VGaUVvYldvWDlqUTJ1MG1Wb050R2M1Nnl2ZG1TUzBNU1AwZ0RsWHdRM2ZLTHZwR1hzNVFFT1JncnJ1akxZaTRrekNRM1NmYkVaNVhDcHpWV0xNSlZrNXBQdnhxSUExZzEtQm5Mc2Vkc090T2pQZUYwNUdyMF9UVEdFZTFHYjBVUE51UXlnZmxxY3ZYOTJfQ1NaMkVraXd4Y2VTaFVKa3AwVGJ3?oc=5",
-   "published": "2026-12-04T13:03:23Z",
-   "outlet": "ForPatients",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "74bdd3b3d4bad10c",
@@ -6615,6 +6615,17 @@
    "first_seen": "2026-11-27T16:35:40Z"
   },
   {
+   "id": "2a07c59074780af1",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 - Quantisnow",
+   "summary": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2FqV2tBNzluUHpoMVBNeUpZR05Jd1FiaXZkMGNQMGpTZTg4bGZxZUNwMS1fYVhGTktSSWtyNnB0S1JXWnk4Y2FoOVVXck9WTG9FWkxMb3hUeDJKVWdMX3dselFySk9vcFlHLS15TzZiYWNxSG5jYUt6ZlJJNmNYMkowdzEwNE10NjE0VUJoZ2U2eFhsT1JkQU82ejNnWVVFWFBHQWZ4UnRkUzQ?oc=5",
+   "published": "2026-11-26T01:05:14Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-26T01:52:54Z"
+  },
+  {
    "id": "32876902d3d6621a",
    "company": "Serina Therapeutics",
    "title": "In two November trades, Gregory Bailey buys 10,105 common shares of Serina Therapeutics (SER). - Stock Titan",
@@ -6877,17 +6888,6 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
-  },
-  {
-   "id": "2a07c59074780af1",
-   "company": "Serina Therapeutics",
-   "title": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 - Quantisnow",
-   "summary": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2FqV2tBNzluUHpoMVBNeUpZR05Jd1FiaXZkMGNQMGpTZTg4bGZxZUNwMS1fYVhGTktSSWtyNnB0S1JXWnk4Y2FoOVVXck9WTG9FWkxMb3hUeDJKVWdMX3dselFySk9vcFlHLS15TzZiYWNxSG5jYUt6ZlJJNmNYMkowdzEwNE10NjE0VUJoZ2U2eFhsT1JkQU82ejNnWVVFWFBHQWZ4UnRkUzQ?oc=5",
-   "published": "2026-11-25T08:00:00Z",
-   "outlet": "Quantisnow",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-26T01:52:54Z"
   },
   {
    "id": "3b06d9626c1b705a",
@@ -8896,7 +8896,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -9787,7 +9787,7 @@
    "company": "MapLight Therapeutics",
    "title": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... - Quantisnow",
    "summary": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FoVkFZYUd5Skxjem5wbE42ZjBEbi1UZ0xFTjJWRUpNOW1IOUJWSlRVNGd3Sks0SDFQSzN6Y2lHN3hIc2hCVkFKMGlhN01aYUVla1BpdjdIX0REUWlhT1dNMGFKWERtMnQ0ZWlnQWZwX2s3aURLTE8zRXNFT1kyQjFEcFBkWTM0cVNXN1RtSk0xSkR0MXQ5dGVNeW1vbWYyTzB1TWNMS2o?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmtiSHNSMDNJUlBvWnRnckNISFd4S3lHZ3FiT3Z3aGIzXzZDbVBqNmFORm1TY19wN3JDRG9Ycmc1bU4zU0lZZEczVVpGaDloR2VybXl1em9vVmU3NElFWlRob3h3NmYtdTZSVnZ5TWNyZnVtbnlid1FndlpEc1BUV2JlSF9VaUgwajVIci1LcWdKdFItVHNKT21ucHpiamdHR3Z5NmlwY1FNUU56bXc?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
@@ -27090,7 +27090,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions - Eli Lilly",
    "summary": "Lilly to acquire AtaiBeckley to advance therapies for treatment-resistant depression and other mental health conditions Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS280WDZmcXhMU2J5MmdnQ0hKejh0X1prSWN3MDJUTko1NG1lSENxWXlLN1lfUGNVMDUtQktXYzVLd0p1c3A2WjdCUW9jUWw0OWhIek5DdlR2WTBCYmtXYWpOTTFWMnBCZjRDNzduTl9BTDlWWlJPdWc4eUd2emlJNnYzUmc3VUd5NU5OZmwxajlRMXdwTTdpZXNYUDFXeTctMTVmWnBnXzhlMk5yTjBwbFh1SF82b3BSM29tMnVhNTYyeFU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE92T3ZmNng2MVhya3ZjX1EwZUNDMWlsLWI0Tmd0cEJFU3A4N3FRWjdWTnpoZVpRc3NIWU5ISDNkSzMzSHVKekFxdFNnRktsV0UyanhN?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
