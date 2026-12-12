@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:30:21Z",
+ "updated": "2026-12-12T09:45:17Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1742,6 +1742,17 @@
    "first_seen": "2026-12-11T15:47:25Z"
   },
   {
+   "id": "148c0f7f9f6274c1",
+   "company": "Xenon Pharmaceuticals",
+   "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
+   "summary": "XENE - Xenon Pharmaceuticals Inc Dilution Finviz",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmUWQ2RGZnalFpV3dDck44US1VWU95SVVxTlNGOFlxZ3dlWXVqcmItRGdMYkItdDFXZ1ViRGFYVk43NWJGUXRpT05TNWJVbmVxZTBVNVhVWXpCcXBaTHFN?oc=5",
+   "published": "2026-12-11T14:00:05Z",
+   "outlet": "Finviz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-12T08:45:16Z"
+  },
+  {
    "id": "ef52ebd80a0d02d6",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda raises guards against Bausch’s unsolicited $423M bid - BioSpace",
@@ -1751,17 +1762,6 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T14:00:33Z"
-  },
-  {
-   "id": "148c0f7f9f6274c1",
-   "company": "Xenon Pharmaceuticals",
-   "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
-   "summary": "XENE - Xenon Pharmaceuticals Inc Dilution Finviz",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tcHVKdkJVRDJtdU9ONEhBbEN1SU1feGcwREtmRUg1QmNBSjJhaWpWcGJFYXlBNy1kX21wVkRKME5jV3hlNnNBTnh5a3dPOTd1SnAyeTMxUklPTm9CLVhpRDJOYXE1dw?oc=5",
-   "published": "2026-12-11T13:29:05Z",
-   "outlet": "Finviz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-12T08:45:16Z"
   },
   {
    "id": "22ddb9ff44ba068a",
@@ -8808,7 +8808,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -9340,17 +9340,6 @@
    "published": "2026-11-16T20:35:42Z",
    "outlet": "FirstWord Pharma",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "dd359d86190e407a",
-   "company": "Supernus",
-   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
-   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNTFN5LUVpek10ZUhwRk0wZmpHSkwtYW9NZTZPeFJkSkVjMXplb3ZQbk14SXhLNXByQXpCN0R6RF8zTjFEc0laSG44MU1VSzFTLUh5WFR4NlJzbk5CTUREdXhpQmNKT1ItdzkybXNEV3o3R0xCY0IzVkktVlRpV0RiVHloRXMwSnN6YzVKa2I4RlpjZmNDcG4ydlNOLVV6REFsS2otYko1bTctcWx5akdJSll0YjlLd0Y4cWNFeDVFbWdvVkNHNTFuWXRDN2lHQk41WGJkQzNaZUJxVkhlT0RlZEpROUxCWjJFMm83RGRTU0x4VDlsVjRSYWhSUUY5SWk5S2kwNktvT1FwVnFfdVBOdThHQ3R2ZWVVaUxHR2Y0SUhUZw?oc=5",
-   "published": "2026-11-16T20:27:45Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -10231,6 +10220,17 @@
    "published": "2026-11-14T17:20:09Z",
    "outlet": "Traders Union",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "dd359d86190e407a",
+   "company": "Supernus",
+   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
+   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNRURYSDJkTzhHTm9HOGVXQVBvY0c3ZVZmdlVqV3lNTHlMY3gxMGpaMWkyZThvbTNxNFZaR3J2MlotY2JSMlU5SzFUTmJRaXJKbTdEMXFhVWU1UkprMlBxa1NzcUF0VnNqWHhxWF9OajJ4SlhmQUh4eHJod01wM3ZZVmpPYlNkdkl4MGVOSEtSWGpXdlB6b3VsaXZoall5ZjRKYTFqQXN2YlRMQUo0SDhwbjFtX2R6ZWc0aVByanBUbEVZNUhDZ0tHaTZiUkV2dktVNlE3MVFQdGk4V2dOZ01aNjNfWkg1TTJxT3U3TEJ1dlUydEJabVVWd3RNcWMxUkp0S3ZSZ1lKUlhPZXBYQ3hUTU9hVV9zWkplVl9DaGRwcDhidw?oc=5",
+   "published": "2026-11-14T12:29:03Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -12808,6 +12808,17 @@
    "first_seen": null
   },
   {
+   "id": "3439e394fc186c23",
+   "company": "Supernus",
+   "title": "SEC Filings - Supernus Pharmaceuticals",
+   "summary": "SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPVy1aLVVSek8xY3NWOXZsdUVqdTlVQWtaT0V6Yk13MWhBU25MUEhjZ0lnVlFrR2ZESjlRM1ZKTW5ZNGlYU1JJcjR6cWVOU2RXenN0TkVKMVdSSlBtbGw2NEFva2ZGMHpfeFBYTmVpbktlNEFtUDR2OUducUdSekoxZXZKcUhqSHFvTklVYUNXbnUtTVEtUHdSdDNERElpMDA3dFlPQ3JJbW1CTDhWdDllbkdlUllBRV93LWJIZEUtX0tjTUJ2dHEwNWduSEc3U2hsZ3NqdVp2NmRzYjFHd0tpN0ZJTTQzMkxOMVpkUnlBM3lDMGJ6bEdSZDZiRkdPUXl0Sko5alhmUmZ2andoWElQZkhZdkNNN2dDMWxWa0IxT1ZMa212aE9HZm5teUxvSV82R0tfay1B?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "aa94d8a73b860333",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma to Participate in the Guggenheim Healthcare Innovation Conference - Helus Pharma",
@@ -12946,17 +12957,6 @@
    "summary": "Supernus Pharmaceuticals Legacy Events Supernus Pharmaceuticals",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BWG1hYzhkVktXSWFMcTlmNUZYVHNVN19ySnd2d0gtVnVMd1J5VUNDc0dZbXJjZnAwVU1oLWJsbTZ6bzF2MUZheUpUYnoxNHA0VXp0bVhwczNCYmhhYndfTTZRSElaZFk0NlEzMkdraw?oc=5",
    "published": "2026-11-03T08:10:20Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "3439e394fc186c23",
-   "company": "Supernus",
-   "title": "SEC Filings - Supernus Pharmaceuticals",
-   "summary": "SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPallSblVsOXJvUm11Nkw0THk2b0Z5OXZ5X085NThxNTZjYTlEYWZGaFVzeGlJcklaelREb1R1NDhDVVpIVUw2M2VtWTVoeFlIVW5MSlBYZXVKVGtmNnhDSGttU2RQMVJKRnFLSF9DZkFhd0lIdEpEb0FzUnFTdWVXUnZZVFdXaHlBNTZxOUJkVDJzUGhRT1UyaktIMEp3ZVdkRmtCelIxVVh3QVV2LVFPMDNzWE5tTDAwSTBwRXQ4SXBfZmlubFo3dTlNcDBYeVB1c2lJbnFSQTJPb0NqUXV3VnF6ZktaWTNBNFZ1YkY5NktET2lp?oc=5",
-   "published": "2026-11-03T08:00:00Z",
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
@@ -30625,6 +30625,17 @@
    "published": "2026-06-05T07:00:00Z",
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "4dc19298b3d68229",
+   "company": "Eli Lilly",
+   "title": "Subsidiaries - Eli Lilly",
+   "summary": "Subsidiaries Eli Lilly",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1pbHVHcV83dnh4S2RLeUVwZjB4N0JDbmFrcl9XN3kwWU0weGh1ZHhFcXprSVBaY0REOGRod0Ytdms1cVQ3N1BBcExtd1hFTGlTVDNxdw?oc=5",
+   "published": "2026-06-04T19:47:36Z",
+   "outlet": "Eli Lilly",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
