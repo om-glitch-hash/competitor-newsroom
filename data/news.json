@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:00:24Z",
+ "updated": "2026-12-12T14:15:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2952,6 +2952,17 @@
    "first_seen": "2026-12-09T22:00:34Z"
   },
   {
+   "id": "3e98463debeeb731",
+   "company": "Roche",
+   "title": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... - ForPatients",
+   "summary": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... ForPatients",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUWlkWlpLODZQenQ0bjU2bzd6eE1oMUViczFHbWxtUXZlNkJBWDdtbVJWRTdIZmkwQmt1VURGYmlyeXV6QU9ER0MzVmRGUzZhcm9vTE5FSXJyRWh5eFh0SDRfUXdiOXkxM2hwdzBFSEVxNC1ZTk9EcGFuNHBPSEtqMGFxRWZ1eUlYQVdYVWNFZTlUcm5GZmRUSXAyVmpUM1UyV2EtcjlVOUNvSHFzYWZtb0gtTHNDU0tvSFpTMy13dE9USGp3Sjg5dU9sSC03OU1LZmc?oc=5",
+   "published": "2026-12-09T02:21:55Z",
+   "outlet": "ForPatients",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "7da14b5ef722db0f",
    "company": "BioVie",
    "title": "BioVie Inc. Announces Board Approval of Stock Repurchase Program - Nasdaq",
@@ -4248,17 +4259,6 @@
    "outlet": "",
    "method": "ClinicalTrials.gov",
    "first_seen": "2026-12-04T14:12:52Z"
-  },
-  {
-   "id": "3e98463debeeb731",
-   "company": "Roche",
-   "title": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... - ForPatients",
-   "summary": "Clinical trial for Parkinson's Disease (PD)-ForPatients b... ForPatients",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPazVhbFpHdkFBM2lxUk9HZEQ0X2dRSWZta0syUVFIYzc4UHRObEVOV1VGaUVvYldvWDlqUTJ1MG1Wb050R2M1Nnl2ZG1TUzBNU1AwZ0RsWHdRM2ZLTHZwR1hzNVFFT1JncnJ1akxZaTRrekNRM1NmYkVaNVhDcHpWV0xNSlZrNXBQdnhxSUExZzEtQm5Mc2Vkc090T2pQZUYwNUdyMF9UVEdFZTFHYjBVUE51UXlnZmxxY3ZYOTJfQ1NaMkVraXd4Y2VTaFVKa3AwVGJ3?oc=5",
-   "published": "2026-12-04T13:03:23Z",
-   "outlet": "ForPatients",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "74bdd3b3d4bad10c",
@@ -9354,17 +9354,6 @@
    "first_seen": "2026-11-19T17:11:01Z"
   },
   {
-   "id": "dd359d86190e407a",
-   "company": "Supernus",
-   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
-   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQR1l5UU54aDZKTWRfSnFvMmN5T3BzQ0pZajJaQU8tX0c3aURtN203N05iZENvejhnQXEyRUdGaVRGZWI5Q2FqeHo2YUgyZjh6ZlRHcGs1TnVuNVM3eC1maU5VUEJ4ZGIwTWJXbkJKeWhtMk5yX3dCS0pncDVuNFE1cWt6ZmpXcFpVSjkyTnpTLTdiRVN6U2NHeTFFTHEwdUtlcDM2Q1hHS1JRSVJFaTE1ajZvX3ExOVh5VnRkWWNIbDZMVi1LVzVKeXZMYnhUal9KTnprTFdkWVhuR1JCY0hnNVZCMWJPeXZZZE1TeklBR0FLZ3NpSHNGOVhERW5JTmlpeHltWjVpZkhsbEZqU190Mk1zelJFcmF5aHI3T1lPMC0?oc=5",
-   "published": "2026-11-17T02:05:03Z",
-   "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "6561b3d67d3a47e7",
    "company": "Biogen",
    "title": "New Five-Year Lecanemab Data from Clarity AD Study Long-Term Extension Presented at CTAD 2026 - Biogen",
@@ -9417,6 +9406,17 @@
    "published": "2026-11-16T20:35:42Z",
    "outlet": "FirstWord Pharma",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "dd359d86190e407a",
+   "company": "Supernus",
+   "title": "Supernus Pharmaceuticals Legacy SEC Filings - Supernus Pharmaceuticals",
+   "summary": "Supernus Pharmaceuticals Legacy SEC Filings Supernus Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNTFN5LUVpek10ZUhwRk0wZmpHSkwtYW9NZTZPeFJkSkVjMXplb3ZQbk14SXhLNXByQXpCN0R6RF8zTjFEc0laSG44MU1VSzFTLUh5WFR4NlJzbk5CTUREdXhpQmNKT1ItdzkybXNEV3o3R0xCY0IzVkktVlRpV0RiVHloRXMwSnN6YzVKa2I4RlpjZmNDcG4ydlNOLVV6REFsS2otYko1bTctcWx5akdJSll0YjlLd0Y4cWNFeDVFbWdvVkNHNTFuWXRDN2lHQk41WGJkQzNaZUJxVkhlT0RlZEpROUxCWjJFMm83RGRTU0x4VDlsVjRSYWhSUUY5SWk5S2kwNktvT1FwVnFfdVBOdThHQ3R2ZWVVaUxHR2Y0SUhUZw?oc=5",
+   "published": "2026-11-16T20:27:45Z",
+   "outlet": "Supernus Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
