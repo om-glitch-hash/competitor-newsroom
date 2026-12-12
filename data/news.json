@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T18:00:23Z",
+ "updated": "2026-12-12T18:15:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,17 @@
   }
  },
  "items": [
+  {
+   "id": "f49e3b25b4957bf7",
+   "company": "BioVie",
+   "title": "New to The Street Airs Show #784 on Bloomberg Dec. 12 - StockTitan",
+   "summary": "New to The Street Airs Show #784 on Bloomberg Dec. 12 StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR2dnSlNhS0FmVUhNWXQxYVBCRm5hSFlNWktaTGZLVU9PVFA2ZHR5VFJKLXdtSzFNYkFuWTVHVlRweWpHUEs4bHYzTW1qRk5NYUtSSnJtT0ZFXzdBOGNEelVWMWtRd0RsQVBQT2NpTTMxQ0g2X3VwRDFKclhQeXRXZkY1V0lLUFlIMkMxQzRucWhlSm4tQlF2aXBETG93b20xU28wb21STDFLRjk1dndVS1htT0pEcW1Cam5EOVk2eGs?oc=5",
+   "published": "2026-12-12T15:55:00Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-12T18:15:22Z"
+  },
   {
    "id": "8125c561d3e79ea8",
    "company": "BioVie",
@@ -6285,17 +6296,6 @@
    "first_seen": null
   },
   {
-   "id": "6a44cabf22e1e54b",
-   "company": "Novartis",
-   "title": "Principal Scientist, Neuroscience - Novartis",
-   "summary": "Principal Scientist, Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaE9SU0JSYWY2X21tTF9aY3Z4RDU5LUFrR3RVRWR4X3A1V3FSd2FYZzRicGdVSk4xUU8tS0tZcnR2YmR5eG5EeVpid0tJTHpaQTNaOHRITWFndW1mWVlXbUw4c3BvejItVnZGZWdYaE1Rel96RElsMVE1WU9zaWFQU1doQWJVR2NPUlhHSGlaQkIxY0VaV0VuZEw5bXBMZXY3dGNHc2dRTFlPQ25iOGhF?oc=5",
-   "published": "2026-11-28T11:09:00Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-11-30T17:05:26Z"
-  },
-  {
    "id": "47e06252ff89938b",
    "company": "Zambon",
    "title": "Parkinson’s, Balsamo (Zambon): “8 out of 10 patients experience motor fluctuations” - jiji press",
@@ -6494,6 +6494,17 @@
    "first_seen": "2026-11-26T08:39:49Z"
   },
   {
+   "id": "6a44cabf22e1e54b",
+   "company": "Novartis",
+   "title": "Principal Scientist, Neuroscience - Novartis",
+   "summary": "Principal Scientist, Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWU54SDJTWEkzYVhKNUNqYndSUElZREVVbHhTdFAyS3pZZnVRdml2SDE2cEZBc0piajNxX2pBWVB5QU5YZDVGYVJtRTBhem1KSk92YkJzS0gzRkVwQy1KTWlQOGo5bktET3VyV2c5SzNGU0FoTGdXeDVzdXU5MHNMSUZsMDA3MDZsMWF5QWZJRGJUbGpiNXFBRDNHX3RHaHc5dGVUMEFfN1RjUXhTSHMw?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-11-30T17:05:26Z"
+  },
+  {
    "id": "1bf71a360b21bb35",
    "company": "Annovis Bio",
    "title": "Annovis Bio Receives NYSE Notice Regarding Continued Listing Standard - GlobeNewswire",
@@ -6613,17 +6624,6 @@
    "outlet": "NewsBreak: Local News & Alerts",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-27T16:35:40Z"
-  },
-  {
-   "id": "2a07c59074780af1",
-   "company": "Serina Therapeutics",
-   "title": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 - Quantisnow",
-   "summary": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2FqV2tBNzluUHpoMVBNeUpZR05Jd1FiaXZkMGNQMGpTZTg4bGZxZUNwMS1fYVhGTktSSWtyNnB0S1JXWnk4Y2FoOVVXck9WTG9FWkxMb3hUeDJKVWdMX3dselFySk9vcFlHLS15TzZiYWNxSG5jYUt6ZlJJNmNYMkowdzEwNE10NjE0VUJoZ2U2eFhsT1JkQU82ejNnWVVFWFBHQWZ4UnRkUzQ?oc=5",
-   "published": "2026-11-26T01:05:14Z",
-   "outlet": "Quantisnow",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-26T01:52:54Z"
   },
   {
    "id": "32876902d3d6621a",
@@ -6888,6 +6888,17 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
+  },
+  {
+   "id": "2a07c59074780af1",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 - Quantisnow",
+   "summary": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2FqV2tBNzluUHpoMVBNeUpZR05Jd1FiaXZkMGNQMGpTZTg4bGZxZUNwMS1fYVhGTktSSWtyNnB0S1JXWnk4Y2FoOVVXck9WTG9FWkxMb3hUeDJKVWdMX3dselFySk9vcFlHLS15TzZiYWNxSG5jYUt6ZlJJNmNYMkowdzEwNE10NjE0VUJoZ2U2eFhsT1JkQU82ejNnWVVFWFBHQWZ4UnRkUzQ?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-26T01:52:54Z"
   },
   {
    "id": "3b06d9626c1b705a",
@@ -9787,7 +9798,7 @@
    "company": "MapLight Therapeutics",
    "title": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... - Quantisnow",
    "summary": "MPLT: MapLight Therapeutics Inc. filed SEC Form 8-K: Results of... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWmtiSHNSMDNJUlBvWnRnckNISFd4S3lHZ3FiT3Z3aGIzXzZDbVBqNmFORm1TY19wN3JDRG9Ycmc1bU4zU0lZZEczVVpGaDloR2VybXl1em9vVmU3NElFWlRob3h3NmYtdTZSVnZ5TWNyZnVtbnlid1FndlpEc1BUV2JlSF9VaUgwajVIci1LcWdKdFItVHNKT21ucHpiamdHR3Z5NmlwY1FNUU56bXc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU2FoVkFZYUd5Skxjem5wbE42ZjBEbi1UZ0xFTjJWRUpNOW1IOUJWSlRVNGd3Sks0SDFQSzN6Y2lHN3hIc2hCVkFKMGlhN01aYUVla1BpdjdIX0REUWlhT1dNMGFKWERtMnQ0ZWlnQWZwX2s3aURLTE8zRXNFT1kyQjFEcFBkWTM0cVNXN1RtSk0xSkR0MXQ5dGVNeW1vbWYyTzB1TWNMS2o?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
