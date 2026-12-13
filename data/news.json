@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T04:15:22Z",
+ "updated": "2026-12-13T04:30:31Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -7011,17 +7011,6 @@
    "first_seen": "2026-11-27T16:35:40Z"
   },
   {
-   "id": "2a07c59074780af1",
-   "company": "Serina Therapeutics",
-   "title": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 - Quantisnow",
-   "summary": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2FqV2tBNzluUHpoMVBNeUpZR05Jd1FiaXZkMGNQMGpTZTg4bGZxZUNwMS1fYVhGTktSSWtyNnB0S1JXWnk4Y2FoOVVXck9WTG9FWkxMb3hUeDJKVWdMX3dselFySk9vcFlHLS15TzZiYWNxSG5jYUt6ZlJJNmNYMkowdzEwNE10NjE0VUJoZ2U2eFhsT1JkQU82ejNnWVVFWFBHQWZ4UnRkUzQ?oc=5",
-   "published": "2026-11-26T01:05:14Z",
-   "outlet": "Quantisnow",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-26T01:52:54Z"
-  },
-  {
    "id": "32876902d3d6621a",
    "company": "Serina Therapeutics",
    "title": "In two November trades, Gregory Bailey buys 10,105 common shares of Serina Therapeutics (SER). - Stock Titan",
@@ -7284,6 +7273,17 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
+  },
+  {
+   "id": "2a07c59074780af1",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 - Quantisnow",
+   "summary": "Serina Therapeutics (SER) director Bailey bought 10,105 shares for $13.9K at an average $1.38 Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN2FqV2tBNzluUHpoMVBNeUpZR05Jd1FiaXZkMGNQMGpTZTg4bGZxZUNwMS1fYVhGTktSSWtyNnB0S1JXWnk4Y2FoOVVXck9WTG9FWkxMb3hUeDJKVWdMX3dselFySk9vcFlHLS15TzZiYWNxSG5jYUt6ZlJJNmNYMkowdzEwNE10NjE0VUJoZ2U2eFhsT1JkQU82ejNnWVVFWFBHQWZ4UnRkUzQ?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-26T01:52:54Z"
   },
   {
    "id": "3b06d9626c1b705a",
@@ -16262,17 +16262,6 @@
    "first_seen": null
   },
   {
-   "id": "044611b3ea3c5d10",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "psilocin, patented, depression, psilocybin, addiction, PTSD, - ACCESS Newswire",
-   "summary": "psilocin, patented, depression, psilocybin, addiction, PTSD, ACCESS Newswire",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcmN5cXgzWVcwUU1OSDRqWnp5SEctaElWT2taS1BaZjUtNFZLNk5CX1pxYmlzS1d4WlJGUTV3Mk9SUlNyYmFUOUpJTDcyM0IzbWFTLXFVMndacFpzNEZza3pabGU4WHJ5WUJYa0RMeWxsOW5iTHhVWXlEcEN6Q2NNaVVsMEZVRGtwSDRwUUd1MVlxM19Vc0gyYnN0XzJ1UlM1MGZMeVh6ZkJMT1RPNHJfdmFUWGpMREJHMEtQWlFob1IxU3NEcjhqcVlCT3haUQ?oc=5",
-   "published": "2026-10-20T07:00:00Z",
-   "outlet": "ACCESS Newswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "0289da27ae3ac4f4",
    "company": "Remepy",
    "title": "Parkinson's Program FAQs - Remepy",
@@ -16875,6 +16864,17 @@
    "published": "2026-10-14T10:30:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "044611b3ea3c5d10",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "psilocin, patented, depression, psilocybin, addiction, PTSD, - ACCESS Newswire",
+   "summary": "psilocin, patented, depression, psilocybin, addiction, PTSD, ACCESS Newswire",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTjFKTjRhYmRicWFRZnNxZlZJVWxIQUEtR2hQUzduaXdxUE9XcmtBdmd0MHN2bXgtZHMyWHk2aDE1XzNtcG9vZ0daaG56OF9zSzg4dURHOEctMGExOUpVUGlYZ09PQzJMZ3FfZnRlZkJSRlpLTjZoNTBFZFFLY2VVY3F6TVlFSG5vU2RlbUNZSmVFeGtJd0lWekxyUEVCdGswSmlEdmRsTEpQRXllbFBtdGg1U2FIV01mTlBEQlk2VENpcnNDR2tLbHUxQ1dESXFoSF95MWgtaTRuMlN4UE45aVVHdEQ?oc=5",
+   "published": "2026-10-14T07:00:00Z",
+   "outlet": "ACCESS Newswire",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -26158,6 +26158,17 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZDZXWHVrS2libnA3Qnc5SmVpdmJlenBLRm5VU3R3cVVENENnWDVZalVPOGVnVUtYRHpLdzVtQ2VVcTJLZ1hDNjdMOEhtMGxrMFJtdGxCdFV1em5PWEFocS1vLTV6T2ZWSXpqU3hWNkZfUHZtNzN0M0JNTU1QM2RDZzZjMGFBNkwwZDZsZnUzQkI4NUJfSUVKT2pITDYtX18yWTRoQmdSNUtZSFVJTFBXS016bzVIRFBvRXZmTXNDbTJWTkp3cWVyMw?oc=5",
    "published": "2026-07-31T07:00:00Z",
    "outlet": "siam website",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "89bc6fd8a22f5e94",
+   "company": "Seaport Therapeutics",
+   "title": "Cambridge biotech raises $192M in upsized IPO ahead of major FDA decision - The Business Journals",
+   "summary": "Cambridge biotech raises $192M in upsized IPO ahead of major FDA decision The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPa2JGLVltRzg5cEJrZEdKOV9jc0pMUTFsT1M2enI1blRzak9sWE1kQUdzaEJoOTEzWndIcG8wTUc1NlpCNk9NZzZxcGZ1WnNURWZqN1RCN1hQMEI2TXpIX0xSYU9iaUF6bWt5MTRzQnl5NnJJM3pDWFVpdmNhRnhGWnBJQlpUNUxVQkdzTnVn?oc=5",
+   "published": "2026-07-31T07:00:00Z",
+   "outlet": "The Business Journals",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
