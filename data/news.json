@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:15:21Z",
+ "updated": "2026-12-13T02:30:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2295,7 +2295,7 @@
    "id": "f08565a858077bcf",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan - WSJ",
-   "summary": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan WSJ Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill Bloomberg Bausch Health Announces Proposal to Acquire Vanda Pharmaceuticals for $7.00 Per Share in an All-Cash Transaction Yahoo Finance",
+   "summary": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan WSJ Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill Bloomberg Vanda rejects Bausch Health takeover bid, adopts poison pill Reuters",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
    "published": "2026-12-10T16:43:00Z",
    "outlet": "WSJ",
@@ -7649,17 +7649,6 @@
    "first_seen": null
   },
   {
-   "id": "c9e6405a3edd0562",
-   "company": "Gain Therapeutics",
-   "title": "GT-04686 targets GCase dysfunction in Parkinson’s model - BioWorld News",
-   "summary": "GT-04686 targets GCase dysfunction in Parkinson’s model BioWorld News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUF85X21aQ2lFa3dGTDA1bldVXzVOV2ctaGhYTDBVQUxiSVhXR2JQdU9SV0V2dUFWUnJEN0Qxc0E1WFNSUGUzMncxeTFGb3hQRzB1b0lxRmx3ajZlR3hrNkFibEN1Y2FmZHJ4cDVZMS1hdFl0NXpxX1V2UW80UkpfcVJzM0U2eHo4QVhVZmJUVTJIcjc4T0ROZjhXTQ?oc=5",
-   "published": "2026-11-24T13:00:00Z",
-   "outlet": "BioWorld News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "af9c7b84affc1def",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics receives FDA acceptance for sBLA after stock ends session up 1% - Traders Union",
@@ -7757,6 +7746,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
+  },
+  {
+   "id": "c9e6405a3edd0562",
+   "company": "Gain Therapeutics",
+   "title": "GT-04686 targets GCase dysfunction in Parkinson’s model - BioWorld News",
+   "summary": "GT-04686 targets GCase dysfunction in Parkinson’s model BioWorld News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUF85X21aQ2lFa3dGTDA1bldVXzVOV2ctaGhYTDBVQUxiSVhXR2JQdU9SV0V2dUFWUnJEN0Qxc0E1WFNSUGUzMncxeTFGb3hQRzB1b0lxRmx3ajZlR3hrNkFibEN1Y2FmZHJ4cDVZMS1hdFl0NXpxX1V2UW80UkpfcVJzM0U2eHo4QVhVZmJUVTJIcjc4T0ROZjhXTQ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "BioWorld News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "b6ad07ecb6776bd4",
@@ -39138,6 +39138,17 @@
    "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPXzQtMldQVWMxTDhicHhEcmJpNkI0Z0JzTHprVjZTV191TkRWMG00enliR0EyczltV1lLdjF4OEhPa0JRREk1a0Z4dUFleGJjbWNDTHh2WFFjc0VGVTNCaGk2WDNHMndvYlY3Tk1SYi03M3FWbVRSek9zRjdLQ2NfSGVSZ2NQRnJfTkpoY2ZXQm1MRTJOMDhTUnpBTXFGNWk0VW1HLVo4aU1sLWVjT2dDZTdpdHI5ZUlac1ZBUXIzd2MzQlM4dVlwU05ZbFZKaUtrU3ZtQ2YzUUpWWGctYjZJSjUwTkh4c1JTVEpPTUlLWVNqTENiZU1YOE1xbGFyU3J6Z3NCN0s5ZFhvSFk4Nnc?oc=5",
    "published": "2026-03-19T07:00:00Z",
    "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "37f1553d7300d115",
+   "company": "Annovis Bio",
+   "title": "Annovis adopts Apple Watch for Parkinson's symptom monitoring - FirstWord Pharma",
+   "summary": "Annovis adopts Apple Watch for Parkinson's symptom monitoring FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VLUQyWnctTjdJeGRBbmllb2FtTFZ6eDhhVnpiMF9HeUs5M0g0b25TWjEyMDZPREVtaGhDZm1rWk96eEFmVXI3SU5NdkxPUE80RjJN?oc=5",
+   "published": "2026-03-19T07:00:00Z",
+   "outlet": "FirstWord Pharma",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
