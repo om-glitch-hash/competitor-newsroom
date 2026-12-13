@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:15:22Z",
+ "updated": "2026-12-13T01:30:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -7649,17 +7649,6 @@
    "first_seen": null
   },
   {
-   "id": "c9e6405a3edd0562",
-   "company": "Gain Therapeutics",
-   "title": "GT-04686 targets GCase dysfunction in Parkinson’s model - BioWorld News",
-   "summary": "GT-04686 targets GCase dysfunction in Parkinson’s model BioWorld News",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUF85X21aQ2lFa3dGTDA1bldVXzVOV2ctaGhYTDBVQUxiSVhXR2JQdU9SV0V2dUFWUnJEN0Qxc0E1WFNSUGUzMncxeTFGb3hQRzB1b0lxRmx3ajZlR3hrNkFibEN1Y2FmZHJ4cDVZMS1hdFl0NXpxX1V2UW80UkpfcVJzM0U2eHo4QVhVZmJUVTJIcjc4T0ROZjhXTQ?oc=5",
-   "published": "2026-11-24T13:00:00Z",
-   "outlet": "BioWorld News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "af9c7b84affc1def",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics receives FDA acceptance for sBLA after stock ends session up 1% - Traders Union",
@@ -7757,6 +7746,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
+  },
+  {
+   "id": "c9e6405a3edd0562",
+   "company": "Gain Therapeutics",
+   "title": "GT-04686 targets GCase dysfunction in Parkinson’s model - BioWorld News",
+   "summary": "GT-04686 targets GCase dysfunction in Parkinson’s model BioWorld News",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUF85X21aQ2lFa3dGTDA1bldVXzVOV2ctaGhYTDBVQUxiSVhXR2JQdU9SV0V2dUFWUnJEN0Qxc0E1WFNSUGUzMncxeTFGb3hQRzB1b0lxRmx3ajZlR3hrNkFibEN1Y2FmZHJ4cDVZMS1hdFl0NXpxX1V2UW80UkpfcVJzM0U2eHo4QVhVZmJUVTJIcjc4T0ROZjhXTQ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "BioWorld News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "b6ad07ecb6776bd4",
@@ -14113,6 +14113,17 @@
    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxOWlRMUFJwZ3BpVE5XR250Nno2ai0teGtaVUFiS0s5UnlJSVZsZWlEUTFFR2Exci1iSDd4akwzSTdYcnpDZ2RGLXh0MjNBNkZsWmZJYUJpal9ucVZNNHdfWnN1NWNzRE9NX2RkS014TjRpOXYyZlBrMnVtTGV0NU4tVTFQcG1sUHRqMVJ6d1Iwc041WTE1RkJ3OEFpM0syVXM1anppOVdmTVRTVGhGWE5HRzEwWlFLc3cyTGRwWGNoYmR1Wk00Z21sbTBtLUl3MnRDc2dnX0U2Wk1WQ3pSdWVWMm1tS1hCMnB5MHY3cFpQcDlHYnpHaTdpYXI5Snlobm1rWWFaTUxDMVBULWRGMXFoOU9ZX1JON0hFaXNUZjFzMWtGWEV0dEZJYlhqNTJVWG54SWdrMi1nSTlBVWxq?oc=5",
    "published": "2026-11-02T08:00:00Z",
    "outlet": "FinanzNachrichten.de",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "46a3f8894daa3ddd",
+   "company": "Neurocrine Biosciences",
+   "title": "Here's Why Neurocrine Biosciences (NBIX) is a Strong Value Stock - Nasdaq",
+   "summary": "Here's Why Neurocrine Biosciences (NBIX) is a Strong Value Stock Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdXZVenpKTDlEQk9iMUlRRlFOcUF3VjFWS3BXQkdPUGlpWDdKaDdOUzNhRU5VRXQzbFN6NFlVRXJLZXpOODk4Z3ZnM0tQN0J2QjkwUTFQZzJkNzk3UENoYXVlUUdMeVlMT3czTHg1dlhfY3RmdWFBOE5POWxISHJBeEsxZXhhZXA2cjZ1czVrazhXQQ?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -35629,6 +35640,17 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNnExM2oxUW9lRFdNNGctMGlJZXJxaWthNC16aUZXSzNnQWNsOXBQal9HZW5LeGg5bkoySVBKZUs3clVKNk12Sl8yT3Q1V2Nwb3dQX3oxdDJPaEtsN09OV3NrajVIZHNONlltMTlxOTdKbmxUTThfNFZCYWJrdU1uVFNpSHRJSDh4X1JFWDB0ejJxXzJoUHM0aHRJWjRLN3J4cjNrY3FB?oc=5",
    "published": "2026-04-28T07:00:00Z",
    "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "cec803e1f6a9eb75",
+   "company": "Johnson & Johnson (incl. Intra-Cellular)",
+   "title": "FDA approves J&J’s Caplyta to prevent schizophrenia relapse - NJBIZ",
+   "summary": "FDA approves J&J’s Caplyta to prevent schizophrenia relapse NJBIZ",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1PSDdpWEw5UGhUVGE4dGVvaXRZR1NQMDZzVTNLdXY2R3NBMS1hTndUZ0xYdkxzVVJvYVV4U1ZaOFJMMm1GSm9XSVBIQzR1dVhMMDlseHQydDVDUXl2cjN1Z1JQNG1ZM0pDM09iWV9Pdm9lUQ?oc=5",
+   "published": "2026-04-28T07:00:00Z",
+   "outlet": "NJBIZ",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
