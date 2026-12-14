@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:30:22Z",
+ "updated": "2026-12-14T13:45:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,17 @@
   }
  },
  "items": [
+  {
+   "id": "7a7234c005d5d51d",
+   "company": "Definium Therapeutics (formerly MindMed)",
+   "title": "Trial status changed Not yet recruiting → Recruiting: Shortened LSD Intervention for Major Depressive Disorder",
+   "summary": "NCT07503002 · Ph 1 · Recruiting · Johns Hopkins University · Major Depression Moderate, Major Depression Severe, Major Depression",
+   "link": "https://clinicaltrials.gov/study/NCT07503002",
+   "published": "2026-12-14T13:45:19Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-14T13:45:19Z"
+  },
   {
    "id": "68e55345e6dcd1c4",
    "company": "Tonix Pharmaceuticals",
