@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:09:56Z",
+ "updated": "2026-12-14T22:15:18Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -7154,17 +7154,6 @@
    "first_seen": null
   },
   {
-   "id": "73f586a3f1ead737",
-   "company": "Alterity Therapeutics",
-   "title": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited - Quantisnow",
-   "summary": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFNMQjVnc0k1cXB5WC1KblpLWkN5Sl9POC1mLXdHNzdfaWZLSEs5OUxHdU5WWDZsWVhuVUpFSEVJVGJoT050UjVsQnBMdVFfTzctNy1TN1cxdkFyZDRQbkhZOWpFNzItWFd0ek1xZ2dsUFV4LU5nY3Z5WlhQM3J0d0t4SjJ1bU1zMHdMN0M1bjN0Qy1tUjAxTDJn?oc=5",
-   "published": "2026-11-27T11:10:44Z",
-   "outlet": "Quantisnow",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-27T11:52:26Z"
-  },
-  {
    "id": "a96a7da63c26fc1e",
    "company": "Novartis",
    "title": "Brand Manager - Immunology - Novartis",
@@ -7174,6 +7163,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-26T08:39:49Z"
+  },
+  {
+   "id": "73f586a3f1ead737",
+   "company": "Alterity Therapeutics",
+   "title": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited - Quantisnow",
+   "summary": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFNMQjVnc0k1cXB5WC1KblpLWkN5Sl9POC1mLXdHNzdfaWZLSEs5OUxHdU5WWDZsWVhuVUpFSEVJVGJoT050UjVsQnBMdVFfTzctNy1TN1cxdkFyZDRQbkhZOWpFNzItWFd0ek1xZ2dsUFV4LU5nY3Z5WlhQM3J0d0t4SjJ1bU1zMHdMN0M1bjN0Qy1tUjAxTDJn?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-27T11:52:26Z"
   },
   {
    "id": "51141ea6b657465b",
@@ -9611,7 +9611,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -35519,6 +35519,17 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTGliVEJHVlBKZTNzZWVqWkp1eVJVUmgtbXZEOUJfaF9TMzJsSjg0Q0pRbG9KY0h3cXFBeXdjbHNIWnhsY2RLOThWVWhuMm9LOFpqVEFGWlhBbS1Sc0NFcGNFM1JZdjhlZTgzZ3RiNnZxckRMaTFkNVU4ZHhTRW1TZFJhOUhyQXR5aV9XdktuODVDX1A5SVNlWXJydEZIbnJWTFVpVmdvaXg5MjA3bEJhNnF5RnVGWFBpQlEtZWtPWXlPVmYwVU9FcUZ3?oc=5",
    "published": "2026-05-01T07:00:00Z",
    "outlet": "Renaissance Capital",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "1b99500b4169c354",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Rings the Nasdaq Stock Market Opening Bell - Nasdaq",
+   "summary": "Seaport Therapeutics Rings the Nasdaq Stock Market Opening Bell Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObWpEaFMycm1zeGZvbE9QR1dNT2dKQ0ItWXRsNDhZRWRIUlpCa1RSZHlQdXcyTWY3c2dZU0o4ZkotcU1qcXNNVVdBUk1rRVNVcElRcldfMDZGekE4NHBxWEJ3RWkxcF9ScS1xZm5LMTItOEUweHhFR25LSmwwVmExMGE4WDVGZXlmblUzLU93M2owVHc?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
