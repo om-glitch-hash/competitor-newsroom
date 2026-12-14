@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:15:32Z",
+ "updated": "2026-12-14T18:23:55Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2224,17 +2224,6 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T00:03:01Z"
-  },
-  {
-   "id": "51141ea6b657465b",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRXP Price History for Nrx Pharmaceuticals Stock - Barchart.com",
-   "summary": "NRXP Price History for Nrx Pharmaceuticals Stock Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqVVRqa0JpOEdrcDY2UGx5SkRJQl9GcUtMUTZxZFdzbnlUZHhvUHpib0lUcFRoTGtKeWN4eXFna3gzOE9zaE9CVTUwNlFZT2pQZzBYeHF4T1VzT1AwR3VnMTEyMW1LWHp6Ull4TGF5QWk2RjZYU25F?oc=5",
-   "published": "2026-12-11T08:00:00Z",
-   "outlet": "Barchart.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "247283e25cef17e3",
@@ -7174,6 +7163,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-26T08:39:49Z"
+  },
+  {
+   "id": "51141ea6b657465b",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRXP Price History for Nrx Pharmaceuticals Stock - Barchart.com",
+   "summary": "NRXP Price History for Nrx Pharmaceuticals Stock Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqVVRqa0JpOEdrcDY2UGx5SkRJQl9GcUtMUTZxZFdzbnlUZHhvUHpib0lUcFRoTGtKeWN4eXFna3gzOE9zaE9CVTUwNlFZT2pQZzBYeHF4T1VzT1AwR3VnMTEyMW1LWHp6Ull4TGF5QWk2RjZYU25F?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "outlet": "Barchart.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "344686f4b48f044e",
