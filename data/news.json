@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:00:25Z",
+ "updated": "2026-12-14T10:15:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2292,17 +2292,6 @@
    "first_seen": "2026-12-10T19:15:21Z"
   },
   {
-   "id": "4cfcdbcb219fa81a",
-   "company": "XellSmart",
-   "title": "FDA grants RMAT designation to Parkinson’s stem cell therapy XS411 - Parkinson's News Today",
-   "summary": "FDA grants RMAT designation to Parkinson’s stem cell therapy XS411 Parkinson's News Today",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWG82V0xhdUFSemY5Z0NNdjF1S3liYUU3MXkxaGFIRTVPUFpSX2VaZnBLY3hsYXpNdkVEb25MN0l4VEFZSVlRSTlVNWExR2hKZndiWnEyOUJTM2ZhUUhSdUhMb0hqY0VXbUxqa1pKOWNwMG5rT0J6cGtDY241T1c4ZHBrNGhFOWluYWJ1dWJ3OGZnZUJrYm5ZYmlR?oc=5",
-   "published": "2026-12-10T18:01:17Z",
-   "outlet": "Parkinson's News Today",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T16:15:22Z"
-  },
-  {
    "id": "8fd7c7b131db7031",
    "company": "Neumora Therapeutics",
    "title": "Neumora lays off workers for second time this year as $30M financing funds pivot to new drug - The Business Journals",
@@ -2631,6 +2620,17 @@
    "outlet": "PharmExec.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
+   "id": "4cfcdbcb219fa81a",
+   "company": "XellSmart",
+   "title": "FDA grants RMAT designation to Parkinson’s stem cell therapy XS411 - Parkinson's News Today",
+   "summary": "FDA grants RMAT designation to Parkinson’s stem cell therapy XS411 Parkinson's News Today",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWG82V0xhdUFSemY5Z0NNdjF1S3liYUU3MXkxaGFIRTVPUFpSX2VaZnBLY3hsYXpNdkVEb25MN0l4VEFZSVlRSTlVNWExR2hKZndiWnEyOUJTM2ZhUUhSdUhMb0hqY0VXbUxqa1pKOWNwMG5rT0J6cGtDY241T1c4ZHBrNGhFOWluYWJ1dWJ3OGZnZUJrYm5ZYmlR?oc=5",
+   "published": "2026-12-10T14:42:54Z",
+   "outlet": "Parkinson's News Today",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:15:22Z"
   },
   {
    "id": "88fa16c62ff65cad",
