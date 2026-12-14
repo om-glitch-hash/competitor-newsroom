@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:45:25Z",
+ "updated": "2026-12-14T05:54:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -8034,17 +8034,6 @@
    "first_seen": "2026-11-24T07:08:19Z"
   },
   {
-   "id": "dd05cf4656270460",
-   "company": "Roche",
-   "title": "Parkinson's Antibody Exidavnemab Well Tolerated; Brain-Fluid Levels Match Biogen's Failed Drug - Tech Times",
-   "summary": "Parkinson's Antibody Exidavnemab Well Tolerated; Brain-Fluid Levels Match Biogen's Failed Drug Tech Times",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFFNVHZ5LXViVmNsQ0tLcGMwNWlRYnJqSV9RSmRIUjlXQUtmM2VVOUtEYVN6bnpibnN4WmFZRnR6OHdDYktwSDdDYW8yNFlXZVF3OEdsX0x6VkpTcDJGblh6WmVfZEZfMkFDdm8zb20wY3dPSlg1bGNfT2VNUElCdUpLYmQzaU1WY1pmVjZ5ck9BeDhDMUZ3LVdtN19oZUJjMHdwWVRLMEtfRHVRM0EtRVpfMldaWkNMVy0wT1RieWVaakhtWU50aEZ5NjFfbjA1aS1Oc3RFSlJXUl9wQlNB?oc=5",
-   "published": "2026-11-23T23:10:32Z",
-   "outlet": "Tech Times",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "e13c6fa7bf783875",
    "company": "Novartis",
    "title": "Clinical Development Scientist - Novartis",
@@ -8164,6 +8153,17 @@
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T11:36:55Z"
+  },
+  {
+   "id": "dd05cf4656270460",
+   "company": "Roche",
+   "title": "Parkinson's Antibody Exidavnemab Well Tolerated; Brain-Fluid Levels Match Biogen's Failed Drug - Tech Times",
+   "summary": "Parkinson's Antibody Exidavnemab Well Tolerated; Brain-Fluid Levels Match Biogen's Failed Drug Tech Times",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbFFNVHZ5LXViVmNsQ0tLcGMwNWlRYnJqSV9RSmRIUjlXQUtmM2VVOUtEYVN6bnpibnN4WmFZRnR6OHdDYktwSDdDYW8yNFlXZVF3OEdsX0x6VkpTcDJGblh6WmVfZEZfMkFDdm8zb20wY3dPSlg1bGNfT2VNUElCdUpLYmQzaU1WY1pmVjZ5ck9BeDhDMUZ3LVdtN19oZUJjMHdwWVRLMEtfRHVRM0EtRVpfMldaWkNMVy0wT1RieWVaakhtWU50aEZ5NjFfbjA1aS1Oc3RFSlJXUl9wQlNB?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Tech Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "a88ca9c8c75b2c17",
