@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:23:32Z",
+ "updated": "2026-12-14T08:30:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -6791,17 +6791,6 @@
    "first_seen": "2026-11-29T00:57:07Z"
   },
   {
-   "id": "a9ac2277a5b47807",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Enters $400 Million Ketamine Market After FDA Approval - MyChesCo",
-   "summary": "NRx Enters $400 Million Ketamine Market After FDA Approval MyChesCo",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTkdLbVNnamJOMzZFaFdQVzhwc1g2OEZRdEd0bldabnY1NjlUY09UOS1mVE5xLS16ZTBBbGVyQzZTY1VBN2dBMGJYRWotTFZxc3ZwZHZqWlhpdDlROTE3UXNmNl8wYjEtdURtR2pheDYxUUx1M0dnYmM3a19qeTVDM2Z0d3hKbHlKN1RERmRtbkpQSndyZ2FTblJLTlV0cG0y?oc=5",
-   "published": "2026-11-28T19:39:05Z",
-   "outlet": "MyChesCo",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-28T20:04:05Z"
-  },
-  {
    "id": "2a714a787a932d8c",
    "company": "Annovis Bio",
    "title": "StreetInsider.com - StreetInsider",
@@ -6822,6 +6811,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-30T17:05:26Z"
+  },
+  {
+   "id": "a9ac2277a5b47807",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Enters $400 Million Ketamine Market After FDA Approval - MyChesCo",
+   "summary": "NRx Enters $400 Million Ketamine Market After FDA Approval MyChesCo",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTkdLbVNnamJOMzZFaFdQVzhwc1g2OEZRdEd0bldabnY1NjlUY09UOS1mVE5xLS16ZTBBbGVyQzZTY1VBN2dBMGJYRWotTFZxc3ZwZHZqWlhpdDlROTE3UXNmNl8wYjEtdURtR2pheDYxUUx1M0dnYmM3a19qeTVDM2Z0d3hKbHlKN1RERmRtbkpQSndyZ2FTblJLTlV0cG0y?oc=5",
+   "published": "2026-11-28T08:00:00Z",
+   "outlet": "MyChesCo",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-28T20:04:05Z"
   },
   {
    "id": "84495311b54fe050",
@@ -16416,17 +16416,6 @@
    "first_seen": null
   },
   {
-   "id": "044611b3ea3c5d10",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "psilocin, patented, depression, psilocybin, addiction, PTSD, - ACCESS Newswire",
-   "summary": "psilocin, patented, depression, psilocybin, addiction, PTSD, ACCESS Newswire",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcmN5cXgzWVcwUU1OSDRqWnp5SEctaElWT2taS1BaZjUtNFZLNk5CX1pxYmlzS1d4WlJGUTV3Mk9SUlNyYmFUOUpJTDcyM0IzbWFTLXFVMndacFpzNEZza3pabGU4WHJ5WUJYa0RMeWxsOW5iTHhVWXlEcEN6Q2NNaVVsMEZVRGtwSDRwUUd1MVlxM19Vc0gyYnN0XzJ1UlM1MGZMeVh6ZkJMT1RPNHJfdmFUWGpMREJHMEtQWlFob1IxU3NEcjhqcVlCT3haUQ?oc=5",
-   "published": "2026-10-20T07:00:00Z",
-   "outlet": "ACCESS Newswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "0289da27ae3ac4f4",
    "company": "Remepy",
    "title": "Parkinson's Program FAQs - Remepy",
@@ -17029,6 +17018,17 @@
    "published": "2026-10-14T10:30:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "044611b3ea3c5d10",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "psilocin, patented, depression, psilocybin, addiction, PTSD, - ACCESS Newswire",
+   "summary": "psilocin, patented, depression, psilocybin, addiction, PTSD, ACCESS Newswire",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTjFKTjRhYmRicWFRZnNxZlZJVWxIQUEtR2hQUzduaXdxUE9XcmtBdmd0MHN2bXgtZHMyWHk2aDE1XzNtcG9vZ0daaG56OF9zSzg4dURHOEctMGExOUpVUGlYZ09PQzJMZ3FfZnRlZkJSRlpLTjZoNTBFZFFLY2VVY3F6TVlFSG5vU2RlbUNZSmVFeGtJd0lWekxyUEVCdGswSmlEdmRsTEpQRXllbFBtdGg1U2FIV01mTlBEQlk2VENpcnNDR2tLbHUxQ1dESXFoSF95MWgtaTRuMlN4UE45aVVHdEQ?oc=5",
+   "published": "2026-10-14T07:00:00Z",
+   "outlet": "ACCESS Newswire",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
