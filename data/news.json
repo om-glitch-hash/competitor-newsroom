@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:30:28Z",
+ "updated": "2026-12-14T09:45:18Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2860,6 +2860,17 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9VdTZDNFlpTWZUQ3VpaG5zQnpKbXd4cE8xb2xWeWFDSGJPLTFtb2xDc3I2cGwxeFE3UkQ2b3dLMVNjZjZ6V3dvWU9ma3BnTzFrR21wcGxTVDBpTVFoblFqS1BPUll5Z3ZTTGdnaUhn?oc=5",
    "published": "2026-12-10T13:09:00Z",
    "outlet": "Sun Herald",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "121ae9a7a398149f",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda rejects Bausch Health takeover bid, adopts poison pill - Charlotte Observer",
+   "summary": "Vanda rejects Bausch Health takeover bid, adopts poison pill Charlotte Observer",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3bGN3VGk5M1VYbTc4WGRRODBWQWtmcDA4cm85Tnk2VmNuVlVEemx0TkQ3dTZkWUpvUHY2X3JJU0RRRENoaEZBWUVCbFRfVklrV2h5QWhoNGJzT192cWRsM3FsZmVhTXJMRGptM2haQjVaaUgzZUh0MQ?oc=5",
+   "published": "2026-12-10T13:09:00Z",
+   "outlet": "Charlotte Observer",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -45529,17 +45540,6 @@
    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPaWVMZm9pYVdPY2IySmZPalFkMFczWTJWTjZVUFFFaUxVRjJWSlNjb25JSHYtVldNVmdwWEVMeDNQMWU2R0RoOWN3ejh3ZVhxa2VFRVB3TmFHcTR6TFdmQjdlLXdyeUVGQmpnMlVoVzczRTJoclA1MzlIUUlpNnE1VTJYY3Iwcm5tUG9Nc0FyLTZfSk5PV2RnNlc5aTF1ek5meEh4Und0WXJDQ3NoaTd4OTJUUzdlZW9GNUNFVjJQYUhpdWVfMnYycW4wXzFGd2djQzFSVUUxV1FVX29WY3lrVzVpM3BGMWRWRnBCUHZCSFVrbi1nQ1ZlcQ?oc=5",
    "published": "2025-12-15T02:30:08Z",
    "outlet": "Boston Scientific",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "dfcbfe92219b0170",
-   "company": "Arvinas",
-   "title": "Publications Archive - Arvinas",
-   "summary": "Publications Archive Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GT2J1aFU2UDFNVlBBT2tZWnl2RmJsZHR3ejFOY253bnF4NEtyMGlJYWZEMFV0YmNqUXN6Rm5TMzRsQmlZdktDUjZ5WUNYQQ?oc=5",
-   "published": "2025-12-14T09:37:42Z",
-   "outlet": "Arvinas",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   }
