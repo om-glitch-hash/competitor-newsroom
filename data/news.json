@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:45:19Z",
+ "updated": "2026-12-15T20:00:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1676,6 +1676,17 @@
    "first_seen": "2026-12-15T19:15:18Z"
   },
   {
+   "id": "72bb430dc1e25f62",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Bausch Health reaffirms $7 cash offer for Vanda - grafa.com",
+   "summary": "Bausch Health reaffirms $7 cash offer for Vanda grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd1pMTWhYUFI5dWdJanVWZHdfdktrRXRPTE5yRWUzeDdFVmF3OEZvZUlRcmJUSFViRGdXeGl5TDRwZl9EWlBvNjBJaEYyamdjZ09WUXN3Z2Fva3QyMm8yb1NmRUg3dG94dGR6aHFlUVprTmltUkpBYTlyNzlIbnJkWWhLQ1ZtdWVwSVYxbDRBLTNJNDF3amhpMXV6ajRFTzg0THFqWTlxZEF2OWJqdGZPYTdR?oc=5",
+   "published": "2026-12-15T18:34:00Z",
+   "outlet": "grafa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T14:00:28Z"
+  },
+  {
    "id": "3baa7ddddcc7e26a",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health reaffirms US$7‑a‑share proposal for Vanda Pharmaceuticals despite FDA letter - Mugglehead Investment Magazine",
@@ -1707,17 +1718,6 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T15:45:19Z"
-  },
-  {
-   "id": "72bb430dc1e25f62",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Bausch Health reaffirms $7 cash offer for Vanda - grafa.com",
-   "summary": "Bausch Health reaffirms $7 cash offer for Vanda grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNd1pMTWhYUFI5dWdJanVWZHdfdktrRXRPTE5yRWUzeDdFVmF3OEZvZUlRcmJUSFViRGdXeGl5TDRwZl9EWlBvNjBJaEYyamdjZ09WUXN3Z2Fva3QyMm8yb1NmRUg3dG94dGR6aHFlUVprTmltUkpBYTlyNzlIbnJkWWhLQ1ZtdWVwSVYxbDRBLTNJNDF3amhpMXV6ajRFTzg0THFqWTlxZEF2OWJqdGZPYTdR?oc=5",
-   "published": "2026-12-15T13:50:13Z",
-   "outlet": "grafa.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-15T14:00:28Z"
   },
   {
    "id": "070356a3028bcb3b",
@@ -5988,17 +5988,6 @@
    "first_seen": null
   },
   {
-   "id": "07bec3dd0bef43b7",
-   "company": "Lundbeck",
-   "title": "As Vyepti ambitions grow, Lundbeck CEO keeps faith in post-2030 momentum - Fierce Pharma",
-   "summary": "As Vyepti ambitions grow, Lundbeck CEO keeps faith in post-2030 momentum Fierce Pharma",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTk11NU4xY0VtRFhqQ0FMZGpEbGQ4cEtuUmtUUV9UdjRVSGVaVHBYNXBkZDcyNHg4ZFFZOHlReDNETFkwRDlpS2hzRXdqWjIwTXFiV1hPaEZ2Wm9jMzQwbXRySGZ6M2JISjNvc0t6X21EaURPRkFIYVFCXzR5Z3ZTVk9pcnYzT3U1NXctWVpBMk5HUG9peGFpLXJMOWozWU5vNjhSMXYwMjVKclZUR2hv?oc=5",
-   "published": "2026-12-02T16:00:00Z",
-   "outlet": "Fierce Pharma",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-02T16:16:40Z"
-  },
-  {
    "id": "b0cf2f62bce4fd4a",
    "company": "Rapport Therapeutics",
    "title": "Rapport Shares Fall After Early Epilepsy Trial Data - Wisevoter",
@@ -6239,6 +6228,17 @@
    "outlet": "Helus Pharma",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "07bec3dd0bef43b7",
+   "company": "Lundbeck",
+   "title": "As Vyepti ambitions grow, Lundbeck CEO keeps faith in post-2030 momentum - Fierce Pharma",
+   "summary": "As Vyepti ambitions grow, Lundbeck CEO keeps faith in post-2030 momentum Fierce Pharma",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTk11NU4xY0VtRFhqQ0FMZGpEbGQ4cEtuUmtUUV9UdjRVSGVaVHBYNXBkZDcyNHg4ZFFZOHlReDNETFkwRDlpS2hzRXdqWjIwTXFiV1hPaEZ2Wm9jMzQwbXRySGZ6M2JISjNvc0t6X21EaURPRkFIYVFCXzR5Z3ZTVk9pcnYzT3U1NXctWVpBMk5HUG9peGFpLXJMOWozWU5vNjhSMXYwMjVKclZUR2hv?oc=5",
+   "published": "2026-12-02T08:00:00Z",
+   "outlet": "Fierce Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-02T16:16:40Z"
   },
   {
    "id": "c6203454a02adfd1",
@@ -27078,7 +27078,7 @@
    "id": "fd905aafe0988269",
    "company": "Supernus",
    "title": "Supernus, Indivior merger to create broader neuroscience portfolio - FirstWord Pharma",
-   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord PHARMA",
+   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord Pharma",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85SEVZLTJ1b2FOQ1JkcFBMaXlvenJTRHFyTkRNenA1ZmJhUWctc2diQ2lCYXZOSmJRZGxLakZkSFhEMDBfeGR0WW9fSWNjVFlsM3Bz?oc=5",
    "published": "2026-08-03T07:00:00Z",
    "outlet": "FirstWord Pharma",
