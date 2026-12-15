@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:00:25Z",
+ "updated": "2026-12-15T04:15:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2268,17 +2268,6 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T00:03:01Z"
-  },
-  {
-   "id": "51141ea6b657465b",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRXP Price History for Nrx Pharmaceuticals Stock - Barchart.com",
-   "summary": "NRXP Price History for Nrx Pharmaceuticals Stock Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqVVRqa0JpOEdrcDY2UGx5SkRJQl9GcUtMUTZxZFdzbnlUZHhvUHpib0lUcFRoTGtKeWN4eXFna3gzOE9zaE9CVTUwNlFZT2pQZzBYeHF4T1VzT1AwR3VnMTEyMW1LWHp6Ull4TGF5QWk2RjZYU25F?oc=5",
-   "published": "2026-12-11T08:00:00Z",
-   "outlet": "Barchart.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "247283e25cef17e3",
@@ -7198,17 +7187,6 @@
    "first_seen": null
   },
   {
-   "id": "73f586a3f1ead737",
-   "company": "Alterity Therapeutics",
-   "title": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited - Quantisnow",
-   "summary": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFNMQjVnc0k1cXB5WC1KblpLWkN5Sl9POC1mLXdHNzdfaWZLSEs5OUxHdU5WWDZsWVhuVUpFSEVJVGJoT050UjVsQnBMdVFfTzctNy1TN1cxdkFyZDRQbkhZOWpFNzItWFd0ek1xZ2dsUFV4LU5nY3Z5WlhQM3J0d0t4SjJ1bU1zMHdMN0M1bjN0Qy1tUjAxTDJn?oc=5",
-   "published": "2026-11-27T11:10:44Z",
-   "outlet": "Quantisnow",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-27T11:52:26Z"
-  },
-  {
    "id": "a96a7da63c26fc1e",
    "company": "Novartis",
    "title": "Brand Manager - Immunology - Novartis",
@@ -7218,6 +7196,28 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-26T08:39:49Z"
+  },
+  {
+   "id": "51141ea6b657465b",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRXP Price History for Nrx Pharmaceuticals Stock - Barchart.com",
+   "summary": "NRXP Price History for Nrx Pharmaceuticals Stock Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqVVRqa0JpOEdrcDY2UGx5SkRJQl9GcUtMUTZxZFdzbnlUZHhvUHpib0lUcFRoTGtKeWN4eXFna3gzOE9zaE9CVTUwNlFZT2pQZzBYeHF4T1VzT1AwR3VnMTEyMW1LWHp6Ull4TGF5QWk2RjZYU25F?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "outlet": "Barchart.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "73f586a3f1ead737",
+   "company": "Alterity Therapeutics",
+   "title": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited - Quantisnow",
+   "summary": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFNMQjVnc0k1cXB5WC1KblpLWkN5Sl9POC1mLXdHNzdfaWZLSEs5OUxHdU5WWDZsWVhuVUpFSEVJVGJoT050UjVsQnBMdVFfTzctNy1TN1cxdkFyZDRQbkhZOWpFNzItWFd0ek1xZ2dsUFV4LU5nY3Z5WlhQM3J0d0t4SjJ1bU1zMHdMN0M1bjN0Qy1tUjAxTDJn?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-27T11:52:26Z"
   },
   {
    "id": "344686f4b48f044e",
