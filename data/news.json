@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:30:24Z",
+ "updated": "2026-12-15T15:45:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "5bfae7b023af70e5",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Bausch Health Determined To Acquire Vanda Pharma; Open To Due Diligence - Nasdaq",
+   "summary": "Bausch Health Determined To Acquire Vanda Pharma; Open To Due Diligence Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdmtjYl9nVEZPdDlWZlFIdDlJNmhDTmc4dGgxZkxld1c4NFU0Z095bVdrNkVRclppY3duZkZndkIwQ3FIclRKeEU2QmpRN0tTeldmSlRQS1h2QnMzc20wVUNrVVVOMVBGMXdOaFZkM1I5QlBBMG8xNlRtZHVsSDNfTEc5cENsbGp4Q1BwVFpmRHJIUWszazhSdFh5UVE?oc=5",
+   "published": "2026-12-15T15:13:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T15:45:19Z"
+  },
+  {
    "id": "72bb430dc1e25f62",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health reaffirms $7 cash offer for Vanda - grafa.com",
@@ -1707,6 +1718,17 @@
    "outlet": "PR Newswire Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T13:15:20Z"
+  },
+  {
+   "id": "d84890ebbec77d32",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics CEO to attend BTIG Biotechnology Conference - scanx.trade",
+   "summary": "Alterity Therapeutics CEO to attend BTIG Biotechnology Conference scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFV1TnVxYTNuczZuVVI4UEt3Qzk0MVRiY2Zqam9DOFJwQjVaNTlqVFJFc0otTTRMeXhtdm9vOGNldm42TXVDcWVfeVd2YkxzcXpxUlFVX0tBYnRZQWQ4QWRKVExxVGVZSDVUeXpBdGcxbS1FMmR1T3hhMDhSV2NBdHZwOHlCWnA4SjFoWWE0N05nWW9HSlljWEpHNWtLbHU2RDZCRjVDLWlsWktVZXhWUERVWXJwcHpyY2Q5Wk1jSQ?oc=5",
+   "published": "2026-12-15T12:48:45Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T15:45:19Z"
   },
   {
    "id": "f54df432fcfa0874",
@@ -11144,6 +11166,17 @@
    "published": "2026-11-16T08:00:00Z",
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "bc0ac43e0ce7f689",
+   "company": "Resilient Pharmaceuticals (ex-Lykos)",
+   "title": "The FDA and psychedelics: What’s been happening and what’s changed? - Healthcare Brew",
+   "summary": "The FDA and psychedelics: What’s been happening and what’s changed? Healthcare Brew",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN2R4dGlmanNDM1lGS3YxSmdhdUhwNTZfejZfU2VBXzN6R0FsSHBxeUJLZDMxSjh3SmdHdGQ4cEtVdjktS0xuODhmYkFJd0h6UkFHU3dRVWM5NWt6elhmSnlkUzdNUThVV1gtZnNWS2VIR1lZa2NQdWJkT1c5VWNZRQ?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "Healthcare Brew",
+   "method": "news search (no newsroom found)",
    "first_seen": null
   },
   {
