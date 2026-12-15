@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:41:09Z",
+ "updated": "2026-12-15T04:45:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -7220,17 +7220,6 @@
    "first_seen": null
   },
   {
-   "id": "73f586a3f1ead737",
-   "company": "Alterity Therapeutics",
-   "title": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited - Quantisnow",
-   "summary": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFNMQjVnc0k1cXB5WC1KblpLWkN5Sl9POC1mLXdHNzdfaWZLSEs5OUxHdU5WWDZsWVhuVUpFSEVJVGJoT050UjVsQnBMdVFfTzctNy1TN1cxdkFyZDRQbkhZOWpFNzItWFd0ek1xZ2dsUFV4LU5nY3Z5WlhQM3J0d0t4SjJ1bU1zMHdMN0M1bjN0Qy1tUjAxTDJn?oc=5",
-   "published": "2026-11-27T11:10:44Z",
-   "outlet": "Quantisnow",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-27T11:52:26Z"
-  },
-  {
    "id": "a96a7da63c26fc1e",
    "company": "Novartis",
    "title": "Brand Manager - Immunology - Novartis",
@@ -7240,6 +7229,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-26T08:39:49Z"
+  },
+  {
+   "id": "73f586a3f1ead737",
+   "company": "Alterity Therapeutics",
+   "title": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited - Quantisnow",
+   "summary": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFNMQjVnc0k1cXB5WC1KblpLWkN5Sl9POC1mLXdHNzdfaWZLSEs5OUxHdU5WWDZsWVhuVUpFSEVJVGJoT050UjVsQnBMdVFfTzctNy1TN1cxdkFyZDRQbkhZOWpFNzItWFd0ek1xZ2dsUFV4LU5nY3Z5WlhQM3J0d0t4SjJ1bU1zMHdMN0M1bjN0Qy1tUjAxTDJn?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-27T11:52:26Z"
   },
   {
    "id": "344686f4b48f044e",
@@ -10120,6 +10120,17 @@
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOODZ1MUJyQktQMW1FWkhwVW14VW1lSVlyMndkLTJzaW0yeHFZWS1FX25mQm43RjExNlB4S2FMNjdmVENHTlhlREx5SlpwRklqRWMxeVpqQW8ybmxibjZ4QmZyQ0RuZzgzSkZMS1BGajYyZjI2V2VLenBwQ1BfU0ZFRnlweGphMHBoWW4tVkdHMkRRQ2tLUEU2VUxBRHV5T1FaUERNSjNGMnRMaVBrcjR5OWRiYmhqWk9fZUZKeHAxN2JvN0kwOTdHWXdLMUo?oc=5",
    "published": "2026-11-17T08:00:00Z",
    "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "fa4e85d1c9d462fc",
+   "company": "Teva",
+   "title": "FDA Approves Dexmedetomidine as First At-Home Treatment for Acute Agitation - Patient Care Online",
+   "summary": "FDA Approves Dexmedetomidine as First At-Home Treatment for Acute Agitation Patient Care Online",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNzJEMkNMOUtsMjhCdE51c1hIZ2FIaHFwSTdQajd4V2hhOTVvVFdSVzRvTWVWbFFqSDQzaVY5V1o1X3hhZVRhNzdCOGlYZXF4RUlfSlVWM1pZVnZEN1lVeXFUSVdHUGl1ekNIeVhkNW4wTG45QUR6Sy1sc2VqbFpzREMxajkxVDVxNmhpcUxkVzBoNkpaVVpLXzNlRQ?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "Patient Care Online",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -18722,6 +18733,17 @@
    "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOa1AtbWpTckxTVVV5SVlJWVN2WldwTTVUZFJuX2R3SF80VUhJQzFQTENROGlYc0hyNC1XR2ZpMFV0aTBCcTBXV3FnQkdCQm9KemZ1YVhrcUdJWnlZdTB3S0hRMXlXem9QdTZaWjBaRTdnSlc2VFBvbmt0VnFnV3dpdUQxUXptTkJGdFhVMTEyT3ZBcWk4Y3dsRlJ1TzdxaHdmNGpBaUs0RGxnaEg0OUFxOVRiOE5DeGFwRHZNczJ1T3lMS2JVaEZZT1hGSkg4bUNxTWV1MXJidlZDbktZclpEMFdaeG5jQnVvWlNQdW9CQTZvOWtwQkh3aWZBR08xdDZ2RlIwVF9XNlE3WDAyMWY5Q1hoQmVLd0dsX2JpVmQwVm1mUkxHRE4waUtYYUVTUFprOWs5NFprLTNIclg1d3dRQWtPaWw3NlhkQjJxd0tCLUFpbEQzMXQ1aFR5TFhJdEZtejBYag?oc=5",
    "published": "2026-10-07T07:00:00Z",
    "outlet": "Business Wire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "02fa2cc9956ce5ee",
+   "company": "Cerevance",
+   "title": "Daily pill heralds new era in Parkinson’s treatment - The Times",
+   "summary": "Daily pill heralds new era in Parkinson’s treatment The Times",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcnROY3c2NlUtTnlyQnFnUGNGTndBRXFESGwtOUp5VzNKcFFxRTlQdzRWa1BxMUN3U1ZuU3o0SnpLNTVRTmY2UXQ0bi1aODhRRjdYeDgxYlJ1VU5FemZCY3Q3cHF6ZUptRU1wYzJKVmd3cWFic2VSSG1UZ1A0RHdTZzRxSjdCUQ?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "The Times",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -32751,17 +32773,6 @@
    "first_seen": null
   },
   {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T13:07:30Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -32770,6 +32781,17 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
