@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:15:20Z",
+ "updated": "2026-12-15T05:30:31Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1863,17 +1863,6 @@
    "first_seen": null
   },
   {
-   "id": "32a15ab91fe9ad5b",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals Athens Open 2026 Overview | WTA Official - WTA Tennis",
-   "summary": "Vanda Pharmaceuticals Athens Open 2026 Overview | WTA Official WTA Tennis",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDVDI1TWNGVU9QcVdSVTZxTU9EcG9zaHNfVTZIZWRiYjFTampzSTkzQmppaE5MVUcwbnpxLVA4dFNycnZMeWVtNzdvdXNPc2I3R2VmUWc0b0c0VWt6TXR3d1RFc2U?oc=5",
-   "published": "2026-12-13T20:08:47Z",
-   "outlet": "WTA Tennis",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "27fbb2484ffecc42",
    "company": "Incannex Healthcare",
    "title": "Primer: Incannex Healthcare (IHL AU) - Dec 2026 - Smartkarma",
@@ -1916,6 +1905,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T11:50:00Z"
+  },
+  {
+   "id": "32a15ab91fe9ad5b",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals Athens Open 2026 Overview | WTA Official - WTA Tennis",
+   "summary": "Vanda Pharmaceuticals Athens Open 2026 Overview | WTA Official WTA Tennis",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDVDI1TWNGVU9QcVdSVTZxTU9EcG9zaHNfVTZIZWRiYjFTampzSTkzQmppaE5MVUcwbnpxLVA4dFNycnZMeWVtNzdvdXNPc2I3R2VmUWc0b0c0VWt6TXR3d1RFc2U?oc=5",
+   "published": "2026-12-13T00:40:38Z",
+   "outlet": "WTA Tennis",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "f49e3b25b4957bf7",
@@ -5931,6 +5931,17 @@
    "outlet": "PharmaTimes",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T11:50:00Z"
+  },
+  {
+   "id": "4e802d0b092327b1",
+   "company": "Boston Scientific",
+   "title": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) - Neurology® Journals",
+   "summary": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) Neurology® Journals",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jYnRRR0M4Q0l6cC1TTE5lckdHSGdRaTU1eThMSExmeDFRTUN0WHVTNHBUcld3b082TWF1bWcxNEhxb2NKZjJ2TjZVclh2bDBhQndWWHI2UHZHMmV5SmJGNTJFcEdFQU5UQWRRbi1abw?oc=5",
+   "published": "2026-12-02T10:17:34Z",
+   "outlet": "Neurology® Journals",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "67d5c0d368eba95a",
@@ -17655,6 +17666,17 @@
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbjMwR3h2LWJfR2QzeklNTU83Tm9rZ3RrTUpmenhxTExUb2thNWNWX20ySEttMVhqMEpNZWZNLWNkZlc3UzI4RzlSZFY1NVZhNWdBU1ljZUhhSnJDdGVkYlQ3djRzWElTWTc4cTd3VHB0ckNqYVp2V1Y3aTFVeEFrdkZwOWpOSXE2R29UcmJGWmJRaFR4NGczNGV5TVd3Ymo3Y20tOGxR0gGmAUFVX3lxTE9uMzBHeHYtYl9HZDN6SU1NTzdOb2tndGtNSmZ6eHFMTFRva2E1Y1ZfbTJIS20xWGowSk1lZk0tY2RmVzdTMjhHOVJkVjU1VmE1Z0FTWWNlSGFKckN0ZWRiVDd2NHNYSVNZNzhxN3dUcHRyQ2phWnZXVjdpMVV4QWt2RnA5ak5JcTZHb1RyYkZaYlFoVHg0ZzM0ZXlNV3diajdjbS04bFE?oc=5",
    "published": "2026-10-12T07:00:00Z",
    "outlet": "Новости GxP",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "a447a453507ff5d2",
+   "company": "Teva",
+   "title": "FDA Approves First Once-Monthly Subcutaneous Olanzapine LAI for Adults With Schizophrenia - Pharmacy Times",
+   "summary": "FDA Approves First Once-Monthly Subcutaneous Olanzapine LAI for Adults With Schizophrenia Pharmacy Times",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdG9WNm1hX3FtMWhlOGZwR29GMXFTRXdmQ19ZdnNENXdCQnNqeWxxTGp4WGxJX0hZejBKemtaZDIzaEFXOVBJd1JyVXRrbkt0UzF2ZzlqazVRNWRNakxyeWdfTjRrb1RUTUxSUmVfX2VVaUp0WWRmems2MUdpc2ZrNC1NRkl5V1VMZWRTekF3TzE1ZlpTdW9nQkt5N2tYR1lvdndfbzYybVJGTGtZbnd6c2s2ZVhCaHVWMjBNY25BLWRDUQ?oc=5",
+   "published": "2026-10-12T07:00:00Z",
+   "outlet": "Pharmacy Times",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
