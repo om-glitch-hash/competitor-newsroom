@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:30:27Z",
+ "updated": "2026-12-15T01:45:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "80e349aa92d54a77",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora Therapeutics (NMRA) 10% owner ARCH Venture Partners X bought 73,399,882 shares for $25M at $0.34 - Quantisnow",
+   "summary": "Neumora Therapeutics (NMRA) 10% owner ARCH Venture Partners X bought 73,399,882 shares for $25M at $0.34 Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON3V5bWQxUDluSzUtNHFVZEJ0WU5Ed2gwTFZwVzZudXpuUUY3WWlxdkVORDFHYjdkcmFZVTZZck9rem1zcTVvWlNvM0JWWXB3ZGF5ZG9IMjVMdGUwMFd2My1XNjQ2ZnFPWm15LV9HZnpGY09xTE9VS3h5Sm1LWUZELVhFeUUzbnhveWNoSXMyVTJjR1dfVVFXeS1lZGNqcnZzY01mWU5lUTJ1QQ?oc=5",
+   "published": "2026-12-15T00:00:53Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T01:45:22Z"
+  },
+  {
    "id": "449876f3051d3497",
    "company": "Supernus",
    "title": "Supernus, Indivior merge to form $2.2B CNS leader with $125M synergies - scanx.trade",
@@ -1784,17 +1795,6 @@
    "outlet": "Pulse 2.0",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T02:45:17Z"
-  },
-  {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-14T01:53:23Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "673dc89fb9c9c33c",
@@ -2246,17 +2246,6 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T00:03:01Z"
-  },
-  {
-   "id": "51141ea6b657465b",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRXP Price History for Nrx Pharmaceuticals Stock - Barchart.com",
-   "summary": "NRXP Price History for Nrx Pharmaceuticals Stock Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqVVRqa0JpOEdrcDY2UGx5SkRJQl9GcUtMUTZxZFdzbnlUZHhvUHpib0lUcFRoTGtKeWN4eXFna3gzOE9zaE9CVTUwNlFZT2pQZzBYeHF4T1VzT1AwR3VnMTEyMW1LWHp6Ull4TGF5QWk2RjZYU25F?oc=5",
-   "published": "2026-12-11T08:00:00Z",
-   "outlet": "Barchart.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "247283e25cef17e3",
@@ -3557,6 +3546,17 @@
    "first_seen": "2026-12-10T11:30:27Z"
   },
   {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-09T14:29:09Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
+  },
+  {
    "id": "0ddb8b05021faba7",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics rises on positive BRIUMVI myasthenia gravis data - scanx.trade",
@@ -4833,6 +4833,17 @@
    "first_seen": "2026-12-05T22:15:35Z"
   },
   {
+   "id": "2cb41771e3bf3193",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne Medical Technologies Corporation Received Notice of Delisting from Nasdaq - Nasdaq",
+   "summary": "NeuroOne Medical Technologies Corporation Received Notice of Delisting from Nasdaq Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmROZFRrVGpzU1hHMTc3U1dwUnVCYTZUbTh2WmVuZGdZZl94dEgxLUY3dmRSQ0xWSTh0em11SXEzZ0FDVzZrNGZpVU9Rc3A1QU5JZlFQZm1WZFNvSDZKaVNyako1RXhhb29YRnE1LWlodHFpM0JDWktxczk5U0ptakMtREcwa0dyQkhTUEJ5eWYzTEVxb1RBUVlHeWJ4STc2VUNtR3FMQkxkUQ?oc=5",
+   "published": "2026-12-05T01:38:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "5a0c3bbe122d231c",
    "company": "Novartis",
    "title": "Data Analyst, MMF - Insights & Operational Excellence - Novartis",
@@ -5051,17 +5062,6 @@
    "outlet": "Inderes",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T09:36:07Z"
-  },
-  {
-   "id": "2cb41771e3bf3193",
-   "company": "NeuroOne Medical Technologies",
-   "title": "NeuroOne Medical Technologies Corporation Received Notice of Delisting from Nasdaq - Nasdaq",
-   "summary": "NeuroOne Medical Technologies Corporation Received Notice of Delisting from Nasdaq Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmROZFRrVGpzU1hHMTc3U1dwUnVCYTZUbTh2WmVuZGdZZl94dEgxLUY3dmRSQ0xWSTh0em11SXEzZ0FDVzZrNGZpVU9Rc3A1QU5JZlFQZm1WZFNvSDZKaVNyako1RXhhb29YRnE1LWlodHFpM0JDWktxczk5U0ptakMtREcwa0dyQkhTUEJ5eWYzTEVxb1RBUVlHeWJ4STc2VUNtR3FMQkxkUQ?oc=5",
-   "published": "2026-12-04T08:00:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "fd1d8a2c3683c36a",
@@ -7176,6 +7176,17 @@
    "first_seen": null
   },
   {
+   "id": "73f586a3f1ead737",
+   "company": "Alterity Therapeutics",
+   "title": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited - Quantisnow",
+   "summary": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFNMQjVnc0k1cXB5WC1KblpLWkN5Sl9POC1mLXdHNzdfaWZLSEs5OUxHdU5WWDZsWVhuVUpFSEVJVGJoT050UjVsQnBMdVFfTzctNy1TN1cxdkFyZDRQbkhZOWpFNzItWFd0ek1xZ2dsUFV4LU5nY3Z5WlhQM3J0d0t4SjJ1bU1zMHdMN0M1bjN0Qy1tUjAxTDJn?oc=5",
+   "published": "2026-11-27T11:10:44Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-27T11:52:26Z"
+  },
+  {
    "id": "a96a7da63c26fc1e",
    "company": "Novartis",
    "title": "Brand Manager - Immunology - Novartis",
@@ -7187,15 +7198,15 @@
    "first_seen": "2026-11-26T08:39:49Z"
   },
   {
-   "id": "73f586a3f1ead737",
-   "company": "Alterity Therapeutics",
-   "title": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited - Quantisnow",
-   "summary": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFNMQjVnc0k1cXB5WC1KblpLWkN5Sl9POC1mLXdHNzdfaWZLSEs5OUxHdU5WWDZsWVhuVUpFSEVJVGJoT050UjVsQnBMdVFfTzctNy1TN1cxdkFyZDRQbkhZOWpFNzItWFd0ek1xZ2dsUFV4LU5nY3Z5WlhQM3J0d0t4SjJ1bU1zMHdMN0M1bjN0Qy1tUjAxTDJn?oc=5",
+   "id": "51141ea6b657465b",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRXP Price History for Nrx Pharmaceuticals Stock - Barchart.com",
+   "summary": "NRXP Price History for Nrx Pharmaceuticals Stock Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqVVRqa0JpOEdrcDY2UGx5SkRJQl9GcUtMUTZxZFdzbnlUZHhvUHpib0lUcFRoTGtKeWN4eXFna3gzOE9zaE9CVTUwNlFZT2pQZzBYeHF4T1VzT1AwR3VnMTEyMW1LWHp6Ull4TGF5QWk2RjZYU25F?oc=5",
    "published": "2026-11-27T08:00:00Z",
-   "outlet": "Quantisnow",
+   "outlet": "Barchart.com",
    "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-27T11:52:26Z"
+   "first_seen": null
   },
   {
    "id": "344686f4b48f044e",
@@ -25920,6 +25931,17 @@
    "first_seen": null
   },
   {
+   "id": "2c7ddeb601608660",
+   "company": "Neurocrine Biosciences",
+   "title": "Neurocrine Biosciences Begins Phase 1 Study of GLP-1/GIP/Glucagon Triple Agonist NBIP-'1968 for Obesity - BioPharm International",
+   "summary": "Neurocrine Biosciences Begins Phase 1 Study of GLP-1/GIP/Glucagon Triple Agonist NBIP-'1968 for Obesity BioPharm International",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMHRRU3JVclE5Tm04S3VpRnZZbTh6b2g3OGNIMXMwRlVURUhMcWU1UTA4TWRJVF9lMU1uRjR4YU5TdjVjTHlTYk9NN0owczJRVUtkeFpiU1l3NmV6aEF6Uk9LR2JJcEsyeVVWQ3k2OEhvbUVmMFVxanN0MGM5VGlQQ01uSGc4clhDNkVSOVg1MTdaTkV6Q2tPcWh2RTNPTzdzVHd0cmdpUnlHa3BnbmNlbmNydkxkV1ZfN3NkSlhKbG9QZ3dEZThLYzdzRlpPOGJKM0lQcFZvMEVHZURYNkpB?oc=5",
+   "published": "2026-08-07T07:00:00Z",
+   "outlet": "BioPharm International",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "024b6ba239831b7b",
    "company": "Vanda Pharmaceuticals",
    "title": "Document - SEC.gov",
@@ -26621,6 +26643,17 @@
    "published": "2026-07-31T13:46:42Z",
    "outlet": "NeuroOne",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "345b7b64e36b1137",
+   "company": "Neurocrine Biosciences",
+   "title": "Neurocrine Biosciences Number of Employees 2026 | Employee Count & Headcount Data - Revelio Labs",
+   "summary": "Neurocrine Biosciences Number of Employees 2026 | Employee Count & Headcount Data Revelio Labs",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5oUU82V3BjMlZvMk4tRWRKcWNtTEJnX3RVQVo1SzVGTzZGRmFIbjBxR3J4RjZwS01Md3RVNWNaYTZTWWxwVW13TG9wa2JWUXNtQ2lFWC1jWVo2YWlwcTJaQ0RZdHg0bVNQRldnLThGZTl5ZE45VXNvZlJB?oc=5",
+   "published": "2026-07-31T08:52:52Z",
+   "outlet": "Revelio Labs",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -32674,17 +32707,6 @@
    "first_seen": null
   },
   {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T13:07:30Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -32693,6 +32715,17 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
