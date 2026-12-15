@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:45:19Z",
+ "updated": "2026-12-15T16:00:28Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1742,6 +1742,17 @@
    "first_seen": "2026-12-15T12:00:26Z"
   },
   {
+   "id": "1e0cbdb76604dc9d",
+   "company": "Alkermes",
+   "title": "Alkermes appoints Anne Whitaker as independent director - scanx.trade",
+   "summary": "Alkermes appoints Anne Whitaker as independent director scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMDdsX2VGOGppRHd0cjVVeHU1emxvWkVrRlpyYk1XX081aHlidDhreDRFZDZpczZLeHo2dC04RVMzMGgtSE5ZdENPRUt4dlE3Z0E0Y3RUSUR6NENZTWZ2ZFBuTnJWWDBMSGZDTk8ydXpJQi1NYkRFeURVUGVLLVRCR2k3aThrdUtLLWhnVVBtRTJ3Q3VjbXQ4VGFlS2xvdi1WdXh2dVc3U094R3B1Umc?oc=5",
+   "published": "2026-12-15T02:52:37Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T16:00:28Z"
+  },
+  {
    "id": "c0746d80886eb65b",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics ranks 5th on Deloitte Technology Fast 500 list - scanx.trade",
@@ -2442,6 +2453,17 @@
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqVVRqa0JpOEdrcDY2UGx5SkRJQl9GcUtMUTZxZFdzbnlUZHhvUHpib0lUcFRoTGtKeWN4eXFna3gzOE9zaE9CVTUwNlFZT2pQZzBYeHF4T1VzT1AwR3VnMTEyMW1LWHp6Ull4TGF5QWk2RjZYU25F?oc=5",
    "published": "2026-12-11T08:00:00Z",
    "outlet": "Barchart.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "9734fdc794f592a4",
+   "company": "Neumora Therapeutics",
+   "title": "Layoff Tracker: Capricor will nearly halve workforce while pushing Duchenne therapy forward - BioSpace",
+   "summary": "Layoff Tracker: Capricor will nearly halve workforce while pushing Duchenne therapy forward BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -6722,6 +6744,17 @@
    "published": "2026-12-01T08:00:00Z",
    "outlet": "Xenon Pharmaceuticals Inc.",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "dacdb731ebf4691f",
+   "company": "Lundbeck",
+   "title": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal - BioPharma Dive",
+   "summary": "Lundbeck notches key win for seizure drug acquired in multibillion-dollar deal BioPharma Dive",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc0N5ZnozalV2czlhS1dFclN1djQ2NnQwNFVpcDlFZnBlUWJXQjlhMXZlekdOZFdTUFl6OXhrRE5rYktoUFNpOHJGZUdJSl9sVDJaX0RRNEtNNVpaYlVBc280OURqcXF6eW1uUzd3WTRVVjJRSDZ6Y3pCaS1iRkFmTk9qMUdpaEROUFR2N1BaQ0NEalBwMV9QS0YyLTI1TWN5NFdpc1Jwa3o?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "BioPharma Dive",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -26869,7 +26902,7 @@
    "id": "fd905aafe0988269",
    "company": "Supernus",
    "title": "Supernus, Indivior merger to create broader neuroscience portfolio - FirstWord Pharma",
-   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord Pharma",
+   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85SEVZLTJ1b2FOQ1JkcFBMaXlvenJTRHFyTkRNenA1ZmJhUWctc2diQ2lCYXZOSmJRZGxLakZkSFhEMDBfeGR0WW9fSWNjVFlsM3Bz?oc=5",
    "published": "2026-08-03T07:00:00Z",
    "outlet": "FirstWord Pharma",
