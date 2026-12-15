@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:04:37Z",
+ "updated": "2026-12-15T09:15:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -4635,17 +4635,6 @@
    "first_seen": "2026-12-06T16:19:21Z"
   },
   {
-   "id": "dd65a5067eee32f6",
-   "company": "Prevail Therapeutics (Lilly)",
-   "title": "Video - FBI-UAP-PR001_Triangle-Orbs_2021 - DVIDS",
-   "summary": "Video - FBI-UAP-PR001_Triangle-Orbs_2021 DVIDS",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55RDdjdnFNblloZ1hEb1dDSS1MSUIzcHBDcnFmU2lORzYtZk1CM3RRQWhRNktnc19uZ0R2VnotdEJtY3pDMk5iZDRyZ21kcENHUFdJSVRUTngtQldNT2tuTEc2LWg5SmRxZm81YVVrMnZEZ2dwdUJ6SGNHYw?oc=5",
-   "published": "2026-12-06T08:00:00Z",
-   "outlet": "DVIDS",
-   "method": "news search (no newsroom found)",
-   "first_seen": "2026-12-07T16:00:32Z"
-  },
-  {
    "id": "fb15acd73ec93c87",
    "company": "Alkermes",
    "title": "Alkermes’ proprietary product net sales rose 31... - Pluang",
@@ -4655,6 +4644,17 @@
    "outlet": "Pluang",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T04:30:21Z"
+  },
+  {
+   "id": "dd65a5067eee32f6",
+   "company": "Prevail Therapeutics (Lilly)",
+   "title": "Video - FBI-UAP-PR001_Triangle-Orbs_2021 - DVIDS",
+   "summary": "Video - FBI-UAP-PR001_Triangle-Orbs_2021 DVIDS",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55RDdjdnFNblloZ1hEb1dDSS1MSUIzcHBDcnFmU2lORzYtZk1CM3RRQWhRNktnc19uZ0R2VnotdEJtY3pDMk5iZDRyZ21kcENHUFdJSVRUTngtQldNT2tuTEc2LWg5SmRxZm81YVVrMnZEZ2dwdUJ6SGNHYw?oc=5",
+   "published": "2026-12-05T20:38:43Z",
+   "outlet": "DVIDS",
+   "method": "news search (no newsroom found)",
+   "first_seen": "2026-12-07T16:00:32Z"
   },
   {
    "id": "bd9a71f4676d4483",
@@ -7902,17 +7902,6 @@
    "first_seen": "2026-11-25T09:33:49Z"
   },
   {
-   "id": "f824e557bcf452e6",
-   "company": "TG Therapeutics",
-   "title": "FDA Accepts Application for Single-Dose Ublituximab Initiation in Multiple Sclerosis - NeurologyLive",
-   "summary": "FDA Accepts Application for Single-Dose Ublituximab Initiation in Multiple Sclerosis NeurologyLive",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM3laTFBnWkRhY29rWmtPQXB2OVVyNUp1X211ZGNiZW1QcFRFT1hjSG8ydHV0Y3NOSDN6M19reTRNVkx3WG5IN3VrT3d2T08yTC1Ka1N6UWlWLXNFVDhDOFFYZWxERTJRcHNuN2NKc2swcl9nWGhiX0RURzEzQnJ2VkhfWGU2a09hVFdJNU5IZU5Od2I3RTF6Q1ZaZE9lWFd6bVBwQjNfMTFzcTFKQ2V3Y0Fn?oc=5",
-   "published": "2026-11-24T15:31:15Z",
-   "outlet": "NeurologyLive",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "275c4f07c5413290",
    "company": "Novartis",
    "title": "ESO Regulatory CMC facilitator - Novartis",
@@ -8186,6 +8175,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
+  },
+  {
+   "id": "f824e557bcf452e6",
+   "company": "TG Therapeutics",
+   "title": "FDA Accepts Application for Single-Dose Ublituximab Initiation in Multiple Sclerosis - NeurologyLive",
+   "summary": "FDA Accepts Application for Single-Dose Ublituximab Initiation in Multiple Sclerosis NeurologyLive",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNM3laTFBnWkRhY29rWmtPQXB2OVVyNUp1X211ZGNiZW1QcFRFT1hjSG8ydHV0Y3NOSDN6M19reTRNVkx3WG5IN3VrT3d2T08yTC1Ka1N6UWlWLXNFVDhDOFFYZWxERTJRcHNuN2NKc2swcl9nWGhiX0RURzEzQnJ2VkhfWGU2a09hVFdJNU5IZU5Od2I3RTF6Q1ZaZE9lWFd6bVBwQjNfMTFzcTFKQ2V3Y0Fn?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "NeurologyLive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "c9e6405a3edd0562",
@@ -20332,6 +20332,17 @@
    "first_seen": null
   },
   {
+   "id": "8411b24cbd62b9d7",
+   "company": "Usona Institute",
+   "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
+   "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
+   "published": "2026-09-24T14:42:15Z",
+   "outlet": "Paste Magazine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "e51c162b1684797c",
    "company": "Transcend Therapeutics",
    "title": "Blake Mandell - BioSpace",
@@ -20339,17 +20350,6 @@
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVN0ZoZEw4UGdHNThqdmNSMVE0X001QnJuSXNQMGZjNzVDWmdqNHl0aVcweUVvRi1hYTFDX2FOSUFRZTI2VDA3STVaNHZES00?oc=5",
    "published": "2026-09-24T07:56:58Z",
    "outlet": "BioSpace",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "8411b24cbd62b9d7",
-   "company": "Usona Institute",
-   "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
-   "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
-   "published": "2026-09-24T07:00:00Z",
-   "outlet": "Paste Magazine",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
