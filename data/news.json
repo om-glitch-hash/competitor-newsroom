@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:45:18Z",
+ "updated": "2026-12-15T00:00:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1775,6 +1775,17 @@
    "first_seen": "2026-12-14T02:45:17Z"
   },
   {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-14T01:53:23Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
+  },
+  {
    "id": "673dc89fb9c9c33c",
    "company": "Xenon Pharmaceuticals",
    "title": "Trading the Move, Not the Narrative: (XENE) Edition - Stock Traders Daily",
@@ -2224,6 +2235,17 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T00:03:01Z"
+  },
+  {
+   "id": "51141ea6b657465b",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRXP Price History for Nrx Pharmaceuticals Stock - Barchart.com",
+   "summary": "NRXP Price History for Nrx Pharmaceuticals Stock Barchart.com",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqVVRqa0JpOEdrcDY2UGx5SkRJQl9GcUtMUTZxZFdzbnlUZHhvUHpib0lUcFRoTGtKeWN4eXFna3gzOE9zaE9CVTUwNlFZT2pQZzBYeHF4T1VzT1AwR3VnMTEyMW1LWHp6Ull4TGF5QWk2RjZYU25F?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "Barchart.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "247283e25cef17e3",
@@ -3522,17 +3544,6 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T11:30:27Z"
-  },
-  {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-09T14:29:09Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "0ddb8b05021faba7",
@@ -7174,17 +7185,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-26T08:39:49Z"
-  },
-  {
-   "id": "51141ea6b657465b",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRXP Price History for Nrx Pharmaceuticals Stock - Barchart.com",
-   "summary": "NRXP Price History for Nrx Pharmaceuticals Stock Barchart.com",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBqVVRqa0JpOEdrcDY2UGx5SkRJQl9GcUtMUTZxZFdzbnlUZHhvUHpib0lUcFRoTGtKeWN4eXFna3gzOE9zaE9CVTUwNlFZT2pQZzBYeHF4T1VzT1AwR3VnMTEyMW1LWHp6Ull4TGF5QWk2RjZYU25F?oc=5",
-   "published": "2026-11-27T08:00:00Z",
-   "outlet": "Barchart.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "344686f4b48f044e",
@@ -32652,6 +32652,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -32660,17 +32671,6 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -37522,6 +37522,17 @@
    "published": "2026-04-15T07:00:00Z",
    "outlet": "Teva Pharmaceutical Industries Ltd Investor Relations",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "046e905ba4e777f3",
+   "company": "Oryon Cell Therapies",
+   "title": "Oryon Cell Therapies Appoints Dr. Burkhard Blank as Chief Medical Officer - Contract Pharma",
+   "summary": "Oryon Cell Therapies Appoints Dr. Burkhard Blank as Chief Medical Officer Contract Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPY09OZjJ4UnI0aEV3QmdfWlN6RGNHbkNDRDRaNVVXMk80SGlrNHZ6Z0xGV3ZncGRqSTNVbGpoVFotYkNZcHRmOEFPVEdvZGVkcDBBdDJwQk1rQUJEbnVSRDBGcUZlb0NOdzIyZThpbExTT0tsempxQkNUdG9GRlJybWRNMEs1SnVmSVV6b2w0dXpCT1VJM1N0c2xCTDVCR3hPajlrcHhUTkdNamVFMThZR29feTlUNm81d0E?oc=5",
+   "published": "2026-04-15T07:00:00Z",
+   "outlet": "Contract Pharma",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
