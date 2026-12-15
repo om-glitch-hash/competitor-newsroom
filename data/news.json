@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T03:15:16Z",
+ "updated": "2026-12-15T03:30:24Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,17 @@
   }
  },
  "items": [
+  {
+   "id": "75831e50aadaee06",
+   "company": "Britannia Pharmaceuticals (Stada)",
+   "title": "Pharma Co. Can't Duck Key Parkinson's Drug Antitrust Claim - Law360",
+   "summary": "Pharma Co. Can't Duck Key Parkinson's Drug Antitrust Claim Law360",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RMGJ3azBpX0QxOFFvakdmbWJvZS0xWk1JclVTOEFoNXhMbGMxejcyV0h2eE1RblJHOTM3WlVwOVdibm1zeTF5eHAtdjNWNkwxb3lvM3ln0gFWQVVfeXFMTlEwYndrMGlfRDE4UW9qR2ZtYm9lLTFaTUlyVVM4QWg1eExsYzF6NzJXSHZ4TVFuUkc5MzdaVXA5V2JubXN5MXl4cC12M1Y2TDFveW8zeWc?oc=5",
+   "published": "2026-12-15T01:04:00Z",
+   "outlet": "Law360",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T03:30:24Z"
+  },
   {
    "id": "80e349aa92d54a77",
    "company": "Neumora Therapeutics",
@@ -7176,17 +7187,6 @@
    "first_seen": null
   },
   {
-   "id": "73f586a3f1ead737",
-   "company": "Alterity Therapeutics",
-   "title": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited - Quantisnow",
-   "summary": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFNMQjVnc0k1cXB5WC1KblpLWkN5Sl9POC1mLXdHNzdfaWZLSEs5OUxHdU5WWDZsWVhuVUpFSEVJVGJoT050UjVsQnBMdVFfTzctNy1TN1cxdkFyZDRQbkhZOWpFNzItWFd0ek1xZ2dsUFV4LU5nY3Z5WlhQM3J0d0t4SjJ1bU1zMHdMN0M1bjN0Qy1tUjAxTDJn?oc=5",
-   "published": "2026-11-27T11:10:44Z",
-   "outlet": "Quantisnow",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-27T11:52:26Z"
-  },
-  {
    "id": "a96a7da63c26fc1e",
    "company": "Novartis",
    "title": "Brand Manager - Immunology - Novartis",
@@ -7196,6 +7196,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-26T08:39:49Z"
+  },
+  {
+   "id": "73f586a3f1ead737",
+   "company": "Alterity Therapeutics",
+   "title": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited - Quantisnow",
+   "summary": "ATHE: SEC Form 6-K filed by Alterity Therapeutics Limited Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTFNMQjVnc0k1cXB5WC1KblpLWkN5Sl9POC1mLXdHNzdfaWZLSEs5OUxHdU5WWDZsWVhuVUpFSEVJVGJoT050UjVsQnBMdVFfTzctNy1TN1cxdkFyZDRQbkhZOWpFNzItWFd0ek1xZ2dsUFV4LU5nY3Z5WlhQM3J0d0t4SjJ1bU1zMHdMN0M1bjN0Qy1tUjAxTDJn?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-27T11:52:26Z"
   },
   {
    "id": "51141ea6b657465b",
