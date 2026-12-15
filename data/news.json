@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:00:26Z",
+ "updated": "2026-12-15T20:15:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1773,6 +1773,17 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-15T12:00:26Z"
+  },
+  {
+   "id": "6002a74f0b5c8f4d",
+   "company": "BioVie",
+   "title": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial - scanx.trade",
+   "summary": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5",
+   "published": "2026-12-15T03:02:53Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T20:15:20Z"
   },
   {
    "id": "1e0cbdb76604dc9d",
@@ -3671,7 +3682,7 @@
    "company": "Abli Therapeutics",
    "title": "ABLi Therapeutics Outlines the c-Abl Kinase Inhibition Mechanism Behind Risvodetinib as Path to Prevention Trial Launches",
    "summary": "",
-   "link": "https://d1io3yog0oux5.cloudfront.net/_f1e55802a84bd6c9726dce51137d4767/ablitherapeutics/db/1015/9660/pdf/2025-12-14_--_ABLI_--_NYT_Trials-vFINAL.pdf",
+   "link": "https://d1io3yog0oux5.cloudfront.net/_ea975cf9f43c33b6450ae8af28f231b6/ablitherapeutics/db/1015/9660/pdf/2025-12-14_--_ABLI_--_NYT_Trials-vFINAL.pdf",
    "published": "2026-12-10T05:00:00Z",
    "outlet": "",
    "method": "newsroom rss",
@@ -7682,17 +7693,6 @@
    "first_seen": null
   },
   {
-   "id": "112e1a9d3186f69d",
-   "company": "Lundbeck",
-   "title": "Lundbeck faces steep US price cut on top-selling drug Rexulti - medwatch.com",
-   "summary": "Lundbeck faces steep US price cut on top-selling drug Rexulti medwatch.com",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vN2FxdnJWTjZ0NkhEZ3kxSlpMOFdFNmF1a1FCbElVQ2ZJMXRxeGdqUmRTNVplQW1TOFhvRk55X2V2cGtyTktnZ0Z1NGd2cEFYWnZwWnZXQkZWQmtUN0ZUUEZXN05sVnZLR2YtcE4wQQ?oc=5",
-   "published": "2026-11-25T14:46:17Z",
-   "outlet": "medwatch.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T15:33:50Z"
-  },
-  {
    "id": "96493517b751d15d",
    "company": "Vanda Pharmaceuticals",
    "title": "FDA Trade Secrets Issue Remains Open After Vanda Ruling - Legis1",
@@ -7878,6 +7878,17 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
+  },
+  {
+   "id": "112e1a9d3186f69d",
+   "company": "Lundbeck",
+   "title": "Lundbeck faces steep US price cut on top-selling drug Rexulti - medwatch.com",
+   "summary": "Lundbeck faces steep US price cut on top-selling drug Rexulti medwatch.com",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vN2FxdnJWTjZ0NkhEZ3kxSlpMOFdFNmF1a1FCbElVQ2ZJMXRxeGdqUmRTNVplQW1TOFhvRk55X2V2cGtyTktnZ0Z1NGd2cEFYWnZwWnZXQkZWQmtUN0ZUUEZXN05sVnZLR2YtcE4wQQ?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "medwatch.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T15:33:50Z"
   },
   {
    "id": "dfc39c80a27582f4",
@@ -17472,6 +17483,17 @@
    "first_seen": null
   },
   {
+   "id": "adb1fef64bea593b",
+   "company": "Eli Lilly",
+   "title": "Lilly wants to study and improve the psychedelic ibogaine, its neuro leader says - Endpoints News",
+   "summary": "Lilly wants to study and improve the psychedelic ibogaine, its neuro leader says Endpoints News",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbWZ2QUZYZFp4anRhLWJXa0dSX1hoWmU0NVV3RHVfUWlqZjBqVVo4aG1OQnltckRFa1Qwd2dKZDRGd3VjYVB1emNwaDJFcnh5a1IxQURlSGNSdmFtMURZMkNYRC1zbk5JSzNIbVBMMVJCVGN6SHE0akY4MkkxRHlrOWFZcnVkaVV0ZEx6MVVobw?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "outlet": "Endpoints News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "73adcca3dd8db313",
    "company": "NRG Therapeutics",
    "title": "Parkinson’s Disease Therapeutics Conference 2026",
@@ -26925,7 +26947,7 @@
    "company": "Abli Therapeutics",
    "title": "ABLi Therapeutics Announces Outcomes from its Parkinson’s-related Biomarker Study Demonstrating Modification of Human Disease with Risvodetinib",
    "summary": "",
-   "link": "https://d1io3yog0oux5.cloudfront.net/_f1e55802a84bd6c9726dce51137d4767/ablitherapeutics/db/1015/9657/pdf/2026-08-04+--+ABLI+--+Outcomes+from+its+Parkinson%E2%80%99s-related+Biomarker+Study+--+FINAL.pdf",
+   "link": "https://d1io3yog0oux5.cloudfront.net/_ea975cf9f43c33b6450ae8af28f231b6/ablitherapeutics/db/1015/9657/pdf/2026-08-04+--+ABLI+--+Outcomes+from+its+Parkinson%E2%80%99s-related+Biomarker+Study+--+FINAL.pdf",
    "published": "2026-08-04T04:00:00Z",
    "outlet": "",
    "method": "newsroom rss",
@@ -27078,7 +27100,7 @@
    "id": "fd905aafe0988269",
    "company": "Supernus",
    "title": "Supernus, Indivior merger to create broader neuroscience portfolio - FirstWord Pharma",
-   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord Pharma",
+   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85SEVZLTJ1b2FOQ1JkcFBMaXlvenJTRHFyTkRNenA1ZmJhUWctc2diQ2lCYXZOSmJRZGxLakZkSFhEMDBfeGR0WW9fSWNjVFlsM3Bz?oc=5",
    "published": "2026-08-03T07:00:00Z",
    "outlet": "FirstWord Pharma",
@@ -43964,7 +43986,7 @@
    "company": "Abli Therapeutics",
    "title": "ABLi Therapeutics Completes Collaboration Agreement with The Michael J. Fox Foundation to include Risvodetinib in Path to Prevention Platform Trial",
    "summary": "",
-   "link": "https://d1io3yog0oux5.cloudfront.net/_f1e55802a84bd6c9726dce51137d4767/ablitherapeutics/db/1015/9638/pdf/012726+ABLI+MJFF+COLLABORATION-FINAL.pdf",
+   "link": "https://d1io3yog0oux5.cloudfront.net/_ea975cf9f43c33b6450ae8af28f231b6/ablitherapeutics/db/1015/9638/pdf/012726+ABLI+MJFF+COLLABORATION-FINAL.pdf",
    "published": "2026-01-27T05:00:00Z",
    "outlet": "",
    "method": "newsroom rss",
