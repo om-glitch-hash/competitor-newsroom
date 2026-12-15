@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T06:45:21Z",
+ "updated": "2026-12-15T07:00:37Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1698,6 +1698,17 @@
    "first_seen": "2026-12-15T01:45:22Z"
   },
   {
+   "id": "e6e099107666e3a0",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharma hosts call on FDA ketamine review progress - scanx.trade",
+   "summary": "NRx Pharma hosts call on FDA ketamine review progress scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQbzJ4cFpZcVFTSGhvQ2hJYXZXcEFFM2plOVBQdnc2Z01HWWd1Qk5iUGkydG1PMklhUWY5U2JYRml2dUdXR0JMclpxV2JwQmFLRFVTZndmZVl5QlVMQ2ZXYkU4cFQzSUpNVjNXWkQxbjhzcEVUdUlYWEwzb1hkSVMtSWRoS2JlQ2NsQVhRcVlKcExlbXphQnlBNElpeUNJYnV2RTlfeldTOWpFd2pmS1JTcVkzNUhjaWZvY3FmOTBkNXhXRVlMNTBFUVJHaHc?oc=5",
+   "published": "2026-12-14T22:45:02Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T07:00:37Z"
+  },
+  {
    "id": "449876f3051d3497",
    "company": "Supernus",
    "title": "Supernus, Indivior merge to form $2.2B CNS leader with $125M synergies - scanx.trade",
@@ -1863,17 +1874,6 @@
    "first_seen": null
   },
   {
-   "id": "32a15ab91fe9ad5b",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals Athens Open 2026 Overview | WTA Official - WTA Tennis",
-   "summary": "Vanda Pharmaceuticals Athens Open 2026 Overview | WTA Official WTA Tennis",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDVDI1TWNGVU9QcVdSVTZxTU9EcG9zaHNfVTZIZWRiYjFTampzSTkzQmppaE5MVUcwbnpxLVA4dFNycnZMeWVtNzdvdXNPc2I3R2VmUWc0b0c0VWt6TXR3d1RFc2U?oc=5",
-   "published": "2026-12-13T20:08:47Z",
-   "outlet": "WTA Tennis",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "27fbb2484ffecc42",
    "company": "Incannex Healthcare",
    "title": "Primer: Incannex Healthcare (IHL AU) - Dec 2026 - Smartkarma",
@@ -1916,6 +1916,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T11:50:00Z"
+  },
+  {
+   "id": "32a15ab91fe9ad5b",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals Athens Open 2026 Overview | WTA Official - WTA Tennis",
+   "summary": "Vanda Pharmaceuticals Athens Open 2026 Overview | WTA Official WTA Tennis",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDVDI1TWNGVU9QcVdSVTZxTU9EcG9zaHNfVTZIZWRiYjFTampzSTkzQmppaE5MVUcwbnpxLVA4dFNycnZMeWVtNzdvdXNPc2I3R2VmUWc0b0c0VWt6TXR3d1RFc2U?oc=5",
+   "published": "2026-12-13T00:40:38Z",
+   "outlet": "WTA Tennis",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "f49e3b25b4957bf7",
@@ -11572,6 +11583,17 @@
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSzZ3cTRQNkl1V1E1SnIxTjh4dzVYekhSQURxTjB2ejdpdFpSYVNsMWs1aDNZdnFpM0pGaC1jZzdkNWhFU3Z2WmdSQUJBZ19LcjZ2V2psUnJIRVdZaVBBZkktOWJwRlBXZDdKWk8wMlgyeEZaakZRLTNvU2xneWpiRVYwNGhwQ1p5a3Y1aw?oc=5",
    "published": "2026-11-12T08:00:00Z",
    "outlet": "Global Banking & Finance Review",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "9ae7c52429503a36",
+   "company": "Alkermes",
+   "title": "Alkermes plc Enters Settlement Agreement With Teva Over LYBALVI Patent Litigation - Nasdaq",
+   "summary": "Alkermes plc Enters Settlement Agreement With Teva Over LYBALVI Patent Litigation Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLWV2QmxjU2oxcklSYldYVHY3dktRdGJzY19sZV9IZ1gteTFwZEsxeFVvc190Z0J1TFNRbmZIRU42TGhhVGttWTZBOFJNQnhkdGEyRjZxc1NnLV8tckdGS0NHLUNMbm15akNKdzRmOElNRGRyOHdYcFlJb3NFOHNQT3k2YWp4U2ZKcnlMVFQxaEpDZXNYSEU1T2ZwQlZCUTRtNHRCZjRtVjdRMmtm?oc=5",
+   "published": "2026-11-12T08:00:00Z",
+   "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -32828,17 +32850,6 @@
    "first_seen": null
   },
   {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T13:07:30Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -32847,6 +32858,17 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
