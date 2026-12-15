@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:00:29Z",
+ "updated": "2026-12-15T18:15:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2263,7 +2263,7 @@
    "company": "Vanda Pharmaceuticals",
    "title": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer - Howl.Link",
    "summary": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBqRUt4TlRDQWNUcHByLUltcF81SDlVTlJWX2E5NTdFd3dGZFZuYXg4WnF5YmZjc2dyZVZz?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBicjdaTm5FTVI3dzZpTGE2SFZjQ3didHlWX1RrV2tWS2EzaFdTX0pobkNwaERrVHNBNHRr?oc=5",
    "published": "2026-12-11T20:23:00Z",
    "outlet": "Howl.Link",
    "method": "news search (newsroom not indexed)",
@@ -7671,17 +7671,6 @@
    "first_seen": "2026-11-25T15:33:50Z"
   },
   {
-   "id": "dfc39c80a27582f4",
-   "company": "Lundbeck",
-   "title": "Lundbeck faces steep US price cut on top-selling drug Rexulti - MedWatch",
-   "summary": "Lundbeck faces steep US price cut on top-selling drug Rexulti MedWatch",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vN2FxdnJWTjZ0NkhEZ3kxSlpMOFdFNmF1a1FCbElVQ2ZJMXRxeGdqUmRTNVplQW1TOFhvRk55X2V2cGtyTktnZ0Z1NGd2cEFYWnZwWnZXQkZWQmtUN0ZUUEZXN05sVnZLR2YtcE4wQQ?oc=5",
-   "published": "2026-11-25T14:46:17Z",
-   "outlet": "MedWatch",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T16:46:38Z"
-  },
-  {
    "id": "96493517b751d15d",
    "company": "Vanda Pharmaceuticals",
    "title": "FDA Trade Secrets Issue Remains Open After Vanda Ruling - Legis1",
@@ -7867,6 +7856,17 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
+  },
+  {
+   "id": "dfc39c80a27582f4",
+   "company": "Lundbeck",
+   "title": "Lundbeck faces steep US price cut on top-selling drug Rexulti - MedWatch",
+   "summary": "Lundbeck faces steep US price cut on top-selling drug Rexulti MedWatch",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vN2FxdnJWTjZ0NkhEZ3kxSlpMOFdFNmF1a1FCbElVQ2ZJMXRxeGdqUmRTNVplQW1TOFhvRk55X2V2cGtyTktnZ0Z1NGd2cEFYWnZwWnZXQkZWQmtUN0ZUUEZXN05sVnZLR2YtcE4wQQ?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "MedWatch",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T16:46:38Z"
   },
   {
    "id": "9fc858fbfbf0168e",
