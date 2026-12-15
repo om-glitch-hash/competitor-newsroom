@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:45:21Z",
+ "updated": "2026-12-15T22:00:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -8375,17 +8375,6 @@
    "first_seen": "2026-11-25T11:40:55Z"
   },
   {
-   "id": "e722ee85b8172589",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics Announces FDA Acceptance of Supplemental Biologics License Application for BRIUMVI Single Dose Initiation Schedule - Business Wire",
-   "summary": "TG Therapeutics Announces FDA Acceptance of Supplemental Biologics License Application for BRIUMVI Single Dose Initiation Schedule Business Wire",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQZjllZUhmaTJhaFRXM2hnMU5Xdmg0SkllMC1TS05VdUw2cEJYeHU3VUZ4SUxvRzNmYUdPLTgxU3R3ZkNDMFJMQXpWeEphdnl5bTJMazgxdXVuOWh1dUpOLXZsZk1WRjkxVmNhWU5jQUZhdFh2djU2Q3BDWGUyWWtxdUZBUEJueXZlaFpweUVsLWhqWWR0YXJhOXZhSTRBR1ZKRXVRWnJENHlhTWNUdFBwcDhBNnF3LTFJTVZTQkxzdHY1REEweU9xWTdUcWRvb1V3UkNVMUMzS2Y4bjJsdGVYWGdDMnAzQjlwVncyaHpVMGEtZzllRDRHMmFsT3N6dXdxOUVSVm9UWV9ydUE2eUVTQlBINTE5QQ?oc=5",
-   "published": "2026-11-24T12:30:00Z",
-   "outlet": "Business Wire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "efc8ff2b918b2646",
    "company": "AC Immune",
    "title": "AC Immune declares ACI-6758 intrabody as lead development candidate in its intracellular TDP-43-targeting program for ALS - AC Immune SA",
@@ -8428,6 +8417,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
+  },
+  {
+   "id": "e722ee85b8172589",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics Announces FDA Acceptance of Supplemental Biologics License Application for BRIUMVI Single Dose Initiation Schedule - Business Wire",
+   "summary": "TG Therapeutics Announces FDA Acceptance of Supplemental Biologics License Application for BRIUMVI Single Dose Initiation Schedule Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQZjllZUhmaTJhaFRXM2hnMU5Xdmg0SkllMC1TS05VdUw2cEJYeHU3VUZ4SUxvRzNmYUdPLTgxU3R3ZkNDMFJMQXpWeEphdnl5bTJMazgxdXVuOWh1dUpOLXZsZk1WRjkxVmNhWU5jQUZhdFh2djU2Q3BDWGUyWWtxdUZBUEJueXZlaFpweUVsLWhqWWR0YXJhOXZhSTRBR1ZKRXVRWnJENHlhTWNUdFBwcDhBNnF3LTFJTVZTQkxzdHY1REEweU9xWTdUcWRvb1V3UkNVMUMzS2Y4bjJsdGVYWGdDMnAzQjlwVncyaHpVMGEtZzllRDRHMmFsT3N6dXdxOUVSVm9UWV9ydUE2eUVTQlBINTE5QQ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "Business Wire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "f824e557bcf452e6",
@@ -27144,7 +27144,7 @@
    "id": "fd905aafe0988269",
    "company": "Supernus",
    "title": "Supernus, Indivior merger to create broader neuroscience portfolio - FirstWord Pharma",
-   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord Pharma",
+   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85SEVZLTJ1b2FOQ1JkcFBMaXlvenJTRHFyTkRNenA1ZmJhUWctc2diQ2lCYXZOSmJRZGxLakZkSFhEMDBfeGR0WW9fSWNjVFlsM3Bz?oc=5",
    "published": "2026-08-03T07:00:00Z",
    "outlet": "FirstWord Pharma",
