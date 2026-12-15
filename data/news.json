@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:45:21Z",
+ "updated": "2026-12-15T13:00:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1764,6 +1764,17 @@
    "first_seen": "2026-12-15T07:00:37Z"
   },
   {
+   "id": "ff00ac2a7128aa5b",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals Falls 10% After FDA Issues QUIMILZA Letter - TOKENPOST",
+   "summary": "Vanda Pharmaceuticals Falls 10% After FDA Issues QUIMILZA Letter TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52NURWVDUyMXlENzRVZHNPSzVfS2dUSE4weXBfY2Nid1hZc3BlT3BQSEt2UnBwQnhlMW84R3VCZXpOdmp2cDhWdFV1eGNObzJtZWFKbWl6anpYZ28?oc=5",
+   "published": "2026-12-14T20:32:46Z",
+   "outlet": "TOKENPOST",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T13:00:30Z"
+  },
+  {
    "id": "449876f3051d3497",
    "company": "Supernus",
    "title": "Supernus, Indivior merge to form $2.2B CNS leader with $125M synergies - scanx.trade",
@@ -2444,6 +2455,17 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-10T23:45:19Z"
+  },
+  {
+   "id": "d9edde13131ed060",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals Jumps 31% After Bausch Health Confirms Bid - TOKENPOST",
+   "summary": "Vanda Pharmaceuticals Jumps 31% After Bausch Health Confirms Bid TOKENPOST",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QT0tiZ3JQRk1xWlROekVCeE9VOXJqWk10X1A0X0pGSEpaSHF5RkVveHR4NURtcEFCVEdWZEI5UU91bXdUQjNzaHN4MzBKRXpObUNmTXpMUjE?oc=5",
+   "published": "2026-12-10T23:14:23Z",
+   "outlet": "TOKENPOST",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "0bf211bef8e08bfc",
@@ -33004,17 +33026,6 @@
    "first_seen": null
   },
   {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T13:07:30Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -33023,6 +33034,17 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -46179,28 +46201,6 @@
    "published": "2025-12-15T17:00:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "ac588e0340db2361",
-   "company": "Newron Pharmaceuticals",
-   "title": "Reports and Presentations 2026 - Newron Pharmaceuticals",
-   "summary": "Reports and Presentations 2026 Newron Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5JVExqaG8taWs4eEVHaFJMWkpGeU9JM2dzLXE0bjRzeF9zQV9kLVpfUDRUZ2RralA5Wk94Wk95djZoVkgwSDFjS3M1MjhyRDdPUGNsZjdFYmhERE5vZFBRSGZKcUZYZDZaYmNaLXpER29rajVhdFE?oc=5",
-   "published": "2025-12-15T12:58:10Z",
-   "outlet": "Newron Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "f303576f247fb1a5",
-   "company": "Newron Pharmaceuticals",
-   "title": "Regulatory News 2026 - Newron Pharmaceuticals",
-   "summary": "Regulatory News 2026 Newron Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5bFZVZTRMQUcxZGljdWswb0g5RVFVUjJPRFdrVm54NEdQSlozdTVwZmRJVFc4M3ZSSzB6V0ZmckhrelByZzFuZDRGMXptcHZybzg3c1ZRNkl1Sm1mMDJtSG1QSUlTT3ptbkVTR0FKTkc?oc=5",
-   "published": "2025-12-15T12:58:10Z",
-   "outlet": "Newron Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   }
  ]
