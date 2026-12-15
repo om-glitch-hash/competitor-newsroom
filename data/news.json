@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:15:23Z",
+ "updated": "2026-12-15T02:30:24Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1797,6 +1797,17 @@
    "first_seen": "2026-12-14T02:45:17Z"
   },
   {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-14T01:53:23Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
+  },
+  {
    "id": "673dc89fb9c9c33c",
    "company": "Xenon Pharmaceuticals",
    "title": "Trading the Move, Not the Narrative: (XENE) Edition - Stock Traders Daily",
@@ -3546,17 +3557,6 @@
    "first_seen": "2026-12-10T11:30:27Z"
   },
   {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-09T14:29:09Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
-  },
-  {
    "id": "0ddb8b05021faba7",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics rises on positive BRIUMVI myasthenia gravis data - scanx.trade",
@@ -4833,17 +4833,6 @@
    "first_seen": "2026-12-05T22:15:35Z"
   },
   {
-   "id": "2cb41771e3bf3193",
-   "company": "NeuroOne Medical Technologies",
-   "title": "NeuroOne Medical Technologies Corporation Received Notice of Delisting from Nasdaq - Nasdaq",
-   "summary": "NeuroOne Medical Technologies Corporation Received Notice of Delisting from Nasdaq Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmROZFRrVGpzU1hHMTc3U1dwUnVCYTZUbTh2WmVuZGdZZl94dEgxLUY3dmRSQ0xWSTh0em11SXEzZ0FDVzZrNGZpVU9Rc3A1QU5JZlFQZm1WZFNvSDZKaVNyako1RXhhb29YRnE1LWlodHFpM0JDWktxczk5U0ptakMtREcwa0dyQkhTUEJ5eWYzTEVxb1RBUVlHeWJ4STc2VUNtR3FMQkxkUQ?oc=5",
-   "published": "2026-12-05T01:38:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "5a0c3bbe122d231c",
    "company": "Novartis",
    "title": "Data Analyst, MMF - Insights & Operational Excellence - Novartis",
@@ -5062,6 +5051,17 @@
    "outlet": "Inderes",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T09:36:07Z"
+  },
+  {
+   "id": "2cb41771e3bf3193",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne Medical Technologies Corporation Received Notice of Delisting from Nasdaq - Nasdaq",
+   "summary": "NeuroOne Medical Technologies Corporation Received Notice of Delisting from Nasdaq Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbmROZFRrVGpzU1hHMTc3U1dwUnVCYTZUbTh2WmVuZGdZZl94dEgxLUY3dmRSQ0xWSTh0em11SXEzZ0FDVzZrNGZpVU9Rc3A1QU5JZlFQZm1WZFNvSDZKaVNyako1RXhhb29YRnE1LWlodHFpM0JDWktxczk5U0ptakMtREcwa0dyQkhTUEJ5eWYzTEVxb1RBUVlHeWJ4STc2VUNtR3FMQkxkUQ?oc=5",
+   "published": "2026-12-04T08:00:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "fd1d8a2c3683c36a",
@@ -45893,17 +45893,6 @@
    "published": "2025-12-15T08:00:00Z",
    "outlet": "Parkinson's News Today",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "cd66e5f1a57451df",
-   "company": "Boston Scientific",
-   "title": "Axonics™ Sacral Neuromodulation System - Boston Scientific",
-   "summary": "Axonics™ Sacral Neuromodulation System Boston Scientific",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPaWVMZm9pYVdPY2IySmZPalFkMFczWTJWTjZVUFFFaUxVRjJWSlNjb25JSHYtVldNVmdwWEVMeDNQMWU2R0RoOWN3ejh3ZVhxa2VFRVB3TmFHcTR6TFdmQjdlLXdyeUVGQmpnMlVoVzczRTJoclA1MzlIUUlpNnE1VTJYY3Iwcm5tUG9Nc0FyLTZfSk5PV2RnNlc5aTF1ek5meEh4Und0WXJDQ3NoaTd4OTJUUzdlZW9GNUNFVjJQYUhpdWVfMnYycW4wXzFGd2djQzFSVUUxV1FVX29WY3lrVzVpM3BGMWRWRnBCUHZCSFVrbi1nQ1ZlcQ?oc=5",
-   "published": "2025-12-15T02:30:08Z",
-   "outlet": "Boston Scientific",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   }
  ]
