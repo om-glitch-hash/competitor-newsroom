@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:45:20Z",
+ "updated": "2026-12-15T12:00:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,17 @@
   }
  },
  "items": [
+  {
+   "id": "f54df432fcfa0874",
+   "company": "Definium Therapeutics (formerly MindMed)",
+   "title": "Definium Therapeutics to Present at the 45th Annual J.P. Morgan Healthcare Conference",
+   "summary": "",
+   "link": "https://ir.definiumtx.com/news-events/press-releases/detail/262/definium-therapeutics-to-present-at-the-45th-annual-j-p-morgan-healthcare-conference",
+   "published": "2026-12-15T12:00:00Z",
+   "outlet": "",
+   "method": "newsroom rss",
+   "first_seen": "2026-12-15T12:00:26Z"
+  },
   {
    "id": "c0746d80886eb65b",
    "company": "TG Therapeutics",
@@ -17560,6 +17571,17 @@
    "first_seen": null
   },
   {
+   "id": "29367ffee1c3d1e9",
+   "company": "Definium Therapeutics (formerly MindMed)",
+   "title": "Definium Therapeutics Announces New Employee Inducement Grants",
+   "summary": "",
+   "link": "https://ir.definiumtx.com/news-events/press-releases/detail/253/definium-therapeutics-announces-new-employee-inducement-grants",
+   "published": "2026-10-13T20:01:00Z",
+   "outlet": "",
+   "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
    "id": "7bb3beedf9d876a7",
    "company": "Seaport Therapeutics",
    "title": "Population Pharmacokinetic Modeling of Oral GlyphAllo in Healthy Volunteers Strengthens Evidence for Lymphatic Absorption of Glyph Prodrugs",
@@ -19922,17 +19944,6 @@
    "published": "2026-09-28T21:02:33Z",
    "outlet": "Boston Scientific",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "29367ffee1c3d1e9",
-   "company": "Definium Therapeutics (formerly MindMed)",
-   "title": "Definium Therapeutics Announces New Employee Inducement Grants",
-   "summary": "",
-   "link": "https://ir.definiumtx.com/news-events/press-releases/detail/252/definium-therapeutics-announces-new-employee-inducement-grants",
-   "published": "2026-09-28T20:01:00Z",
-   "outlet": "",
-   "method": "newsroom rss",
    "first_seen": null
   },
   {
@@ -26737,7 +26748,7 @@
    "id": "fd905aafe0988269",
    "company": "Supernus",
    "title": "Supernus, Indivior merger to create broader neuroscience portfolio - FirstWord Pharma",
-   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord Pharma",
+   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85SEVZLTJ1b2FOQ1JkcFBMaXlvenJTRHFyTkRNenA1ZmJhUWctc2diQ2lCYXZOSmJRZGxLakZkSFhEMDBfeGR0WW9fSWNjVFlsM3Bz?oc=5",
    "published": "2026-08-03T07:00:00Z",
    "outlet": "FirstWord Pharma",
@@ -32993,6 +33004,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -33001,17 +33023,6 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
