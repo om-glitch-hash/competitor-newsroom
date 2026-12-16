@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:15:18Z",
+ "updated": "2026-12-16T21:30:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "9899c75343f5b22a",
+   "company": "Xenon Pharmaceuticals",
+   "title": "The Surprise Reason Xenon Pharmaceuticals Just Catapulted 25% - Investor's Business Daily",
+   "summary": "The Surprise Reason Xenon Pharmaceuticals Just Catapulted 25% Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRkNGdVpxd3FlZHp2WVBiVmM4b3V0SWF5aU5YejJYZlpuLURVMkFtSXFNNzV3QTVCay0zVHQ4OU9lMnNWS1RubmwxR3BkS3hkOENZUG5LQnNTNHU4WjJpb214bERpb3psRnNLUVhuaVg4Rnp2bWMyTkNXUUVUTWtYaHlFN1AtNUxCdVFiaEU3ai1NbmItYkE?oc=5",
+   "published": "2026-12-16T21:14:00Z",
+   "outlet": "Investor's Business Daily",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T21:30:21Z"
+  },
+  {
    "id": "e8ac2f8643b7eed2",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Reports Positive Phase 3 Depression Trial Results - grafa.com",
@@ -1846,7 +1857,7 @@
    "title": "XENE Stock Heads For Best Day In Over 9 Months – Azetukalner Shows Statistically Significant Reduction In Depression Symptoms In Phase 3 Trial - Stocktwits",
    "summary": "XENE Stock Heads For Best Day In Over 9 Months – Azetukalner Shows Statistically Significant Reduction In Depression Symptoms In Phase 3 Trial Stocktwits",
    "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNeTVhaGZieVVzSTFPNzNxcGN3ZmFFYmlTMHA3b3hxT3J1OExlZ2FMdy1nRUR4MGtVaC1ZcXZvaDVhVUZLMEhmeEJRZVU3alBLTUdMUzZ5YUg4cURCOHMyV29sYUF4NjhvcXFDbHlISVdsVGpsY2lsa2VQUHZCRVBHaVJ0WDluZ3RZOVZYR05tLTlZWG1LcWxiZWdBWm91Rjg5QzBzLTRubU9yTUgzRnlxeGZVT1BfWFVrVWRNNVcyT3NJQWltVndGUlhFcGlIUzhqbjQ2SmRpR182cThGZkNSVkVmWjZZTV82bWs2ak5nZTZWS29Wb1pNZ2Y4OEowLXZwZjFzRGFyTkx1MWYzR2ZjZENTNFJIOVNvWmVQVGNzZFlaa0IzbDM0WklYaTI?oc=5",
-   "published": "2026-12-16T15:11:23Z",
+   "published": "2026-12-16T15:07:00Z",
    "outlet": "Stocktwits",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T15:30:25Z"
@@ -2213,17 +2224,6 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T17:39:20Z"
-  },
-  {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-16T08:42:13Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "ac4b66a2ada042ba",
@@ -2829,6 +2829,17 @@
    "outlet": "Pulse 2.0",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T02:45:17Z"
+  },
+  {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-14T01:53:23Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "4cab59a1af158b40",
@@ -6131,17 +6142,6 @@
    "first_seen": "2026-12-04T14:12:52Z"
   },
   {
-   "id": "74bdd3b3d4bad10c",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal - AllSci",
-   "summary": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal AllSci",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYUZyeGl4ZkNiWHdBMHVjbVBwX3FMSFJlRmdNUFNyZEdDUHRFZzZuSEpnQzJNbjhNTHNGMm4weVlvaTR2MVBRdzBpYzhqNl9vcTdYVTZqRTBrRGlMTVFZMmdQd0lMVnVPVHNQTDBUZ3dNQnlaNkNBZkdtQW5wOEpZNWF6bThESDg0RzUyaHBFQTQ?oc=5",
-   "published": "2026-12-04T11:52:11Z",
-   "outlet": "AllSci",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-04T16:31:27Z"
-  },
-  {
    "id": "46bf8a48aaf8d7f0",
    "company": "Xenon Pharmaceuticals",
    "title": "0001193125-26-424428 | 4 - Xenon Pharmaceuticals Inc.",
@@ -6173,6 +6173,17 @@
    "outlet": "Inderes",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T09:36:07Z"
+  },
+  {
+   "id": "74bdd3b3d4bad10c",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal - AllSci",
+   "summary": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal AllSci",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYUZyeGl4ZkNiWHdBMHVjbVBwX3FMSFJlRmdNUFNyZEdDUHRFZzZuSEpnQzJNbjhNTHNGMm4weVlvaTR2MVBRdzBpYzhqNl9vcTdYVTZqRTBrRGlMTVFZMmdQd0lMVnVPVHNQTDBUZ3dNQnlaNkNBZkdtQW5wOEpZNWF6bThESDg0RzUyaHBFQTQ?oc=5",
+   "published": "2026-12-04T08:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-04T16:31:27Z"
   },
   {
    "id": "2cb41771e3bf3193",
@@ -6567,6 +6578,17 @@
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYnVqRzVVWVNZMmg0TnJXNjZZOXFIS251Sm9VU0oxLWVBMG95VnZUc0xvOVVNVlExelJ5QWlUQ0gwTTc3Um9TYzdwcG96UEdvV0VWQk5NXzlXZk1xWmxGaDJsekVfWHZuZ3ZKeE1halJCbEFJdkpxS0V5QW8xS181YVRrWk1BSHFZb1dFbWNXa2dQQnlBQTNEQ2ZYRUtPMVFDemtiZUlSd3hRQkFtRkpEQmRrS1o2NTZuNUp0UzY2eEpTaGJMSTVGbV9jSWtLMk5YVXo2RENTdVhDa2RjU0RfU3o4NzJnVDVRejI4?oc=5",
    "published": "2026-12-03T08:00:00Z",
    "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "53332634217d492d",
+   "company": "Insightec",
+   "title": "Insightec - 2026 Funding Rounds & List of Investors - Tracxn",
+   "summary": "Insightec - 2026 Funding Rounds & List of Investors Tracxn",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWk2M1ViaTB5bnJlWkVfcWhubWhRMTBwSVNJX0Vqd0Raemkyc0VwNld0VnNBaHpUY3ZzLXQwY1JqXzRhZGhjUG5mekZTSDlEYlA1NmlUZTVXZVFKQ0twcXJlclYzN2x6cVVOWlVaUGlnbXlBdDZSSVNvZlY5blJ0Y1V5dWUyckNNLTJoc01OeWdvdkpuZjQ4cGkwZ1NzSzFVUmJEWk5JbEIxQkRK?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "outlet": "Tracxn",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -9748,17 +9770,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-23T01:52:08Z"
-  },
-  {
-   "id": "53332634217d492d",
-   "company": "Insightec",
-   "title": "Insightec - 2026 Funding Rounds & List of Investors - Tracxn",
-   "summary": "Insightec - 2026 Funding Rounds & List of Investors Tracxn",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWk2M1ViaTB5bnJlWkVfcWhubWhRMTBwSVNJX0Vqd0Raemkyc0VwNld0VnNBaHpUY3ZzLXQwY1JqXzRhZGhjUG5mekZTSDlEYlA1NmlUZTVXZVFKQ0twcXJlclYzN2x6cVVOWlVaUGlnbXlBdDZSSVNvZlY5blJ0Y1V5dWUyckNNLTJoc01OeWdvdkpuZjQ4cGkwZ1NzSzFVUmJEWk5JbEIxQkRK?oc=5",
-   "published": "2026-11-21T08:00:00Z",
-   "outlet": "Tracxn",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "49b78e4172d18374",
@@ -17380,6 +17391,17 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeS14S2VIenJfZjNOeUJVUks3Wi1jYW5ZZEpFNWJIU2ZrMnFKQXRlRHJzY3J4bWg5Q3VlSzhQemlUVXFyTFZUNWJCZmFTWjVnR2ZTWFB0Qmt2a19CUy0wc1BJRExJeGNLSy15N1VNdFpYaTFpVUd3S0pLVlA3Smg3LUxxT2hFeV92S1ZvbC1DZVV4ZUc2VU1yYkFiTmNCWFFXX3JGRjhQM1c3RXFMWUVxOVpMb1AtZW8?oc=5",
    "published": "2026-10-26T07:00:00Z",
    "outlet": "The Pharma Letter",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "aa8606ed36a9f1dc",
+   "company": "XellSmart",
+   "title": "Arrowhead’s shot under the skin cut spinal fluid tau by 73% - Longevity.Technology",
+   "summary": "Arrowhead’s shot under the skin cut spinal fluid tau by 73% Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOczVqWktKb2x5VmJHdEl2VTJxM0xNTV9OSkdDUVdRaXJvbHNZWnN0cm1qYnR3a2ZXYXpjdTBUTDRHR1hrUFJmWjA1dFNLZzdaWjg3bkNudGJ2TFhtWUZpTlR2c1h4ZnBhZWhqNWQ4Q3VuVGhrdTRtMk81WHlWUGRYRzNaeFQ3RS01ZzJFRWtDM2hIMHFMbms4?oc=5",
+   "published": "2026-10-26T07:00:00Z",
+   "outlet": "Longevity.Technology",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -31533,7 +31555,7 @@
    "id": "7424c64481ec2808",
    "company": "Newron Pharmaceuticals",
    "title": "Newron charts course forward for stalled schizophrenia drug - pharmaphorum",
-   "summary": "Newron charts course forward for stalled schizophrenia drug pharmaphorum",
+   "summary": "Newron charts course forward for stalled schizophrenia drug Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGI4dHZHSVg5OFhDZWpsaGhaeTVfNjJPTEd6S1BqeENlMHJXOHZPWkR1bWY1bENNaVB1WmVMc2ctVDhBVmxqMVlPWkpxRENTTVM0ZVdGZDkzUUlfYnVPUFJiWW9nRU5Xb29wekozN2dpTzBHYy1BN0Q1S05ZOWJyQzBNT19ORmZ4QnJnX2h3?oc=5",
    "published": "2026-07-03T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -35130,7 +35152,7 @@
    "id": "fcfe88e2cca4b407",
    "company": "Biogen",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
