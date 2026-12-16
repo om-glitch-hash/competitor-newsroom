@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:15:21Z",
+ "updated": "2026-12-16T14:30:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "042b05b112df461e",
+   "company": "Xenon Pharmaceuticals",
+   "title": "XENE: Xenon Pharmaceuticals Inc. filed SEC Form 8-K: Regulation FD Disclosure, Financial Statements and Exhibits - Quantisnow",
+   "summary": "XENE: Xenon Pharmaceuticals Inc. filed SEC Form 8-K: Regulation FD Disclosure, Financial Statements and Exhibits Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVDN4aVR2NENIa2l0cE04TTQ1clRvVmdXMjlQZTZRbkNteEVMUlFDa2hIM0gxMEF5TjFrRkFFMjlhQjVzY0FYZVJCTXNPSlJYY0tEbG5ROXlyanp1SnFjLUtTV20wMVZqUW9YRjV5cXluOFhVczg1bHRET1ZlTDFJbHQtZUpFRmE3akFBLTRsajlYYVpUREFGM2dlWmNzLTFZbWZBOUQ2X214WGVE?oc=5",
+   "published": "2026-12-16T14:24:38Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T14:30:23Z"
+  },
+  {
    "id": "15a765ace54f3b26",
    "company": "Xenon Pharmaceuticals",
    "title": "The Surprise Reason This Biotech Just Skyrocketed 26% - Investor's Business Daily",
@@ -1696,6 +1707,28 @@
    "outlet": "Fierce Pharma",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T14:15:21Z"
+  },
+  {
+   "id": "1e4835b8975c90a3",
+   "company": "Incannex Healthcare",
+   "title": "Incannex Healthcare Inc. Reports Clinical Progress and Outlines Priorities for 2027 - Nasdaq",
+   "summary": "Incannex Healthcare Inc. Reports Clinical Progress and Outlines Priorities for 2027 Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMURIZ3lRVW1taU5idGlVMy1UYWhiaDJkTWdnb2Q1emh4S2d0eE50T0VuelFnM0xOVEpHem1aY0N3QXlCRGhPVThDU2lkVmhmbHprRlE2N0gyNlpDVlFGYXRBYXI4MWY1M1haV3NNMWRkTUlKdXZsam80a1J1NUU4TWxaR29hWW9fX29BbFFTWldvZjZCWVg0UUczNEVqNE1qMXJ0Nzc0OG84b0hMRDRv?oc=5",
+   "published": "2026-12-16T13:50:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T14:30:23Z"
+  },
+  {
+   "id": "67e033ad6a2c22df",
+   "company": "Alkermes",
+   "title": "Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 Study of Alixorexton in Patients With Idiopathic Hypersomnia - Nasdaq",
+   "summary": "Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 Study of Alixorexton in Patients With Idiopathic Hypersomnia Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQWIzQzZSZEdJeHROMW5Ba292QVVnd2NzcWpUbjN4V3k5WEZoWS1xTXI2RUJqbGJoc0dqV1AzYzdPLWtjV0h6VHZyc0gtT280T18teU50NUwtd195dXdUSU40NDVzMUVpOUp0MDBVcVRfYlF5OWNlWXBaU2pmNG9UcjY1cGp4bUZfN0F2ZVdsTlpQNVcyZnpMY3lzM2xKcXpxNGQ3ajIzbjdiUlRVTUdSakJjSklsTDZDNEltdS13?oc=5",
+   "published": "2026-12-16T13:40:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T14:30:23Z"
   },
   {
    "id": "e8ac2f8643b7eed2",
@@ -11746,6 +11779,17 @@
    "title": "Seaport Therapeutics, Inc. Common Stock down 4.30% on Monday - Global Banking & Finance Review",
    "summary": "Seaport Therapeutics, Inc. Common Stock down 4.30% on Monday Global Banking & Finance Review",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeURPNmlObXZTWk0zaXdQdXo5Y1c2VDRnMzhNQnZXYi0tQl9qbjFKV3NHNWlmOFRoUTdrdXYxMTVHRTE1Zzk5TENJLVBmMGVNeUI2UlZhdWkyWnVJZU5PbDZNTWtCbXZmTk11S3ZpZXQ5MjdhdFdNY0JYd05XSkdPUHlCdGNJa2F2cXR1MURHVTJrZWp4dU5hSjByd3MyQUxBTGc?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "Global Banking & Finance Review",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "20f2d80ad388e032",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals falls 3.01% in Monday's session - Global Banking & Finance Review",
+   "summary": "Xenon Pharmaceuticals falls 3.01% in Monday's session Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaEEycjBOeXJ3eUFsUGQtdmhrdE5iUk5aa3VCTmVnQU95bi1HMHduMkxWdXZTTXVmZjExOWtLQS1DTU1aVGZhdTRBOXdVaVRlWmFvN2NlWDZpSFl4THJqNzlOcjBsNFZ0OHoxOU5scHlETzNmRS1HbzlncVpQNG1NWFA5Wkk0XzB5RE40QQ?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "Global Banking & Finance Review",
    "method": "news search (newsroom not indexed)",
@@ -40410,7 +40454,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
