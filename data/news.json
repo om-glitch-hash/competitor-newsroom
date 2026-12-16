@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:46:37Z",
+ "updated": "2026-12-16T03:00:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2501,17 +2501,6 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
-   "id": "148c0f7f9f6274c1",
-   "company": "Xenon Pharmaceuticals",
-   "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
-   "summary": "XENE - Xenon Pharmaceuticals Inc Dilution Finviz",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmUWQ2RGZnalFpV3dDck44US1VWU95SVVxTlNGOFlxZ3dlWXVqcmItRGdMYkItdDFXZ1ViRGFYVk43NWJGUXRpT05TNWJVbmVxZTBVNVhVWXpCcXBaTHFN?oc=5",
-   "published": "2026-12-11T14:00:05Z",
-   "outlet": "Finviz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-12T08:45:16Z"
-  },
-  {
    "id": "ef52ebd80a0d02d6",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda raises guards against Bausch’s unsolicited $423M bid - BioSpace",
@@ -2521,6 +2510,17 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T14:00:33Z"
+  },
+  {
+   "id": "148c0f7f9f6274c1",
+   "company": "Xenon Pharmaceuticals",
+   "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
+   "summary": "XENE - Xenon Pharmaceuticals Inc Dilution Finviz",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tcHVKdkJVRDJtdU9ONEhBbEN1SU1feGcwREtmRUg1QmNBSjJhaWpWcGJFYXlBNy1kX21wVkRKME5jV3hlNnNBTnh5a3dPOTd1SnAyeTMxUklPTm9CLVhpRDJOYXE1dw?oc=5",
+   "published": "2026-12-11T13:29:05Z",
+   "outlet": "Finviz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-12T08:45:16Z"
   },
   {
    "id": "f3b0e80fa3f4abee",
@@ -5889,17 +5889,6 @@
    "first_seen": "2026-12-03T12:33:16Z"
   },
   {
-   "id": "90ea06f57d5acf1d",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma raises $125M to fund depression, anxiety drug trials - Dealroom",
-   "summary": "Helus Pharma raises $125M to fund depression, anxiety drug trials Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWRzdjh0cGZ6UFpLdmxGVm0wNGhTWVJqUWdpV05iZFVFdS0wWkFUQkM1dHhqSFN4WFdjSnNvYVU3LW9KV0xMWjR1NXJrS2FNb29hWEJydkpJTEFNTnNKTnhxZ0RRVUtzbmkyVXd0OXY2YzlkVmZ5blY1YzRDazNvZzdfdVA4Z3hiYzBrVkJjUmttYzUwRThMcWZWNEVCQQ?oc=5",
-   "published": "2026-12-03T01:23:27Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "f10e4c8580d4acf9",
    "company": "Novartis",
    "title": "Commercial Portfolio Manager - Novartis",
@@ -5964,6 +5953,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
+   "id": "90ea06f57d5acf1d",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma raises $125M to fund depression, anxiety drug trials - Dealroom",
+   "summary": "Helus Pharma raises $125M to fund depression, anxiety drug trials Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWRzdjh0cGZ6UFpLdmxGVm0wNGhTWVJqUWdpV05iZFVFdS0wWkFUQkM1dHhqSFN4WFdjSnNvYVU3LW9KV0xMWjR1NXJrS2FNb29hWEJydkpJTEFNTnNKTnhxZ0RRVUtzbmkyVXd0OXY2YzlkVmZ5blY1YzRDazNvZzdfdVA4Z3hiYzBrVkJjUmttYzUwRThMcWZWNEVCQQ?oc=5",
+   "published": "2026-12-02T21:41:08Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "e479908fa8cdfa09",
@@ -27298,7 +27298,7 @@
    "id": "fd905aafe0988269",
    "company": "Supernus",
    "title": "Supernus, Indivior merger to create broader neuroscience portfolio - FirstWord Pharma",
-   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord Pharma",
+   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85SEVZLTJ1b2FOQ1JkcFBMaXlvenJTRHFyTkRNenA1ZmJhUWctc2diQ2lCYXZOSmJRZGxLakZkSFhEMDBfeGR0WW9fSWNjVFlsM3Bz?oc=5",
    "published": "2026-08-03T07:00:00Z",
    "outlet": "FirstWord Pharma",
