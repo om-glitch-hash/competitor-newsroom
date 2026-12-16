@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:39:20Z",
+ "updated": "2026-12-16T17:45:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1850,6 +1850,17 @@
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T14:30:23Z"
+  },
+  {
+   "id": "3fe138559cb76726",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon’s phase 3 win for depression drug soothes analysts’ safety concerns after enrollment pause - Fierce Biotech",
+   "summary": "Xenon’s phase 3 win for depression drug soothes analysts’ safety concerns after enrollment pause Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMjRhTXNSQjNXV1AwSFEyby1XdlVrYmhFS1ZOeVRCZnRicTNFOG0zOGx6QXZua053WGtWbkVqQnV5N21OUTZQWENCaUxCY2ZTZlBkOFh6N3hTU2lvRFZMTTVzU0V1NFBJbjA3NE1zbXVFWl9xa1dlQ0E4X3FZUXU0clhRYlpmUk1WNlpMaE5aRUxNamNVVFpKTnFmTndJaG5peFBLZ0pkNnc?oc=5",
+   "published": "2026-12-16T14:20:09Z",
+   "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T17:45:27Z"
   },
   {
    "id": "15a765ace54f3b26",
@@ -6043,17 +6054,6 @@
    "first_seen": "2026-12-04T14:12:52Z"
   },
   {
-   "id": "74bdd3b3d4bad10c",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal - AllSci",
-   "summary": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal AllSci",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYUZyeGl4ZkNiWHdBMHVjbVBwX3FMSFJlRmdNUFNyZEdDUHRFZzZuSEpnQzJNbjhNTHNGMm4weVlvaTR2MVBRdzBpYzhqNl9vcTdYVTZqRTBrRGlMTVFZMmdQd0lMVnVPVHNQTDBUZ3dNQnlaNkNBZkdtQW5wOEpZNWF6bThESDg0RzUyaHBFQTQ?oc=5",
-   "published": "2026-12-04T11:52:11Z",
-   "outlet": "AllSci",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-04T16:31:27Z"
-  },
-  {
    "id": "46bf8a48aaf8d7f0",
    "company": "Xenon Pharmaceuticals",
    "title": "0001193125-26-424428 | 4 - Xenon Pharmaceuticals Inc.",
@@ -6085,6 +6085,17 @@
    "outlet": "Inderes",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T09:36:07Z"
+  },
+  {
+   "id": "74bdd3b3d4bad10c",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal - AllSci",
+   "summary": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal AllSci",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYUZyeGl4ZkNiWHdBMHVjbVBwX3FMSFJlRmdNUFNyZEdDUHRFZzZuSEpnQzJNbjhNTHNGMm4weVlvaTR2MVBRdzBpYzhqNl9vcTdYVTZqRTBrRGlMTVFZMmdQd0lMVnVPVHNQTDBUZ3dNQnlaNkNBZkdtQW5wOEpZNWF6bThESDg0RzUyaHBFQTQ?oc=5",
+   "published": "2026-12-04T08:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-04T16:31:27Z"
   },
   {
    "id": "2cb41771e3bf3193",
