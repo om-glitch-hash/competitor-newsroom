@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:00:27Z",
+ "updated": "2026-12-16T19:15:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2204,6 +2204,17 @@
    "first_seen": "2026-12-16T17:39:20Z"
   },
   {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-16T08:42:13Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
+  },
+  {
    "id": "ac4b66a2ada042ba",
    "company": "Supernus",
    "title": "Kahn Swick & Foti probes Supernus sale to Indivior for fair value - scanx.trade",
@@ -2807,17 +2818,6 @@
    "outlet": "Pulse 2.0",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T02:45:17Z"
-  },
-  {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-14T01:53:23Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "4cab59a1af158b40",
@@ -4877,17 +4877,6 @@
    "first_seen": null
   },
   {
-   "id": "c56ea6fc3b7c76be",
-   "company": "Neurocrine Biosciences",
-   "title": "Neurocrine Biosciences to Host R&D Day on December 15 - PR Newswire",
-   "summary": "Neurocrine Biosciences to Host R&D Day on December 15 PR Newswire",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ3JtUFVWSTdFZE9CcHBrazB0OVozb193VnNUWHlVZ29fQWJLLWFpQTNBSHJXX0NiaTIzbHZ6Vm1CV25fbDhsaTR0RjJZVDNOUS1IcVMwU0xJd3RwaU9FSXZmamdZVTVZMjY1R1hZbjktSkYtd0FwRExJSV9ldmhuODc4QUxQdHotN0c4SHpLZjRFeURsY1RfQS1YYzkwaHlfRVV2U0ltWWF4d21n?oc=5",
-   "published": "2026-12-08T21:01:00Z",
-   "outlet": "PR Newswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T18:00:29Z"
-  },
-  {
    "id": "cba35eb19e8a5e0b",
    "company": "NeuroOne Medical Technologies",
    "title": "NeuroOne® to Host Fourth Quarter and Fiscal Year 2026 Financial Results Conference Call on Thursday, December 17, 2026 at 8:30 a.m. Eastern Time - TMCnet",
@@ -5073,6 +5062,17 @@
    "outlet": "Business Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T21:15:20Z"
+  },
+  {
+   "id": "c56ea6fc3b7c76be",
+   "company": "Neurocrine Biosciences",
+   "title": "Neurocrine Biosciences to Host R&D Day on December 15 - PR Newswire",
+   "summary": "Neurocrine Biosciences to Host R&D Day on December 15 PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ3JtUFVWSTdFZE9CcHBrazB0OVozb193VnNUWHlVZ29fQWJLLWFpQTNBSHJXX0NiaTIzbHZ6Vm1CV25fbDhsaTR0RjJZVDNOUS1IcVMwU0xJd3RwaU9FSXZmamdZVTVZMjY1R1hZbjktSkYtd0FwRExJSV9ldmhuODc4QUxQdHotN0c4SHpLZjRFeURsY1RfQS1YYzkwaHlfRVV2U0ltWWF4d21n?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "outlet": "PR Newswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T18:00:29Z"
   },
   {
    "id": "008413d5378ef256",
@@ -6120,17 +6120,6 @@
    "first_seen": "2026-12-04T14:12:52Z"
   },
   {
-   "id": "74bdd3b3d4bad10c",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal - AllSci",
-   "summary": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal AllSci",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYUZyeGl4ZkNiWHdBMHVjbVBwX3FMSFJlRmdNUFNyZEdDUHRFZzZuSEpnQzJNbjhNTHNGMm4weVlvaTR2MVBRdzBpYzhqNl9vcTdYVTZqRTBrRGlMTVFZMmdQd0lMVnVPVHNQTDBUZ3dNQnlaNkNBZkdtQW5wOEpZNWF6bThESDg0RzUyaHBFQTQ?oc=5",
-   "published": "2026-12-04T11:52:11Z",
-   "outlet": "AllSci",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-04T16:31:27Z"
-  },
-  {
    "id": "46bf8a48aaf8d7f0",
    "company": "Xenon Pharmaceuticals",
    "title": "0001193125-26-424428 | 4 - Xenon Pharmaceuticals Inc.",
@@ -6162,6 +6151,17 @@
    "outlet": "Inderes",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T09:36:07Z"
+  },
+  {
+   "id": "74bdd3b3d4bad10c",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal - AllSci",
+   "summary": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal AllSci",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYUZyeGl4ZkNiWHdBMHVjbVBwX3FMSFJlRmdNUFNyZEdDUHRFZzZuSEpnQzJNbjhNTHNGMm4weVlvaTR2MVBRdzBpYzhqNl9vcTdYVTZqRTBrRGlMTVFZMmdQd0lMVnVPVHNQTDBUZ3dNQnlaNkNBZkdtQW5wOEpZNWF6bThESDg0RzUyaHBFQTQ?oc=5",
+   "published": "2026-12-04T08:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-04T16:31:27Z"
   },
   {
    "id": "2cb41771e3bf3193",
@@ -10982,17 +10982,6 @@
    "first_seen": null
   },
   {
-   "id": "c7578aa26ebde7ce",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals Narrows Q3 2026 Loss, Beating Estimates - AlphaStreet",
-   "summary": "NRx Pharmaceuticals Narrows Q3 2026 Loss, Beating Estimates AlphaStreet",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVEzM1BKWW9rWHoyNnduSmFNWGE4Q1lrbVk5YXRsWnFJZ1pEeUVOemFRUjdseXhycXRzWVc2b0lRWHBfUXpZZE83X3dkbFc4MmFLSGhaeUNaeHowdHRCMmdTVEdBZVljT25KcFBEU3hlRDlFMGJ5RnFlb0FIS0JIR0pRSlg3VnBWbzQ4Ukg0Tk5GUdIBlwFBVV95cUxQbzRwS2Y3RUhUUmlyUmthUTR6ZDQwb2FZWFZyLUlFb1R6dGhIV0RCcmlvdmM1cTl3RVU4cVNhc2s5SHBmVEhkNWFZSm5vUENFVkN2OW5oTWNNTW1LdV9BV2N6dkd5NHJBdGEwbEVmUU9sa2p6WFoxZ3kzZHcwd2I1cXBpQi04TVdNV3VjenhZaGQ5ZWxPeTFJ?oc=5",
-   "published": "2026-11-17T21:40:21Z",
-   "outlet": "AlphaStreet",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "df6d46dad65f9e63",
    "company": "Novartis",
    "title": "Neuroscience - Novartis",
@@ -11154,6 +11143,17 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdUo5VDhYLXFndjhNZzdmTmJOeDRqdnlQWVNCNDg5YXljREdUOUw5Z1RfXzJ6eFBpbGM1WnZ0TTFQM0w0VV9jY3g4LUlVbW5DeFZDR2kweGtGQnc1R2lXVjJoY2k2RC1XZlFIcVZDdG9BTnFHNEVUcGtXOG5fLVJYRUR6SjRGT09OVzZSLThIZi1lWVZxUDVsazBSRkFHNTlHOC1XeDREZERZY24wNHIzS19GUWlFV0F3cG95ZlNDRmtwZDQtNnNB?oc=5",
    "published": "2026-11-17T09:46:44Z",
    "outlet": "ad-hoc-news.de",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "c7578aa26ebde7ce",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals Narrows Q3 2026 Loss, Beating Estimates - AlphaStreet",
+   "summary": "NRx Pharmaceuticals Narrows Q3 2026 Loss, Beating Estimates AlphaStreet",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVEzM1BKWW9rWHoyNnduSmFNWGE4Q1lrbVk5YXRsWnFJZ1pEeUVOemFRUjdseXhycXRzWVc2b0lRWHBfUXpZZE83X3dkbFc4MmFLSGhaeUNaeHowdHRCMmdTVEdBZVljT25KcFBEU3hlRDlFMGJ5RnFlb0FIS0JIR0pRSlg3VnBWbzQ4Ukg0Tk5GUdIBkgFBVV95cUxQMVEzM1BKWW9rWHoyNnduSmFNWGE4Q1lrbVk5YXRsWnFJZ1pEeUVOemFRUjdseXhycXRzWVc2b0lRWHBfUXpZZE83X3dkbFc4MmFLSGhaeUNaeHowdHRCMmdTVEdBZVljT25KcFBEU3hlRDlFMGJ5RnFlb0FIS0JIR0pRSlg3VnBWbzQ4Ukg0Tk5GUQ?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "AlphaStreet",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -40905,7 +40905,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
