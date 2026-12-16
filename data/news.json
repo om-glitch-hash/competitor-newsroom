@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:15:22Z",
+ "updated": "2026-12-16T22:30:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "946ad81211bec223",
+   "company": "Alkermes",
+   "title": "Alkermes soars as orexin drug scores Phase II win in third sleep disorder - FirstWord Pharma",
+   "summary": "Alkermes soars as orexin drug scores Phase II win in third sleep disorder FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9paEVQNVRDQ0plVUpwb0cxRDBZUTllUU5BUy1SM3BTemFLcmhNY1pLQzNMUE5yTm9YRWE0a1J3OFVlU0x2WkxkRFlhSnFKLS1CUU40?oc=5",
+   "published": "2026-12-16T22:17:04Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T22:30:23Z"
+  },
+  {
    "id": "9899c75343f5b22a",
    "company": "Xenon Pharmaceuticals",
    "title": "The Surprise Reason Xenon Pharmaceuticals Just Catapulted 25% - Investor's Business Daily",
@@ -1674,6 +1685,17 @@
    "outlet": "Investor's Business Daily",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T21:30:21Z"
+  },
+  {
+   "id": "9b94b0dca7e0d6cd",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals (XENE) earnings date, results and history - Quantisnow",
+   "summary": "Xenon Pharmaceuticals (XENE) earnings date, results and history Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qVFZnM1huOVg2RXJsWnllVFNUc1dqd09KZDZvZEVTdkE1NmFXSU1vXzY4cDdYaWVoU3RScWJyMlc4SFFOaE92MWtPNlNHWHFoUUE?oc=5",
+   "published": "2026-12-16T19:41:08Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T22:30:23Z"
   },
   {
    "id": "e8ac2f8643b7eed2",
@@ -6593,6 +6615,17 @@
    "first_seen": null
   },
   {
+   "id": "53332634217d492d",
+   "company": "Insightec",
+   "title": "Insightec - 2026 Funding Rounds & List of Investors - Tracxn",
+   "summary": "Insightec - 2026 Funding Rounds & List of Investors Tracxn",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWk2M1ViaTB5bnJlWkVfcWhubWhRMTBwSVNJX0Vqd0Raemkyc0VwNld0VnNBaHpUY3ZzLXQwY1JqXzRhZGhjUG5mekZTSDlEYlA1NmlUZTVXZVFKQ0twcXJlclYzN2x6cVVOWlVaUGlnbXlBdDZSSVNvZlY5blJ0Y1V5dWUyckNNLTJoc01OeWdvdkpuZjQ4cGkwZ1NzSzFVUmJEWk5JbEIxQkRK?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "outlet": "Tracxn",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "eb7052828f2bd277",
    "company": "Filament Health",
    "title": "FILAMENT HEALTH ANNOUNCES CLOSING OF WARRANT EXERCISE, NOTE CONVERSION AND CONCURRENT PRIVATE PLACEMENT OF COMMON SHARES - PR Newswire Canada",
@@ -9770,17 +9803,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-23T01:52:08Z"
-  },
-  {
-   "id": "53332634217d492d",
-   "company": "Insightec",
-   "title": "Insightec - 2026 Funding Rounds & List of Investors - Tracxn",
-   "summary": "Insightec - 2026 Funding Rounds & List of Investors Tracxn",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWk2M1ViaTB5bnJlWkVfcWhubWhRMTBwSVNJX0Vqd0Raemkyc0VwNld0VnNBaHpUY3ZzLXQwY1JqXzRhZGhjUG5mekZTSDlEYlA1NmlUZTVXZVFKQ0twcXJlclYzN2x6cVVOWlVaUGlnbXlBdDZSSVNvZlY5blJ0Y1V5dWUyckNNLTJoc01OeWdvdkpuZjQ4cGkwZ1NzSzFVUmJEWk5JbEIxQkRK?oc=5",
-   "published": "2026-11-21T08:00:00Z",
-   "outlet": "Tracxn",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "49b78e4172d18374",
@@ -35163,7 +35185,7 @@
    "id": "fcfe88e2cca4b407",
    "company": "Biogen",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -40993,7 +41015,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
