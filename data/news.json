@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:00:27Z",
+ "updated": "2026-12-16T02:01:00Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5889,17 +5889,6 @@
    "first_seen": "2026-12-03T12:33:16Z"
   },
   {
-   "id": "90ea06f57d5acf1d",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma raises $125M to fund depression, anxiety drug trials - Dealroom",
-   "summary": "Helus Pharma raises $125M to fund depression, anxiety drug trials Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWRzdjh0cGZ6UFpLdmxGVm0wNGhTWVJqUWdpV05iZFVFdS0wWkFUQkM1dHhqSFN4WFdjSnNvYVU3LW9KV0xMWjR1NXJrS2FNb29hWEJydkpJTEFNTnNKTnhxZ0RRVUtzbmkyVXd0OXY2YzlkVmZ5blY1YzRDazNvZzdfdVA4Z3hiYzBrVkJjUmttYzUwRThMcWZWNEVCQQ?oc=5",
-   "published": "2026-12-03T01:23:27Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "f10e4c8580d4acf9",
    "company": "Novartis",
    "title": "Commercial Portfolio Manager - Novartis",
@@ -5964,6 +5953,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
+   "id": "90ea06f57d5acf1d",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma raises $125M to fund depression, anxiety drug trials - Dealroom",
+   "summary": "Helus Pharma raises $125M to fund depression, anxiety drug trials Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWRzdjh0cGZ6UFpLdmxGVm0wNGhTWVJqUWdpV05iZFVFdS0wWkFUQkM1dHhqSFN4WFdjSnNvYVU3LW9KV0xMWjR1NXJrS2FNb29hWEJydkpJTEFNTnNKTnhxZ0RRVUtzbmkyVXd0OXY2YzlkVmZ5blY1YzRDazNvZzdfdVA4Z3hiYzBrVkJjUmttYzUwRThMcWZWNEVCQQ?oc=5",
+   "published": "2026-12-02T21:41:08Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "e479908fa8cdfa09",
@@ -7825,6 +7825,17 @@
    "first_seen": null
   },
   {
+   "id": "112e1a9d3186f69d",
+   "company": "Lundbeck",
+   "title": "Lundbeck faces steep US price cut on top-selling drug Rexulti - medwatch.com",
+   "summary": "Lundbeck faces steep US price cut on top-selling drug Rexulti medwatch.com",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vN2FxdnJWTjZ0NkhEZ3kxSlpMOFdFNmF1a1FCbElVQ2ZJMXRxeGdqUmRTNVplQW1TOFhvRk55X2V2cGtyTktnZ0Z1NGd2cEFYWnZwWnZXQkZWQmtUN0ZUUEZXN05sVnZLR2YtcE4wQQ?oc=5",
+   "published": "2026-11-25T14:46:17Z",
+   "outlet": "medwatch.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T15:33:50Z"
+  },
+  {
    "id": "96493517b751d15d",
    "company": "Vanda Pharmaceuticals",
    "title": "FDA Trade Secrets Issue Remains Open After Vanda Ruling - Legis1",
@@ -8010,17 +8021,6 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
-  },
-  {
-   "id": "112e1a9d3186f69d",
-   "company": "Lundbeck",
-   "title": "Lundbeck faces steep US price cut on top-selling drug Rexulti - medwatch.com",
-   "summary": "Lundbeck faces steep US price cut on top-selling drug Rexulti medwatch.com",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vN2FxdnJWTjZ0NkhEZ3kxSlpMOFdFNmF1a1FCbElVQ2ZJMXRxeGdqUmRTNVplQW1TOFhvRk55X2V2cGtyTktnZ0Z1NGd2cEFYWnZwWnZXQkZWQmtUN0ZUUEZXN05sVnZLR2YtcE4wQQ?oc=5",
-   "published": "2026-11-25T08:00:00Z",
-   "outlet": "medwatch.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T15:33:50Z"
   },
   {
    "id": "dfc39c80a27582f4",
@@ -10245,17 +10245,6 @@
    "first_seen": null
   },
   {
-   "id": "c7578aa26ebde7ce",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals Narrows Q3 2026 Loss, Beating Estimates - AlphaStreet",
-   "summary": "NRx Pharmaceuticals Narrows Q3 2026 Loss, Beating Estimates AlphaStreet",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVEzM1BKWW9rWHoyNnduSmFNWGE4Q1lrbVk5YXRsWnFJZ1pEeUVOemFRUjdseXhycXRzWVc2b0lRWHBfUXpZZE83X3dkbFc4MmFLSGhaeUNaeHowdHRCMmdTVEdBZVljT25KcFBEU3hlRDlFMGJ5RnFlb0FIS0JIR0pRSlg3VnBWbzQ4Ukg0Tk5GUdIBlwFBVV95cUxQbzRwS2Y3RUhUUmlyUmthUTR6ZDQwb2FZWFZyLUlFb1R6dGhIV0RCcmlvdmM1cTl3RVU4cVNhc2s5SHBmVEhkNWFZSm5vUENFVkN2OW5oTWNNTW1LdV9BV2N6dkd5NHJBdGEwbEVmUU9sa2p6WFoxZ3kzZHcwd2I1cXBpQi04TVdNV3VjenhZaGQ5ZWxPeTFJ?oc=5",
-   "published": "2026-11-17T21:40:21Z",
-   "outlet": "AlphaStreet",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "df6d46dad65f9e63",
    "company": "Novartis",
    "title": "Neuroscience - Novartis",
@@ -10417,6 +10406,17 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdUo5VDhYLXFndjhNZzdmTmJOeDRqdnlQWVNCNDg5YXljREdUOUw5Z1RfXzJ6eFBpbGM1WnZ0TTFQM0w0VV9jY3g4LUlVbW5DeFZDR2kweGtGQnc1R2lXVjJoY2k2RC1XZlFIcVZDdG9BTnFHNEVUcGtXOG5fLVJYRUR6SjRGT09OVzZSLThIZi1lWVZxUDVsazBSRkFHNTlHOC1XeDREZERZY24wNHIzS19GUWlFV0F3cG95ZlNDRmtwZDQtNnNB?oc=5",
    "published": "2026-11-17T09:46:44Z",
    "outlet": "ad-hoc-news.de",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "c7578aa26ebde7ce",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals Narrows Q3 2026 Loss, Beating Estimates - AlphaStreet",
+   "summary": "NRx Pharmaceuticals Narrows Q3 2026 Loss, Beating Estimates AlphaStreet",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVEzM1BKWW9rWHoyNnduSmFNWGE4Q1lrbVk5YXRsWnFJZ1pEeUVOemFRUjdseXhycXRzWVc2b0lRWHBfUXpZZE83X3dkbFc4MmFLSGhaeUNaeHowdHRCMmdTVEdBZVljT25KcFBEU3hlRDlFMGJ5RnFlb0FIS0JIR0pRSlg3VnBWbzQ4Ukg0Tk5GUdIBlwFBVV95cUxQbzRwS2Y3RUhUUmlyUmthUTR6ZDQwb2FZWFZyLUlFb1R6dGhIV0RCcmlvdmM1cTl3RVU4cVNhc2s5SHBmVEhkNWFZSm5vUENFVkN2OW5oTWNNTW1LdV9BV2N6dkd5NHJBdGEwbEVmUU9sa2p6WFoxZ3kzZHcwd2I1cXBpQi04TVdNV3VjenhZaGQ5ZWxPeTFJ?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "AlphaStreet",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -27298,7 +27298,7 @@
    "id": "fd905aafe0988269",
    "company": "Supernus",
    "title": "Supernus, Indivior merger to create broader neuroscience portfolio - FirstWord Pharma",
-   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord Pharma",
+   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85SEVZLTJ1b2FOQ1JkcFBMaXlvenJTRHFyTkRNenA1ZmJhUWctc2diQ2lCYXZOSmJRZGxLakZkSFhEMDBfeGR0WW9fSWNjVFlsM3Bz?oc=5",
    "published": "2026-08-03T07:00:00Z",
    "outlet": "FirstWord Pharma",
@@ -30470,6 +30470,17 @@
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTmhtQ1dJVVZYSlkzaXUwNDVCYW00UUthSmFUbE5Dd2JnZlIxR09lZXcwTXJENWV1UzhxeE9vMkp2VXJOX1Z2U2xUSjV4cUszbmIzV0NwN0pHclVlZm9OcEpIcm9YWXE4RmVCZ0lWM2lYc3Vjdm5hMXJxSkU3TGk3b1JEeHBjczhtbXFETnNlRS1QdUJhSTRfSE1KeC1HMHdPLUFFbDcxdERuREZUemdfcXVnRFhuVFdBTVFUMVp0ODJ5TThhOFdxSDh3?oc=5",
    "published": "2026-07-07T07:00:00Z",
    "outlet": "The Clinical Trial Vanguard",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "9df0626adabb9d0e",
+   "company": "Regeneron",
+   "title": "FDA accepts cemdisiran for review to treat generalized myasthenia gravis - Healio",
+   "summary": "FDA accepts cemdisiran for review to treat generalized myasthenia gravis Healio",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSUYxbjZtNlVLZC1YU1hlc0VQT0ZKQ1NjdWVxNHVpREc3R0hiUENETWFFSWFlenN3eUt4SVVpWDBXTjVsU0syWXBFczhXaVNlQkhoTVF0ZDZlNFlVQk1JUTdHZEVlNnB1WW83Z2RadGpheTMxQUptcUZsT3UxVXE0Q3BfVnFmb00yX3EtOThJaU16UDl0NHEtazQyOFVkNlA2aVNGY3otSEE1a0NBRDRiV1paenBlVVhOZElR?oc=5",
+   "published": "2026-07-07T07:00:00Z",
+   "outlet": "Healio",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
