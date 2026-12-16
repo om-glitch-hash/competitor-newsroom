@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:42:26Z",
+ "updated": "2026-12-16T21:45:18Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2226,6 +2226,17 @@
    "first_seen": "2026-12-16T17:39:20Z"
   },
   {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-16T08:42:13Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
+  },
+  {
    "id": "ac4b66a2ada042ba",
    "company": "Supernus",
    "title": "Kahn Swick & Foti probes Supernus sale to Indivior for fair value - scanx.trade",
@@ -2840,17 +2851,6 @@
    "outlet": "Pulse 2.0",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T02:45:17Z"
-  },
-  {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-14T01:53:23Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "4cab59a1af158b40",
@@ -6593,17 +6593,6 @@
    "first_seen": null
   },
   {
-   "id": "53332634217d492d",
-   "company": "Insightec",
-   "title": "Insightec - 2026 Funding Rounds & List of Investors - Tracxn",
-   "summary": "Insightec - 2026 Funding Rounds & List of Investors Tracxn",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWk2M1ViaTB5bnJlWkVfcWhubWhRMTBwSVNJX0Vqd0Raemkyc0VwNld0VnNBaHpUY3ZzLXQwY1JqXzRhZGhjUG5mekZTSDlEYlA1NmlUZTVXZVFKQ0twcXJlclYzN2x6cVVOWlVaUGlnbXlBdDZSSVNvZlY5blJ0Y1V5dWUyckNNLTJoc01OeWdvdkpuZjQ4cGkwZ1NzSzFVUmJEWk5JbEIxQkRK?oc=5",
-   "published": "2026-12-03T08:00:00Z",
-   "outlet": "Tracxn",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "eb7052828f2bd277",
    "company": "Filament Health",
    "title": "FILAMENT HEALTH ANNOUNCES CLOSING OF WARRANT EXERCISE, NOTE CONVERSION AND CONCURRENT PRIVATE PLACEMENT OF COMMON SHARES - PR Newswire Canada",
@@ -9781,6 +9770,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-23T01:52:08Z"
+  },
+  {
+   "id": "53332634217d492d",
+   "company": "Insightec",
+   "title": "Insightec - 2026 Funding Rounds & List of Investors - Tracxn",
+   "summary": "Insightec - 2026 Funding Rounds & List of Investors Tracxn",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWk2M1ViaTB5bnJlWkVfcWhubWhRMTBwSVNJX0Vqd0Raemkyc0VwNld0VnNBaHpUY3ZzLXQwY1JqXzRhZGhjUG5mekZTSDlEYlA1NmlUZTVXZVFKQ0twcXJlclYzN2x6cVVOWlVaUGlnbXlBdDZSSVNvZlY5blJ0Y1V5dWUyckNNLTJoc01OeWdvdkpuZjQ4cGkwZ1NzSzFVUmJEWk5JbEIxQkRK?oc=5",
+   "published": "2026-11-21T08:00:00Z",
+   "outlet": "Tracxn",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "49b78e4172d18374",
@@ -35163,7 +35163,7 @@
    "id": "fcfe88e2cca4b407",
    "company": "Biogen",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
