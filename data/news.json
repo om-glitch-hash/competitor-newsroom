@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:00:27Z",
+ "updated": "2026-12-16T08:15:24Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -7902,17 +7902,6 @@
    "first_seen": "2026-11-25T15:33:50Z"
   },
   {
-   "id": "dfc39c80a27582f4",
-   "company": "Lundbeck",
-   "title": "Lundbeck faces steep US price cut on top-selling drug Rexulti - MedWatch",
-   "summary": "Lundbeck faces steep US price cut on top-selling drug Rexulti MedWatch",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vN2FxdnJWTjZ0NkhEZ3kxSlpMOFdFNmF1a1FCbElVQ2ZJMXRxeGdqUmRTNVplQW1TOFhvRk55X2V2cGtyTktnZ0Z1NGd2cEFYWnZwWnZXQkZWQmtUN0ZUUEZXN05sVnZLR2YtcE4wQQ?oc=5",
-   "published": "2026-11-25T14:46:17Z",
-   "outlet": "MedWatch",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T16:46:38Z"
-  },
-  {
    "id": "96493517b751d15d",
    "company": "Vanda Pharmaceuticals",
    "title": "FDA Trade Secrets Issue Remains Open After Vanda Ruling - Legis1",
@@ -8098,6 +8087,17 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
+  },
+  {
+   "id": "dfc39c80a27582f4",
+   "company": "Lundbeck",
+   "title": "Lundbeck faces steep US price cut on top-selling drug Rexulti - MedWatch",
+   "summary": "Lundbeck faces steep US price cut on top-selling drug Rexulti MedWatch",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vN2FxdnJWTjZ0NkhEZ3kxSlpMOFdFNmF1a1FCbElVQ2ZJMXRxeGdqUmRTNVplQW1TOFhvRk55X2V2cGtyTktnZ0Z1NGd2cEFYWnZwWnZXQkZWQmtUN0ZUUEZXN05sVnZLR2YtcE4wQQ?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "MedWatch",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T16:46:38Z"
   },
   {
    "id": "9fc858fbfbf0168e",
@@ -10648,6 +10648,17 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNzJEMkNMOUtsMjhCdE51c1hIZ2FIaHFwSTdQajd4V2hhOTVvVFdSVzRvTWVWbFFqSDQzaVY5V1o1X3hhZVRhNzdCOGlYZXF4RUlfSlVWM1pZVnZEN1lVeXFUSVdHUGl1ekNIeVhkNW4wTG45QUR6Sy1sc2VqbFpzREMxajkxVDVxNmhpcUxkVzBoNkpaVVpLXzNlRQ?oc=5",
    "published": "2026-11-17T08:00:00Z",
    "outlet": "Patient Care Online",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "2b7e906a2e9a7b66",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics, Inc. Common Stock down 4.97% on Tuesday - Global Banking & Finance Review",
+   "summary": "Seaport Therapeutics, Inc. Common Stock down 4.97% on Tuesday Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTW5uT0FZLTQ1amtCcXpIQWdsWWdpcHlfRUdnaGpxMGtPazk0dzRRNXpsLXZLNFRLMUFGUV9adkdYN0s3SXhkM0NTVVJwa1Y2OUJVQWxnNHZHSWZRSkMtbUprbmhURzVubUlaVGdZTnlRTFJPN293REJ6MGdKZDUwNUUzeDNYM2NSTHZaZEZNUnM1SjhIckRPTzZQS1pGTFNabFE?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "Global Banking & Finance Review",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -27419,7 +27430,7 @@
    "id": "fd905aafe0988269",
    "company": "Supernus",
    "title": "Supernus, Indivior merger to create broader neuroscience portfolio - FirstWord Pharma",
-   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord Pharma",
+   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85SEVZLTJ1b2FOQ1JkcFBMaXlvenJTRHFyTkRNenA1ZmJhUWctc2diQ2lCYXZOSmJRZGxLakZkSFhEMDBfeGR0WW9fSWNjVFlsM3Bz?oc=5",
    "published": "2026-08-03T07:00:00Z",
    "outlet": "FirstWord Pharma",
