@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:00:25Z",
+ "updated": "2026-12-16T04:15:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2160,6 +2160,17 @@
    "first_seen": "2026-12-09T16:30:27Z"
   },
   {
+   "id": "4cab59a1af158b40",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals Athens Open 2026 Overview - WTA Tennis",
+   "summary": "Vanda Pharmaceuticals Athens Open 2026 Overview WTA Tennis",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDVDI1TWNGVU9QcVdSVTZxTU9EcG9zaHNfVTZIZWRiYjFTampzSTkzQmppaE5MVUcwbnpxLVA4dFNycnZMeWVtNzdvdXNPc2I3R2VmUWc0b0c0VWt6TXR3d1RFc2U?oc=5",
+   "published": "2026-12-14T01:46:54Z",
+   "outlet": "WTA Tennis",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "673dc89fb9c9c33c",
    "company": "Xenon Pharmaceuticals",
    "title": "Trading the Move, Not the Narrative: (XENE) Edition - Stock Traders Daily",
@@ -2169,17 +2180,6 @@
    "outlet": "Stock Traders Daily",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T07:00:34Z"
-  },
-  {
-   "id": "4cab59a1af158b40",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals Athens Open 2026 Overview - WTA Tennis",
-   "summary": "Vanda Pharmaceuticals Athens Open 2026 Overview WTA Tennis",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDVDI1TWNGVU9QcVdSVTZxTU9EcG9zaHNfVTZIZWRiYjFTampzSTkzQmppaE5MVUcwbnpxLVA4dFNycnZMeWVtNzdvdXNPc2I3R2VmUWc0b0c0VWt6TXR3d1RFc2U?oc=5",
-   "published": "2026-12-13T18:08:55Z",
-   "outlet": "WTA Tennis",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "27fbb2484ffecc42",
@@ -2512,17 +2512,6 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
-   "id": "148c0f7f9f6274c1",
-   "company": "Xenon Pharmaceuticals",
-   "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
-   "summary": "XENE - Xenon Pharmaceuticals Inc Dilution Finviz",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmUWQ2RGZnalFpV3dDck44US1VWU95SVVxTlNGOFlxZ3dlWXVqcmItRGdMYkItdDFXZ1ViRGFYVk43NWJGUXRpT05TNWJVbmVxZTBVNVhVWXpCcXBaTHFN?oc=5",
-   "published": "2026-12-11T14:00:05Z",
-   "outlet": "Finviz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-12T08:45:16Z"
-  },
-  {
    "id": "ef52ebd80a0d02d6",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda raises guards against Bausch’s unsolicited $423M bid - BioSpace",
@@ -2532,6 +2521,17 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T14:00:33Z"
+  },
+  {
+   "id": "148c0f7f9f6274c1",
+   "company": "Xenon Pharmaceuticals",
+   "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
+   "summary": "XENE - Xenon Pharmaceuticals Inc Dilution Finviz",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tcHVKdkJVRDJtdU9ONEhBbEN1SU1feGcwREtmRUg1QmNBSjJhaWpWcGJFYXlBNy1kX21wVkRKME5jV3hlNnNBTnh5a3dPOTd1SnAyeTMxUklPTm9CLVhpRDJOYXE1dw?oc=5",
+   "published": "2026-12-11T13:29:05Z",
+   "outlet": "Finviz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-12T08:45:16Z"
   },
   {
    "id": "f3b0e80fa3f4abee",
@@ -7836,17 +7836,6 @@
    "first_seen": null
   },
   {
-   "id": "112e1a9d3186f69d",
-   "company": "Lundbeck",
-   "title": "Lundbeck faces steep US price cut on top-selling drug Rexulti - medwatch.com",
-   "summary": "Lundbeck faces steep US price cut on top-selling drug Rexulti medwatch.com",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vN2FxdnJWTjZ0NkhEZ3kxSlpMOFdFNmF1a1FCbElVQ2ZJMXRxeGdqUmRTNVplQW1TOFhvRk55X2V2cGtyTktnZ0Z1NGd2cEFYWnZwWnZXQkZWQmtUN0ZUUEZXN05sVnZLR2YtcE4wQQ?oc=5",
-   "published": "2026-11-25T14:46:17Z",
-   "outlet": "medwatch.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T15:33:50Z"
-  },
-  {
    "id": "96493517b751d15d",
    "company": "Vanda Pharmaceuticals",
    "title": "FDA Trade Secrets Issue Remains Open After Vanda Ruling - Legis1",
@@ -8032,6 +8021,17 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
+  },
+  {
+   "id": "112e1a9d3186f69d",
+   "company": "Lundbeck",
+   "title": "Lundbeck faces steep US price cut on top-selling drug Rexulti - medwatch.com",
+   "summary": "Lundbeck faces steep US price cut on top-selling drug Rexulti medwatch.com",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vN2FxdnJWTjZ0NkhEZ3kxSlpMOFdFNmF1a1FCbElVQ2ZJMXRxeGdqUmRTNVplQW1TOFhvRk55X2V2cGtyTktnZ0Z1NGd2cEFYWnZwWnZXQkZWQmtUN0ZUUEZXN05sVnZLR2YtcE4wQQ?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "medwatch.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T15:33:50Z"
   },
   {
    "id": "dfc39c80a27582f4",
@@ -10256,6 +10256,17 @@
    "first_seen": null
   },
   {
+   "id": "c7578aa26ebde7ce",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals Narrows Q3 2026 Loss, Beating Estimates - AlphaStreet",
+   "summary": "NRx Pharmaceuticals Narrows Q3 2026 Loss, Beating Estimates AlphaStreet",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVEzM1BKWW9rWHoyNnduSmFNWGE4Q1lrbVk5YXRsWnFJZ1pEeUVOemFRUjdseXhycXRzWVc2b0lRWHBfUXpZZE83X3dkbFc4MmFLSGhaeUNaeHowdHRCMmdTVEdBZVljT25KcFBEU3hlRDlFMGJ5RnFlb0FIS0JIR0pRSlg3VnBWbzQ4Ukg0Tk5GUdIBlwFBVV95cUxQbzRwS2Y3RUhUUmlyUmthUTR6ZDQwb2FZWFZyLUlFb1R6dGhIV0RCcmlvdmM1cTl3RVU4cVNhc2s5SHBmVEhkNWFZSm5vUENFVkN2OW5oTWNNTW1LdV9BV2N6dkd5NHJBdGEwbEVmUU9sa2p6WFoxZ3kzZHcwd2I1cXBpQi04TVdNV3VjenhZaGQ5ZWxPeTFJ?oc=5",
+   "published": "2026-11-17T21:40:21Z",
+   "outlet": "AlphaStreet",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "df6d46dad65f9e63",
    "company": "Novartis",
    "title": "Neuroscience - Novartis",
@@ -10417,17 +10428,6 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdUo5VDhYLXFndjhNZzdmTmJOeDRqdnlQWVNCNDg5YXljREdUOUw5Z1RfXzJ6eFBpbGM1WnZ0TTFQM0w0VV9jY3g4LUlVbW5DeFZDR2kweGtGQnc1R2lXVjJoY2k2RC1XZlFIcVZDdG9BTnFHNEVUcGtXOG5fLVJYRUR6SjRGT09OVzZSLThIZi1lWVZxUDVsazBSRkFHNTlHOC1XeDREZERZY24wNHIzS19GUWlFV0F3cG95ZlNDRmtwZDQtNnNB?oc=5",
    "published": "2026-11-17T09:46:44Z",
    "outlet": "ad-hoc-news.de",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "c7578aa26ebde7ce",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals Narrows Q3 2026 Loss, Beating Estimates - AlphaStreet",
-   "summary": "NRx Pharmaceuticals Narrows Q3 2026 Loss, Beating Estimates AlphaStreet",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMVEzM1BKWW9rWHoyNnduSmFNWGE4Q1lrbVk5YXRsWnFJZ1pEeUVOemFRUjdseXhycXRzWVc2b0lRWHBfUXpZZE83X3dkbFc4MmFLSGhaeUNaeHowdHRCMmdTVEdBZVljT25KcFBEU3hlRDlFMGJ5RnFlb0FIS0JIR0pRSlg3VnBWbzQ4Ukg0Tk5GUdIBlwFBVV95cUxQbzRwS2Y3RUhUUmlyUmthUTR6ZDQwb2FZWFZyLUlFb1R6dGhIV0RCcmlvdmM1cTl3RVU4cVNhc2s5SHBmVEhkNWFZSm5vUENFVkN2OW5oTWNNTW1LdV9BV2N6dkd5NHJBdGEwbEVmUU9sa2p6WFoxZ3kzZHcwd2I1cXBpQi04TVdNV3VjenhZaGQ5ZWxPeTFJ?oc=5",
-   "published": "2026-11-17T08:00:00Z",
-   "outlet": "AlphaStreet",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -17303,6 +17303,17 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMXZtMUlYb1FxQ2RpbHBZbm1keXZURnk0LXZtNDFVNEJVZEtiR2F3b0p5akFxZzdwbnlZVGtEaUJ4VnFVY0xwN1doR3c1ekh6UFFIUXk2OF9HajZ5SFJibEk0RnYzdllpNWJiNU9iT1lfMmc3RFpKbTJSMVpobWpFVFptdUlEQ1RIMlE?oc=5",
    "published": "2026-10-20T07:00:00Z",
    "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "a868224101255dd3",
+   "company": "Rapport Therapeutics",
+   "title": "Rapport says drug it licensed from J&J clears Phase 2 bipolar mania study - Endpoints News",
+   "summary": "Rapport says drug it licensed from J&J clears Phase 2 bipolar mania study Endpoints News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSjlGNDg2ZUVRdzNncGc5VGxaRF8xdmRSUmJoc3ZaLWtfUkM1b1RaaUVXNzFnZGl1TlZweFE5MXlITEpMd25nSUpLdzRKU0tFeFRCOE5ob09hYU1yblV2X3dlczBsWHVaOGdSc3VnQ1V3NGx5YW9sSTJHeENiZjZ1YjM3S2R6LUF2LTRPaXA0VU5LSk9iOFZyNlhkOTM?oc=5",
+   "published": "2026-10-20T07:00:00Z",
+   "outlet": "Endpoints News",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -27331,7 +27342,7 @@
    "id": "fd905aafe0988269",
    "company": "Supernus",
    "title": "Supernus, Indivior merger to create broader neuroscience portfolio - FirstWord Pharma",
-   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord Pharma",
+   "summary": "Supernus, Indivior merger to create broader neuroscience portfolio FirstWord PHARMA",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85SEVZLTJ1b2FOQ1JkcFBMaXlvenJTRHFyTkRNenA1ZmJhUWctc2diQ2lCYXZOSmJRZGxLakZkSFhEMDBfeGR0WW9fSWNjVFlsM3Bz?oc=5",
    "published": "2026-08-03T07:00:00Z",
    "outlet": "FirstWord Pharma",
