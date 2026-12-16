@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:15:20Z",
+ "updated": "2026-12-16T05:30:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2545,17 +2545,6 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
-   "id": "148c0f7f9f6274c1",
-   "company": "Xenon Pharmaceuticals",
-   "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
-   "summary": "XENE - Xenon Pharmaceuticals Inc Dilution Finviz",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmUWQ2RGZnalFpV3dDck44US1VWU95SVVxTlNGOFlxZ3dlWXVqcmItRGdMYkItdDFXZ1ViRGFYVk43NWJGUXRpT05TNWJVbmVxZTBVNVhVWXpCcXBaTHFN?oc=5",
-   "published": "2026-12-11T14:00:05Z",
-   "outlet": "Finviz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-12T08:45:16Z"
-  },
-  {
    "id": "ef52ebd80a0d02d6",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda raises guards against Bausch’s unsolicited $423M bid - BioSpace",
@@ -2565,6 +2554,17 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T14:00:33Z"
+  },
+  {
+   "id": "148c0f7f9f6274c1",
+   "company": "Xenon Pharmaceuticals",
+   "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
+   "summary": "XENE - Xenon Pharmaceuticals Inc Dilution Finviz",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tcHVKdkJVRDJtdU9ONEhBbEN1SU1feGcwREtmRUg1QmNBSjJhaWpWcGJFYXlBNy1kX21wVkRKME5jV3hlNnNBTnh5a3dPOTd1SnAyeTMxUklPTm9CLVhpRDJOYXE1dw?oc=5",
+   "published": "2026-12-11T13:29:05Z",
+   "outlet": "Finviz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-12T08:45:16Z"
   },
   {
    "id": "f3b0e80fa3f4abee",
@@ -24083,6 +24083,17 @@
    "first_seen": null
   },
   {
+   "id": "66d582386d176120",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron announces completion of screening for enrollment in - GlobeNewswire",
+   "summary": "Newron announces completion of screening for enrollment in GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxNVi1HSUcwNHAxODA4d0E1NEJueUlWZk9hUEpKenJXVERNdGx4WG1JZDBVbDRaNk1GNTZhRGFHalBlYmItcjBTVVh3ZXJLS3RoZmNabGxJZTBLV3dIRXpOWEpET2FTbGZjNE5rcU9Td2I1Vlg4M1JkN3V6bXBDcHVvU1pkakNndXpsRXlMZFliWDZZZ3dBVFhaTHV4SmRlNWtrNDRpWGZpQVBLeWloUFg0LVlldEVUVTZFdGk2V0F6bklkTUh0eEp6NmZ1SkVLTVJsMWxud3Bqbzk4Y1ZMdHhYVW8xbHRHU19kU05oUVNuUEtleFMxb1UtaWJYWmVIMEdTVHBQLXJCNEhZWm9XVEVxVnlQa2hKZGg0Q2FYeU5qRFNMbW5URGlfeHpablcxeHcxellSb2VKbDlSa2NXN2w4bTBzTGw5YnF4T1B2VnFoT3VIVkIzcnJTV0Y4RXdZNG1HWlR1SUJ2LWlzVWNa?oc=5",
+   "published": "2026-09-02T07:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "855a2bd7183c8974",
    "company": "Luye Pharma",
    "title": "Luye Pharma Announces 2026 Interim Results - 绿叶制药集团",
@@ -40434,6 +40445,17 @@
    "title": "Seaport Therapeutics Announces Science Translational Medicine Peer-Reviewed Publication Featuring GlyphAlloTM (SPT-300) as the First Triglyceride-Mimetic Prodrug to Achieve Therapeutically Relevant Drug Levels in Humans - BioSpace",
    "summary": "Seaport Therapeutics Announces Science Translational Medicine Peer-Reviewed Publication Featuring GlyphAlloTM (SPT-300) as the First Triglyceride-Mimetic Prodrug to Achieve Therapeutically Relevant Drug Levels in Humans BioSpace",
    "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOclhzN2RZVHV5QlVEZjhnVDR2RlM3ODhWMmltMjVmRVY4MHVyS2ZkVUFyN2lDLWY0N3NBdmtvdHczM3cyazBSQU5JNks0UVF2Z056UElmQ2JRRDMtN3ZBS1MzRXRmNjNCTmJoUVpJTGFKRjkxWW1zcmJpWmRUN0FoQzdKS2VoNzZrdTJ2R19CWHFRRzEtZWpLZ2ZIWFpzaWZnblhNTkxDUUd1N1NBZDJkVWtFcmVVQW5ENXBNRjRaNFBYSWpvd19EUkF1R1MxcURGdFVlU3YtNmFDaVlrUFk4VFFQYm02a1gyd1Uwcm5FSG8tQVBSWnd2TW9TNS1KWGlXYkdtWWRYNUhXMFZPa2dHRXRPbVh2Z1JpeG51R1J5NWVQMzhmdXpRRVFCRzBrVktETUtScXBYRDNucWZ1U3ppaThxR0pENjF4TjhuYm1xVVhHTXZpUF9FZVpST3hzbE50OWRvcXl1RWZzRXNTS1Q0S3RrNA?oc=5",
+   "published": "2026-03-26T07:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "94f05a775b800c49",
+   "company": "Seaport Therapeutics",
+   "title": "PureTech Founded Entity Seaport Therapeutics Announces Publication in Science Translational Medicine Featuring GlyphAllo™ (SPT-300) as the First Triglyceride-Mimetic Prodrug to Achieve Therapeutically Relevant Drug Levels in Humans - BioSpace",
+   "summary": "PureTech Founded Entity Seaport Therapeutics Announces Publication in Science Translational Medicine Featuring GlyphAllo™ (SPT-300) as the First Triglyceride-Mimetic Prodrug to Achieve Therapeutically Relevant Drug Levels in Humans BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxQNkplRTlNdkhudlRhSl9yM1Zhd2RGX0pRWjVJMDNlNVdMMUlOcV91QUw1bjh1NlFhTXhLSnZqb2kxNEpEM0ljQU5nWUZ0UUdIN2ROVFRqNURybEJRTXVISGZKYlRjeDViX1A3bU5pT0dvRy00S2NidFZwSzFoalprRkwtWklXWURYNmtwQTlISWJId2N0alAyUEgzMEFFSkhnMmR1YzVQb2F0dTBrcXVsMHhnZ3ZDeWd5cHVRT1hHVXZZUlplbGMxbV9HUlNDLWxwbHpGenA0ZGpjYWgycERRaTU3RkdLV21Oc0xQMk1jbUZLcmxjbDNvUXhxX3piTEpNZUxsamRFSUJnX3ZxN0ZiaFNxZHJ4dVpiMlR4azZaV195VE1XN3RIeVRvOTBDX0JyT3J4NHYxOW55aFN1eVJXQWRER0tld3RvbS1PUzVxaXo4ZGlwQXA0MmRVa0FoUnpDa2tKZXE5cjcyVzE5bjVIQ3lpQWhTYURpZUt4SXBGeUhudw?oc=5",
    "published": "2026-03-26T07:00:00Z",
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
