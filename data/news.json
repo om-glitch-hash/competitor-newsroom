@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:15:23Z",
+ "updated": "2026-12-16T19:30:28Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1764,6 +1764,17 @@
    "first_seen": "2026-12-16T16:44:18Z"
   },
   {
+   "id": "c689710f4bfa1834",
+   "company": "Alkermes",
+   "title": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders - Investor's Business Daily",
+   "summary": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVl9odGo0ZElrX0FkelVuZmZIYnR2enBORXo2NlpjeXMyS3poMm4zbHo0bjRyZDNaeE1VVkdLUTV0eGRIamRMQmVOdmFhVDVzRXFsSGhUMW00dFhZNE1BOE1JM0xrRjZBVFdsbFNpNFZjOVA3Z1VTazNGY1BBZndIMVF4S3owZ1ExVUZ5WE5CWTR2eUtn?oc=5",
+   "published": "2026-12-16T16:06:00Z",
+   "outlet": "Investor's Business Daily",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T15:15:21Z"
+  },
+  {
    "id": "217dd609cea276e8",
    "company": "Xenon Pharmaceuticals",
    "title": "The Surprise Reason This Biotech Just Skyrocketed 27% - Investor's Business Daily",
@@ -1905,17 +1916,6 @@
    "outlet": "Investor's Business Daily",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T14:45:21Z"
-  },
-  {
-   "id": "c689710f4bfa1834",
-   "company": "Alkermes",
-   "title": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders - Investor's Business Daily",
-   "summary": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVl9odGo0ZElrX0FkelVuZmZIYnR2enBORXo2NlpjeXMyS3poMm4zbHo0bjRyZDNaeE1VVkdLUTV0eGRIamRMQmVOdmFhVDVzRXFsSGhUMW00dFhZNE1BOE1JM0xrRjZBVFdsbFNpNFZjOVA3Z1VTazNGY1BBZndIMVF4S3owZ1ExVUZ5WE5CWTR2eUtn?oc=5",
-   "published": "2026-12-16T14:29:00Z",
-   "outlet": "Investor's Business Daily",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T15:15:21Z"
   },
   {
    "id": "042b05b112df461e",
@@ -35097,7 +35097,7 @@
    "id": "fcfe88e2cca4b407",
    "company": "Biogen",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -35185,7 +35185,7 @@
    "id": "36b7e9860454741f",
    "company": "Denali Therapeutics",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -37444,6 +37444,17 @@
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObWpEaFMycm1zeGZvbE9QR1dNT2dKQ0ItWXRsNDhZRWRIUlpCa1RSZHlQdXcyTWY3c2dZU0o4ZkotcU1qcXNNVVdBUk1rRVNVcElRcldfMDZGekE4NHBxWEJ3RWkxcF9ScS1xZm5LMTItOEUweHhFR25LSmwwVmExMGE4WDVGZXlmblUzLU93M2owVHc?oc=5",
    "published": "2026-05-01T07:00:00Z",
    "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "8afbc67d5b1e9532",
+   "company": "Johnson & Johnson (incl. Intra-Cellular)",
+   "title": "How Ketamine Spawned a $1.7 Billion J&J Blockbuster Drug - Bloomberg.com",
+   "summary": "How Ketamine Spawned a $1.7 Billion J&J Blockbuster Drug Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMWNOc09LbnEtOU9STWpwMDhYM25TTHYySTBKYjZDM1dFenpsLWVoS3lkUWZiV0RYWk9GMjRZbDJBRkVnLU90Z3otdVNrXzIzZVJFV1NtZm9RZnN5VUZtQVBkbnRSRktQWXhmWTBBZG9hSEUteFk5dkJ4Y0plZHNJWjR0UjlwSk82V2c?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "Bloomberg.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -40905,7 +40916,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
