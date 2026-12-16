@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:42:34Z",
+ "updated": "2026-12-16T19:45:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1889,8 +1889,8 @@
    "company": "Alkermes",
    "title": "Alkermes Soars 14% on Positive Sleep Disorder Trial Results: “An Exciting Development” - TIKR.com",
    "summary": "Alkermes Soars 14% on Positive Sleep Disorder Trial Results: “An Exciting Development” TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdmh5ckZzXzJtN2NHVVBsTGZsQWIyeFI0Wk5TV1YwUUVvYkp5VnlvNEt5M29RMWZVcTlMRWFta2dFWURVc0VmY09lVG9QRGQ5R1VzUXhxRk0tc3UyNlE5bF8xbFdIcDJJcm03TlFuN3QySnpDdmtuZ21XeUZDWTR5WW8xSVR0ZURQSFE0bVhDLXdncUo2WmJSWndPUWMyUEMwQ3BSalJ1Um03WmlJ?oc=5",
-   "published": "2026-12-16T14:51:01Z",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZWFTZGo2NVFvZTBZZlpjV3RBWjQyWUlYMzExRVlmS3NMdXFCNlF2bDlyaElpUUoxNDhQNXh5YnA3WVpWU2RLa0xzN2ZOLWpwS2d5MTJvOXFvd3pRQXM3Qm5IR1d4YmJJeklTOU95cDlkUks2clpIX2czV082RVVDNVh6dERRc2tLUllUb0gzbnNVazhXek82WVpUVVR6dEQzUmV0Rzc3NVl0cnVnUWUxWVZBdVN1clY1dUtTX1FNUUZkUE5NTEtXb3ZjMk1BWlN0UWljX29rem1oaUpZVmZSRndXMA?oc=5",
+   "published": "2026-12-16T14:48:38Z",
    "outlet": "TIKR.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T14:53:54Z"
@@ -6120,6 +6120,17 @@
    "first_seen": "2026-12-04T14:12:52Z"
   },
   {
+   "id": "74bdd3b3d4bad10c",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal - AllSci",
+   "summary": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal AllSci",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYUZyeGl4ZkNiWHdBMHVjbVBwX3FMSFJlRmdNUFNyZEdDUHRFZzZuSEpnQzJNbjhNTHNGMm4weVlvaTR2MVBRdzBpYzhqNl9vcTdYVTZqRTBrRGlMTVFZMmdQd0lMVnVPVHNQTDBUZ3dNQnlaNkNBZkdtQW5wOEpZNWF6bThESDg0RzUyaHBFQTQ?oc=5",
+   "published": "2026-12-04T11:52:11Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-04T16:31:27Z"
+  },
+  {
    "id": "46bf8a48aaf8d7f0",
    "company": "Xenon Pharmaceuticals",
    "title": "0001193125-26-424428 | 4 - Xenon Pharmaceuticals Inc.",
@@ -6151,17 +6162,6 @@
    "outlet": "Inderes",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T09:36:07Z"
-  },
-  {
-   "id": "74bdd3b3d4bad10c",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal - AllSci",
-   "summary": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal AllSci",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYUZyeGl4ZkNiWHdBMHVjbVBwX3FMSFJlRmdNUFNyZEdDUHRFZzZuSEpnQzJNbjhNTHNGMm4weVlvaTR2MVBRdzBpYzhqNl9vcTdYVTZqRTBrRGlMTVFZMmdQd0lMVnVPVHNQTDBUZ3dNQnlaNkNBZkdtQW5wOEpZNWF6bThESDg0RzUyaHBFQTQ?oc=5",
-   "published": "2026-12-04T08:00:00Z",
-   "outlet": "AllSci",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-04T16:31:27Z"
   },
   {
    "id": "2cb41771e3bf3193",
@@ -35097,7 +35097,7 @@
    "id": "fcfe88e2cca4b407",
    "company": "Biogen",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -40916,7 +40916,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
