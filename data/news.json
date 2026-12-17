@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:30:28Z",
+ "updated": "2026-12-17T00:45:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "dbcd190840673f7b",
+   "company": "Alkermes",
+   "title": "Alkermes adds $2.4 billion in a day on a Phase 2 sleep drug with no approved rival - Quantisnow",
+   "summary": "Alkermes adds $2.4 billion in a day on a Phase 2 sleep drug with no approved rival Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdld2Uldyb0pBLWcxbGJ6WXZybm1Xb21BUlBtT3dMYkVmcmhoQlZ1Y20zaXZwcGNsZm1XRFFObUhmUllzLTcwbUZmenZGbW1wb0h5UU5SeXQ1YnE2NFpUZTM5R0JWOVh6dElsSWxDaERDXzRYTmY4Z2tYVzZwNlUzTnB0NGh1MFhTZTNpbFlTZVQtXzhUNjNSZ0RPX0M1eW0wTGg1c28zYVdIbEktWEc4a1lKMXpZMzJoRGdJZ1MxUGk0QnR4N05zdHdyU3ZJYjl2UDRoQQ?oc=5",
+   "published": "2026-12-17T00:31:00Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T00:45:19Z"
+  },
+  {
    "id": "3d2d650a3d66c4ce",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics shares fell more than 9% af... - Pluang",
@@ -1808,17 +1819,6 @@
    "first_seen": "2026-12-16T16:00:28Z"
   },
   {
-   "id": "101ec33f16dd7f6b",
-   "company": "Axsome Therapeutics",
-   "title": "Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change “Optically Negative” - TIKR.com",
-   "summary": "Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change “Optically Negative” TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTHEtZHpMTUxEMFlDTURMZ3kwTTRQbU1EcThRLVU0a0huWlFpYmwzNU80MGdJXzd0UW9oeWVXUFF5QkNiQjJ3WUJFZlkzM3ZhLTFxMFEwSjF6dlFib09jRTMxUjBuNlFoM2FPeFhEZG44Nk16NGE5amIwb3lYYzNSTG5GY2o4RWlJQjRxNkR4NDVWNWM4cmZOdlNUVWRKaVB6cW5rY05rM1MtR0MzU2NSRWw5Yw?oc=5",
-   "published": "2026-12-16T17:34:05Z",
-   "outlet": "TIKR.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T17:15:21Z"
-  },
-  {
    "id": "974921a41b6fee62",
    "company": "Alkermes",
    "title": "Alkermes pops on new data for sleep drug - BioPharma Dive",
@@ -1839,6 +1839,17 @@
    "outlet": "grafa.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T13:30:22Z"
+  },
+  {
+   "id": "101ec33f16dd7f6b",
+   "company": "Axsome Therapeutics",
+   "title": "Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change “Optically Negative” - TIKR.com",
+   "summary": "Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change “Optically Negative” TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZGpZcmdPLUd0RWd4TVRmV1pTVEI3Vm5iNUtWelV4a05TZU0xMmFDYUdhN3NacUcxUldEd25DWk10bER6RmxWamtxdGppdTJVM09YelNlNGpFbllZOTA0NGpNV2kzckxqSERpc3hfTmIzWHFnWnR2UTFFMGlPUTdJNDFmZ1RWRFV1dG1TcHVCYWdQVjUxMC1hWVFWamJtai1Qb2ZCWjNTZG5uS1hMdUF0NzVCZzQ0TDI5OUV6MkZWZUJzWC1KcEM2QmlGN09UTFVVckxkUzZVSEYycnI1X3BFZGtNNDFkOXdHUVE?oc=5",
+   "published": "2026-12-16T17:10:36Z",
+   "outlet": "TIKR.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T17:15:21Z"
   },
   {
    "id": "b460eab313a66174",
@@ -35306,7 +35317,7 @@
    "id": "fcfe88e2cca4b407",
    "company": "Biogen",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
