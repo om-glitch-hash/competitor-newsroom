@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:00:29Z",
+ "updated": "2026-12-17T13:15:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,39 @@
  },
  "items": [
   {
+   "id": "9f378f5591f5d91e",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NMTC: NeuroOne Medical Technologies Corporation filed SEC Form 8-K... - Quantisnow",
+   "summary": "NMTC: NeuroOne Medical Technologies Corporation filed SEC Form 8-K... Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdVdMSFF2dWpVdWhmQ0tpajZKdjVWSXVaQUtBUXBoWUdzNXlUSmctTjFjVUh5a0hiaDBleW12S2FyU3NNbFhkSlJLSk8tNFlYY2ZoUVctUjZUZHlWQ3JLc0VYV1BjOGhXUk5SNmJQV25YdFE2WmthM296SjRMSGZtMjJjb0I4MS1WNXYxeW5hSE9CZ1BUdE93QnJCQnNfV29ycU1mbm1pcHFpRV9MV2pHWjN4WHM?oc=5",
+   "published": "2026-12-17T13:09:31Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-30T13:53:46Z"
+  },
+  {
+   "id": "03a6198e5dbca491",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne Medical Technologies Corp Q4 Results: Loss narrows 29% YoY - scanx.trade",
+   "summary": "NeuroOne Medical Technologies Corp Q4 Results: Loss narrows 29% YoY scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbm9TQ3JvMkxaMlJqTzkwcmRqcnJiTEt3U0FGTk9nUEZ1OUZLNTl2T0taaE9tU0F0UXJISUlibHJ5U1J4cGxVMjVxUnkzc1UzVVZaYm4wSWFnWTZWZzlOeWZnWTdzaElrd0dPYnBKVHJkYjlkOXk3b284VzBqX29UdEE3RDRFUE16bWNnVDh4TUhQcHF3RGJWa1Y0VDRLczRiUFc0clFXdVRjMi1Ob1d0RXF0YXhfbGF6d09wZ2oxUQ?oc=5",
+   "published": "2026-12-17T13:07:19Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T13:15:22Z"
+  },
+  {
+   "id": "d5af0e9c4827ed58",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne’s FY26 Q4 Product Revenue Rises 38.6% YoY - StockTitan",
+   "summary": "NeuroOne’s FY26 Q4 Product Revenue Rises 38.6% YoY StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNVM3TFVTT0NZQ3M2VUhpVmxRbFZ5UF9sb2hfaTRkSnZfamktSjdIVzM1dkVJcDNZdXE0Z3NGRzktMExCeWJpQ0xySTVXNVZXNVNNRUszSDliM01jMU16aWF2Rnd1dUQxdXktc2o2dkJQR3lnVHl0MXBOdkRxS3cxYjVNVWhYQzBIQlNqRUtkaUxpQ1ZFMW5TWC1WRUliRTRpSzVTUUpzMEpqblNkQ0s2RTlCd2hDVVhBVHFnSTZWMmU?oc=5",
+   "published": "2026-12-17T13:00:00Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T13:15:22Z"
+  },
+  {
    "id": "899506aea8c1009c",
    "company": "Xenon Pharmaceuticals",
    "title": "XENE Stock Gets Wall Street Price Target Hikes After ‘Surprisingly Good’ Depression Trial Results - Stocktwits",
@@ -1718,6 +1751,17 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T12:45:29Z"
+  },
+  {
+   "id": "0552fa8e5d964d8d",
+   "company": "Aspen Neuroscience",
+   "title": "New trial registered: A Study to Evaluate the Efficacy and Safety of Sasineprocel in Participants With Parkinson's Disease",
+   "summary": "NCT08001721 · Ph 3 · Recruiting · Aspen Neuroscience · Parkinson Disease",
+   "link": "https://clinicaltrials.gov/study/NCT08001721",
+   "published": "2026-12-17T12:00:00Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-17T13:15:22Z"
   },
   {
    "id": "92e9cbe510d03dfd",
@@ -1905,6 +1949,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T00:18:18Z"
+  },
+  {
+   "id": "ac4b66a2ada042ba",
+   "company": "Supernus",
+   "title": "Kahn Swick & Foti probes Supernus sale to Indivior for fair value - scanx.trade",
+   "summary": "Kahn Swick & Foti probes Supernus sale to Indivior for fair value scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWktNMEg3THYxMTVOUTdCMkdoX1FJRW92SklFSjcxQ3A5OTdyMHI4Ukx3QW5YR21SU0NWdlBKQUQxMDRyX3RIakN6SUhKUU9QM2lZVUplaTE1Zzl3dngzWC1pY0c0VzQ2V0VzZjhMalBVZTI0VklrVmlwX3VqTnZYQ0dRc3EzYWkyMzdfWERPWjFmak9wQjZxVkMwcU04Q2xwX3M2SmZlbFdxRnd3Z3FUanl5VlgwaFgx?oc=5",
+   "published": "2026-12-16T19:03:27Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T08:00:27Z"
   },
   {
    "id": "e8ac2f8643b7eed2",
@@ -2499,17 +2554,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T16:30:27Z"
-  },
-  {
-   "id": "ac4b66a2ada042ba",
-   "company": "Supernus",
-   "title": "Kahn Swick & Foti probes Supernus sale to Indivior for fair value - scanx.trade",
-   "summary": "Kahn Swick & Foti probes Supernus sale to Indivior for fair value scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWktNMEg3THYxMTVOUTdCMkdoX1FJRW92SklFSjcxQ3A5OTdyMHI4Ukx3QW5YR21SU0NWdlBKQUQxMDRyX3RIakN6SUhKUU9QM2lZVUplaTE1Zzl3dngzWC1pY0c0VzQ2V0VzZjhMalBVZTI0VklrVmlwX3VqTnZYQ0dRc3EzYWkyMzdfWERPWjFmak9wQjZxVkMwcU04Q2xwX3M2SmZlbFdxRnd3Z3FUanl5VlgwaFgx?oc=5",
-   "published": "2026-12-16T06:22:41Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T08:00:27Z"
   },
   {
    "id": "7ddc4449045112b5",
@@ -5729,7 +5773,7 @@
    "title": "XellSmart’s RMAT Win Is the Easy Part: What XS411’s iPSC Cell Therapy Must Prove Next - The Clinical Trial Vanguard",
    "summary": "XellSmart’s RMAT Win Is the Easy Part: What XS411’s iPSC Cell Therapy Must Prove Next The Clinical Trial Vanguard",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcHNDR3RGNmxlUERCeU01NGN1MVVaYkZ3M0FkTUl2LTh4bU02OHd5UlFYMHhLUUJ6aTZrS1B2ZDl5Z055UzJlajY2Z3Q0Z3JKbU1RVWx2SkZ2ZEtDVkh4a0JhTmlaR3dBTk1jYlI0dUZRUVZDSzRtRm9SVHR5WHFPaU8tem9Kd1p6ZTlTeEJUajQ5VVZ6NU1IMGZYSGdrVlRGaXQxSVNHTFUxcFdWSktBdGpOdmVIekYxR1c0YVhub1c4Zm5fVU1TUUJLQmJXMFVKcTI2N0VzQUo1S29RdWUtNg?oc=5",
-   "published": "2026-12-07T08:00:00Z",
+   "published": "2026-12-07T08:21:43Z",
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-07T08:24:41Z"
@@ -8298,17 +8342,6 @@
    "first_seen": "2026-11-30T13:53:46Z"
   },
   {
-   "id": "9f378f5591f5d91e",
-   "company": "NeuroOne Medical Technologies",
-   "title": "NMTC: NeuroOne Medical Technologies Corporation filed SEC Form 8-K... - Quantisnow",
-   "summary": "NMTC: NeuroOne Medical Technologies Corporation filed SEC Form 8-K... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMFdndGxhUVIxSktiRkl3em1zTjFqc1R5Zm5BN0dWQlEwM0hMUDVOalNkbVNiTUFwWEJfM19Db1lsWklueWpEODdybGZMbTlBLS1JS05CcGZwUnFfblY4anRoVk5teUgwMUlacGp5REdDU1dQNG9Oek1xSjBVLVRMV2hTVG8xNHo3bXBuUm5kMjZFUWwxMVFVZjBFbVJybnBqVHNMS2l1RmRnUS0wSzJj?oc=5",
-   "published": "2026-11-30T13:31:04Z",
-   "outlet": "Quantisnow",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-30T13:53:46Z"
-  },
-  {
    "id": "8e62e6603deda2d2",
    "company": "NeuroOne Medical Technologies",
    "title": "Quarterly minimums for NeuroOne's brain electrodes begin in 2027 and are expected to rise annually. - Stock Titan",
@@ -9475,17 +9508,6 @@
    "first_seen": null
   },
   {
-   "id": "221af5c4720c3c89",
-   "company": "Supernus",
-   "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - GlobeNewswire",
-   "summary": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFlEVnlXNFhreGxnQk52bE05eWpuQjFxWlBoOVdYS0twNUtnc1Z1SkFNLUhXUHhhbE9ic2RwaUNnT1lnWGVDaWM2eTF0MWdIbjdqaFg2TVFoWmxXVzM2VzRkWlgwV2EwOUlFNW1Ya1pUNnhJVE9QSktyc1hILTFPX0ticVBYY2FoVHdsVGpYd09zUGJWTlg4cmItOEpNNnlQeFp3SzB6MTZvYW1NcGd0NHpROTh3N2l1RWQwc3FISjBpcktzSWJOWTBwTmg5cG80YXRtd0k4V3VZZjZpaWduTHVRXy1nQUx5RDdrTjRpVQ?oc=5",
-   "published": "2026-11-24T13:30:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "aafcb38295431b9b",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics says FDA accepts filing for single-infusion Briumvi start - Mugglehead Investment Magazine",
@@ -9627,6 +9649,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
+  },
+  {
+   "id": "221af5c4720c3c89",
+   "company": "Supernus",
+   "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - GlobeNewswire",
+   "summary": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFlEVnlXNFhreGxnQk52bE05eWpuQjFxWlBoOVdYS0twNUtnc1Z1SkFNLUhXUHhhbE9ic2RwaUNnT1lnWGVDaWM2eTF0MWdIbjdqaFg2TVFoWmxXVzM2VzRkWlgwV2EwOUlFNW1Ya1pUNnhJVE9QSktyc1hILTFPX0ticVBYY2FoVHdsVGpYd09zUGJWTlg4cmItOEpNNnlQeFp3SzB6MTZvYW1NcGd0NHpROTh3N2l1RWQwc3FISjBpcktzSWJOWTBwTmg5cG80YXRtd0k4V3VZZjZpaWduTHVRXy1nQUx5RDdrTjRpVQ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "e722ee85b8172589",
@@ -27608,7 +27641,7 @@
    "title": "Remepy raises $36 million Series A as it prepares AI-driven Parkinson’s treatment for Phase III - CTech",
    "summary": "Remepy raises $36 million Series A as it prepares AI-driven Parkinson’s treatment for Phase III CTech",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WWmk5eERzdmR0MWw2ZWl1dU5JeEdKWnEzWFdYVC05M1Z6aGpocHRsXzU5bnZnajV0ZVJNU0hCUWRVckx0cndqbS1aNTM2N3FOUFNkb29QM2p3TmpaM05KU3hBaTBkVG9L?oc=5",
-   "published": "2026-08-12T07:00:00Z",
+   "published": "2026-08-12T12:05:05Z",
    "outlet": "CTech",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
@@ -35468,6 +35501,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -35476,17 +35520,6 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
