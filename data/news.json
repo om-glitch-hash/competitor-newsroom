@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:00:30Z",
+ "updated": "2026-12-17T22:15:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1753,6 +1753,17 @@
    "first_seen": "2026-12-17T15:30:26Z"
   },
   {
+   "id": "214195f0817c7827",
+   "company": "Axsome Therapeutics",
+   "title": "Axsome Stock Tanks After Chief Commercial Officer Plans Exit - Nasdaq",
+   "summary": "Axsome Stock Tanks After Chief Commercial Officer Plans Exit Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMHJjVzNxaERBcExNaFZJNXkxcHUtWjVNNWhLbU10Q3ZXdHE0NEFiYjJ5VHhhV3R6OHpvby1hcFg3MHowM2ptSlRtQi1jUVYzZTVBdERiOUlBZUwzT0FxbG9oQlh4QTJwMjVFbmZqdlB0NnlZdm5OSnhZb0NWcC1fVDUwekpBVTdjU1ZhTDBGcUt4Z1F6T3Jz?oc=5",
+   "published": "2026-12-17T14:51:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T22:15:22Z"
+  },
+  {
    "id": "fc5dc0e6ab7ab56e",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon's depression pill clears Phase 3, and the tape reprices the whole neuropsychiatry board - Quantisnow",
@@ -2752,6 +2763,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T08:45:17Z"
+  },
+  {
+   "id": "bb7818a788be075c",
+   "company": "Filament Health",
+   "title": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property - TMX Newsfile",
+   "summary": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property TMX Newsfile",
+   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOUTdDckdONDRCa2J4UHlpUzJrbDlPZXRGTHB2NlduZldZRVhVRzYydzVqV29DVWlucXRFOVppME9sOFpPWmxXZ053WXR2TTMwcXFYaGwzQWQ1Yzlmdkk2Q2l6MVY2UzdqemxPQlF3SDljUHczSlZ5OWQ0R0k3MkFEUVRDT2hZcXV1dFYxTnlFd3lpNTlGVFM3Y0V3eGZYRkE4MkJ6cGROVXdJalJ1ZDg4LWpxR0ZQZHlwd29XUElwUzR2THVaakF1enVhaERFNmh2LXhpMXVEMXVFVEo1aV8yWll3OWtNM2tyZGoyVU5RZHc1X09YWUdDMUg0U3VzQmxfaUpOQmFQUXNXMzMyVDVrVmM0Q3FaUlNYT3VYNVZydy1GdDhVZHp1dTl1QW1Ja19mQ1BNazZIWTFiSzZKSjctdGg0QmRLT1RsT3ZIUnVGdTV0UmNZMm1zbGlqa2N6X3RraVc2Mkc4SGl3cTMxckt0SzRYUWg?oc=5",
+   "published": "2026-12-16T04:27:16Z",
+   "outlet": "TMX Newsfile",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "8ee210c1eeeba180",
@@ -4358,17 +4380,6 @@
    "outlet": "Billionaires.Africa",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T18:00:29Z"
-  },
-  {
-   "id": "bb7818a788be075c",
-   "company": "Filament Health",
-   "title": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property - TMX Newsfile",
-   "summary": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property TMX Newsfile",
-   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOUTdDckdONDRCa2J4UHlpUzJrbDlPZXRGTHB2NlduZldZRVhVRzYydzVqV29DVWlucXRFOVppME9sOFpPWmxXZ053WXR2TTMwcXFYaGwzQWQ1Yzlmdkk2Q2l6MVY2UzdqemxPQlF3SDljUHczSlZ5OWQ0R0k3MkFEUVRDT2hZcXV1dFYxTnlFd3lpNTlGVFM3Y0V3eGZYRkE4MkJ6cGROVXdJalJ1ZDg4LWpxR0ZQZHlwd29XUElwUzR2THVaakF1enVhaERFNmh2LXhpMXVEMXVFVEo1aV8yWll3OWtNM2tyZGoyVU5RZHc1X09YWUdDMUg0U3VzQmxfaUpOQmFQUXNXMzMyVDVrVmM0Q3FaUlNYT3VYNVZydy1GdDhVZHp1dTl1QW1Ja19mQ1BNazZIWTFiSzZKSjctdGg0QmRLT1RsT3ZIUnVGdTV0UmNZMm1zbGlqa2N6X3RraVc2Mkc4SGl3cTMxckt0SzRYUWg?oc=5",
-   "published": "2026-12-10T15:11:29Z",
-   "outlet": "TMX Newsfile",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "ded4b315f9d7f948",
