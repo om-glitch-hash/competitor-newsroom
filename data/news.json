@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:00:23Z",
+ "updated": "2026-12-17T09:15:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1685,17 +1685,6 @@
    "outlet": "GeneOnline",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T00:00:28Z"
-  },
-  {
-   "id": "4e802d0b092327b1",
-   "company": "Boston Scientific",
-   "title": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) - Neurology® Journals",
-   "summary": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) Neurology® Journals",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jYnRRR0M4Q0l6cC1TTE5lckdHSGdRaTU1eThMSExmeDFRTUN0WHVTNHBUcld3b082TWF1bWcxNEhxb2NKZjJ2TjZVclh2bDBhQndWWHI2UHZHMmV5SmJGNTJFcEdFQU5UQWRRbi1abw?oc=5",
-   "published": "2026-12-17T01:28:59Z",
-   "outlet": "Neurology® Journals",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "a14acf63860ddedb",
@@ -6945,17 +6934,6 @@
    "first_seen": "2026-12-02T22:10:57Z"
   },
   {
-   "id": "064b65acd876c497",
-   "company": "Arvinas",
-   "title": "Arvinas Appoints Alfred Sandrock, M.D., Ph.D., to its Board of Directors - Arvinas",
-   "summary": "Arvinas Appoints Alfred Sandrock, M.D., Ph.D., to its Board of Directors Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV09JbWFnRUZMMXA0YnJTenN0blhfY3FRc2pweUw3YWEzQUZLY2FEcnJXMnUzeVpIMmhRVWRXbjlSWnlDODNQcGwyZ0VMY1R0ZlEwTm1KUWMxcnBMUjZYdVdYT2ZlZmwyU3RmY1c2OHdjNGk2SW5tSHdTSURIT2YtZm9rV0FHQ0cxWHNOMi1UUTdLbHRBLXhMWHp2NTQyakhIcDF2RlJ3N3lnMWktcEhFbklyUHNvMHJDY2c?oc=5",
-   "published": "2026-12-02T21:01:28Z",
-   "outlet": "Arvinas",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-04T09:36:07Z"
-  },
-  {
    "id": "8407b65de52886e9",
    "company": "Novartis",
    "title": "Director, International Medical Affairs, Cell Therapy - Novartis",
@@ -7220,6 +7198,17 @@
    "first_seen": "2026-12-02T11:50:00Z"
   },
   {
+   "id": "4e802d0b092327b1",
+   "company": "Boston Scientific",
+   "title": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) - Neurology® Journals",
+   "summary": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) Neurology® Journals",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jYnRRR0M4Q0l6cC1TTE5lckdHSGdRaTU1eThMSExmeDFRTUN0WHVTNHBUcld3b082TWF1bWcxNEhxb2NKZjJ2TjZVclh2bDBhQndWWHI2UHZHMmV5SmJGNTJFcEdFQU5UQWRRbi1abw?oc=5",
+   "published": "2026-12-02T10:17:34Z",
+   "outlet": "Neurology® Journals",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "67d5c0d368eba95a",
    "company": "Supernus",
    "title": "0001104659-26-122736 - 3 | Supernus, Inc. - Supernus Pharmaceuticals",
@@ -7262,6 +7251,17 @@
    "outlet": "Helus Pharma",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "064b65acd876c497",
+   "company": "Arvinas",
+   "title": "Arvinas Appoints Alfred Sandrock, M.D., Ph.D., to its Board of Directors - Arvinas",
+   "summary": "Arvinas Appoints Alfred Sandrock, M.D., Ph.D., to its Board of Directors Arvinas",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV09JbWFnRUZMMXA0YnJTenN0blhfY3FRc2pweUw3YWEzQUZLY2FEcnJXMnUzeVpIMmhRVWRXbjlSWnlDODNQcGwyZ0VMY1R0ZlEwTm1KUWMxcnBMUjZYdVdYT2ZlZmwyU3RmY1c2OHdjNGk2SW5tSHdTSURIT2YtZm9rV0FHQ0cxWHNOMi1UUTdLbHRBLXhMWHp2NTQyakhIcDF2RlJ3N3lnMWktcEhFbklyUHNvMHJDY2c?oc=5",
+   "published": "2026-12-02T08:00:00Z",
+   "outlet": "Arvinas",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-04T09:36:07Z"
   },
   {
    "id": "07bec3dd0bef43b7",
@@ -7405,6 +7405,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-02T11:50:00Z"
+  },
+  {
+   "id": "fa291678eb7d6729",
+   "company": "Insightec",
+   "title": "Job opportunity: Regional Director - LATAM - Insightec",
+   "summary": "Job opportunity: Regional Director - LATAM Insightec",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNU2JLcEZYVUVRU1N1Y253VzZNc0hiNDMzZml5QkxXN3RtWHBBdzBIU09wSnpLUmVadTkxOTUySHladElnclpjcHJsa0pjU3BVcl9YbnFRaExkZkNqb0tPczRnclEzYzdtVVBlMzNGVnN6RnNETFFaMVJEZkRCUlladUdDanU?oc=5",
+   "published": "2026-12-02T03:05:14Z",
+   "outlet": "Insightec",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "fb4c537ddaadbef9",
@@ -8023,17 +8034,6 @@
    "first_seen": null
   },
   {
-   "id": "717b38b8c6f8d6a0",
-   "company": "Arvinas",
-   "title": "Arvinas to Present at Piper Sandler 38th Annual Healthcare Conference - Arvinas",
-   "summary": "Arvinas to Present at Piper Sandler 38th Annual Healthcare Conference Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbDJHaTEtbEdRUy01cTJoOW9leUQ5eVYxLWJlNHhMOFJXYjg5TWNTOThiZFB3MXpCNTdkWlNzaGRCcGV6ZTU4R2VaeFo0MV9zVUFqRGpyRTJHV001b3R6WEkzelg1aUs0bWlzczFCeU9HQzBER1VnNXEzU2hCNTU4Qi1LTkp4VDBiU0hMOGpqLWlmR3BZNmRZU09XM3ZCYU81VTBVWUtjRnRTdVB2WVZQSXl3bzZoUm55M3FCanNmVQ?oc=5",
-   "published": "2026-11-30T21:01:33Z",
-   "outlet": "Arvinas",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-01T02:54:51Z"
-  },
-  {
    "id": "c7c579406605750b",
    "company": "Eli Lilly",
    "title": "Eli Lilly pipeline offers $50B growth opportunity beyond obesity, says UBS - Proactive financial news",
@@ -8241,6 +8241,17 @@
    "outlet": "SEC.gov",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-30T09:53:43Z"
+  },
+  {
+   "id": "717b38b8c6f8d6a0",
+   "company": "Arvinas",
+   "title": "Arvinas to Present at Piper Sandler 38th Annual Healthcare Conference - Arvinas",
+   "summary": "Arvinas to Present at Piper Sandler 38th Annual Healthcare Conference Arvinas",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbDJHaTEtbEdRUy01cTJoOW9leUQ5eVYxLWJlNHhMOFJXYjg5TWNTOThiZFB3MXpCNTdkWlNzaGRCcGV6ZTU4R2VaeFo0MV9zVUFqRGpyRTJHV001b3R6WEkzelg1aUs0bWlzczFCeU9HQzBER1VnNXEzU2hCNTU4Qi1LTkp4VDBiU0hMOGpqLWlmR3BZNmRZU09XM3ZCYU81VTBVWUtjRnRTdVB2WVZQSXl3bzZoUm55M3FCanNmVQ?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "outlet": "Arvinas",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-01T02:54:51Z"
   },
   {
    "id": "fd356666a0fac0c9",
@@ -8496,17 +8507,6 @@
    "first_seen": "2026-11-27T14:27:56Z"
   },
   {
-   "id": "001bd14a3e33a0de",
-   "company": "Lundbeck",
-   "title": "Exclusive | Lundbeck, Top Antidepressant Maker, Weighs Move Into Psychedelics - WSJ",
-   "summary": "Exclusive | Lundbeck, Top Antidepressant Maker, Weighs Move Into Psychedelics WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXNIeWNiTjd5M2pqRzVLMDZvT2dZSXAxd0dkX29ld0hKX3J0bFl6S2lxMzJ4OVpseVVZYmQ3Y0Jtcy1TNVBTSHEwYnViYl9uNFFFdHh2UTNCd0VpNS1NcGxyUFZzbk9rQzJiV3RnUWdQb1JrQl9TSDVxYlZfWDlPR2ZUcWZtLWV2enc5Qk14OVJwVHVybWZORGVUeHRrZ2JwMHVYeTlRRlYzZw?oc=5",
-   "published": "2026-11-27T12:44:43Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-27T14:27:56Z"
-  },
-  {
    "id": "56120a0b53d61867",
    "company": "Amneal",
    "title": "New trial registered: A Study of CREXONT Extended-Release Capsules in Previously Untreated Participants With Parkinson's Disease",
@@ -8571,6 +8571,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-26T08:39:49Z"
+  },
+  {
+   "id": "001bd14a3e33a0de",
+   "company": "Lundbeck",
+   "title": "Exclusive | Lundbeck, Top Antidepressant Maker, Weighs Move Into Psychedelics - WSJ",
+   "summary": "Exclusive | Lundbeck, Top Antidepressant Maker, Weighs Move Into Psychedelics WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXNIeWNiTjd5M2pqRzVLMDZvT2dZSXAxd0dkX29ld0hKX3J0bFl6S2lxMzJ4OVpseVVZYmQ3Y0Jtcy1TNVBTSHEwYnViYl9uNFFFdHh2UTNCd0VpNS1NcGxyUFZzbk9rQzJiV3RnUWdQb1JrQl9TSDVxYlZfWDlPR2ZUcWZtLWV2enc5Qk14OVJwVHVybWZORGVUeHRrZ2JwMHVYeTlRRlYzZw?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-27T14:27:56Z"
   },
   {
    "id": "73f586a3f1ead737",
@@ -8743,7 +8754,7 @@
    "title": "Herantis raises €15M to fund Parkinson's Phase 2 trial - Dealroom",
    "summary": "Herantis raises €15M to fund Parkinson's Phase 2 trial Dealroom",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRms3eFlmcGNkX1RqNEpnNERjbDU4Y2ZGOTJFRWNhNG5QYlVReUZQQ0RvUUxqYmVSVlZCUXBwZzlkSEF4cUFSWjVkX0t5UFVTUEhXMDZzYnNPWTJ6WFlORVVtbTVYZDlFVWF5OXZoZFJJT3QyWnpyeVFrcVZOUlg3MFU5dlRVSlNZNkpkc2xFeVQ?oc=5",
-   "published": "2026-11-25T19:28:10Z",
+   "published": "2026-11-25T20:35:54Z",
    "outlet": "Dealroom",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T23:33:22Z"
@@ -10839,6 +10850,17 @@
    "first_seen": "2026-11-21T01:26:11Z"
   },
   {
+   "id": "763686f33dcf70ab",
+   "company": "Insightec",
+   "title": "Job opportunity: Software QA Engineer - Insightec",
+   "summary": "Job opportunity: Software QA Engineer Insightec",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPc0tvZnA4bVY1eElQYUdBc2NueGNuZ1dndjB6aGtjaDl1Q1JxSzVvbXBESlQtM3QzZzZHSmpwNVFaN2VmbUJIZDlVbk1qVDBFRzRvb0s3QnE0UXBMM3BsLVp5NVNBVE1LVXg0Nkdsa21EMTNucVZJWkZRTWlUbWE5VTdmbjhzemJkNHhV?oc=5",
+   "published": "2026-11-18T18:12:32Z",
+   "outlet": "Insightec",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "192b6c0674d4a903",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics Ranked Number 5 Fastest-Growing Company in North America on the 2026 Deloitte Technology Fast 500™ - TG Therapeutics",
@@ -11144,6 +11166,17 @@
    "published": "2026-11-18T02:47:01Z",
    "outlet": "Helus Pharma",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "88e2bd4bfc7d5373",
+   "company": "Insightec",
+   "title": "Job opportunity: Jr. Medical Science Liaison - Central - Insightec",
+   "summary": "Job opportunity: Jr. Medical Science Liaison - Central Insightec",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRTJhZXVqendBU1RobTNCN2owSUF0bHlnbDdyR3RjTktlei1KSWI4ZGJvTmpMajZkMTJEZ0w0RTVyWURzUHFNM2h6dGRqM2wwY0tveERPbGdVS0VVcFFJYXdURUlFOUVuN2c0V0MzMmhuTy1nT1VTV1lMeEpaUmdrbmxkNlQzU3FpS1lSdFViUQ?oc=5",
+   "published": "2026-11-18T02:12:47Z",
+   "outlet": "Insightec",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -15437,6 +15470,17 @@
    "first_seen": null
   },
   {
+   "id": "d1121a8306e5a401",
+   "company": "Teva",
+   "title": "Teva’s Pivot to Growth Strategy Delivers 33% Growth Across Key Innovative Brands; Raises 2026 Outlook for AUSTEDO®, AJOVY® and UZEDY®; Delivers Substantial Gross Margin Expansion - Teva Pharmaceutical Industries Ltd Investor Relations",
+   "summary": "Teva’s Pivot to Growth Strategy Delivers 33% Growth Across Key Innovative Brands; Raises 2026 Outlook for AUSTEDO®, AJOVY® and UZEDY®; Delivers Substantial Gross Margin Expansion Teva Pharmaceutical Industries Ltd Investor Relations",
+   "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNSHJWYVZ2TTdvakhPMUlFN0hrdE9SUUExQ0ROLXUxRmpDMURmZDQ0dnRMYXhuOVVDMlRTMW1qRDZ4UXVKNnpRbEk4cnhzUG5MM0o0SlJuSV8yRmhTcUdmallxLVV2cVRndWgxTGdtLWtTRkhsUEl4eVc0SUcwTE55ZXlBNEpZYjhRRlJYdXNzYV9pX3dWZktyUG9IREFBTWpsTGZEZWk4UGt1TkhVM3BsTUcxaFRYNk1pdUstamRaUFFlVUN0S194Nk5kOGl1ZkZNNFBPNU0xQzl4WjFXeFlLSzJDOFNPbkZ0N3pHY2x5X3RsR085QXpBMkdlV2kzUWxTVzQya2M5Uy10SUxIS25iRUYxTHozQWdObGJWVUlfdWFOUzRJLWY3QjVKU0U4Qm1RSk5ESExOY0s2aDZMd3VGLXA3bTRtMTN2NUdBdEY2WURfeFdVaHNDampFM0dEcVNxMFNTSG5IOXdNWEZrRTBaVXpKbGdtQjRGU0pOMjJHYw?oc=5",
+   "published": "2026-11-03T12:05:58Z",
+   "outlet": "Teva Pharmaceutical Industries Ltd Investor Relations",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "1119b4eccfcb81ec",
    "company": "Definium Therapeutics (formerly MindMed)",
    "title": "Definium Therapeutics to Participate at Upcoming Investor Conferences",
@@ -15466,17 +15510,6 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BWG1hYzhkVktXSWFMcTlmNUZYVHNVN19ySnd2d0gtVnVMd1J5VUNDc0dZbXJjZnAwVU1oLWJsbTZ6bzF2MUZheUpUYnoxNHA0VXp0bVhwczNCYmhhYndfTTZRSElaZFk0NlEzMkdraw?oc=5",
    "published": "2026-11-03T08:10:20Z",
    "outlet": "Supernus Pharmaceuticals",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "d1121a8306e5a401",
-   "company": "Teva",
-   "title": "Teva’s Pivot to Growth Strategy Delivers 33% Growth Across Key Innovative Brands; Raises 2026 Outlook for AUSTEDO®, AJOVY® and UZEDY®; Delivers Substantial Gross Margin Expansion - Teva Pharmaceutical Industries Ltd Investor Relations",
-   "summary": "Teva’s Pivot to Growth Strategy Delivers 33% Growth Across Key Innovative Brands; Raises 2026 Outlook for AUSTEDO®, AJOVY® and UZEDY®; Delivers Substantial Gross Margin Expansion Teva Pharmaceutical Industries Ltd Investor Relations",
-   "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxNSHJWYVZ2TTdvakhPMUlFN0hrdE9SUUExQ0ROLXUxRmpDMURmZDQ0dnRMYXhuOVVDMlRTMW1qRDZ4UXVKNnpRbEk4cnhzUG5MM0o0SlJuSV8yRmhTcUdmallxLVV2cVRndWgxTGdtLWtTRkhsUEl4eVc0SUcwTE55ZXlBNEpZYjhRRlJYdXNzYV9pX3dWZktyUG9IREFBTWpsTGZEZWk4UGt1TkhVM3BsTUcxaFRYNk1pdUstamRaUFFlVUN0S194Nk5kOGl1ZkZNNFBPNU0xQzl4WjFXeFlLSzJDOFNPbkZ0N3pHY2x5X3RsR085QXpBMkdlV2kzUWxTVzQya2M5Uy10SUxIS25iRUYxTHozQWdObGJWVUlfdWFOUzRJLWY3QjVKU0U4Qm1RSk5ESExOY0s2aDZMd3VGLXA3bTRtMTN2NUdBdEY2WURfeFdVaHNDampFM0dEcVNxMFNTSG5IOXdNWEZrRTBaVXpKbGdtQjRGU0pOMjJHYw?oc=5",
-   "published": "2026-11-03T08:00:00Z",
-   "outlet": "Teva Pharmaceutical Industries Ltd Investor Relations",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
@@ -20629,6 +20662,17 @@
    "first_seen": null
   },
   {
+   "id": "399d21a195307462",
+   "company": "Arvinas",
+   "title": "Arvinas Shares Novel Oculomotor and Biomarker Data from Phase 1 Clinical Trial of ARV-102 in Patients with Parkinson’s Disease - Arvinas",
+   "summary": "Arvinas Shares Novel Oculomotor and Biomarker Data from Phase 1 Clinical Trial of ARV-102 in Patients with Parkinson’s Disease Arvinas",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVnFLYy1BM3ZLY2ZFYWY5dFJaMmliWFBFZU8yWnNtYVNTWWlRSHhBYk1kZVdHOGRjQzdla1lDT2o2dTRTc0N0WFdsVno0Y3JGUHhaSXRocmI0cFRzQkxQNU52ZHp1R3VwSzdHaG5meS1DRnNnOTUtR0lYWllmRENsX1loVThlREg2cDh1Znl1c29BVG1HbDVoaHFHMkY1ZlhjTjV4UzNRblN5ZEt0bHJ1dEJBMEdWdnNE?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "Arvinas",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "1aa81824a89fc89c",
    "company": "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)",
    "title": "Parkinson's Disease Market Poised for Expansion During the Forecast Period (2026-2036) Amid JUVMO Approval and Emerging Therapeutic Innovations | DelveInsight - PR Newswire",
@@ -23948,6 +23992,17 @@
    "published": "2026-09-15T07:00:00Z",
    "outlet": "Longevity.Technology",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "4ed4c2e0176278bf",
+   "company": "Insightec",
+   "title": "Insightec Website Privacy Policy Information - Insightec",
+   "summary": "Insightec Website Privacy Policy Information Insightec",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KT3hrczNUNHlFTVljbWdPbDNjZVhnblF0RnJVcDBBejJTaDNSWUVfVGZscnJDOGI0a08yY01Xd3RHQ1M0cUlwRWpIM0t2TF9VVkJUQk16Zw?oc=5",
+   "published": "2026-09-15T07:00:00Z",
+   "outlet": "Insightec",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -32223,17 +32278,6 @@
    "first_seen": null
   },
   {
-   "id": "5cb7cbeb1357357a",
-   "company": "Insightec",
-   "title": "Data Sheet - Insightec",
-   "summary": "Data Sheet Insightec",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQejRCeHN6T3NzRWUwZlBlSnFoY2pYN0hpWVU2UmNmdklKcDhsMTZ5MGNNVXdnMXg1SUNHZzRtLXhWbzNwRGtIX0VNY0JQZXRzU2RtRTNuWm1JUzVHRDZVTVh5WDQxcmJlcjlmZWotb0xhdmpnbmdTZ0JmR1BxZF9zYnBBSXExRXdvaWF6dEotRFB0VTZ6RW8zcDRVSnN1d1hua2puRG1KdFE1TkVaTWc?oc=5",
-   "published": "2026-06-30T11:09:33Z",
-   "outlet": "Insightec",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "5a77bab2fb2eef41",
    "company": "Serina Therapeutics",
    "title": "Gannet BioChem and Serina Therapeutics Enter Development Partnership Supporting SER-252 Program - GlobeNewswire",
@@ -34577,6 +34621,17 @@
    "first_seen": null
   },
   {
+   "id": "693ecf7ed2acf56e",
+   "company": "Arvinas",
+   "title": "2026 Archives - Page 2 of 3 - Arvinas",
+   "summary": "2026 Archives - Page 2 of 3 Arvinas",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1PWGJmMmw1SzdNUmY4RVB1dnJ3azNsME9SUW5NSXlDWU5kRGFhY21sMC00d1JJVkRTNVRDYkJ6NThuU0VIWW9kVURPSUdkU3Zwd3BCcFQxX1FzQzc2eEwwRDkxRjE?oc=5",
+   "published": "2026-06-02T16:19:52Z",
+   "outlet": "Arvinas",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "bd35ada42a21c35c",
    "company": "Medtronic",
    "title": "Important Safety Information | Deep Brain Stimulation for Parkinson's Disease - Medtronic",
@@ -35028,17 +35083,6 @@
    "first_seen": null
   },
   {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T13:07:30Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -35047,6 +35091,17 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -35570,7 +35625,7 @@
    "id": "fcfe88e2cca4b407",
    "company": "Biogen",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -35658,7 +35713,7 @@
    "id": "36b7e9860454741f",
    "company": "Denali Therapeutics",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -43986,7 +44041,7 @@
    "company": "Arvinas",
    "title": "Arvinas Reports Fourth Quarter and Full Year 2025 Financial Results and Provides Corporate Update - Arvinas",
    "summary": "Arvinas Reports Fourth Quarter and Full Year 2025 Financial Results and Provides Corporate Update Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcVFyWlItOWN3c0hnUDhJQ2VPUXBBXzZNN3VMT0cyZGdDNmNxUE1YSy1CV2hlODNwZjVrZmFVZFE0eXNhTF9sdXNPWF9RVDUwWEw0cDRoSGFKZVBhSjEtenA3OFBwb3phYV85ZWlSLTlBaG9DOS1MdmpPb3lIRGkxeGlpNVR0VFlqbEstSHpVLTVSMXp4NnZEOFFsZ0diazBhT05lVjBpNmtDMG5iaHdXRk9vVWp1NWdKTFE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1adTNvMmFhb3Q3UEhVSTVDM1gxNTJodk1uWU1BS25MY2pnNFY2RmpDUWk4U2lMeURZeWtDNHdndEhlcnJRbGtwb2xIWGJ5UQ?oc=5",
    "published": "2026-02-24T08:00:00Z",
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:)",
@@ -46432,6 +46487,17 @@
    "published": "2026-01-12T08:00:00Z",
    "outlet": "Pearce IP",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "5cb7cbeb1357357a",
+   "company": "Insightec",
+   "title": "Data Sheet - Insightec",
+   "summary": "Data Sheet Insightec",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY2pYQ01RaksxOFNDV00xNG5QTzlFdm42UXVKQmt1c3Zmd05xT1I2MVB4U0haYnBXRmQtX05XcjZ6VV9FQk1GVWNQVDZOdzloZ0NCVlo1WjdIWURoamFMUVctX0dOcWxXTC0wZVZYWlE2anNyNWlOQTVhTFhBajdpazRtNkJocE5iV1JHZ19kb1c3S1RMR05KQQ?oc=5",
+   "published": "2026-01-11T22:36:36Z",
+   "outlet": "Insightec",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
