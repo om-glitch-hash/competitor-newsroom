@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:00:28Z",
+ "updated": "2026-12-17T00:15:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "1ac9877fd252cde5",
+   "company": "Axsome Therapeutics",
+   "title": "Why Axsome Therapeutics Slumped by 9% Today - Nasdaq",
+   "summary": "Why Axsome Therapeutics Slumped by 9% Today Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSRzhuRWR3UjU0OEljM283TGh4azhWeGRGVVdjdVZIOFhXSzUwZWdUUUgzM2lCcVhURUxTMVhNLXNDYTFHcmU4NWVDaEZMNmdzZDlaU3pkMG9MY1lIXzUyY18tZGdXYV95QzRxaVR3LUl0bFFSLWpWaEFJUQ?oc=5",
+   "published": "2026-12-16T23:52:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T00:15:20Z"
+  },
+  {
    "id": "a8f0e776b9b2ece8",
    "company": "Alkermes",
    "title": "Alkermes Reports Clinical Trial Data for Idiopathic Hypersomnia Drug Alixorexton - GeneOnline",
@@ -1698,6 +1709,17 @@
    "first_seen": "2026-12-16T21:30:21Z"
   },
   {
+   "id": "d1fafbb92111a06c",
+   "company": "Xenon Pharmaceuticals",
+   "title": "The Surprise Reason This Biotech Just Skyrocketed 25% - Investor's Business Daily",
+   "summary": "The Surprise Reason This Biotech Just Skyrocketed 25% Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRkNGdVpxd3FlZHp2WVBiVmM4b3V0SWF5aU5YejJYZlpuLURVMkFtSXFNNzV3QTVCay0zVHQ4OU9lMnNWS1RubmwxR3BkS3hkOENZUG5LQnNTNHU4WjJpb214bERpb3psRnNLUVhuaVg4Rnp2bWMyTkNXUUVUTWtYaHlFN1AtNUxCdVFiaEU3ai1NbmItYkE?oc=5",
+   "published": "2026-12-16T21:14:00Z",
+   "outlet": "Investor's Business Daily",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T00:15:20Z"
+  },
+  {
    "id": "9b94b0dca7e0d6cd",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Pharmaceuticals (XENE) earnings date, results and history - Quantisnow",
@@ -1718,6 +1740,17 @@
    "outlet": "grafa.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T13:45:26Z"
+  },
+  {
+   "id": "52f86816b2372adf",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals Stock Forecast — XENE ($51.50) $57 Upside Target on X-NOVA2 Phase 3 Depression Win - TradingNEWS",
+   "summary": "Xenon Pharmaceuticals Stock Forecast — XENE ($51.50) $57 Upside Target on X-NOVA2 Phase 3 Depression Win TradingNEWS",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUW5rUmNDeXFZdWN6YW1nTE1tVHBzNjZhZXBWRmVoX0FQTVFIdk5uNlFTaV9aZmh0bWw1bUx1UjBMSkxmRWpQS2xBekJjaUQ4LWQ0aEFmUWpEeVpPbUlOcUtXQm5jZ2VmZFV2MG02WFJzMGZzdnBXYUptVV9qUUxHNDc0bUx6aWFfNFV2MkdOV2ZTU0RBZWNTU081VlRFR0c2UnN1MkxsWnZBT0Q3ZXc?oc=5",
+   "published": "2026-12-16T18:01:53Z",
+   "outlet": "TradingNEWS",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T18:30:22Z"
   },
   {
    "id": "9aa6402cf9a57cc6",
@@ -1762,17 +1795,6 @@
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T16:00:28Z"
-  },
-  {
-   "id": "52f86816b2372adf",
-   "company": "Xenon Pharmaceuticals",
-   "title": "Xenon Pharmaceuticals Stock Forecast — XENE ($51.50) $57 Upside Target on X-NOVA2 Phase 3 Depression Win - TradingNEWS",
-   "summary": "Xenon Pharmaceuticals Stock Forecast — XENE ($51.50) $57 Upside Target on X-NOVA2 Phase 3 Depression Win TradingNEWS",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUW5rUmNDeXFZdWN6YW1nTE1tVHBzNjZhZXBWRmVoX0FQTVFIdk5uNlFTaV9aZmh0bWw1bUx1UjBMSkxmRWpQS2xBekJjaUQ4LWQ0aEFmUWpEeVpPbUlOcUtXQm5jZ2VmZFV2MG02WFJzMGZzdnBXYUptVV9qUUxHNDc0bUx6aWFfNFV2MkdOV2ZTU0RBZWNTU081VlRFR0c2UnN1MkxsWnZBT0Q3ZXc?oc=5",
-   "published": "2026-12-16T17:32:30Z",
-   "outlet": "TradingNEWS",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T18:30:22Z"
   },
   {
    "id": "974921a41b6fee62",
@@ -6648,17 +6670,6 @@
    "first_seen": null
   },
   {
-   "id": "53332634217d492d",
-   "company": "Insightec",
-   "title": "Insightec - 2026 Funding Rounds & List of Investors - Tracxn",
-   "summary": "Insightec - 2026 Funding Rounds & List of Investors Tracxn",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWk2M1ViaTB5bnJlWkVfcWhubWhRMTBwSVNJX0Vqd0Raemkyc0VwNld0VnNBaHpUY3ZzLXQwY1JqXzRhZGhjUG5mekZTSDlEYlA1NmlUZTVXZVFKQ0twcXJlclYzN2x6cVVOWlVaUGlnbXlBdDZSSVNvZlY5blJ0Y1V5dWUyckNNLTJoc01OeWdvdkpuZjQ4cGkwZ1NzSzFVUmJEWk5JbEIxQkRK?oc=5",
-   "published": "2026-12-03T08:00:00Z",
-   "outlet": "Tracxn",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "eb7052828f2bd277",
    "company": "Filament Health",
    "title": "FILAMENT HEALTH ANNOUNCES CLOSING OF WARRANT EXERCISE, NOTE CONVERSION AND CONCURRENT PRIVATE PLACEMENT OF COMMON SHARES - PR Newswire Canada",
@@ -9847,6 +9858,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-23T01:52:08Z"
+  },
+  {
+   "id": "53332634217d492d",
+   "company": "Insightec",
+   "title": "Insightec - 2026 Funding Rounds & List of Investors - Tracxn",
+   "summary": "Insightec - 2026 Funding Rounds & List of Investors Tracxn",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWk2M1ViaTB5bnJlWkVfcWhubWhRMTBwSVNJX0Vqd0Raemkyc0VwNld0VnNBaHpUY3ZzLXQwY1JqXzRhZGhjUG5mekZTSDlEYlA1NmlUZTVXZVFKQ0twcXJlclYzN2x6cVVOWlVaUGlnbXlBdDZSSVNvZlY5blJ0Y1V5dWUyckNNLTJoc01OeWdvdkpuZjQ4cGkwZ1NzSzFVUmJEWk5JbEIxQkRK?oc=5",
+   "published": "2026-11-21T08:00:00Z",
+   "outlet": "Tracxn",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "49b78e4172d18374",
@@ -31196,6 +31218,17 @@
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRDZuMC1HN0ZCeFVCalhMNGVlZF9CbVRvUG9abWpoOWprUkFPMi1BeHB4eG53WVJiUGFhTmVjWDcyR3E5U1h2WF9KX1JCR1dxZVFIUXBZUURLS1dZOHhTVzJfMUVMdHVLaGg1SmIycDZrdDEwNXcwZDdocWhhUm9JQmxVMHRyMU03UzNtMDUwcVpDeEIwSzNFdW44azVSbkJRdENQOWY2NG51QU9UV1V6ZGJ4clgyTFpsVjM5dmYxNjJhQzNiMFRCR2pKcGxWdWxod2RQSQ?oc=5",
    "published": "2026-07-14T07:00:00Z",
    "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "cc4fe38af582b387",
+   "company": "Boston Scientific",
+   "title": "Living with Tremors: New Advances Helping Patients Regain Control of Their Lives - Tampa Bay 28",
+   "summary": "Living with Tremors: New Advances Helping Patients Regain Control of Their Lives Tampa Bay 28",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNelQzZENpVUtBSXVzR3JzU0FHaGNwT1gtMzJhX21Fb3FuWFhDUzVKQ3JVSVU4MWszYVRsRnExdFU5SjZ0MlctN2ttMXQ5WFZjazFsMzVuN1I1b2RSa2FObnNBdVdyX3h3ZTJPd0JGSGUyQmJuRmNsc3MyajhCc3hGSTdQNEd3ZG1WaWtEMXdjeEJEbWxXWHpFZDBWX09jeDFteWRtcmVfVEhIVmZlc0lkMXRtbG15clk3YWxCYQ?oc=5",
+   "published": "2026-07-14T07:00:00Z",
+   "outlet": "Tampa Bay 28",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
