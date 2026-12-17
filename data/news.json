@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:00:26Z",
+ "updated": "2026-12-17T10:15:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5339,17 +5339,6 @@
    "first_seen": "2026-12-07T23:45:17Z"
   },
   {
-   "id": "1d0fe1f9a781f66e",
-   "company": "Eli Lilly",
-   "title": "Eli Lilly unveiled early data for a once-a-month weight loss shot - Quartz",
-   "summary": "Eli Lilly unveiled early data for a once-a-month weight loss shot Quartz",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHRkdrX3R6T1oyMVlEcGN3TnpFeUhVUVR3V244cDF4Ulg1WWhZMEUwdUZnS2dfaDdJdnRZWW5OWTdlR2ZFdzJnWXN6bGxMMjlOUGE3T3Z0UXlwZWx1QUNxUHZGc3EwYjZDcFdQVVFhdDNMbV9KRncteXFaaw?oc=5",
-   "published": "2026-12-07T21:49:44Z",
-   "outlet": "Quartz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
    "id": "02ed073f68c86ee7",
    "company": "XellSmart",
    "title": "FDA Grants RMAT Designation to XellSmart’s XS411 Cell Therapy for Parkinson’s Disease - BioPharma APAC",
@@ -5601,6 +5590,17 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-07T14:46:37Z"
+  },
+  {
+   "id": "1d0fe1f9a781f66e",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly unveiled early data for a once-a-month weight loss shot - Quartz",
+   "summary": "Eli Lilly unveiled early data for a once-a-month weight loss shot Quartz",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHRkdrX3R6T1oyMVlEcGN3TnpFeUhVUVR3V244cDF4Ulg1WWhZMEUwdUZnS2dfaDdJdnRZWW5OWTdlR2ZFdzJnWXN6bGxMMjlOUGE3T3Z0UXlwZWx1QUNxUHZGc3EwYjZDcFdQVVFhdDNMbV9KRncteXFaaw?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "outlet": "Quartz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "6a892146132ef8a8",
@@ -8507,17 +8507,6 @@
    "first_seen": "2026-11-27T14:27:56Z"
   },
   {
-   "id": "001bd14a3e33a0de",
-   "company": "Lundbeck",
-   "title": "Exclusive | Lundbeck, Top Antidepressant Maker, Weighs Move Into Psychedelics - WSJ",
-   "summary": "Exclusive | Lundbeck, Top Antidepressant Maker, Weighs Move Into Psychedelics WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXNIeWNiTjd5M2pqRzVLMDZvT2dZSXAxd0dkX29ld0hKX3J0bFl6S2lxMzJ4OVpseVVZYmQ3Y0Jtcy1TNVBTSHEwYnViYl9uNFFFdHh2UTNCd0VpNS1NcGxyUFZzbk9rQzJiV3RnUWdQb1JrQl9TSDVxYlZfWDlPR2ZUcWZtLWV2enc5Qk14OVJwVHVybWZORGVUeHRrZ2JwMHVYeTlRRlYzZw?oc=5",
-   "published": "2026-11-27T12:44:43Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-27T14:27:56Z"
-  },
-  {
    "id": "56120a0b53d61867",
    "company": "Amneal",
    "title": "New trial registered: A Study of CREXONT Extended-Release Capsules in Previously Untreated Participants With Parkinson's Disease",
@@ -8582,6 +8571,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-26T08:39:49Z"
+  },
+  {
+   "id": "001bd14a3e33a0de",
+   "company": "Lundbeck",
+   "title": "Exclusive | Lundbeck, Top Antidepressant Maker, Weighs Move Into Psychedelics - WSJ",
+   "summary": "Exclusive | Lundbeck, Top Antidepressant Maker, Weighs Move Into Psychedelics WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXNIeWNiTjd5M2pqRzVLMDZvT2dZSXAxd0dkX29ld0hKX3J0bFl6S2lxMzJ4OVpseVVZYmQ3Y0Jtcy1TNVBTSHEwYnViYl9uNFFFdHh2UTNCd0VpNS1NcGxyUFZzbk9rQzJiV3RnUWdQb1JrQl9TSDVxYlZfWDlPR2ZUcWZtLWV2enc5Qk14OVJwVHVybWZORGVUeHRrZ2JwMHVYeTlRRlYzZw?oc=5",
+   "published": "2026-11-27T08:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-27T14:27:56Z"
   },
   {
    "id": "73f586a3f1ead737",
@@ -38082,6 +38082,17 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMWNOc09LbnEtOU9STWpwMDhYM25TTHYySTBKYjZDM1dFenpsLWVoS3lkUWZiV0RYWk9GMjRZbDJBRkVnLU90Z3otdVNrXzIzZVJFV1NtZm9RZnN5VUZtQVBkbnRSRktQWXhmWTBBZG9hSEUteFk5dkJ4Y0plZHNJWjR0UjlwSk82V2c?oc=5",
    "published": "2026-05-01T07:00:00Z",
    "outlet": "Bloomberg.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "7c1b6c85b6c18c10",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics stock pops 17% on Nasdaq debut after raising $255 million in upsized IPO - qz.com",
+   "summary": "Seaport Therapeutics stock pops 17% on Nasdaq debut after raising $255 million in upsized IPO qz.com",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5TS2hyTi14cnZmQjY1ZE9DMTZSTEMtZlo2QkxOeERDT3VBSXZqWk05ek9qR1pUM010S01WYlhmbVlGYURjZHgwZlQ0aXpzODRod3haYlVIRFdsWjNYVmJHTTZ4VWlTQTQ1SFd2aTNha2wtN1Vsb2hhcQ?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "qz.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
