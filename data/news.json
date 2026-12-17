@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:45:23Z",
+ "updated": "2026-12-17T00:00:28Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "a8f0e776b9b2ece8",
+   "company": "Alkermes",
+   "title": "Alkermes Reports Clinical Trial Data for Idiopathic Hypersomnia Drug Alixorexton - GeneOnline",
+   "summary": "Alkermes Reports Clinical Trial Data for Idiopathic Hypersomnia Drug Alixorexton GeneOnline",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOajl0bU9HdUQwdjVqeExiR1A4T1BRcmhmM3dSRzB3MEQ0Q3ZIcU50M3ppRjFmOFFjX0ZzV3BfSzFvNjNBYm94WGVLaUM0UjgxRTNRb0QxRkdQZkI0NW5HYXA0T0V3ZjY4Y2UzUVpUSjlxMmVpbmpSVWdSVjlCY3RSNTZBalNnZXBSX2NOMUQ4X1p4ZVVaZWVuN2w5NkNyRzA3b2pLZ0xnMGE4MDNf?oc=5",
+   "published": "2026-12-16T22:52:28Z",
+   "outlet": "GeneOnline",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T00:00:28Z"
+  },
+  {
    "id": "946ad81211bec223",
    "company": "Alkermes",
    "title": "Alkermes soars as orexin drug scores Phase II win in third sleep disorder - FirstWord Pharma",
@@ -1729,6 +1740,17 @@
    "outlet": "BigGo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T18:15:19Z"
+  },
+  {
+   "id": "3fb4f0eca2c181ca",
+   "company": "XellSmart",
+   "title": "Biolexis’ once-daily GLP-1 pill takes its first real test - Longevity.Technology",
+   "summary": "Biolexis’ once-daily GLP-1 pill takes its first real test Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObkFJZ0RmRFpZZlhrbi1SSlZTVm5zSU9FbkRJWmVtYkxiOXlzYnd6NmZSeDBaZDc0b25BWTdaX2NUTkJwNEVIaWVOei1OV2RpTTRFc3pZR3g5cWktQ3k2SGhqc2lkanpIcldmazA4b0pHUEY0V2NoNDhpa1dpTXc3dENLck9kNnA3ZXlyUTktQWhNWWZ2SkE?oc=5",
+   "published": "2026-12-16T17:52:37Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T00:00:28Z"
   },
   {
    "id": "1317d20b2d4f25d2",
@@ -6186,6 +6208,17 @@
    "first_seen": "2026-12-04T14:12:52Z"
   },
   {
+   "id": "74bdd3b3d4bad10c",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal - AllSci",
+   "summary": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal AllSci",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYUZyeGl4ZkNiWHdBMHVjbVBwX3FMSFJlRmdNUFNyZEdDUHRFZzZuSEpnQzJNbjhNTHNGMm4weVlvaTR2MVBRdzBpYzhqNl9vcTdYVTZqRTBrRGlMTVFZMmdQd0lMVnVPVHNQTDBUZ3dNQnlaNkNBZkdtQW5wOEpZNWF6bThESDg0RzUyaHBFQTQ?oc=5",
+   "published": "2026-12-04T11:52:11Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-04T16:31:27Z"
+  },
+  {
    "id": "46bf8a48aaf8d7f0",
    "company": "Xenon Pharmaceuticals",
    "title": "0001193125-26-424428 | 4 - Xenon Pharmaceuticals Inc.",
@@ -6217,17 +6250,6 @@
    "outlet": "Inderes",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-04T09:36:07Z"
-  },
-  {
-   "id": "74bdd3b3d4bad10c",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal - AllSci",
-   "summary": "Annovis Bio's buntanetap missed Phase III Parkinson’s goal, with a post hoc cognition signal Buntanetap missed Phase III Parkinson’s goal, but post-hoc cognition signal AllSci",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYUZyeGl4ZkNiWHdBMHVjbVBwX3FMSFJlRmdNUFNyZEdDUHRFZzZuSEpnQzJNbjhNTHNGMm4weVlvaTR2MVBRdzBpYzhqNl9vcTdYVTZqRTBrRGlMTVFZMmdQd0lMVnVPVHNQTDBUZ3dNQnlaNkNBZkdtQW5wOEpZNWF6bThESDg0RzUyaHBFQTQ?oc=5",
-   "published": "2026-12-04T08:00:00Z",
-   "outlet": "AllSci",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-04T16:31:27Z"
   },
   {
    "id": "2cb41771e3bf3193",
@@ -6622,6 +6644,17 @@
    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYnVqRzVVWVNZMmg0TnJXNjZZOXFIS251Sm9VU0oxLWVBMG95VnZUc0xvOVVNVlExelJ5QWlUQ0gwTTc3Um9TYzdwcG96UEdvV0VWQk5NXzlXZk1xWmxGaDJsekVfWHZuZ3ZKeE1halJCbEFJdkpxS0V5QW8xS181YVRrWk1BSHFZb1dFbWNXa2dQQnlBQTNEQ2ZYRUtPMVFDemtiZUlSd3hRQkFtRkpEQmRrS1o2NTZuNUp0UzY2eEpTaGJMSTVGbV9jSWtLMk5YVXo2RENTdVhDa2RjU0RfU3o4NzJnVDVRejI4?oc=5",
    "published": "2026-12-03T08:00:00Z",
    "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "53332634217d492d",
+   "company": "Insightec",
+   "title": "Insightec - 2026 Funding Rounds & List of Investors - Tracxn",
+   "summary": "Insightec - 2026 Funding Rounds & List of Investors Tracxn",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWk2M1ViaTB5bnJlWkVfcWhubWhRMTBwSVNJX0Vqd0Raemkyc0VwNld0VnNBaHpUY3ZzLXQwY1JqXzRhZGhjUG5mekZTSDlEYlA1NmlUZTVXZVFKQ0twcXJlclYzN2x6cVVOWlVaUGlnbXlBdDZSSVNvZlY5blJ0Y1V5dWUyckNNLTJoc01OeWdvdkpuZjQ4cGkwZ1NzSzFVUmJEWk5JbEIxQkRK?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "outlet": "Tracxn",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -9814,17 +9847,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-23T01:52:08Z"
-  },
-  {
-   "id": "53332634217d492d",
-   "company": "Insightec",
-   "title": "Insightec - 2026 Funding Rounds & List of Investors - Tracxn",
-   "summary": "Insightec - 2026 Funding Rounds & List of Investors Tracxn",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWk2M1ViaTB5bnJlWkVfcWhubWhRMTBwSVNJX0Vqd0Raemkyc0VwNld0VnNBaHpUY3ZzLXQwY1JqXzRhZGhjUG5mekZTSDlEYlA1NmlUZTVXZVFKQ0twcXJlclYzN2x6cVVOWlVaUGlnbXlBdDZSSVNvZlY5blJ0Y1V5dWUyckNNLTJoc01OeWdvdkpuZjQ4cGkwZ1NzSzFVUmJEWk5JbEIxQkRK?oc=5",
-   "published": "2026-11-21T08:00:00Z",
-   "outlet": "Tracxn",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "49b78e4172d18374",
