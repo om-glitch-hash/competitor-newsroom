@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:30:24Z",
+ "updated": "2026-12-17T01:45:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -6945,17 +6945,6 @@
    "first_seen": "2026-12-03T19:15:33Z"
   },
   {
-   "id": "cb6dd1dad8ef08d1",
-   "company": "Boehringer Ingelheim",
-   "title": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers - AllSci",
-   "summary": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers AllSci",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnFOV1lrbHNJZ2tvZG1Xd2R6WnJQZlBSanhpVTRQcjRQcGMtRWowQkhSSWw1ZXJiNVE5dDcxNV9EbnZMZ0taRTJYZzB0YU15bThzSnYwS1YxZDc1MldCR3FzcnpLSE95Mm8wWEFrcGd0ZHJMU2ZDVGExSkR6c0FmcFFzZzdpbXdud3c?oc=5",
-   "published": "2026-12-02T18:56:29Z",
-   "outlet": "AllSci",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "8c2a86104d497d28",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer Joins Obesity-Depression-Alzheimer's Research Consortium - Wisevoter",
@@ -7206,6 +7195,17 @@
    "published": "2026-12-02T08:42:25Z",
    "outlet": "Helus Pharma",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "cb6dd1dad8ef08d1",
+   "company": "Boehringer Ingelheim",
+   "title": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers - AllSci",
+   "summary": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers AllSci",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnFOV1lrbHNJZ2tvZG1Xd2R6WnJQZlBSanhpVTRQcjRQcGMtRWowQkhSSWw1ZXJiNVE5dDcxNV9EbnZMZ0taRTJYZzB0YU15bThzSnYwS1YxZDc1MldCR3FzcnpLSE95Mm8wWEFrcGd0ZHJMU2ZDVGExSkR6c0FmcFFzZzdpbXdud3c?oc=5",
+   "published": "2026-12-02T08:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -8617,17 +8617,6 @@
    "first_seen": "2026-11-26T23:50:16Z"
   },
   {
-   "id": "6087b5fa608595e1",
-   "company": "Abbott",
-   "title": "Dr. Allen Burton & Shae Eichele-Gawry - Abbott Neuromodulation - WKYT",
-   "summary": "Dr. Allen Burton & Shae Eichele-Gawry - Abbott Neuromodulation WKYT",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeV9sc2pMRWlCdlotNHZYWjhCSkhDQ3lGSGRYNTd3TW1vaktqVmV0alZ4aXhEWHZKY3JiVnVKSV9PQkZtaVRySnRDRnQxUGgzUGRyX0cwWDg3ZVloTDR5YnJwZDR1cXp6V3plR21hODJnZ242WHAzbDJnSlBCckZZT0J5NzVFSHNCeEdlSlkxOVFCX2ZiZEVHdEd4dm4?oc=5",
-   "published": "2026-11-26T14:00:00Z",
-   "outlet": "WKYT",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "eb5146944fe3aba0",
    "company": "Insightec",
    "title": "Job opportunity: Commercial Account Manager - UK - Insightec",
@@ -8648,6 +8637,17 @@
    "outlet": "SNS Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-27T19:44:14Z"
+  },
+  {
+   "id": "6087b5fa608595e1",
+   "company": "Abbott",
+   "title": "Dr. Allen Burton & Shae Eichele-Gawry - Abbott Neuromodulation - WKYT",
+   "summary": "Dr. Allen Burton & Shae Eichele-Gawry - Abbott Neuromodulation WKYT",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeV9sc2pMRWlCdlotNHZYWjhCSkhDQ3lGSGRYNTd3TW1vaktqVmV0alZ4aXhEWHZKY3JiVnVKSV9PQkZtaVRySnRDRnQxUGgzUGRyX0cwWDg3ZVloTDR5YnJwZDR1cXp6V3plR21hODJnZ242WHAzbDJnSlBCckZZT0J5NzVFSHNCeEdlSlkxOVFCX2ZiZEVHdEd4dm4?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "outlet": "WKYT",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "5c0703b57acbddf4",
@@ -34819,6 +34819,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -34827,17 +34838,6 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
