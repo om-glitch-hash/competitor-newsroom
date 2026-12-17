@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:58:52Z",
+ "updated": "2026-12-17T01:00:28Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1819,17 +1819,6 @@
    "first_seen": "2026-12-16T16:00:28Z"
   },
   {
-   "id": "101ec33f16dd7f6b",
-   "company": "Axsome Therapeutics",
-   "title": "Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change “Optically Negative” - TIKR.com",
-   "summary": "Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change “Optically Negative” TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTHEtZHpMTUxEMFlDTURMZ3kwTTRQbU1EcThRLVU0a0huWlFpYmwzNU80MGdJXzd0UW9oeWVXUFF5QkNiQjJ3WUJFZlkzM3ZhLTFxMFEwSjF6dlFib09jRTMxUjBuNlFoM2FPeFhEZG44Nk16NGE5amIwb3lYYzNSTG5GY2o4RWlJQjRxNkR4NDVWNWM4cmZOdlNUVWRKaVB6cW5rY05rM1MtR0MzU2NSRWw5Yw?oc=5",
-   "published": "2026-12-16T17:34:05Z",
-   "outlet": "TIKR.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T17:15:21Z"
-  },
-  {
    "id": "974921a41b6fee62",
    "company": "Alkermes",
    "title": "Alkermes pops on new data for sleep drug - BioPharma Dive",
@@ -1850,6 +1839,17 @@
    "outlet": "grafa.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T13:30:22Z"
+  },
+  {
+   "id": "101ec33f16dd7f6b",
+   "company": "Axsome Therapeutics",
+   "title": "Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change “Optically Negative” - TIKR.com",
+   "summary": "Axsome Sinks 10% as Chief Commercial Officer Resigns: RBC Calls Change “Optically Negative” TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZGpZcmdPLUd0RWd4TVRmV1pTVEI3Vm5iNUtWelV4a05TZU0xMmFDYUdhN3NacUcxUldEd25DWk10bER6RmxWamtxdGppdTJVM09YelNlNGpFbllZOTA0NGpNV2kzckxqSERpc3hfTmIzWHFnWnR2UTFFMGlPUTdJNDFmZ1RWRFV1dG1TcHVCYWdQVjUxMC1hWVFWamJtai1Qb2ZCWjNTZG5uS1hMdUF0NzVCZzQ0TDI5OUV6MkZWZUJzWC1KcEM2QmlGN09UTFVVckxkUzZVSEYycnI1X3BFZGtNNDFkOXdHUVE?oc=5",
+   "published": "2026-12-16T17:10:36Z",
+   "outlet": "TIKR.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T17:15:21Z"
   },
   {
    "id": "b460eab313a66174",
@@ -2323,17 +2323,6 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T17:39:20Z"
-  },
-  {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-16T08:42:13Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "ac4b66a2ada042ba",
@@ -2950,6 +2939,17 @@
    "outlet": "Pulse 2.0",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T02:45:17Z"
+  },
+  {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-14T01:53:23Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "4cab59a1af158b40",
@@ -15235,6 +15235,17 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZ3hmTVJYT2pBVjJReUJqRnhzM2NJZmplZFVTcExvYU1nMk9ZTXNsT1c5QVpveVJ1NHI4aEhjRWZNY3NiM0NmbnV5WVkzVTVHdEJEU0RFUlFVaUlUUmFhV1J4T0g5UmZIZ3BZZGllekszVllYeVVwcklNVGFmUklZTHpFY01QeFJqQzF0X0VJTnFIdXA4anJPcUJka001QQ?oc=5",
    "published": "2026-11-04T08:00:00Z",
    "outlet": "LATF USA NEWS",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "9cb45da4d3cd6e0b",
+   "company": "Annovis Bio",
+   "title": "Annovis Announces Launch of Proposed Public Offering - GlobeNewswire",
+   "summary": "Annovis Announces Launch of Proposed Public Offering GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZzBoSWRkdmc2ZjdOZUI4UEF4QXJ1U2xFUU5VMU1mNjhqR0xKdEIwVWl0dDNFS2ZwczI5a2NVRUtiSzNCbVpjQ1pjZFp6R2U5X1ViYi1fZE5NZklXTm4yaHVJejNILW94VWpLSVoxWWctSkhmb0tYZjdiYlR2YnBMNE5TLWI5S1NSZTU1MHFSZ0M3Z1M5dk9xTGp5MEgwOU9hcVhpcU1KZlN1dUlOOTlxaXJORDNzM3MzM3R6b0xva3hZQQ?oc=5",
+   "published": "2026-11-04T08:00:00Z",
+   "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -31720,7 +31731,7 @@
    "id": "7424c64481ec2808",
    "company": "Newron Pharmaceuticals",
    "title": "Newron charts course forward for stalled schizophrenia drug - pharmaphorum",
-   "summary": "Newron charts course forward for stalled schizophrenia drug Pharmaphorum",
+   "summary": "Newron charts course forward for stalled schizophrenia drug pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGI4dHZHSVg5OFhDZWpsaGhaeTVfNjJPTEd6S1BqeENlMHJXOHZPWkR1bWY1bENNaVB1WmVMc2ctVDhBVmxqMVlPWkpxRENTTVM0ZVdGZDkzUUlfYnVPUFJiWW9nRU5Xb29wekozN2dpTzBHYy1BN0Q1S05ZOWJyQzBNT19ORmZ4QnJnX2h3?oc=5",
    "published": "2026-07-03T07:00:00Z",
    "outlet": "pharmaphorum",
