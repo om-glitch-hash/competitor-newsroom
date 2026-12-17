@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:00:26Z",
+ "updated": "2026-12-17T03:15:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -6956,17 +6956,6 @@
    "first_seen": "2026-12-03T19:15:33Z"
   },
   {
-   "id": "cb6dd1dad8ef08d1",
-   "company": "Boehringer Ingelheim",
-   "title": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers - AllSci",
-   "summary": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers AllSci",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnFOV1lrbHNJZ2tvZG1Xd2R6WnJQZlBSanhpVTRQcjRQcGMtRWowQkhSSWw1ZXJiNVE5dDcxNV9EbnZMZ0taRTJYZzB0YU15bThzSnYwS1YxZDc1MldCR3FzcnpLSE95Mm8wWEFrcGd0ZHJMU2ZDVGExSkR6c0FmcFFzZzdpbXdud3c?oc=5",
-   "published": "2026-12-02T18:56:29Z",
-   "outlet": "AllSci",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "8c2a86104d497d28",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer Joins Obesity-Depression-Alzheimer's Research Consortium - Wisevoter",
@@ -7217,6 +7206,17 @@
    "published": "2026-12-02T08:42:25Z",
    "outlet": "Helus Pharma",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "cb6dd1dad8ef08d1",
+   "company": "Boehringer Ingelheim",
+   "title": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers - AllSci",
+   "summary": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers AllSci",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnFOV1lrbHNJZ2tvZG1Xd2R6WnJQZlBSanhpVTRQcjRQcGMtRWowQkhSSWw1ZXJiNVE5dDcxNV9EbnZMZ0taRTJYZzB0YU15bThzSnYwS1YxZDc1MldCR3FzcnpLSE95Mm8wWEFrcGd0ZHJMU2ZDVGExSkR6c0FmcFFzZzdpbXdud3c?oc=5",
+   "published": "2026-12-02T08:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -31808,7 +31808,7 @@
    "id": "7424c64481ec2808",
    "company": "Newron Pharmaceuticals",
    "title": "Newron charts course forward for stalled schizophrenia drug - pharmaphorum",
-   "summary": "Newron charts course forward for stalled schizophrenia drug Pharmaphorum",
+   "summary": "Newron charts course forward for stalled schizophrenia drug pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGI4dHZHSVg5OFhDZWpsaGhaeTVfNjJPTEd6S1BqeENlMHJXOHZPWkR1bWY1bENNaVB1WmVMc2ctVDhBVmxqMVlPWkpxRENTTVM0ZVdGZDkzUUlfYnVPUFJiWW9nRU5Xb29wekozN2dpTzBHYy1BN0Q1S05ZOWJyQzBNT19ORmZ4QnJnX2h3?oc=5",
    "published": "2026-07-03T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -34863,6 +34863,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -34871,17 +34882,6 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
