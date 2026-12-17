@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:15:23Z",
+ "updated": "2026-12-17T10:30:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1685,17 +1685,6 @@
    "outlet": "GeneOnline",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T00:00:28Z"
-  },
-  {
-   "id": "4e802d0b092327b1",
-   "company": "Boston Scientific",
-   "title": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) - Neurology® Journals",
-   "summary": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) Neurology® Journals",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jYnRRR0M4Q0l6cC1TTE5lckdHSGdRaTU1eThMSExmeDFRTUN0WHVTNHBUcld3b082TWF1bWcxNEhxb2NKZjJ2TjZVclh2bDBhQndWWHI2UHZHMmV5SmJGNTJFcEdFQU5UQWRRbi1abw?oc=5",
-   "published": "2026-12-17T01:28:59Z",
-   "outlet": "Neurology® Journals",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "a14acf63860ddedb",
@@ -7209,6 +7198,17 @@
    "first_seen": "2026-12-02T11:50:00Z"
   },
   {
+   "id": "4e802d0b092327b1",
+   "company": "Boston Scientific",
+   "title": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) - Neurology® Journals",
+   "summary": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) Neurology® Journals",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jYnRRR0M4Q0l6cC1TTE5lckdHSGdRaTU1eThMSExmeDFRTUN0WHVTNHBUcld3b082TWF1bWcxNEhxb2NKZjJ2TjZVclh2bDBhQndWWHI2UHZHMmV5SmJGNTJFcEdFQU5UQWRRbi1abw?oc=5",
+   "published": "2026-12-02T10:17:34Z",
+   "outlet": "Neurology® Journals",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "67d5c0d368eba95a",
    "company": "Supernus",
    "title": "0001104659-26-122736 - 3 | Supernus, Inc. - Supernus Pharmaceuticals",
@@ -8754,7 +8754,7 @@
    "title": "Herantis raises €15M to fund Parkinson's Phase 2 trial - Dealroom",
    "summary": "Herantis raises €15M to fund Parkinson's Phase 2 trial Dealroom",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRms3eFlmcGNkX1RqNEpnNERjbDU4Y2ZGOTJFRWNhNG5QYlVReUZQQ0RvUUxqYmVSVlZCUXBwZzlkSEF4cUFSWjVkX0t5UFVTUEhXMDZzYnNPWTJ6WFlORVVtbTVYZDlFVWF5OXZoZFJJT3QyWnpyeVFrcVZOUlg3MFU5dlRVSlNZNkpkc2xFeVQ?oc=5",
-   "published": "2026-11-25T20:35:54Z",
+   "published": "2026-11-25T19:28:10Z",
    "outlet": "Dealroom",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T23:33:22Z"
@@ -13237,17 +13237,6 @@
    "first_seen": null
   },
   {
-   "id": "142d5024255f69f9",
-   "company": "AC Immune",
-   "title": "AC Immune to Present at Jefferies Global Healthcare Conference 2026 - GlobeNewswire",
-   "summary": "AC Immune to Present at Jefferies Global Healthcare Conference 2026 GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcG1CVUgzWUluVHRTcjdWTGRxNGlzZHh4SnlXa01nZDhsR1VxWE9WVUtZUDVabGU4eTU5VHlnclRySkNoX2JMMUdsSmZrdElsWHZpZHQyZGI3R2t3ZUdCQ0JkTkY0MlBHaGdFU3dCb1NldlVJN0lkeDFsTjk1V3EwSlRZdlJHSzJ4Z1ZMc0wtSm5ubGMyRmNjbXlVczN2TURFbVl6WlhCRU5qTUNCLXBvRjZwRDBnUnVqaDM3N0hES3VfMVlWb2Z6RHdEeHZqbWV0dFVRZmtR?oc=5",
-   "published": "2026-11-11T12:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "2f39f9535f2fecc4",
    "company": "Compass Pathways",
    "title": "Compass Pathways to Participate in Jefferies Global Healthcare Conference on November 18th and 19th",
@@ -13267,6 +13256,17 @@
    "published": "2026-11-11T08:33:38Z",
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "142d5024255f69f9",
+   "company": "AC Immune",
+   "title": "AC Immune to Present at Jefferies Global Healthcare Conference 2026 - GlobeNewswire",
+   "summary": "AC Immune to Present at Jefferies Global Healthcare Conference 2026 GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcG1CVUgzWUluVHRTcjdWTGRxNGlzZHh4SnlXa01nZDhsR1VxWE9WVUtZUDVabGU4eTU5VHlnclRySkNoX2JMMUdsSmZrdElsWHZpZHQyZGI3R2t3ZUdCQ0JkTkY0MlBHaGdFU3dCb1NldlVJN0lkeDFsTjk1V3EwSlRZdlJHSzJ4Z1ZMc0wtSm5ubGMyRmNjbXlVczN2TURFbVl6WlhCRU5qTUNCLXBvRjZwRDBnUnVqaDM3N0hES3VfMVlWb2Z6RHdEeHZqbWV0dFVRZmtR?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
