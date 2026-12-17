@@ -289,10 +289,10 @@
   "checked": "2026-12-12T23:30:30Z"
  },
  "Otsuka": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aotsuka.co.jp+%28%22ulotaront%22+OR+%22Rexulti%22+OR+%22brexpiprazole%22+OR+%22centanafadine%22+OR+%22anxiety%22+OR+%22PTSD%22+OR+%22schizophrenia%22+OR+%22depression%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Otsuka%22+%28%22ulotaront%22+OR+%22Rexulti%22+OR+%22brexpiprazole%22+OR+%22centanafadine%22+OR+%22anxiety%22+OR+%22PTSD%22+OR+%22schizophrenia%22+OR+%22depression%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.otsuka.co.jp/en/company/newsreleases/\", null, null, [\"ulotaront\", \"Rexulti\", \"brexpiprazole\", \"centanafadine\", \"anxiety\", \"PTSD\", \"schizophrenia\", \"depression\", \"psychiatr\"]]",
-  "checked": "2026-12-17T12:45:29Z"
+  "checked": "2026-12-17T16:00:57Z"
  },
  "GABA Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22GABA+Therapeutics%22+OR+%22GRX-917%22&hl=en-US&gl=US&ceid=US:en",
