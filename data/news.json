@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:30:24Z",
+ "updated": "2026-12-17T04:45:18Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -8639,17 +8639,6 @@
    "first_seen": "2026-11-26T23:50:16Z"
   },
   {
-   "id": "6087b5fa608595e1",
-   "company": "Abbott",
-   "title": "Dr. Allen Burton & Shae Eichele-Gawry - Abbott Neuromodulation - WKYT",
-   "summary": "Dr. Allen Burton & Shae Eichele-Gawry - Abbott Neuromodulation WKYT",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeV9sc2pMRWlCdlotNHZYWjhCSkhDQ3lGSGRYNTd3TW1vaktqVmV0alZ4aXhEWHZKY3JiVnVKSV9PQkZtaVRySnRDRnQxUGgzUGRyX0cwWDg3ZVloTDR5YnJwZDR1cXp6V3plR21hODJnZ242WHAzbDJnSlBCckZZT0J5NzVFSHNCeEdlSlkxOVFCX2ZiZEVHdEd4dm4?oc=5",
-   "published": "2026-11-26T14:00:00Z",
-   "outlet": "WKYT",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "eb5146944fe3aba0",
    "company": "Insightec",
    "title": "Job opportunity: Commercial Account Manager - UK - Insightec",
@@ -8670,6 +8659,17 @@
    "outlet": "SNS Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-27T19:44:14Z"
+  },
+  {
+   "id": "6087b5fa608595e1",
+   "company": "Abbott",
+   "title": "Dr. Allen Burton & Shae Eichele-Gawry - Abbott Neuromodulation - WKYT",
+   "summary": "Dr. Allen Burton & Shae Eichele-Gawry - Abbott Neuromodulation WKYT",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeV9sc2pMRWlCdlotNHZYWjhCSkhDQ3lGSGRYNTd3TW1vaktqVmV0alZ4aXhEWHZKY3JiVnVKSV9PQkZtaVRySnRDRnQxUGgzUGRyX0cwWDg3ZVloTDR5YnJwZDR1cXp6V3plR21hODJnZ242WHAzbDJnSlBCckZZT0J5NzVFSHNCeEdlSlkxOVFCX2ZiZEVHdEd4dm4?oc=5",
+   "published": "2026-11-26T08:00:00Z",
+   "outlet": "WKYT",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "5c0703b57acbddf4",
@@ -18392,6 +18392,17 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaU12aHQzWWtZdGJrbzFiT3VhYThjWHpTUnEtcFEtRE9McThLM0g1bnVuczAwMzdsZTVPemVGWHQxTTc1RHhHcDNoeUVmNlhfNmZNYTNKVGhtVWhiVUxlRGdXSGRKNEhzc0RwREVHZVZfby11SjlsdkxJMmlVMkhhT0N6U0tQMGdxR2l4NjBtZw?oc=5",
    "published": "2026-10-20T07:00:00Z",
    "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "cc9a70dff01bfbcb",
+   "company": "XellSmart",
+   "title": "Parkinson’s test-and-drug duo wins CPHI award - Longevity.Technology",
+   "summary": "Parkinson’s test-and-drug duo wins CPHI award Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWXdWMVNDbEZwT1dvbXphYmgyWDBaV25EbkJoNWs0MHVfeG5FODliRGo1a3hGYVBTbHFwaEdOVnJUeWlaOG05NkJUTEdPdGxFQlRDVUFxVWYzVnRmejJxd1lTbUFpdUVDaVFYVTM3UEdHR1hYZUNwbnJZNklnZ3VPVENweW9iQQ?oc=5",
+   "published": "2026-10-20T07:00:00Z",
+   "outlet": "Longevity.Technology",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -38826,7 +38837,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
