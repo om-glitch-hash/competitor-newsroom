@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:15:22Z",
+ "updated": "2026-12-17T13:30:37Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1718,6 +1718,17 @@
    "outlet": "grafa.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T12:45:29Z"
+  },
+  {
+   "id": "56103be7abf5f550",
+   "company": "Annovis Bio",
+   "title": "Annovis’ Buntanetap Slows Decline by 44% Over 2-3 Years Off Treatment in Parkinson's Patients with Alpha-Synuclein Pathology - StreetInsider",
+   "summary": "Annovis’ Buntanetap Slows Decline by 44% Over 2-3 Years Off Treatment in Parkinson's Patients with Alpha-Synuclein Pathology StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQbEVWaEdKbDFhZi1EX1N1MHdFcFZSM0NCaEo5TlNGVTBHMDBtNGxteDJHaFlYaDdSdHBuampKdnZITWpydXZydXpmZmZXU21UTDlNdDc4RWoxYmduVk9ZUndBV1RtS0Jjb0YwbGNraFgxOVloUHdtQjZzLXBhb2djTXZ5RmIyc3M1d2JaUldGMFhyOUFoMjRfWWVOVGxId01Kb2pDa2RtczJDc25jN1VCc2FVQzVWT1R1SWJBSF9ELWhlSHM0cHYycnBCdFFQd0U1UExHbUVjdGhFdEJuQ3cza2lIS2kwTEVpQnRpVzBiUDI0TXhvMkdmOHVMS1ZycWdKNmJYR3BWdWxvQVdTMW40TEJXY3JjLXp4eXVNNExqNmc?oc=5",
+   "published": "2026-12-17T12:05:01Z",
+   "outlet": "StreetInsider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T13:30:37Z"
   },
   {
    "id": "80cb9b547a887d3c",
@@ -7187,17 +7198,6 @@
    "first_seen": "2026-12-03T19:15:33Z"
   },
   {
-   "id": "cb6dd1dad8ef08d1",
-   "company": "Boehringer Ingelheim",
-   "title": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers - AllSci",
-   "summary": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers AllSci",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnFOV1lrbHNJZ2tvZG1Xd2R6WnJQZlBSanhpVTRQcjRQcGMtRWowQkhSSWw1ZXJiNVE5dDcxNV9EbnZMZ0taRTJYZzB0YU15bThzSnYwS1YxZDc1MldCR3FzcnpLSE95Mm8wWEFrcGd0ZHJMU2ZDVGExSkR6c0FmcFFzZzdpbXdud3c?oc=5",
-   "published": "2026-12-02T18:56:29Z",
-   "outlet": "AllSci",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "8c2a86104d497d28",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer Joins Obesity-Depression-Alzheimer's Research Consortium - Wisevoter",
@@ -7448,6 +7448,17 @@
    "published": "2026-12-02T08:42:25Z",
    "outlet": "Helus Pharma",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "cb6dd1dad8ef08d1",
+   "company": "Boehringer Ingelheim",
+   "title": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers - AllSci",
+   "summary": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers AllSci",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnFOV1lrbHNJZ2tvZG1Xd2R6WnJQZlBSanhpVTRQcjRQcGMtRWowQkhSSWw1ZXJiNVE5dDcxNV9EbnZMZ0taRTJYZzB0YU15bThzSnYwS1YxZDc1MldCR3FzcnpLSE95Mm8wWEFrcGd0ZHJMU2ZDVGExSkR6c0FmcFFzZzdpbXdud3c?oc=5",
+   "published": "2026-12-02T08:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -27641,7 +27652,7 @@
    "title": "Remepy raises $36 million Series A as it prepares AI-driven Parkinson’s treatment for Phase III - CTech",
    "summary": "Remepy raises $36 million Series A as it prepares AI-driven Parkinson’s treatment for Phase III CTech",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WWmk5eERzdmR0MWw2ZWl1dU5JeEdKWnEzWFdYVC05M1Z6aGpocHRsXzU5bnZnajV0ZVJNU0hCUWRVckx0cndqbS1aNTM2N3FOUFNkb29QM2p3TmpaM05KU3hBaTBkVG9L?oc=5",
-   "published": "2026-08-12T12:05:05Z",
+   "published": "2026-08-12T07:00:00Z",
    "outlet": "CTech",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
@@ -35501,17 +35512,6 @@
    "first_seen": null
   },
   {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T13:07:30Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -35520,6 +35520,17 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
