@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:30:22Z",
+ "updated": "2026-12-17T03:43:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -6956,6 +6956,17 @@
    "first_seen": "2026-12-03T19:15:33Z"
   },
   {
+   "id": "cb6dd1dad8ef08d1",
+   "company": "Boehringer Ingelheim",
+   "title": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers - AllSci",
+   "summary": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers AllSci",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnFOV1lrbHNJZ2tvZG1Xd2R6WnJQZlBSanhpVTRQcjRQcGMtRWowQkhSSWw1ZXJiNVE5dDcxNV9EbnZMZ0taRTJYZzB0YU15bThzSnYwS1YxZDc1MldCR3FzcnpLSE95Mm8wWEFrcGd0ZHJMU2ZDVGExSkR6c0FmcFFzZzdpbXdud3c?oc=5",
+   "published": "2026-12-02T18:56:29Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "8c2a86104d497d28",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer Joins Obesity-Depression-Alzheimer's Research Consortium - Wisevoter",
@@ -7206,17 +7217,6 @@
    "published": "2026-12-02T08:42:25Z",
    "outlet": "Helus Pharma",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "cb6dd1dad8ef08d1",
-   "company": "Boehringer Ingelheim",
-   "title": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers - AllSci",
-   "summary": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers AllSci",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnFOV1lrbHNJZ2tvZG1Xd2R6WnJQZlBSanhpVTRQcjRQcGMtRWowQkhSSWw1ZXJiNVE5dDcxNV9EbnZMZ0taRTJYZzB0YU15bThzSnYwS1YxZDc1MldCR3FzcnpLSE95Mm8wWEFrcGd0ZHJMU2ZDVGExSkR6c0FmcFFzZzdpbXdud3c?oc=5",
-   "published": "2026-12-02T08:00:00Z",
-   "outlet": "AllSci",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -9255,17 +9255,6 @@
    "first_seen": null
   },
   {
-   "id": "221af5c4720c3c89",
-   "company": "Supernus",
-   "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - GlobeNewswire",
-   "summary": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFlEVnlXNFhreGxnQk52bE05eWpuQjFxWlBoOVdYS0twNUtnc1Z1SkFNLUhXUHhhbE9ic2RwaUNnT1lnWGVDaWM2eTF0MWdIbjdqaFg2TVFoWmxXVzM2VzRkWlgwV2EwOUlFNW1Ya1pUNnhJVE9QSktyc1hILTFPX0ticVBYY2FoVHdsVGpYd09zUGJWTlg4cmItOEpNNnlQeFp3SzB6MTZvYW1NcGd0NHpROTh3N2l1RWQwc3FISjBpcktzSWJOWTBwTmg5cG80YXRtd0k4V3VZZjZpaWduTHVRXy1nQUx5RDdrTjRpVQ?oc=5",
-   "published": "2026-11-24T13:30:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "aafcb38295431b9b",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics says FDA accepts filing for single-infusion Briumvi start - Mugglehead Investment Magazine",
@@ -9407,6 +9396,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
+  },
+  {
+   "id": "221af5c4720c3c89",
+   "company": "Supernus",
+   "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - GlobeNewswire",
+   "summary": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFlEVnlXNFhreGxnQk52bE05eWpuQjFxWlBoOVdYS0twNUtnc1Z1SkFNLUhXUHhhbE9ic2RwaUNnT1lnWGVDaWM2eTF0MWdIbjdqaFg2TVFoWmxXVzM2VzRkWlgwV2EwOUlFNW1Ya1pUNnhJVE9QSktyc1hILTFPX0ticVBYY2FoVHdsVGpYd09zUGJWTlg4cmItOEpNNnlQeFp3SzB6MTZvYW1NcGd0NHpROTh3N2l1RWQwc3FISjBpcktzSWJOWTBwTmg5cG80YXRtd0k4V3VZZjZpaWduTHVRXy1nQUx5RDdrTjRpVQ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "e722ee85b8172589",
@@ -38826,7 +38826,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
