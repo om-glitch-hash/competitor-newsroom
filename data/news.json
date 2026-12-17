@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:00:57Z",
+ "updated": "2026-12-17T16:15:31Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1764,12 +1764,23 @@
    "first_seen": "2026-12-17T12:45:29Z"
   },
   {
+   "id": "6b0d9b16b778c7ba",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne Issues Going-Concern Warning as FY2026 Loss Widens - StockTitan",
+   "summary": "NeuroOne Issues Going-Concern Warning as FY2026 Loss Widens StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSzZlcHY4T3FmQ19uMEtobUszb1hzemlodFNGVzFqRDBmdkxVSmEyX1lNMnpGcmFKWEJTNnU0RWRZbjBjRWhEM0hlRWhBTlFvZUZYbzNFejJ1MFR2VkdzSV9kM21qUXR0Y2RBbmRtUXJDYmlUYWc5dXd6X0pDblR1Szk1eWY3VGdWbHVESDlQNFd4Q1dGNEs4VUNVWVhlVjZydjFGZEJERDRmYnNVeHdDQVgybTVSd1hPUXRiWGZR?oc=5",
+   "published": "2026-12-17T12:38:18Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T16:15:31Z"
+  },
+  {
    "id": "10b7849285595cc9",
    "company": "Annovis Bio",
    "title": "Annovis Bio reports 44% less Parkinson's subgroup decline - grafa.com",
    "summary": "Annovis Bio reports 44% less Parkinson's subgroup decline grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeFgyMjVzRWNnOUEtNzRLNGl6Y1ppNG1IX2l3Z3VNQXY0bkcxSzFyOTJpYzl1aTJMbV9aRm5BQ2l0aGVmRm1DY3lUWE12bHJ0aXpXclU4V3lFMnBDOXg3THZZenljM3pqcWc1MzFzQnNxaWY5M292TzU0a0NqN0YweGUwdkxWcTVrcXVqVjMyd2VManphX0pfRzdNY09Vb0xfVnFheTBR?oc=5",
-   "published": "2026-12-17T12:36:48Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUZ0NXVkYk5wYmlId2NrUGJCNlZ2VHVlOTVKR0tRTlJQbFdJQVM3dTRqQUExUmQ2cXgwYnA4OHptZERieVZMNmFPY1JIaGFmc2Rrdm9FQWlncnZBRWRjZFA0LS1tSVdCWURDVVpfUWVDajQ0YnJxMVlTbUhDaU1CQ1h3UW1kdEI1NWFGaXBxcV9iWGhlazh1djRvWlNlQWZUSDNsRDRSRWlodw?oc=5",
+   "published": "2026-12-17T12:36:50Z",
    "outlet": "grafa.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T12:45:29Z"
@@ -2653,17 +2664,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T08:45:17Z"
-  },
-  {
-   "id": "bb7818a788be075c",
-   "company": "Filament Health",
-   "title": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property - TMX Newsfile",
-   "summary": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property TMX Newsfile",
-   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOUTdDckdONDRCa2J4UHlpUzJrbDlPZXRGTHB2NlduZldZRVhVRzYydzVqV29DVWlucXRFOVppME9sOFpPWmxXZ053WXR2TTMwcXFYaGwzQWQ1Yzlmdkk2Q2l6MVY2UzdqemxPQlF3SDljUHczSlZ5OWQ0R0k3MkFEUVRDT2hZcXV1dFYxTnlFd3lpNTlGVFM3Y0V3eGZYRkE4MkJ6cGROVXdJalJ1ZDg4LWpxR0ZQZHlwd29XUElwUzR2THVaakF1enVhaERFNmh2LXhpMXVEMXVFVEo1aV8yWll3OWtNM2tyZGoyVU5RZHc1X09YWUdDMUg0U3VzQmxfaUpOQmFQUXNXMzMyVDVrVmM0Q3FaUlNYT3VYNVZydy1GdDhVZHp1dTl1QW1Ja19mQ1BNazZIWTFiSzZKSjctdGg0QmRLT1RsT3ZIUnVGdTV0UmNZMm1zbGlqa2N6X3RraVc2Mkc4SGl3cTMxckt0SzRYUWg?oc=5",
-   "published": "2026-12-16T04:27:16Z",
-   "outlet": "TMX Newsfile",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "8ee210c1eeeba180",
@@ -4259,6 +4259,17 @@
    "outlet": "Billionaires.Africa",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T18:00:29Z"
+  },
+  {
+   "id": "bb7818a788be075c",
+   "company": "Filament Health",
+   "title": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property - TMX Newsfile",
+   "summary": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property TMX Newsfile",
+   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOUTdDckdONDRCa2J4UHlpUzJrbDlPZXRGTHB2NlduZldZRVhVRzYydzVqV29DVWlucXRFOVppME9sOFpPWmxXZ053WXR2TTMwcXFYaGwzQWQ1Yzlmdkk2Q2l6MVY2UzdqemxPQlF3SDljUHczSlZ5OWQ0R0k3MkFEUVRDT2hZcXV1dFYxTnlFd3lpNTlGVFM3Y0V3eGZYRkE4MkJ6cGROVXdJalJ1ZDg4LWpxR0ZQZHlwd29XUElwUzR2THVaakF1enVhaERFNmh2LXhpMXVEMXVFVEo1aV8yWll3OWtNM2tyZGoyVU5RZHc1X09YWUdDMUg0U3VzQmxfaUpOQmFQUXNXMzMyVDVrVmM0Q3FaUlNYT3VYNVZydy1GdDhVZHp1dTl1QW1Ja19mQ1BNazZIWTFiSzZKSjctdGg0QmRLT1RsT3ZIUnVGdTV0UmNZMm1zbGlqa2N6X3RraVc2Mkc4SGl3cTMxckt0SzRYUWg?oc=5",
+   "published": "2026-12-10T15:11:29Z",
+   "outlet": "TMX Newsfile",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "ded4b315f9d7f948",
@@ -9095,7 +9106,7 @@
    "title": "Herantis raises €15M to fund Parkinson's Phase 2 trial - Dealroom",
    "summary": "Herantis raises €15M to fund Parkinson's Phase 2 trial Dealroom",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRms3eFlmcGNkX1RqNEpnNERjbDU4Y2ZGOTJFRWNhNG5QYlVReUZQQ0RvUUxqYmVSVlZCUXBwZzlkSEF4cUFSWjVkX0t5UFVTUEhXMDZzYnNPWTJ6WFlORVVtbTVYZDlFVWF5OXZoZFJJT3QyWnpyeVFrcVZOUlg3MFU5dlRVSlNZNkpkc2xFeVQ?oc=5",
-   "published": "2026-11-25T20:35:54Z",
+   "published": "2026-11-25T19:28:10Z",
    "outlet": "Dealroom",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T23:33:22Z"
@@ -9662,6 +9673,17 @@
    "first_seen": null
   },
   {
+   "id": "221af5c4720c3c89",
+   "company": "Supernus",
+   "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - GlobeNewswire",
+   "summary": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFlEVnlXNFhreGxnQk52bE05eWpuQjFxWlBoOVdYS0twNUtnc1Z1SkFNLUhXUHhhbE9ic2RwaUNnT1lnWGVDaWM2eTF0MWdIbjdqaFg2TVFoWmxXVzM2VzRkWlgwV2EwOUlFNW1Ya1pUNnhJVE9QSktyc1hILTFPX0ticVBYY2FoVHdsVGpYd09zUGJWTlg4cmItOEpNNnlQeFp3SzB6MTZvYW1NcGd0NHpROTh3N2l1RWQwc3FISjBpcktzSWJOWTBwTmg5cG80YXRtd0k4V3VZZjZpaWduTHVRXy1nQUx5RDdrTjRpVQ?oc=5",
+   "published": "2026-11-24T13:30:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "aafcb38295431b9b",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics says FDA accepts filing for single-infusion Briumvi start - Mugglehead Investment Magazine",
@@ -9803,17 +9825,6 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
-  },
-  {
-   "id": "221af5c4720c3c89",
-   "company": "Supernus",
-   "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - GlobeNewswire",
-   "summary": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFlEVnlXNFhreGxnQk52bE05eWpuQjFxWlBoOVdYS0twNUtnc1Z1SkFNLUhXUHhhbE9ic2RwaUNnT1lnWGVDaWM2eTF0MWdIbjdqaFg2TVFoWmxXVzM2VzRkWlgwV2EwOUlFNW1Ya1pUNnhJVE9QSktyc1hILTFPX0ticVBYY2FoVHdsVGpYd09zUGJWTlg4cmItOEpNNnlQeFp3SzB6MTZvYW1NcGd0NHpROTh3N2l1RWQwc3FISjBpcktzSWJOWTBwTmg5cG80YXRtd0k4V3VZZjZpaWduTHVRXy1nQUx5RDdrTjRpVQ?oc=5",
-   "published": "2026-11-24T08:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "e722ee85b8172589",
@@ -11110,6 +11121,17 @@
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPbG9YWkhYeXF6bVRCSEZYWENCREdOUEgyODRWOUdFbEYxYWpud0dSWTg4QVlYclE3RGJ1WWpQY21DMjhhOXV1YkU5b1hxMy1EYVo4U0stbGIySGpwbVZleWhDRkd0WHdDNmMyWm5Nd0RGWFdERGRUNmJ4RjJiT21yUGh4NGtQTXF5VkYwcFpGWENoMFFLa0ljY0x2bVFVN2tTa1BWQTB2TVRLVEZFZDFzZGtCTUdlVG5VUWpSOWkyTWVkbTNEbDJCMlVPLXQxNUdaOGt3SnlfamgtenIyeWUzNzB2V3RYS0Z6bDdFV1paWE0wcl92dlU5RG00WFN6dw?oc=5",
    "published": "2026-11-19T08:00:00Z",
    "outlet": "The Detroit News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "aabd04cf4a161e03",
+   "company": "NeuroDerm",
+   "title": "Tanabe Shuts Down NeuroDerm, Along With Approved Parkinson’s Drug - insights.citeline.com",
+   "summary": "Tanabe Shuts Down NeuroDerm, Along With Approved Parkinson’s Drug insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZDFoaldJalBONU13Q2t1Nzl2ekpsYjhEb1k0QW9yU3NZSTNwX09ZUGV2TURDREh4MUxBMF83c0tjWENReW54Tjc2cVdxbU40cnd4Uk9Fd3A4b28tYzZaX0JjWDJTeHEyNnFhdkNlbGtMeERJOEc3UmdQbEFCTVdfT2F4cVNHcmRRTF9Iai1zUE5FMlhYMU5iakxxYXVWWGJtNEZlb2ZoaWV1QkRzTTVLR0pvNFk3N3l4ZFJUZk1vU2ZMYlZlLVE?oc=5",
+   "published": "2026-11-19T08:00:00Z",
+   "outlet": "insights.citeline.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -13622,17 +13644,6 @@
    "first_seen": null
   },
   {
-   "id": "142d5024255f69f9",
-   "company": "AC Immune",
-   "title": "AC Immune to Present at Jefferies Global Healthcare Conference 2026 - GlobeNewswire",
-   "summary": "AC Immune to Present at Jefferies Global Healthcare Conference 2026 GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcG1CVUgzWUluVHRTcjdWTGRxNGlzZHh4SnlXa01nZDhsR1VxWE9WVUtZUDVabGU4eTU5VHlnclRySkNoX2JMMUdsSmZrdElsWHZpZHQyZGI3R2t3ZUdCQ0JkTkY0MlBHaGdFU3dCb1NldlVJN0lkeDFsTjk1V3EwSlRZdlJHSzJ4Z1ZMc0wtSm5ubGMyRmNjbXlVczN2TURFbVl6WlhCRU5qTUNCLXBvRjZwRDBnUnVqaDM3N0hES3VfMVlWb2Z6RHdEeHZqbWV0dFVRZmtR?oc=5",
-   "published": "2026-11-11T12:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "2f39f9535f2fecc4",
    "company": "Compass Pathways",
    "title": "Compass Pathways to Participate in Jefferies Global Healthcare Conference on November 18th and 19th",
@@ -13652,6 +13663,17 @@
    "published": "2026-11-11T08:33:38Z",
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "142d5024255f69f9",
+   "company": "AC Immune",
+   "title": "AC Immune to Present at Jefferies Global Healthcare Conference 2026 - GlobeNewswire",
+   "summary": "AC Immune to Present at Jefferies Global Healthcare Conference 2026 GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcG1CVUgzWUluVHRTcjdWTGRxNGlzZHh4SnlXa01nZDhsR1VxWE9WVUtZUDVabGU4eTU5VHlnclRySkNoX2JMMUdsSmZrdElsWHZpZHQyZGI3R2t3ZUdCQ0JkTkY0MlBHaGdFU3dCb1NldlVJN0lkeDFsTjk1V3EwSlRZdlJHSzJ4Z1ZMc0wtSm5ubGMyRmNjbXlVczN2TURFbVl6WlhCRU5qTUNCLXBvRjZwRDBnUnVqaDM3N0hES3VfMVlWb2Z6RHdEeHZqbWV0dFVRZmtR?oc=5",
+   "published": "2026-11-11T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -36040,17 +36062,6 @@
    "first_seen": null
   },
   {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T13:07:30Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -36059,6 +36070,17 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -36681,7 +36703,7 @@
    "id": "36b7e9860454741f",
    "company": "Denali Therapeutics",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
