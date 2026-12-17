@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:15:22Z",
+ "updated": "2026-12-17T14:30:42Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,28 @@
  },
  "items": [
   {
+   "id": "fc5dc0e6ab7ab56e",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon's depression pill clears Phase 3, and the tape reprices the whole neuropsychiatry board - Quantisnow",
+   "summary": "Xenon's depression pill clears Phase 3, and the tape reprices the whole neuropsychiatry board Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZVZmOTRteHZHQ2wzUFg1NlhWRTdwVVZyMUU2UG40Y3QwdWswZkJEcUJTV2lVMXJQQVQ5aENWQ1ZFazZZb01MT1pkUHdLVlpvcmVrTklJa1hNM2stT0RjTDVPT2JNYnpodnNxSDhtT3k3VHNDRFlQS3NveFd5ZEFMTk9La0J5S3ZSVENVaWxsV0NSckVQQTFTN2dCc0RNXzhvMmZxS2l5YTZkQVM1b3l5NGxGQWZSUU9EUTc2T1htQi1aZ2RzTHVxd0hSUGl4MWxHZjJGbWRkVEtYUQ?oc=5",
+   "published": "2026-12-17T14:23:30Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T14:30:42Z"
+  },
+  {
+   "id": "9da17b2c88d2678c",
+   "company": "Annovis Bio",
+   "title": "Annovis Reports 44% Slower Parkinson's Decline With Buntanetap In Biomarker-Positive Patients - Nasdaq",
+   "summary": "Annovis Reports 44% Slower Parkinson's Decline With Buntanetap In Biomarker-Positive Patients Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVXAxYm5YSThhUUZPR1BRTjJTM2FQRjRGTHFGLW1fdUtIc1Q5cTBXeTdVYVRCUndUX1BGRXJHQnRMS3JYcmM1eUZzSE40YmQ3SHV1ZWZCSFRRWElrVDZIS01vLU9xZEo3b3oxRWNvVTRaZHBweTY1a1dLcHN1UlBaX0thWjg0UnllREo2Tl9fTFd5SFJMQ0V4TFV4bXNxOFhJRk1QbWQxUHZPdDJoZ1RtLWJKVEJYdw?oc=5",
+   "published": "2026-12-17T13:59:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T14:30:42Z"
+  },
+  {
    "id": "9f378f5591f5d91e",
    "company": "NeuroOne Medical Technologies",
    "title": "NMTC: NeuroOne Medical Technologies Corporation filed SEC Form 8-K... - Quantisnow",
@@ -2587,17 +2609,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T08:45:17Z"
-  },
-  {
-   "id": "bb7818a788be075c",
-   "company": "Filament Health",
-   "title": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property - TMX Newsfile",
-   "summary": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property TMX Newsfile",
-   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOUTdDckdONDRCa2J4UHlpUzJrbDlPZXRGTHB2NlduZldZRVhVRzYydzVqV29DVWlucXRFOVppME9sOFpPWmxXZ053WXR2TTMwcXFYaGwzQWQ1Yzlmdkk2Q2l6MVY2UzdqemxPQlF3SDljUHczSlZ5OWQ0R0k3MkFEUVRDT2hZcXV1dFYxTnlFd3lpNTlGVFM3Y0V3eGZYRkE4MkJ6cGROVXdJalJ1ZDg4LWpxR0ZQZHlwd29XUElwUzR2THVaakF1enVhaERFNmh2LXhpMXVEMXVFVEo1aV8yWll3OWtNM2tyZGoyVU5RZHc1X09YWUdDMUg0U3VzQmxfaUpOQmFQUXNXMzMyVDVrVmM0Q3FaUlNYT3VYNVZydy1GdDhVZHp1dTl1QW1Ja19mQ1BNazZIWTFiSzZKSjctdGg0QmRLT1RsT3ZIUnVGdTV0UmNZMm1zbGlqa2N6X3RraVc2Mkc4SGl3cTMxckt0SzRYUWg?oc=5",
-   "published": "2026-12-16T04:27:16Z",
-   "outlet": "TMX Newsfile",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "8ee210c1eeeba180",
@@ -4162,6 +4173,17 @@
    "first_seen": "2026-12-10T18:00:29Z"
   },
   {
+   "id": "bb7818a788be075c",
+   "company": "Filament Health",
+   "title": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property - TMX Newsfile",
+   "summary": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property TMX Newsfile",
+   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOUTdDckdONDRCa2J4UHlpUzJrbDlPZXRGTHB2NlduZldZRVhVRzYydzVqV29DVWlucXRFOVppME9sOFpPWmxXZ053WXR2TTMwcXFYaGwzQWQ1Yzlmdkk2Q2l6MVY2UzdqemxPQlF3SDljUHczSlZ5OWQ0R0k3MkFEUVRDT2hZcXV1dFYxTnlFd3lpNTlGVFM3Y0V3eGZYRkE4MkJ6cGROVXdJalJ1ZDg4LWpxR0ZQZHlwd29XUElwUzR2THVaakF1enVhaERFNmh2LXhpMXVEMXVFVEo1aV8yWll3OWtNM2tyZGoyVU5RZHc1X09YWUdDMUg0U3VzQmxfaUpOQmFQUXNXMzMyVDVrVmM0Q3FaUlNYT3VYNVZydy1GdDhVZHp1dTl1QW1Ja19mQ1BNazZIWTFiSzZKSjctdGg0QmRLT1RsT3ZIUnVGdTV0UmNZMm1zbGlqa2N6X3RraVc2Mkc4SGl3cTMxckt0SzRYUWg?oc=5",
+   "published": "2026-12-10T15:11:29Z",
+   "outlet": "TMX Newsfile",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "ded4b315f9d7f948",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Pharmaceuticals to Report Three Evenamide Phase 3 Readouts in 2027 - Wisevoter",
@@ -5471,17 +5493,6 @@
    "first_seen": null
   },
   {
-   "id": "6efb32b89231ab86",
-   "company": "Otsuka",
-   "title": "Otsuka's First-in-Class SIMTRIYO® (centanafadine) Now Available in the United States for the Treatment of Attention-Deficit Hyperactivity Disorder (ADHD) in Adults and Pediatric Patients Aged 6 Years and Older｜December 8, 2026｜News Releases | Otsuka - www.otsuka.co.jp",
-   "summary": "Otsuka's First-in-Class SIMTRIYO® (centanafadine) Now Available in the United States for the Treatment of Attention-Deficit Hyperactivity Disorder (ADHD) in Adults and Pediatric Patients Aged 6 Years and Older｜December 8, 2026｜News Releases | Otsuka www.otsuka.co.jp",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bDY5SV92MHVlYU9HdVNlSlhMamFCakxwN005ZTltTEp3TWI3SWNkd3FZTGNkTEdrUnVwWThGZHZGdEpUMlF3V2Zacl9DZWp0dURVdjB0ZEdMcXlPc2JzbndFRFhnQnQ0SjVFNlpHNTFaVEJkT2lEbA?oc=5",
-   "published": "2026-12-08T08:00:00Z",
-   "outlet": "www.otsuka.co.jp",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "8644a3fc780f60e6",
    "company": "Novartis",
    "title": "Brand Manager, Immunology - Novartis",
@@ -5491,6 +5502,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
+   "id": "6efb32b89231ab86",
+   "company": "Otsuka",
+   "title": "Otsuka's First-in-Class SIMTRIYO® (centanafadine) Now Available in the United States for the Treatment of Attention-Deficit Hyperactivity Disorder (ADHD) in Adults and Pediatric Patients Aged 6 Years and Older｜December 8, 2026｜News Releases | Otsuka - www.otsuka.co.jp",
+   "summary": "Otsuka's First-in-Class SIMTRIYO® (centanafadine) Now Available in the United States for the Treatment of Attention-Deficit Hyperactivity Disorder (ADHD) in Adults and Pediatric Patients Aged 6 Years and Older｜December 8, 2026｜News Releases | Otsuka www.otsuka.co.jp",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB3bDY5SV92MHVlYU9HdVNlSlhMamFCakxwN005ZTltTEp3TWI3SWNkd3FZTGNkTEdrUnVwWThGZHZGdEpUMlF3V2Zacl9DZWp0dURVdjB0ZEdMcXlPc2JzbndFRFhnQnQ0SjVFNlpHNTFaVEJkT2lEbA?oc=5",
+   "published": "2026-12-08T05:49:17Z",
+   "outlet": "www.otsuka.co.jp",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "a6fefa273f6e2bd7",
@@ -5768,6 +5790,17 @@
    "first_seen": "2026-12-07T14:46:37Z"
   },
   {
+   "id": "33f266c85ecf356e",
+   "company": "XellSmart",
+   "title": "XellSmart’s RMAT Win Is the Easy Part: What XS411’s iPSC Cell Therapy Must Prove Next - The Clinical Trial Vanguard",
+   "summary": "XellSmart’s RMAT Win Is the Easy Part: What XS411’s iPSC Cell Therapy Must Prove Next The Clinical Trial Vanguard",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcHNDR3RGNmxlUERCeU01NGN1MVVaYkZ3M0FkTUl2LTh4bU02OHd5UlFYMHhLUUJ6aTZrS1B2ZDl5Z055UzJlajY2Z3Q0Z3JKbU1RVWx2SkZ2ZEtDVkh4a0JhTmlaR3dBTk1jYlI0dUZRUVZDSzRtRm9SVHR5WHFPaU8tem9Kd1p6ZTlTeEJUajQ5VVZ6NU1IMGZYSGdrVlRGaXQxSVNHTFUxcFdWSktBdGpOdmVIekYxR1c0YVhub1c4Zm5fVU1TUUJLQmJXMFVKcTI2N0VzQUo1S29RdWUtNg?oc=5",
+   "published": "2026-12-07T08:21:43Z",
+   "outlet": "The Clinical Trial Vanguard",
+   "method": "news search (no newsroom found)",
+   "first_seen": "2026-12-07T08:24:41Z"
+  },
+  {
    "id": "5b86393ffb493b9d",
    "company": "BioVie",
    "title": "BioVie authorizes up to $2 million share repurchase program - Proactive financial news",
@@ -5777,17 +5810,6 @@
    "outlet": "Proactive financial news",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-07T16:00:32Z"
-  },
-  {
-   "id": "33f266c85ecf356e",
-   "company": "XellSmart",
-   "title": "XellSmart’s RMAT Win Is the Easy Part: What XS411’s iPSC Cell Therapy Must Prove Next - The Clinical Trial Vanguard",
-   "summary": "XellSmart’s RMAT Win Is the Easy Part: What XS411’s iPSC Cell Therapy Must Prove Next The Clinical Trial Vanguard",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcHNDR3RGNmxlUERCeU01NGN1MVVaYkZ3M0FkTUl2LTh4bU02OHd5UlFYMHhLUUJ6aTZrS1B2ZDl5Z055UzJlajY2Z3Q0Z3JKbU1RVWx2SkZ2ZEtDVkh4a0JhTmlaR3dBTk1jYlI0dUZRUVZDSzRtRm9SVHR5WHFPaU8tem9Kd1p6ZTlTeEJUajQ5VVZ6NU1IMGZYSGdrVlRGaXQxSVNHTFUxcFdWSktBdGpOdmVIekYxR1c0YVhub1c4Zm5fVU1TUUJLQmJXMFVKcTI2N0VzQUo1S29RdWUtNg?oc=5",
-   "published": "2026-12-07T08:00:00Z",
-   "outlet": "The Clinical Trial Vanguard",
-   "method": "news search (no newsroom found)",
-   "first_seen": "2026-12-07T08:24:41Z"
   },
   {
    "id": "35366cbbc010a666",
@@ -6844,6 +6866,17 @@
    "outlet": "",
    "method": "ClinicalTrials.gov",
    "first_seen": "2026-12-03T15:05:59Z"
+  },
+  {
+   "id": "0b62f1f2f16fe0e7",
+   "company": "Annovis Bio",
+   "title": "Phase 3 Data Shows Buntanetap Improved Cognition in Patients With Parkinson Disease and Alzheimer’s Pathology - Psychiatric Times",
+   "summary": "Phase 3 Data Shows Buntanetap Improved Cognition in Patients With Parkinson Disease and Alzheimer’s Pathology Psychiatric Times",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUGpwUnd2eW5BVUQ1OXFJMHpLbHlKNVUtU2NXUzUweGNSN0ozc2dSTDlsMUZqdV8tMUJBSS02Yi0td1JreTVzT3N1SFdScTZBX29zQzY4NWUyYVQxT1BsZ1JVcU43QzdFUm5VWU5haDJrMXMwYU50YXA1VnRXQnJtVEFIeS13RExvQVFRSllkbUgtaXNzQnlzTmJpczVEd3RTcHNMaFlOLUNsYk5QUWFJNlZSb2RKRWJnS3VYYWViV0hDSEFPcEJqbWJva0x0bm40T0RsbWdPcHdOckRHeHU0?oc=5",
+   "published": "2026-12-03T14:56:16Z",
+   "outlet": "Psychiatric Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "8d1c4147c2d9fdf1",
@@ -11294,7 +11327,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -35556,6 +35589,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -35564,17 +35608,6 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
