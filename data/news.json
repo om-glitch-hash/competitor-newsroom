@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:46:19Z",
+ "updated": "2026-12-17T06:00:31Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "a8f0e776b9b2ece8",
+   "company": "Alkermes",
+   "title": "Alkermes Reports Clinical Trial Data for Idiopathic Hypersomnia Drug Alixorexton - GeneOnline",
+   "summary": "Alkermes Reports Clinical Trial Data for Idiopathic Hypersomnia Drug Alixorexton GeneOnline",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOajl0bU9HdUQwdjVqeExiR1A4T1BRcmhmM3dSRzB3MEQ0Q3ZIcU50M3ppRjFmOFFjX0ZzV3BfSzFvNjNBYm94WGVLaUM0UjgxRTNRb0QxRkdQZkI0NW5HYXA0T0V3ZjY4Y2UzUVpUSjlxMmVpbmpSVWdSVjlCY3RSNTZBalNnZXBSX2NOMUQ4X1p4ZVVaZWVuN2w5NkNyRzA3b2pLZ0xnMGE4MDNf?oc=5",
+   "published": "2026-12-17T02:57:59Z",
+   "outlet": "GeneOnline",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T00:00:28Z"
+  },
+  {
    "id": "a14acf63860ddedb",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics Drops 9% After Commercial Chief's Surprise Exit - BigGo Finance",
@@ -1729,17 +1740,6 @@
    "outlet": "FirstWord Pharma",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T22:30:23Z"
-  },
-  {
-   "id": "a8f0e776b9b2ece8",
-   "company": "Alkermes",
-   "title": "Alkermes Reports Clinical Trial Data for Idiopathic Hypersomnia Drug Alixorexton - GeneOnline",
-   "summary": "Alkermes Reports Clinical Trial Data for Idiopathic Hypersomnia Drug Alixorexton GeneOnline",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOajl0bU9HdUQwdjVqeExiR1A4T1BRcmhmM3dSRzB3MEQ0Q3ZIcU50M3ppRjFmOFFjX0ZzV3BfSzFvNjNBYm94WGVLaUM0UjgxRTNRb0QxRkdQZkI0NW5HYXA0T0V3ZjY4Y2UzUVpUSjlxMmVpbmpSVWdSVjlCY3RSNTZBalNnZXBSX2NOMUQ4X1p4ZVVaZWVuN2w5NkNyRzA3b2pLZ0xnMGE4MDNf?oc=5",
-   "published": "2026-12-16T22:52:28Z",
-   "outlet": "GeneOnline",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-17T00:00:28Z"
   },
   {
    "id": "9899c75343f5b22a",
@@ -9277,6 +9277,17 @@
    "first_seen": null
   },
   {
+   "id": "221af5c4720c3c89",
+   "company": "Supernus",
+   "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - GlobeNewswire",
+   "summary": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFlEVnlXNFhreGxnQk52bE05eWpuQjFxWlBoOVdYS0twNUtnc1Z1SkFNLUhXUHhhbE9ic2RwaUNnT1lnWGVDaWM2eTF0MWdIbjdqaFg2TVFoWmxXVzM2VzRkWlgwV2EwOUlFNW1Ya1pUNnhJVE9QSktyc1hILTFPX0ticVBYY2FoVHdsVGpYd09zUGJWTlg4cmItOEpNNnlQeFp3SzB6MTZvYW1NcGd0NHpROTh3N2l1RWQwc3FISjBpcktzSWJOWTBwTmg5cG80YXRtd0k4V3VZZjZpaWduTHVRXy1nQUx5RDdrTjRpVQ?oc=5",
+   "published": "2026-11-24T13:30:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "aafcb38295431b9b",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics says FDA accepts filing for single-infusion Briumvi start - Mugglehead Investment Magazine",
@@ -9418,17 +9429,6 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
-  },
-  {
-   "id": "221af5c4720c3c89",
-   "company": "Supernus",
-   "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - GlobeNewswire",
-   "summary": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFlEVnlXNFhreGxnQk52bE05eWpuQjFxWlBoOVdYS0twNUtnc1Z1SkFNLUhXUHhhbE9ic2RwaUNnT1lnWGVDaWM2eTF0MWdIbjdqaFg2TVFoWmxXVzM2VzRkWlgwV2EwOUlFNW1Ya1pUNnhJVE9QSktyc1hILTFPX0ticVBYY2FoVHdsVGpYd09zUGJWTlg4cmItOEpNNnlQeFp3SzB6MTZvYW1NcGd0NHpROTh3N2l1RWQwc3FISjBpcktzSWJOWTBwTmg5cG80YXRtd0k4V3VZZjZpaWduTHVRXy1nQUx5RDdrTjRpVQ?oc=5",
-   "published": "2026-11-24T08:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "e722ee85b8172589",
