@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:15:17Z",
+ "updated": "2026-12-17T07:30:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -8034,17 +8034,6 @@
    "first_seen": null
   },
   {
-   "id": "fd356666a0fac0c9",
-   "company": "NeuroOne Medical Technologies",
-   "title": "NeuroOne® and Zimmer Biomet Continue Strategic Partnership in Growing Neurosurgery Market - Ortho Spine News",
-   "summary": "NeuroOne® and Zimmer Biomet Continue Strategic Partnership in Growing Neurosurgery Market Ortho Spine News",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSGx1cGw1eWxvTHpxR0xrQWIwV3NUMl9Jb01SbFFiN19XQVJJd0hHOHR3M3N4X201Vm9nZ3BnZU55TVVhTHFtMjVYYmJvNTNuNXNqdktMMkJXM2JaWTJvbjM3U1gxcXV0WGVYaXBCSE9MYTlsU3hFanNvU0dpYW9oS0I4QmRnUFBDQ2dLMU9lLWlLNE9EYXU3aEJjZTNGLXdqRWxfRjNGRi0yZjVNUlNONWhOeUFMMW52aEhfaDN6b3hPMnU0VVE?oc=5",
-   "published": "2026-11-30T21:10:17Z",
-   "outlet": "Ortho Spine News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-01T07:11:59Z"
-  },
-  {
    "id": "717b38b8c6f8d6a0",
    "company": "Arvinas",
    "title": "Arvinas to Present at Piper Sandler 38th Annual Healthcare Conference - Arvinas",
@@ -8263,6 +8252,17 @@
    "outlet": "SEC.gov",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-30T09:53:43Z"
+  },
+  {
+   "id": "fd356666a0fac0c9",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne® and Zimmer Biomet Continue Strategic Partnership in Growing Neurosurgery Market - Ortho Spine News",
+   "summary": "NeuroOne® and Zimmer Biomet Continue Strategic Partnership in Growing Neurosurgery Market Ortho Spine News",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSGx1cGw1eWxvTHpxR0xrQWIwV3NUMl9Jb01SbFFiN19XQVJJd0hHOHR3M3N4X201Vm9nZ3BnZU55TVVhTHFtMjVYYmJvNTNuNXNqdktMMkJXM2JaWTJvbjM3U1gxcXV0WGVYaXBCSE9MYTlsU3hFanNvU0dpYW9oS0I4QmRnUFBDQ2dLMU9lLWlLNE9EYXU3aEJjZTNGLXdqRWxfRjNGRi0yZjVNUlNONWhOeUFMMW52aEhfaDN6b3hPMnU0VVE?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "outlet": "Ortho Spine News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-01T07:11:59Z"
   },
   {
    "id": "ed32262219ff3a1c",
@@ -38947,7 +38947,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
