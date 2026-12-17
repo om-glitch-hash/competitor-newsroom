@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:45:19Z",
+ "updated": "2026-12-17T10:46:12Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5339,6 +5339,17 @@
    "first_seen": "2026-12-07T23:45:17Z"
   },
   {
+   "id": "1d0fe1f9a781f66e",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly unveiled early data for a once-a-month weight loss shot - Quartz",
+   "summary": "Eli Lilly unveiled early data for a once-a-month weight loss shot Quartz",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHRkdrX3R6T1oyMVlEcGN3TnpFeUhVUVR3V244cDF4Ulg1WWhZMEUwdUZnS2dfaDdJdnRZWW5OWTdlR2ZFdzJnWXN6bGxMMjlOUGE3T3Z0UXlwZWx1QUNxUHZGc3EwYjZDcFdQVVFhdDNMbV9KRncteXFaaw?oc=5",
+   "published": "2026-12-07T21:49:44Z",
+   "outlet": "Quartz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
+  },
+  {
    "id": "02ed073f68c86ee7",
    "company": "XellSmart",
    "title": "FDA Grants RMAT Designation to XellSmart’s XS411 Cell Therapy for Parkinson’s Disease - BioPharma APAC",
@@ -5590,17 +5601,6 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-07T14:46:37Z"
-  },
-  {
-   "id": "1d0fe1f9a781f66e",
-   "company": "Eli Lilly",
-   "title": "Eli Lilly unveiled early data for a once-a-month weight loss shot - Quartz",
-   "summary": "Eli Lilly unveiled early data for a once-a-month weight loss shot Quartz",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHRkdrX3R6T1oyMVlEcGN3TnpFeUhVUVR3V244cDF4Ulg1WWhZMEUwdUZnS2dfaDdJdnRZWW5OWTdlR2ZFdzJnWXN6bGxMMjlOUGE3T3Z0UXlwZWx1QUNxUHZGc3EwYjZDcFdQVVFhdDNMbV9KRncteXFaaw?oc=5",
-   "published": "2026-12-07T08:00:00Z",
-   "outlet": "Quartz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "6a892146132ef8a8",
@@ -8507,6 +8507,17 @@
    "first_seen": "2026-11-27T14:27:56Z"
   },
   {
+   "id": "001bd14a3e33a0de",
+   "company": "Lundbeck",
+   "title": "Exclusive | Lundbeck, Top Antidepressant Maker, Weighs Move Into Psychedelics - WSJ",
+   "summary": "Exclusive | Lundbeck, Top Antidepressant Maker, Weighs Move Into Psychedelics WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXNIeWNiTjd5M2pqRzVLMDZvT2dZSXAxd0dkX29ld0hKX3J0bFl6S2lxMzJ4OVpseVVZYmQ3Y0Jtcy1TNVBTSHEwYnViYl9uNFFFdHh2UTNCd0VpNS1NcGxyUFZzbk9rQzJiV3RnUWdQb1JrQl9TSDVxYlZfWDlPR2ZUcWZtLWV2enc5Qk14OVJwVHVybWZORGVUeHRrZ2JwMHVYeTlRRlYzZw?oc=5",
+   "published": "2026-11-27T12:44:43Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-27T14:27:56Z"
+  },
+  {
    "id": "56120a0b53d61867",
    "company": "Amneal",
    "title": "New trial registered: A Study of CREXONT Extended-Release Capsules in Previously Untreated Participants With Parkinson's Disease",
@@ -8571,17 +8582,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-26T08:39:49Z"
-  },
-  {
-   "id": "001bd14a3e33a0de",
-   "company": "Lundbeck",
-   "title": "Exclusive | Lundbeck, Top Antidepressant Maker, Weighs Move Into Psychedelics - WSJ",
-   "summary": "Exclusive | Lundbeck, Top Antidepressant Maker, Weighs Move Into Psychedelics WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRXNIeWNiTjd5M2pqRzVLMDZvT2dZSXAxd0dkX29ld0hKX3J0bFl6S2lxMzJ4OVpseVVZYmQ3Y0Jtcy1TNVBTSHEwYnViYl9uNFFFdHh2UTNCd0VpNS1NcGxyUFZzbk9rQzJiV3RnUWdQb1JrQl9TSDVxYlZfWDlPR2ZUcWZtLWV2enc5Qk14OVJwVHVybWZORGVUeHRrZ2JwMHVYeTlRRlYzZw?oc=5",
-   "published": "2026-11-27T08:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-27T14:27:56Z"
   },
   {
    "id": "73f586a3f1ead737",
@@ -28838,7 +28838,7 @@
    "id": "0b2ebaca38202999",
    "company": "Supernus",
    "title": "CNS-focused Supernus and Indivior agree merger terms - pharmaphorum",
-   "summary": "CNS-focused Supernus and Indivior agree merger terms Pharmaphorum",
+   "summary": "CNS-focused Supernus and Indivior agree merger terms pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdEFsaERua3VjQmNuYThBekNBSGROOGlRMk9JVzc2Sm1zSnRXZWRXQmtDX0dBUUN5cVVtUmxETkc0LU02N09MSW1nSUJDMU9NclkyMUhzLUJTMzg0eFNkRU5jeVdPQjVPMEY3dWNHN185SHFuUkNNeXpqeVl3eXRkaElNNVd1WVlQMnc?oc=5",
    "published": "2026-08-03T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -35801,7 +35801,7 @@
    "id": "36b7e9860454741f",
    "company": "Denali Therapeutics",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
