@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:00:46Z",
+ "updated": "2026-12-17T08:15:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1808,6 +1808,17 @@
    "first_seen": "2026-12-16T22:30:23Z"
   },
   {
+   "id": "73798ba0d941acda",
+   "company": "AtaiBeckley (Atai Beckley)",
+   "title": "Lilly to acquire AtaiBeckley for $2.8 billion to advance mental health therapies - scanx.trade",
+   "summary": "Lilly to acquire AtaiBeckley for $2.8 billion to advance mental health therapies scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTkZBcXFFUXRpWTJCcDA1MXZ6NnR0elNlWWZHaHFXWmgxZ2RoZl91TlFhbVRmampmYUdrTGZoR1lOYmdLeVRXZl92aHY0NVpvbGt0d1NtLXI1Z3FWazdlN3BOcURYWlZ5MUg4Mk5Oa2lBcFBDajd5S1gzZGhRejFUS2IzSHFYODdjWFFrNFlFcWNKeDhRRjJUWGNPY24tVkVzdVpVUWlOdm0yOHAtVmVzemNQR1FWTUt5OXZ1b1hScmo0UTBXbTE3TmJwRmdka2RwbEE?oc=5",
+   "published": "2026-12-16T19:13:12Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T00:18:18Z"
+  },
+  {
    "id": "e8ac2f8643b7eed2",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Reports Positive Phase 3 Depression Trial Results - grafa.com",
@@ -2466,17 +2477,6 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T15:44:19Z"
-  },
-  {
-   "id": "73798ba0d941acda",
-   "company": "AtaiBeckley (Atai Beckley)",
-   "title": "Lilly to acquire AtaiBeckley for $2.8 billion to advance mental health therapies - scanx.trade",
-   "summary": "Lilly to acquire AtaiBeckley for $2.8 billion to advance mental health therapies scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTkZBcXFFUXRpWTJCcDA1MXZ6NnR0elNlWWZHaHFXWmgxZ2RoZl91TlFhbVRmampmYUdrTGZoR1lOYmdLeVRXZl92aHY0NVpvbGt0d1NtLXI1Z3FWazdlN3BOcURYWlZ5MUg4Mk5Oa2lBcFBDajd5S1gzZGhRejFUS2IzSHFYODdjWFFrNFlFcWNKeDhRRjJUWGNPY24tVkVzdVpVUWlOdm0yOHAtVmVzemNQR1FWTUt5OXZ1b1hScmo0UTBXbTE3TmJwRmdka2RwbEE?oc=5",
-   "published": "2026-12-15T23:11:17Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T00:18:18Z"
   },
   {
    "id": "a17377addb750f92",
@@ -5339,17 +5339,6 @@
    "first_seen": "2026-12-07T23:45:17Z"
   },
   {
-   "id": "1d0fe1f9a781f66e",
-   "company": "Eli Lilly",
-   "title": "Eli Lilly unveiled early data for a once-a-month weight loss shot - Quartz",
-   "summary": "Eli Lilly unveiled early data for a once-a-month weight loss shot Quartz",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHRkdrX3R6T1oyMVlEcGN3TnpFeUhVUVR3V244cDF4Ulg1WWhZMEUwdUZnS2dfaDdJdnRZWW5OWTdlR2ZFdzJnWXN6bGxMMjlOUGE3T3Z0UXlwZWx1QUNxUHZGc3EwYjZDcFdQVVFhdDNMbV9KRncteXFaaw?oc=5",
-   "published": "2026-12-07T21:49:44Z",
-   "outlet": "Quartz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
    "id": "02ed073f68c86ee7",
    "company": "XellSmart",
    "title": "FDA Grants RMAT Designation to XellSmart’s XS411 Cell Therapy for Parkinson’s Disease - BioPharma APAC",
@@ -5612,6 +5601,17 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-07T14:46:37Z"
+  },
+  {
+   "id": "1d0fe1f9a781f66e",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly unveiled early data for a once-a-month weight loss shot - Quartz",
+   "summary": "Eli Lilly unveiled early data for a once-a-month weight loss shot Quartz",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHRkdrX3R6T1oyMVlEcGN3TnpFeUhVUVR3V244cDF4Ulg1WWhZMEUwdUZnS2dfaDdJdnRZWW5OWTdlR2ZFdzJnWXN6bGxMMjlOUGE3T3Z0UXlwZWx1QUNxUHZGc3EwYjZDcFdQVVFhdDNMbV9KRncteXFaaw?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "outlet": "Quartz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "a3abeb28d92eae00",
@@ -8743,7 +8743,7 @@
    "title": "Herantis raises €15M to fund Parkinson's Phase 2 trial - Dealroom",
    "summary": "Herantis raises €15M to fund Parkinson's Phase 2 trial Dealroom",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRms3eFlmcGNkX1RqNEpnNERjbDU4Y2ZGOTJFRWNhNG5QYlVReUZQQ0RvUUxqYmVSVlZCUXBwZzlkSEF4cUFSWjVkX0t5UFVTUEhXMDZzYnNPWTJ6WFlORVVtbTVYZDlFVWF5OXZoZFJJT3QyWnpyeVFrcVZOUlg3MFU5dlRVSlNZNkpkc2xFeVQ?oc=5",
-   "published": "2026-11-25T19:28:10Z",
+   "published": "2026-11-25T20:35:54Z",
    "outlet": "Dealroom",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T23:33:22Z"
@@ -24542,6 +24542,28 @@
    "published": "2026-09-09T07:00:00Z",
    "outlet": "Business Wire",
    "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
+   "id": "4ffa5a44db54a337",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Reports Positive Topline Results from Phase 1 Driving Simulation Trial of GlyphAllo™ in Healthy Volunteers - Business Wire",
+   "summary": "Seaport Therapeutics Reports Positive Topline Results from Phase 1 Driving Simulation Trial of GlyphAllo™ in Healthy Volunteers Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSGFVdjFXWHFTeXBIb2daLUVRTGJob2pIdFdYem04dGZfUEVTVWE3QU5qazJuc0RTbjZSd3E5S0VFQUszQWNSYmVaNDduaGpFa3pJS1BMbG51Q1RRNkpGdmVrd0dJQ19JSWhsb190NTFnS1h0Yy0yU3IybUd6OHVkRmFnT0xMUnE5ZTFxeUFxOWFfQUxSOWVaaG9OTFo5cjdlRkFZQjRKS0locVRWZW43RkY1SFdIUmhtQS1XTDZOaFlFSTVwdTFPWkNQUlNOUkJBSXJfRU9yLVdBcy1mYmFKVlBfeXM1N3JIamo1YmNVWnpVcURRUGZUdEtfeVA3Qno1ZFRWSlVlMXdSSF9LYXEyMQ?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "outlet": "Business Wire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "e1cd23f89ee43763",
+   "company": "Seaport Therapeutics",
+   "title": "PureTech Founded Entity Seaport Therapeutics Reports Positive Topline Results from Phase 1 Driving Simulation Trial of GlyphAllo™ in Healthy Volunteers - Business Wire",
+   "summary": "PureTech Founded Entity Seaport Therapeutics Reports Positive Topline Results from Phase 1 Driving Simulation Trial of GlyphAllo™ in Healthy Volunteers Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOV2tZOHdNVjAxQnV6dHVKVmtia2RuMW1NaElRR3FNUVItdktzWHluMWZ3blh2VFVvNjRnM3RYRVBkakRIS1RPQjhYcXFQcHowUFpMV2NPVXJFQWZPbWwzbVd5NmxCRW5tV2xzUDNteFNoVXo5R1I4Nkk3dVdLUVhXX1VWUWl5cVdUbW9sNlpUTlYtalhobkl0aGk1a2V0ZS1Ldmk3aHM5ZGlyN3FBazdfYWxIZVBTd2c4eEZiY3Z1eGpPdWxEbXQ3TDRZaTdqWk5Vb3FYcWFFakt5UEk2QXVHOHEwNU9TaEQyUVVnWldIbF9uYXZIaHltUkxfbVVES3pQTmRFdmVkZmxQLWNzYjZwckJabElCU25ac21NQ25mZm0yT0NST0VQaW1SYUpZWEhM?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "outlet": "Business Wire",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
