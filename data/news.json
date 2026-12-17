@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:43:37Z",
+ "updated": "2026-12-17T19:45:45Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -7407,17 +7407,6 @@
    "first_seen": "2026-12-03T19:15:33Z"
   },
   {
-   "id": "cb6dd1dad8ef08d1",
-   "company": "Boehringer Ingelheim",
-   "title": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers - AllSci",
-   "summary": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers AllSci",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnFOV1lrbHNJZ2tvZG1Xd2R6WnJQZlBSanhpVTRQcjRQcGMtRWowQkhSSWw1ZXJiNVE5dDcxNV9EbnZMZ0taRTJYZzB0YU15bThzSnYwS1YxZDc1MldCR3FzcnpLSE95Mm8wWEFrcGd0ZHJMU2ZDVGExSkR6c0FmcFFzZzdpbXdud3c?oc=5",
-   "published": "2026-12-02T18:56:29Z",
-   "outlet": "AllSci",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "8c2a86104d497d28",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer Joins Obesity-Depression-Alzheimer's Research Consortium - Wisevoter",
@@ -7668,6 +7657,17 @@
    "published": "2026-12-02T08:42:25Z",
    "outlet": "Helus Pharma",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "cb6dd1dad8ef08d1",
+   "company": "Boehringer Ingelheim",
+   "title": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers - AllSci",
+   "summary": "Boehringer Ingelheim leads EUR 40.8m TRANSFORM consortium on obesity, depression and Alzheimer's biomarkers AllSci",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnFOV1lrbHNJZ2tvZG1Xd2R6WnJQZlBSanhpVTRQcjRQcGMtRWowQkhSSWw1ZXJiNVE5dDcxNV9EbnZMZ0taRTJYZzB0YU15bThzSnYwS1YxZDc1MldCR3FzcnpLSE95Mm8wWEFrcGd0ZHJMU2ZDVGExSkR6c0FmcFFzZzdpbXdud3c?oc=5",
+   "published": "2026-12-02T08:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -24959,6 +24959,17 @@
    "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPeE9MVm1HSmpoOXJMcE9rU0xmNXRXQnhJamV6QnRyNDRRTVpFV2hfQlB5N1J4Y3A0RFhyZFQzOExzOURrU1RTdGJKNl9majZTZ1EweUdpMHhWSTZrc2Nucy1vV2lYeFN6d0licFliZjNDOXZHSTJydDRYRTBPZHJmeDh3amhVMlN6MFBSU3RxVDFSMDRfdGFLajRSUm1PSTFfUmFUV1hFR1ZZZU9EM0ZtYXlIZ0J4M0R1Y1haVlRteDJldHphcFo5QmNGYVp4dmJwZDFiZXdTVlFmNk9BQUdnM3MtOFdjdGdjMHk3MkFjLUlCZ0FyN2VTQld4SGN3RC1rek9Gb3ZtbXU5VDVYRjdnZGRhOUxabGoxRWlSd040VW5LNzA?oc=5",
    "published": "2026-09-11T07:00:00Z",
    "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "ec3cf31e25ee1557",
+   "company": "XellSmart",
+   "title": "Genflow’s gene therapy lowers biological age markers in aged dogs - Longevity.Technology",
+   "summary": "Genflow’s gene therapy lowers biological age markers in aged dogs Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYUh6b3NwajY3ZDhxSmxzRkluWDB1ZUxUM283Rlp4cmxnd2gydjc4YjhSTmpxaFZMbGFmSjNGUlRKLVl1MWtlc2swV21XUHJiYzBEcW1Bb1BWX2lLNnZTM3ZtejhjTGp3ejROcXowM1NubWRyV2hRVzBxTzIzTWpkRllGczNtZjMt?oc=5",
+   "published": "2026-09-11T07:00:00Z",
+   "outlet": "Longevity.Technology",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
