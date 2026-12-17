@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:43:00Z",
+ "updated": "2026-12-17T11:45:18Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1707,6 +1707,17 @@
    "outlet": "GeneOnline",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T00:00:28Z"
+  },
+  {
+   "id": "4e802d0b092327b1",
+   "company": "Boston Scientific",
+   "title": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) - Neurology® Journals",
+   "summary": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) Neurology® Journals",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jYnRRR0M4Q0l6cC1TTE5lckdHSGdRaTU1eThMSExmeDFRTUN0WHVTNHBUcld3b082TWF1bWcxNEhxb2NKZjJ2TjZVclh2bDBhQndWWHI2UHZHMmV5SmJGNTJFcEdFQU5UQWRRbi1abw?oc=5",
+   "published": "2026-12-17T01:28:59Z",
+   "outlet": "Neurology® Journals",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "a14acf63860ddedb",
@@ -7218,17 +7229,6 @@
    "outlet": "PharmaTimes",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T11:50:00Z"
-  },
-  {
-   "id": "4e802d0b092327b1",
-   "company": "Boston Scientific",
-   "title": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) - Neurology® Journals",
-   "summary": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) Neurology® Journals",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jYnRRR0M4Q0l6cC1TTE5lckdHSGdRaTU1eThMSExmeDFRTUN0WHVTNHBUcld3b082TWF1bWcxNEhxb2NKZjJ2TjZVclh2bDBhQndWWHI2UHZHMmV5SmJGNTJFcEdFQU5UQWRRbi1abw?oc=5",
-   "published": "2026-12-02T10:17:34Z",
-   "outlet": "Neurology® Journals",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "67d5c0d368eba95a",
@@ -27410,7 +27410,7 @@
    "title": "Remepy raises $36 million Series A as it prepares AI-driven Parkinson’s treatment for Phase III - CTech",
    "summary": "Remepy raises $36 million Series A as it prepares AI-driven Parkinson’s treatment for Phase III CTech",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WWmk5eERzdmR0MWw2ZWl1dU5JeEdKWnEzWFdYVC05M1Z6aGpocHRsXzU5bnZnajV0ZVJNU0hCUWRVckx0cndqbS1aNTM2N3FOUFNkb29QM2p3TmpaM05KU3hBaTBkVG9L?oc=5",
-   "published": "2026-08-12T07:00:00Z",
+   "published": "2026-08-12T12:05:05Z",
    "outlet": "CTech",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
