@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:30:23Z",
+ "updated": "2026-12-17T09:45:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1685,6 +1685,17 @@
    "outlet": "GeneOnline",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T00:00:28Z"
+  },
+  {
+   "id": "4e802d0b092327b1",
+   "company": "Boston Scientific",
+   "title": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) - Neurology® Journals",
+   "summary": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) Neurology® Journals",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jYnRRR0M4Q0l6cC1TTE5lckdHSGdRaTU1eThMSExmeDFRTUN0WHVTNHBUcld3b082TWF1bWcxNEhxb2NKZjJ2TjZVclh2bDBhQndWWHI2UHZHMmV5SmJGNTJFcEdFQU5UQWRRbi1abw?oc=5",
+   "published": "2026-12-17T01:28:59Z",
+   "outlet": "Neurology® Journals",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "a14acf63860ddedb",
@@ -7198,17 +7209,6 @@
    "first_seen": "2026-12-02T11:50:00Z"
   },
   {
-   "id": "4e802d0b092327b1",
-   "company": "Boston Scientific",
-   "title": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) - Neurology® Journals",
-   "summary": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) Neurology® Journals",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jYnRRR0M4Q0l6cC1TTE5lckdHSGdRaTU1eThMSExmeDFRTUN0WHVTNHBUcld3b082TWF1bWcxNEhxb2NKZjJ2TjZVclh2bDBhQndWWHI2UHZHMmV5SmJGNTJFcEdFQU5UQWRRbi1abw?oc=5",
-   "published": "2026-12-02T10:17:34Z",
-   "outlet": "Neurology® Journals",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "67d5c0d368eba95a",
    "company": "Supernus",
    "title": "0001104659-26-122736 - 3 | Supernus, Inc. - Supernus Pharmaceuticals",
@@ -8754,7 +8754,7 @@
    "title": "Herantis raises €15M to fund Parkinson's Phase 2 trial - Dealroom",
    "summary": "Herantis raises €15M to fund Parkinson's Phase 2 trial Dealroom",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRms3eFlmcGNkX1RqNEpnNERjbDU4Y2ZGOTJFRWNhNG5QYlVReUZQQ0RvUUxqYmVSVlZCUXBwZzlkSEF4cUFSWjVkX0t5UFVTUEhXMDZzYnNPWTJ6WFlORVVtbTVYZDlFVWF5OXZoZFJJT3QyWnpyeVFrcVZOUlg3MFU5dlRVSlNZNkpkc2xFeVQ?oc=5",
-   "published": "2026-11-25T20:35:54Z",
+   "published": "2026-11-25T19:28:10Z",
    "outlet": "Dealroom",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-24T23:33:22Z"
@@ -9022,6 +9022,17 @@
    "outlet": "TG Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T20:25:38Z"
+  },
+  {
+   "id": "8f9e6738ad7b7194",
+   "company": "XellSmart",
+   "title": "Alzheon’s second Phase 3 targets APOE4/4 carriers - Longevity.Technology",
+   "summary": "Alzheon’s second Phase 3 targets APOE4/4 carriers Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZGFGV2htYXpIYUtaUnRZVEFaWmVZVFpHZnJ6VGljMmpvQWE2NGg5XzRka0twNFc1T2RiNWsxNkhSU1ZsVXJWX3J6ZnN3bFRVbjF3aGVjYTNmUEVoMlJJUW5hQmF0eDBSVm9rMjNXbnk4am5qMXlVcTVoTVBPbWhhV1ZJMGR0YWdpeFVJ?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "c183e5cc8d785484",
@@ -18649,6 +18660,17 @@
    "first_seen": null
   },
   {
+   "id": "f5316603b3760817",
+   "company": "XellSmart",
+   "title": "29% of long-term GLP-1 users lack nutrient confidence - Longevity.Technology",
+   "summary": "29% of long-term GLP-1 users lack nutrient confidence Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVHRNOUFVYkFmejhYUWdKdjR2UWJ3RHZJNFJxTWdfSERPangtZ0w5MG1KSnlmMWl3ZzF5S2ZacHJQMXBHVW0tc3AxUWIzZUl4NGd6UlJlY2M1RTNjU3VCSHFZZWQyZVZScG5kOUlWbXRuY2UxeEJVLVdIOE9OMVd3d1psa3d0alYwRjl3ZDRfb2E?oc=5",
+   "published": "2026-10-19T07:00:00Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "33bf99c0a1b63cfd",
    "company": "LB Pharmaceuticals",
    "title": "Building an Amisulpride PK-‐RO-‐E model from rat studies2 Translating the rodent PK- - LB Pharmaceuticals",
@@ -21109,6 +21131,17 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeFAyOVJPQmU5TGlYQjJldXhobll2cS1VSkVkcnR0OVdPRnI0bkthaDlVRU9tVmstQWJjZ2lqVkxpRGdibE1zYUYyVVduTDByV1hsVGMtMUVvVWc0aGxLNC1CeVZReUJmTmZGUmtFd3llZkVRS1I4NkQzY3pOMXRLcU9tTkstQTNMTGJ6bWFqdkJEVnJ4ZUVkRDBKSmpPdi1NN2pnRGtMX0xlQWtzejVhMVFzV1dsVkdzX0l3bmVURThFdk0?oc=5",
    "published": "2026-10-02T07:00:00Z",
    "outlet": "The Clinical Trial Vanguard",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "9e477918add84830",
+   "company": "XellSmart",
+   "title": "Insilico picks AI-designed GIPR blocker for next obesity drug - Longevity.Technology",
+   "summary": "Insilico picks AI-designed GIPR blocker for next obesity drug Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNHZhd0RzeWF2TjVRZzZWZzkwRVVMVG55U0hNUEtaeFA5OEFmZTdsUHlRRnIybVN1cEJTRFhydzhRRk9DVmxENkl2c0xGNW1pLTQ1Znd4Z2JGVkgzRTBtc3N4TEtqeC1JS0k3dW9ZLXh6QmNtdE12WkVDRGotSDlkMDhVcnhHYlVQa1U1TVcyUzlaOFpBV0hqSFp4eTQ?oc=5",
+   "published": "2026-10-02T07:00:00Z",
+   "outlet": "Longevity.Technology",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -28805,7 +28838,7 @@
    "id": "0b2ebaca38202999",
    "company": "Supernus",
    "title": "CNS-focused Supernus and Indivior agree merger terms - pharmaphorum",
-   "summary": "CNS-focused Supernus and Indivior agree merger terms Pharmaphorum",
+   "summary": "CNS-focused Supernus and Indivior agree merger terms pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdEFsaERua3VjQmNuYThBekNBSGROOGlRMk9JVzc2Sm1zSnRXZWRXQmtDX0dBUUN5cVVtUmxETkc0LU02N09MSW1nSUJDMU9NclkyMUhzLUJTMzg0eFNkRU5jeVdPQjVPMEY3dWNHN185SHFuUkNNeXpqeVl3eXRkaElNNVd1WVlQMnc?oc=5",
    "published": "2026-08-03T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -35757,7 +35790,7 @@
    "id": "36b7e9860454741f",
    "company": "Denali Therapeutics",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
