@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:48:15Z",
+ "updated": "2026-12-17T19:00:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1709,6 +1709,17 @@
    "first_seen": "2026-12-17T16:00:57Z"
   },
   {
+   "id": "79d25eb7802fe73e",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals stock up 25% on Phase III MDD victory - Clinical Trials Arena",
+   "summary": "Xenon Pharmaceuticals stock up 25% on Phase III MDD victory Clinical Trials Arena",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTmJWb3hyOGFFQTJMZDB5MGhZRmxZaXF3X2FmMnFpVVkzeDNtNVAyeWQxS1FYQXE5Xzh5bGtGN3ZSRGU5cG5SSDVCSWs2T3haMHBmbHg3QktaUDAycHZpQXkyOGdETFV2Rk1LRDZvcWFybVZuSlhwYndkZzRLMFFPOS1EczJqbzdPYVF3MW1QbE1qbEd4clRCcE1KMHlnRXNId1E?oc=5",
+   "published": "2026-12-17T15:56:15Z",
+   "outlet": "Clinical Trials Arena",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T19:00:33Z"
+  },
+  {
    "id": "959bc6d30d864c4f",
    "company": "NeuroOne Medical Technologies",
    "title": "NeuroOne Posts Record Q4 Sales And Guides Higher, But Shrinking Margins, Thin Cash And A Nasdaq Hearing Overshadow The Growth - Finviz",
@@ -2697,17 +2708,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T08:45:17Z"
-  },
-  {
-   "id": "bb7818a788be075c",
-   "company": "Filament Health",
-   "title": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property - TMX Newsfile",
-   "summary": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property TMX Newsfile",
-   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOUTdDckdONDRCa2J4UHlpUzJrbDlPZXRGTHB2NlduZldZRVhVRzYydzVqV29DVWlucXRFOVppME9sOFpPWmxXZ053WXR2TTMwcXFYaGwzQWQ1Yzlmdkk2Q2l6MVY2UzdqemxPQlF3SDljUHczSlZ5OWQ0R0k3MkFEUVRDT2hZcXV1dFYxTnlFd3lpNTlGVFM3Y0V3eGZYRkE4MkJ6cGROVXdJalJ1ZDg4LWpxR0ZQZHlwd29XUElwUzR2THVaakF1enVhaERFNmh2LXhpMXVEMXVFVEo1aV8yWll3OWtNM2tyZGoyVU5RZHc1X09YWUdDMUg0U3VzQmxfaUpOQmFQUXNXMzMyVDVrVmM0Q3FaUlNYT3VYNVZydy1GdDhVZHp1dTl1QW1Ja19mQ1BNazZIWTFiSzZKSjctdGg0QmRLT1RsT3ZIUnVGdTV0UmNZMm1zbGlqa2N6X3RraVc2Mkc4SGl3cTMxckt0SzRYUWg?oc=5",
-   "published": "2026-12-16T04:27:16Z",
-   "outlet": "TMX Newsfile",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "8ee210c1eeeba180",
@@ -4314,6 +4314,17 @@
    "outlet": "Billionaires.Africa",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T18:00:29Z"
+  },
+  {
+   "id": "bb7818a788be075c",
+   "company": "Filament Health",
+   "title": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property - TMX Newsfile",
+   "summary": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property TMX Newsfile",
+   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOUTdDckdONDRCa2J4UHlpUzJrbDlPZXRGTHB2NlduZldZRVhVRzYydzVqV29DVWlucXRFOVppME9sOFpPWmxXZ053WXR2TTMwcXFYaGwzQWQ1Yzlmdkk2Q2l6MVY2UzdqemxPQlF3SDljUHczSlZ5OWQ0R0k3MkFEUVRDT2hZcXV1dFYxTnlFd3lpNTlGVFM3Y0V3eGZYRkE4MkJ6cGROVXdJalJ1ZDg4LWpxR0ZQZHlwd29XUElwUzR2THVaakF1enVhaERFNmh2LXhpMXVEMXVFVEo1aV8yWll3OWtNM2tyZGoyVU5RZHc1X09YWUdDMUg0U3VzQmxfaUpOQmFQUXNXMzMyVDVrVmM0Q3FaUlNYT3VYNVZydy1GdDhVZHp1dTl1QW1Ja19mQ1BNazZIWTFiSzZKSjctdGg0QmRLT1RsT3ZIUnVGdTV0UmNZMm1zbGlqa2N6X3RraVc2Mkc4SGl3cTMxckt0SzRYUWg?oc=5",
+   "published": "2026-12-10T15:11:29Z",
+   "outlet": "TMX Newsfile",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "ded4b315f9d7f948",
@@ -6120,6 +6131,17 @@
    "first_seen": "2026-12-07T14:46:37Z"
   },
   {
+   "id": "ca54864b88b4732c",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics (ATHE) Stock Chart - StockTitan",
+   "summary": "Alterity Therapeutics (ATHE) Stock Chart StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tUWY5RUIyU01nT0hjbm9McVh3MHY2S2tVUU02MlpOeXFYQzJyMl9CZFljVXotVVItVm5abE1kYUlSWVZtWkxXcmFxbm9OM1BH?oc=5",
+   "published": "2026-12-07T01:17:31Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T23:15:20Z"
+  },
+  {
    "id": "93392c9d3c13b5e8",
    "company": "Alterity Therapeutics",
    "title": "Alterity Therapeutics (ATHE) Stock Chart - Stock Titan",
@@ -6129,17 +6151,6 @@
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-07T05:14:23Z"
-  },
-  {
-   "id": "ca54864b88b4732c",
-   "company": "Alterity Therapeutics",
-   "title": "Alterity Therapeutics (ATHE) Stock Chart - StockTitan",
-   "summary": "Alterity Therapeutics (ATHE) Stock Chart StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tUWY5RUIyU01nT0hjbm9McVh3MHY2S2tVUU02MlpOeXFYQzJyMl9CZFljVXotVVItVm5abE1kYUlSWVZtWkxXcmFxbm9OM1BH?oc=5",
-   "published": "2026-12-07T01:02:31Z",
-   "outlet": "StockTitan",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T23:15:20Z"
   },
   {
    "id": "0e608008c1b8bfc5",
@@ -16687,6 +16698,17 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNUhVRHBaZU9GazhvV2Fudl9WampRQVJIVUNuZWhLMlZJcUNZdWJ5SGFvWDYyXzdkaUdBYXVwMnN2WWExRHU5bElZUWt1RkZVSUZRUmFvQ3owdC0wZ2ZTODF5ajVjN0Zwd3oxemRqTVVZVGw0d3lEZ1M0SG0xWl91cjZpc0RWUzRh?oc=5",
    "published": "2026-11-02T08:00:00Z",
    "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "80f37f801cb922d6",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Reports Third Quarter 2026 Financial Results and Highlights Recent Corporate and Clinical Progress - Business Wire",
+   "summary": "Seaport Therapeutics Reports Third Quarter 2026 Financial Results and Highlights Recent Corporate and Clinical Progress Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNb1pGYXlvbHkzYmlUaGp2RzRKeTFNdk0tem1lc191WUVGbm0zcGR4Tnp2WmdlVktjeWpZeDZOYXh4bzhsbVpHYUtjcWVMTTBoR0l5N0FOdTNpY1Qyb3E4eTdRcEpXMHptMF90ZS1tV1dEUGdRUjAtSDVvcHhvLXlqMFIzeHFiNmZzMmowbUtLZnh0Q2hZWTBXV1JsMVdza1QxLU80OVVRNVkwUHUzVXNqaWxqa0VVMHJLbVdwemgxekVvRjUxbzVFQks2RVBJempZbU12V1JtVjh6S3lPUFVrdnY1NlUxeWlETmh3ZDdla1MxRHRpMEQydXVSMjYyc3ZmRG9wRFZURQ?oc=5",
+   "published": "2026-11-02T08:00:00Z",
+   "outlet": "Business Wire",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -32941,7 +32963,7 @@
    "id": "7424c64481ec2808",
    "company": "Newron Pharmaceuticals",
    "title": "Newron charts course forward for stalled schizophrenia drug - pharmaphorum",
-   "summary": "Newron charts course forward for stalled schizophrenia drug Pharmaphorum",
+   "summary": "Newron charts course forward for stalled schizophrenia drug pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGI4dHZHSVg5OFhDZWpsaGhaeTVfNjJPTEd6S1BqeENlMHJXOHZPWkR1bWY1bENNaVB1WmVMc2ctVDhBVmxqMVlPWkpxRENTTVM0ZVdGZDkzUUlfYnVPUFJiWW9nRU5Xb29wekozN2dpTzBHYy1BN0Q1S05ZOWJyQzBNT19ORmZ4QnJnX2h3?oc=5",
    "published": "2026-07-03T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -36703,7 +36725,7 @@
    "id": "fcfe88e2cca4b407",
    "company": "Biogen",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -36791,7 +36813,7 @@
    "id": "36b7e9860454741f",
    "company": "Denali Therapeutics",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
