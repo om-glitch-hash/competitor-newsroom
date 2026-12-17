@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:45:19Z",
+ "updated": "2026-12-17T08:54:37Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1685,17 +1685,6 @@
    "outlet": "GeneOnline",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T00:00:28Z"
-  },
-  {
-   "id": "4e802d0b092327b1",
-   "company": "Boston Scientific",
-   "title": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) - Neurology® Journals",
-   "summary": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) Neurology® Journals",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jYnRRR0M4Q0l6cC1TTE5lckdHSGdRaTU1eThMSExmeDFRTUN0WHVTNHBUcld3b082TWF1bWcxNEhxb2NKZjJ2TjZVclh2bDBhQndWWHI2UHZHMmV5SmJGNTJFcEdFQU5UQWRRbi1abw?oc=5",
-   "published": "2026-12-17T01:28:59Z",
-   "outlet": "Neurology® Journals",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "a14acf63860ddedb",
@@ -6769,6 +6758,17 @@
    "first_seen": null
   },
   {
+   "id": "53332634217d492d",
+   "company": "Insightec",
+   "title": "Insightec - 2026 Funding Rounds & List of Investors - Tracxn",
+   "summary": "Insightec - 2026 Funding Rounds & List of Investors Tracxn",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWk2M1ViaTB5bnJlWkVfcWhubWhRMTBwSVNJX0Vqd0Raemkyc0VwNld0VnNBaHpUY3ZzLXQwY1JqXzRhZGhjUG5mekZTSDlEYlA1NmlUZTVXZVFKQ0twcXJlclYzN2x6cVVOWlVaUGlnbXlBdDZSSVNvZlY5blJ0Y1V5dWUyckNNLTJoc01OeWdvdkpuZjQ4cGkwZ1NzSzFVUmJEWk5JbEIxQkRK?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "outlet": "Tracxn",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "eb7052828f2bd277",
    "company": "Filament Health",
    "title": "FILAMENT HEALTH ANNOUNCES CLOSING OF WARRANT EXERCISE, NOTE CONVERSION AND CONCURRENT PRIVATE PLACEMENT OF COMMON SHARES - PR Newswire Canada",
@@ -7218,6 +7218,17 @@
    "outlet": "PharmaTimes",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T11:50:00Z"
+  },
+  {
+   "id": "4e802d0b092327b1",
+   "company": "Boston Scientific",
+   "title": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) - Neurology® Journals",
+   "summary": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) Neurology® Journals",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jYnRRR0M4Q0l6cC1TTE5lckdHSGdRaTU1eThMSExmeDFRTUN0WHVTNHBUcld3b082TWF1bWcxNEhxb2NKZjJ2TjZVclh2bDBhQndWWHI2UHZHMmV5SmJGNTJFcEdFQU5UQWRRbi1abw?oc=5",
+   "published": "2026-12-02T10:17:34Z",
+   "outlet": "Neurology® Journals",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "67d5c0d368eba95a",
@@ -9946,17 +9957,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-23T01:52:08Z"
-  },
-  {
-   "id": "53332634217d492d",
-   "company": "Insightec",
-   "title": "Insightec - 2026 Funding Rounds & List of Investors - Tracxn",
-   "summary": "Insightec - 2026 Funding Rounds & List of Investors Tracxn",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWk2M1ViaTB5bnJlWkVfcWhubWhRMTBwSVNJX0Vqd0Raemkyc0VwNld0VnNBaHpUY3ZzLXQwY1JqXzRhZGhjUG5mekZTSDlEYlA1NmlUZTVXZVFKQ0twcXJlclYzN2x6cVVOWlVaUGlnbXlBdDZSSVNvZlY5blJ0Y1V5dWUyckNNLTJoc01OeWdvdkpuZjQ4cGkwZ1NzSzFVUmJEWk5JbEIxQkRK?oc=5",
-   "published": "2026-11-21T08:00:00Z",
-   "outlet": "Tracxn",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "49b78e4172d18374",
@@ -20614,6 +20614,17 @@
    "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQTkNlV1I1S25VM1VtWVNmcHRvb0RhdWptLWltb2Vta0FwcVNHM0wwUHViLTlYTmFfTjV0Um5jMDQwV2ZoWnlQNkozcy1nY0lfelN2SGRjQXN3bV80SXBydFhaWWRiZEY5ZEE2dndBMGVQX0VwV1RsQTJQQ2lna2Nzd25jLTJPMnNjZk1wZ3hpNTR6SndxSUdnQkZfeG9FY19rU2FmWXZQY2E3MU15c3JuTG9haE1QZllXZV9qRHh6bFZvOXU2OVFWRWlCWVJfNFJKRmM3RnNIWTF1TVhyTzlVQnZFTl9DTGRkeDVxcWExMU5WVGdibkI3NlJETVFZWS1oeW1iMmNjSXVfOU9raGU5YzlwTUtsZkF2RlNaeGlPOFEtYmJXQXJj?oc=5",
    "published": "2026-10-07T07:00:00Z",
    "outlet": "PR Newswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "561f018ee728507e",
+   "company": "Boston Scientific",
+   "title": "Boston Scientific names COO amid cardiovascular restructuring - MassDevice",
+   "summary": "Boston Scientific names COO amid cardiovascular restructuring MassDevice",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR1A2SkFMVjJHZHVleHp5MGlIcTF2Y3ZuLTY1cU9uRVBQR1FiQzE1cjYyQ29rcWZpTkFRaFBTVnNKY1h4X0R4UkRINmxvNlp1ZzJENTlsWUFZZEtJYTNFTlFWS1BNaWtDdlRqVFl2aVFfb2dtVlFsYS1KTnVETnA2UkNlME1iZF9aNzdlaHpWQkswSWM?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "MassDevice",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -35559,7 +35570,7 @@
    "id": "fcfe88e2cca4b407",
    "company": "Biogen",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
