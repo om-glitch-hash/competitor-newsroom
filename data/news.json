@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:15:20Z",
+ "updated": "2026-12-17T06:30:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -9288,17 +9288,6 @@
    "first_seen": null
   },
   {
-   "id": "221af5c4720c3c89",
-   "company": "Supernus",
-   "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - GlobeNewswire",
-   "summary": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFlEVnlXNFhreGxnQk52bE05eWpuQjFxWlBoOVdYS0twNUtnc1Z1SkFNLUhXUHhhbE9ic2RwaUNnT1lnWGVDaWM2eTF0MWdIbjdqaFg2TVFoWmxXVzM2VzRkWlgwV2EwOUlFNW1Ya1pUNnhJVE9QSktyc1hILTFPX0ticVBYY2FoVHdsVGpYd09zUGJWTlg4cmItOEpNNnlQeFp3SzB6MTZvYW1NcGd0NHpROTh3N2l1RWQwc3FISjBpcktzSWJOWTBwTmg5cG80YXRtd0k4V3VZZjZpaWduTHVRXy1nQUx5RDdrTjRpVQ?oc=5",
-   "published": "2026-11-24T13:30:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "aafcb38295431b9b",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics says FDA accepts filing for single-infusion Briumvi start - Mugglehead Investment Magazine",
@@ -9440,6 +9429,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
+  },
+  {
+   "id": "221af5c4720c3c89",
+   "company": "Supernus",
+   "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - GlobeNewswire",
+   "summary": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFlEVnlXNFhreGxnQk52bE05eWpuQjFxWlBoOVdYS0twNUtnc1Z1SkFNLUhXUHhhbE9ic2RwaUNnT1lnWGVDaWM2eTF0MWdIbjdqaFg2TVFoWmxXVzM2VzRkWlgwV2EwOUlFNW1Ya1pUNnhJVE9QSktyc1hILTFPX0ticVBYY2FoVHdsVGpYd09zUGJWTlg4cmItOEpNNnlQeFp3SzB6MTZvYW1NcGd0NHpROTh3N2l1RWQwc3FISjBpcktzSWJOWTBwTmg5cG80YXRtd0k4V3VZZjZpaWduTHVRXy1nQUx5RDdrTjRpVQ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "e722ee85b8172589",
@@ -18836,6 +18836,17 @@
    "first_seen": null
   },
   {
+   "id": "0f11a1bc347126dd",
+   "company": "XellSmart",
+   "title": "Kailera’s obesity trials are full, results due 2028 - Longevity.Technology",
+   "summary": "Kailera’s obesity trials are full, results due 2028 Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTmszdmZ2cDNfQnJJWTdkSmlEeVVXeDFncWxkdUVpZTFNLWdvTU50OTRsYW1LMG5qVjZxSFVCVkRYcEw1WGM4d3RJbUM4S1VZUnc4ODlzdElZY2xZMlJaMURWcGhLbmZsRU5DYU14SmswQVpVS0lHZnByZV9wM2F3TENkUUdWbXh5WGM5dg?oc=5",
+   "published": "2026-10-16T07:00:00Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "73adcca3dd8db313",
    "company": "NRG Therapeutics",
    "title": "Parkinson’s Disease Therapeutics Conference 2026",
@@ -25048,6 +25059,17 @@
    "published": "2026-09-03T07:00:00Z",
    "outlet": "irlab.se",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "05bc87eb15128458",
+   "company": "XellSmart",
+   "title": "Veradermics builds $820m war chest for oral hair loss pill - Longevity.Technology",
+   "summary": "Veradermics builds $820m war chest for oral hair loss pill Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmZyZExhNVY5STE1Qm1GY09VUU5XZTBqcjhxQV92Q3NTckNjQUt4UW9panpXcUdMOUROQ01WaHVjRU5KX3RjTDFKc1dHWloxaGszcTJ0bHc2N01iMHd5MGpYUVBkM3A2OUJSR1ZBVDJwN1ZqcUMwZ0lFSEJCV1lfbUdHT25qR2NLeEdSX0Y5VW9fekVRUU1n?oc=5",
+   "published": "2026-09-03T07:00:00Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -35449,7 +35471,7 @@
    "id": "fcfe88e2cca4b407",
    "company": "Biogen",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -35537,7 +35559,7 @@
    "id": "36b7e9860454741f",
    "company": "Denali Therapeutics",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -38870,7 +38892,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
