@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:30:26Z",
+ "updated": "2026-12-17T15:42:50Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1883,17 +1883,6 @@
    "outlet": "GeneOnline",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T00:00:28Z"
-  },
-  {
-   "id": "4e802d0b092327b1",
-   "company": "Boston Scientific",
-   "title": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) - Neurology® Journals",
-   "summary": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) Neurology® Journals",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jYnRRR0M4Q0l6cC1TTE5lckdHSGdRaTU1eThMSExmeDFRTUN0WHVTNHBUcld3b082TWF1bWcxNEhxb2NKZjJ2TjZVclh2bDBhQndWWHI2UHZHMmV5SmJGNTJFcEdFQU5UQWRRbi1abw?oc=5",
-   "published": "2026-12-17T01:28:59Z",
-   "outlet": "Neurology® Journals",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "a14acf63860ddedb",
@@ -7493,6 +7482,17 @@
    "outlet": "PharmaTimes",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T11:50:00Z"
+  },
+  {
+   "id": "4e802d0b092327b1",
+   "company": "Boston Scientific",
+   "title": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) - Neurology® Journals",
+   "summary": "Automated Image Guided Programming Algorithm Supports Clinicians during DBS Programming for Parkinson’s Disease Patients (P1-17.015) Neurology® Journals",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jYnRRR0M4Q0l6cC1TTE5lckdHSGdRaTU1eThMSExmeDFRTUN0WHVTNHBUcld3b082TWF1bWcxNEhxb2NKZjJ2TjZVclh2bDBhQndWWHI2UHZHMmV5SmJGNTJFcEdFQU5UQWRRbi1abw?oc=5",
+   "published": "2026-12-02T10:17:34Z",
+   "outlet": "Neurology® Journals",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "67d5c0d368eba95a",
@@ -32578,7 +32578,7 @@
    "id": "7424c64481ec2808",
    "company": "Newron Pharmaceuticals",
    "title": "Newron charts course forward for stalled schizophrenia drug - pharmaphorum",
-   "summary": "Newron charts course forward for stalled schizophrenia drug Pharmaphorum",
+   "summary": "Newron charts course forward for stalled schizophrenia drug pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNGI4dHZHSVg5OFhDZWpsaGhaeTVfNjJPTEd6S1BqeENlMHJXOHZPWkR1bWY1bENNaVB1WmVMc2ctVDhBVmxqMVlPWkpxRENTTVM0ZVdGZDkzUUlfYnVPUFJiWW9nRU5Xb29wekozN2dpTzBHYy1BN0Q1S05ZOWJyQzBNT19ORmZ4QnJnX2h3?oc=5",
    "published": "2026-07-03T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -39640,7 +39640,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
