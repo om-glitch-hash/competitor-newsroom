@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:58:28Z",
+ "updated": "2026-12-17T07:00:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5328,17 +5328,6 @@
    "first_seen": "2026-12-07T23:45:17Z"
   },
   {
-   "id": "1d0fe1f9a781f66e",
-   "company": "Eli Lilly",
-   "title": "Eli Lilly unveiled early data for a once-a-month weight loss shot - Quartz",
-   "summary": "Eli Lilly unveiled early data for a once-a-month weight loss shot Quartz",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHRkdrX3R6T1oyMVlEcGN3TnpFeUhVUVR3V244cDF4Ulg1WWhZMEUwdUZnS2dfaDdJdnRZWW5OWTdlR2ZFdzJnWXN6bGxMMjlOUGE3T3Z0UXlwZWx1QUNxUHZGc3EwYjZDcFdQVVFhdDNMbV9KRncteXFaaw?oc=5",
-   "published": "2026-12-07T21:49:44Z",
-   "outlet": "Quartz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
    "id": "02ed073f68c86ee7",
    "company": "XellSmart",
    "title": "FDA Grants RMAT Designation to XellSmart’s XS411 Cell Therapy for Parkinson’s Disease - BioPharma APAC",
@@ -5601,6 +5590,17 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-07T14:46:37Z"
+  },
+  {
+   "id": "1d0fe1f9a781f66e",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly unveiled early data for a once-a-month weight loss shot - Quartz",
+   "summary": "Eli Lilly unveiled early data for a once-a-month weight loss shot Quartz",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHRkdrX3R6T1oyMVlEcGN3TnpFeUhVUVR3V244cDF4Ulg1WWhZMEUwdUZnS2dfaDdJdnRZWW5OWTdlR2ZFdzJnWXN6bGxMMjlOUGE3T3Z0UXlwZWx1QUNxUHZGc3EwYjZDcFdQVVFhdDNMbV9KRncteXFaaw?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "outlet": "Quartz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "a3abeb28d92eae00",
@@ -9310,17 +9310,6 @@
    "first_seen": null
   },
   {
-   "id": "221af5c4720c3c89",
-   "company": "Supernus",
-   "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - GlobeNewswire",
-   "summary": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFlEVnlXNFhreGxnQk52bE05eWpuQjFxWlBoOVdYS0twNUtnc1Z1SkFNLUhXUHhhbE9ic2RwaUNnT1lnWGVDaWM2eTF0MWdIbjdqaFg2TVFoWmxXVzM2VzRkWlgwV2EwOUlFNW1Ya1pUNnhJVE9QSktyc1hILTFPX0ticVBYY2FoVHdsVGpYd09zUGJWTlg4cmItOEpNNnlQeFp3SzB6MTZvYW1NcGd0NHpROTh3N2l1RWQwc3FISjBpcktzSWJOWTBwTmg5cG80YXRtd0k4V3VZZjZpaWduTHVRXy1nQUx5RDdrTjRpVQ?oc=5",
-   "published": "2026-11-24T13:30:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "aafcb38295431b9b",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics says FDA accepts filing for single-infusion Briumvi start - Mugglehead Investment Magazine",
@@ -9462,6 +9451,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-25T05:32:58Z"
+  },
+  {
+   "id": "221af5c4720c3c89",
+   "company": "Supernus",
+   "title": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference - GlobeNewswire",
+   "summary": "Supernus, Inc. to Participate in the Piper Sandler 38th Annual Healthcare Conference GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxObFlEVnlXNFhreGxnQk52bE05eWpuQjFxWlBoOVdYS0twNUtnc1Z1SkFNLUhXUHhhbE9ic2RwaUNnT1lnWGVDaWM2eTF0MWdIbjdqaFg2TVFoWmxXVzM2VzRkWlgwV2EwOUlFNW1Ya1pUNnhJVE9QSktyc1hILTFPX0ticVBYY2FoVHdsVGpYd09zUGJWTlg4cmItOEpNNnlQeFp3SzB6MTZvYW1NcGd0NHpROTh3N2l1RWQwc3FISjBpcktzSWJOWTBwTmg5cG80YXRtd0k4V3VZZjZpaWduTHVRXy1nQUx5RDdrTjRpVQ?oc=5",
+   "published": "2026-11-24T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "e722ee85b8172589",
@@ -18154,6 +18154,17 @@
    "first_seen": null
   },
   {
+   "id": "984d0e145d15cd44",
+   "company": "XellSmart",
+   "title": "Roche licenses Rona’s RNAi drug that targets fat cells - Longevity.Technology",
+   "summary": "Roche licenses Rona’s RNAi drug that targets fat cells Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWlESlc2ajhtbUI2ODFQdnBSZnU1czJZWFI5QS14STFkUnRjQVJaNDdnX2FQQ05hWVNXQm9xUkVOaVY0eUNOUWFNTlBEck5PeTRZYTFtbEJxZ0VXajViMjhxam5rREJsS2NmNlJCSVN2Nm40RlRSa2NSNEwzQjY0Z3ZxS3lTakx2U3QxdmQyT0FNdw?oc=5",
+   "published": "2026-10-21T07:00:00Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "364f496dbc647527",
    "company": "Rapport Therapeutics",
    "title": "0001193125-26-346995 » 4 » Rapport Therapeutics, Inc. - Rapport Therapeutics",
@@ -22620,6 +22631,17 @@
    "first_seen": null
   },
   {
+   "id": "957679a4895a867a",
+   "company": "XellSmart",
+   "title": "BioAge tests an aging pathway against eye disease - Longevity.Technology",
+   "summary": "BioAge tests an aging pathway against eye disease Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTTRNcFo0ZjBHWW94TkpLV1hNS0VraGhjTm9MTVgzMEZ1YXA2VmdsdjFTZ0U4dWxvNkh0QlBxSjlWOVg5ajJzMWliczdwSjdsLVBqUm5xYlJSYUlwbXg0bTVwOURWTGdad3J0OXlBTk8wRm1pNDByZHRUMFJCYjJCMWpXOU05QXFqMzlreQ?oc=5",
+   "published": "2026-09-22T07:00:00Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "e3e4c59eba12d293",
    "company": "Usona Institute",
    "title": "Protomartyr debut new single \"Exalted Eagles\" - Northern Transmissions",
@@ -24728,6 +24750,17 @@
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSHRCc1d6eUtsQVR6bTB6VmY2dVJsX0ozQU1qR21DYWM4V2lUajNXMVB0QWhMNVdCQnhYN0pzMjhiWTY2NkxwVzJRaWZ5dDVuZGEtVFFwU3JOVUxWS0c0VXFlZDg3NmExOTM0c1hDaTF1dE9SQ01DakZfTHZ4WFFqMWJmQUp5QjRGYi1BdlEydTdMMDRsNXZjWDV2M2NJcXF5TXZGcF9tTlVBa2hGQ3o0VkZtOVloNkRVeXg3YXZONWNOOExNR3gyMklLQi1TZw?oc=5",
    "published": "2026-09-08T07:00:00Z",
    "outlet": "StreetInsider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "50005923ca96117f",
+   "company": "XellSmart",
+   "title": "Rznomics brings RNA editing into Lilly’s San Diego biotech hub - Longevity.Technology",
+   "summary": "Rznomics brings RNA editing into Lilly’s San Diego biotech hub Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdUY4MnFvMGtiWlhjTW03dENJaHh5U3ZNcnFBbjVYSk4wUUdvSTNpMWJfcXRnSlBlbFF6QWZvM1BVOVotbk5XeTdvbGJIaUdQZ3I5c2dIbHJTSWk4SnM1MmVncEZ1MU4tYjVMbnhxYkpzSHNjV2dDSEtVXzNaQURiSkZhbFNXNHlqSVI0S0ZIZWhjLVZ1V0h3LXphczE?oc=5",
+   "published": "2026-09-08T07:00:00Z",
+   "outlet": "Longevity.Technology",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -38914,7 +38947,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -39677,6 +39710,17 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaXJTT2U1MnNSNTBqMXRTZUxyM0ZuVzJBSEV1UnlQRVhkYXFmOXlYVTJpS0t2V1dkZ0p5TE9DSWFoTjNUUHprS3k1X3pNbk9yR0EyUm0teGZlT1BoZXBELXFNZkZFcDY5ZWhUbGtRNUNwNGlqRmtYcnZwa0t4S0hTaVNpd2EybGV0SFdoQWZlaVllbTE2MjI2aXVCLTRxUUU?oc=5",
    "published": "2026-04-17T07:00:00Z",
    "outlet": "Medical Design & Outsourcing",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "5b9deb9626535fd0",
+   "company": "XellSmart",
+   "title": "New longevity drug SRN-901 shows 33% lifespan boost - Longevity.Technology",
+   "summary": "New longevity drug SRN-901 shows 33% lifespan boost Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOGZyczRyMkdpRWlOMWlpVFpKVG5Pa2g3UGpHZDJQSWx5Z0pka0tYR2lfcFkyQWh0V01SLVhOcWt0bXJZOERwWHdkc0xET1c1UktmWXQtYWlpVUFMenFMSXgyT2VqTURwOVlwbW5RUG5aSXp3bDM3NnNGODljNEpnaklnYXhrMWNLNUhOQzhn?oc=5",
+   "published": "2026-04-17T07:00:00Z",
+   "outlet": "Longevity.Technology",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
