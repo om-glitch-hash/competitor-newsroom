@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:33:10Z",
+ "updated": "2026-12-18T23:45:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1709,6 +1709,17 @@
    "first_seen": "2026-12-18T21:15:48Z"
   },
   {
+   "id": "a1c29208b8ca2da5",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Completes Enrollment in Phase 3 APPROACH Study of HLP003 in Adjunctive Treatment of Major Depressive Disorder Ahead of Schedule - PR Newswire Canada",
+   "summary": "Helus Pharma Completes Enrollment in Phase 3 APPROACH Study of HLP003 in Adjunctive Treatment of Major Depressive Disorder Ahead of Schedule PR Newswire Canada",
+   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNUEZqSXZvZEl1czd1LTFjUFhrdzVKallpcVJzd2o1QTlaNF94MFRib3ppTjQ2cXFyRXRZbWZTSVpDWTczZDN3RnRpc3JhcGFyYV9XV0ZpLXpJcUlUcDdJZWJMVGtPOWt6SGQ2YmtEbmpYbHZOSl9EUElRQjZJR1FIZjE4SE9QS2wxVktKeWppc0V1OXBhT0swd3I2Mld2NzA3ZTZLRDZBUGhURWJDeFpYME9BN1R4OWdFWnFEaWtveTRralZfMTN6Um1IMXBTUmt6UkxLZ24yMXg2OHpCLURxTXU3ZXNBX1dieC1RSDJZVGdXN2VqS3VaZHRfNF9RSmFmYXRzcERIeVBfcDhJZXZMWjRWeGtpVjhEMTU2M1M5Nk1Kdw?oc=5",
+   "published": "2026-12-18T20:10:52Z",
+   "outlet": "PR Newswire Canada",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-18T23:45:22Z"
+  },
+  {
    "id": "214415c1b6436573",
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Trial status changed Recruiting → Active not recruiting: Phase 3 Study of Adjunctive Treatment With Seltorexant in Adult and Elderly Participants With Major Depressive Disorder and Insomnia Symptoms",
@@ -1905,17 +1916,6 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-18T00:00:29Z"
-  },
-  {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-17T22:32:55Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "41d10665658cd5a2",
@@ -2886,17 +2886,6 @@
    "first_seen": "2026-12-17T11:15:18Z"
   },
   {
-   "id": "c9dab27d237bb8a8",
-   "company": "AC Immune",
-   "title": "AC Immune Reports Strongly Selective Binding of Antibodies to Pathologic Alpha-synuclein Following ACI-7104 Treatment - AC Immune SA",
-   "summary": "AC Immune Reports Strongly Selective Binding of Antibodies to Pathologic Alpha-synuclein Following ACI-7104 Treatment AC Immune SA",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0MmVidWZrSFg4TEd5RFlERUdmVTJ5VFNkTDgwV0ZrbGVnc2tjQndWRDlQSU5VampaWHltMDlWc3l1VWg4VnY3WWtWUnZ6cHM?oc=5",
-   "published": "2026-12-16T13:27:30Z",
-   "outlet": "AC Immune SA",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-18T23:30:53Z"
-  },
-  {
    "id": "a7e8bebb79fa9a4e",
    "company": "Incannex Healthcare",
    "title": "The DReAMzz sleep apnea study began dosing in 2... - Pluang",
@@ -3018,6 +3007,17 @@
    "first_seen": "2026-12-16T12:15:23Z"
   },
   {
+   "id": "c9dab27d237bb8a8",
+   "company": "AC Immune",
+   "title": "AC Immune Reports Strongly Selective Binding of Antibodies to Pathologic Alpha-synuclein Following ACI-7104 Treatment - AC Immune SA",
+   "summary": "AC Immune Reports Strongly Selective Binding of Antibodies to Pathologic Alpha-synuclein Following ACI-7104 Treatment AC Immune SA",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFg2TDZXYUc1d1l2VVl1TVRDOTVhSTNaM29hcU5kRkYyMHdUYTJXR3J4dmROanRfQXVLQmxFV3Z4UF95Ykh1aDBhYkJCbkxHVDhZYmVQdll6b0Nza0M2cFc0XzB5aUtVQXhvY3BDdy1PdEFGeGhYZms1MTlNUU5KRjRyeWJVOUlFNnFuSHN4bi1GNDhlTVNlQlhFMVlGN09BbFd6Q09GZTIzZ2xfR25EajVSckg?oc=5",
+   "published": "2026-12-16T12:00:54Z",
+   "outlet": "AC Immune SA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-18T23:30:53Z"
+  },
+  {
    "id": "194fd9919193a994",
    "company": "Alkermes",
    "title": "Alkermes’ Alixorexton Meets Phase 2 Sleep Trial Endpoints - StockTitan",
@@ -3093,6 +3093,17 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T17:39:20Z"
+  },
+  {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-16T08:42:13Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "86ea7829ddf25561",
@@ -3797,6 +3808,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T11:50:00Z"
+  },
+  {
+   "id": "d197bb7085cdeb7f",
+   "company": "Spinogenix",
+   "title": "Spinogenix - 2026 Funding Rounds & List of Investors - Tracxn",
+   "summary": "Spinogenix - 2026 Funding Rounds & List of Investors Tracxn",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbExIMmY4bFQzSnF5V2lRX25rNkZiTmM4aEwzSV9GMXYxdXFIX1RaT3g1TTNLOWM5WmRWTlJBNmxkbWxjc3Q1UkNoRXhaSWRFNU5BWGZlbTZjUE9wT3dMQWI3VlpyQWhXZ0JiT1BQSVktZmx5V3M5TjBxUmVxU00yYk5jelJoOWlxVUl2ZXVrSW1RTkM4clZSaGx0RVB3UTY5N0JaanZhV001VFRuRXc?oc=5",
+   "published": "2026-12-13T03:30:11Z",
+   "outlet": "Tracxn",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "32a15ab91fe9ad5b",
@@ -9660,17 +9682,6 @@
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-26T01:52:54Z"
-  },
-  {
-   "id": "d197bb7085cdeb7f",
-   "company": "Spinogenix",
-   "title": "Spinogenix - 2026 Funding Rounds & List of Investors - Tracxn",
-   "summary": "Spinogenix - 2026 Funding Rounds & List of Investors Tracxn",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbExIMmY4bFQzSnF5V2lRX25rNkZiTmM4aEwzSV9GMXYxdXFIX1RaT3g1TTNLOWM5WmRWTlJBNmxkbWxjc3Q1UkNoRXhaSWRFNU5BWGZlbTZjUE9wT3dMQWI3VlpyQWhXZ0JiT1BQSVktZmx5V3M5TjBxUmVxU00yYk5jelJoOWlxVUl2ZXVrSW1RTkM4clZSaGx0RVB3UTY5N0JaanZhV001VFRuRXc?oc=5",
-   "published": "2026-11-25T21:39:18Z",
-   "outlet": "Tracxn",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "ba2b28579f8f084f",
