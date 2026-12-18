@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:30:27Z",
+ "updated": "2026-12-18T13:45:46Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,28 @@
  },
  "items": [
   {
+   "id": "214415c1b6436573",
+   "company": "Johnson & Johnson (incl. Intra-Cellular)",
+   "title": "Trial status changed Recruiting → Active not recruiting: Phase 3 Study of Adjunctive Treatment With Seltorexant in Adult and Elderly Participants With Major Depressive Disorder and Insomnia Symptoms",
+   "summary": "NCT06559306 · Ph 3 · Active not recruiting · Janssen Research & Development, LLC · Depressive Disorder, Major",
+   "link": "https://clinicaltrials.gov/study/NCT06559306",
+   "published": "2026-12-18T13:45:46Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-18T13:45:46Z"
+  },
+  {
+   "id": "36520515cbd5ea33",
+   "company": "Johnson & Johnson (incl. Intra-Cellular)",
+   "title": "Trial primary completion changed 2026-12-30 → 2029-05-04: Phase 3 Study of Adjunctive Treatment With Seltorexant in Adult and Elderly Participants With Major Depressive Disorder and Insomnia Symptoms",
+   "summary": "NCT06559306 · Ph 3 · Active not recruiting · Janssen Research & Development, LLC · Depressive Disorder, Major",
+   "link": "https://clinicaltrials.gov/study/NCT06559306",
+   "published": "2026-12-18T13:45:46Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-18T13:45:46Z"
+  },
+  {
    "id": "ca080c28993907fa",
    "company": "Seaport Therapeutics",
    "title": "Seaport Therapeutics (SPTX) director Torres bought 2,777 shares for $50K at $18.00 - Quantisnow",
@@ -2092,17 +2114,6 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T11:00:32Z"
-  },
-  {
-   "id": "808c5a2c7ebf91a8",
-   "company": "Alterity Therapeutics",
-   "title": "Alterity Therapeutics CEO to speak at Cantor Global Healthcare Conference - scanx.trade",
-   "summary": "Alterity Therapeutics CEO to speak at Cantor Global Healthcare Conference scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3FQV3FBREV2TklndGt3VmNvU2pDYVhYYTZNd09xdklxTUt1OGZLZFdHOGtMLW1aOUstMHQyMGZWMXdROUZPc1FSOHBIV1VKSWxrRVFlT1Fucm5aY2RSYUNsSjRlN1d3X1VlZUotRzRobVBfb3RhMG1PcS1ZTUFtUlFROEprbllhYjdHenIycnM0UWphUWhENnJwa0J1RjFyaE45anRxOFNJcTBpRVlTYkk2Y0JvejNWTkNJeDR4MXdIUQ?oc=5",
-   "published": "2026-12-17T10:38:15Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "a3dcab6a413cb0b4",
@@ -6164,6 +6175,17 @@
    "first_seen": "2026-12-07T12:17:50Z"
   },
   {
+   "id": "a8a9164c904b7a72",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Mintz Advises on Helus Pharma’s $143.8 Million Cross-border Public Offering - Mintz",
+   "summary": "Mintz Advises on Helus Pharma’s $143.8 Million Cross-border Public Offering Mintz",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd3YxN2stb0VxSWZpY2hzN3pRRnh5WVlMSFd0NmxzNC1NQ1BueE9BMHBzT0Nya1RZSW50ZEpzXzh0c3hFSkZzZ2pWb0NqQllWVklSaktJLUkxRjBSbHFkZGdERUZmR1Nwcng4U0dPdEJad3R1aFBOVWNwa0pBb0hDZkJzc1EwcHBHLUh2a2FlT2lvemFJMWVHU3hJU1NBNFE0Umc2U1lxWDZXUmRlTWpxa0Utdmg3elpFT0E?oc=5",
+   "published": "2026-12-07T12:00:00Z",
+   "outlet": "Mintz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T06:15:17Z"
+  },
+  {
    "id": "cf3613329d42219f",
    "company": "XellSmart",
    "title": "XS411 iPSC cell therapy receives FDA RMAT designation for Parkinson’s disease - The Clinical Trial Vanguard",
@@ -6173,17 +6195,6 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-07T14:46:37Z"
-  },
-  {
-   "id": "a8a9164c904b7a72",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Mintz Advises on Helus Pharma’s $143.8 Million Cross-border Public Offering - Mintz",
-   "summary": "Mintz Advises on Helus Pharma’s $143.8 Million Cross-border Public Offering Mintz",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd3YxN2stb0VxSWZpY2hzN3pRRnh5WVlMSFd0NmxzNC1NQ1BueE9BMHBzT0Nya1RZSW50ZEpzXzh0c3hFSkZzZ2pWb0NqQllWVklSaktJLUkxRjBSbHFkZGdERUZmR1Nwcng4U0dPdEJad3R1aFBOVWNwa0pBb0hDZkJzc1EwcHBHLUh2a2FlT2lvemFJMWVHU3hJU1NBNFE0Umc2U1lxWDZXUmRlTWpxa0Utdmg3elpFT0E?oc=5",
-   "published": "2026-12-07T08:00:00Z",
-   "outlet": "Mintz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T06:15:17Z"
   },
   {
    "id": "33f266c85ecf356e",
@@ -11811,7 +11822,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -26294,6 +26305,17 @@
    "first_seen": null
   },
   {
+   "id": "808c5a2c7ebf91a8",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics CEO to speak at Cantor Global Healthcare Conference - scanx.trade",
+   "summary": "Alterity Therapeutics CEO to speak at Cantor Global Healthcare Conference scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3FQV3FBREV2TklndGt3VmNvU2pDYVhYYTZNd09xdklxTUt1OGZLZFdHOGtMLW1aOUstMHQyMGZWMXdROUZPc1FSOHBIV1VKSWxrRVFlT1Fucm5aY2RSYUNsSjRlN1d3X1VlZUotRzRobVBfb3RhMG1PcS1ZTUFtUlFROEprbllhYjdHenIycnM0UWphUWhENnJwa0J1RjFyaE45anRxOFNJcTBpRVlTYkk2Y0JvejNWTkNJeDR4MXdIUQ?oc=5",
+   "published": "2026-09-03T07:00:00Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "51ba26aa6bff86a6",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon to Present at Wells Fargo Healthcare Conference - Xenon Pharmaceuticals Inc.",
@@ -40762,7 +40784,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
