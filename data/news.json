@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:00:38Z",
+ "updated": "2026-12-18T18:15:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1707,6 +1707,17 @@
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-18T12:15:26Z"
+  },
+  {
+   "id": "a87cd37ca16615b0",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics (SPTX) director Peterson bought 16,666 shares for $300K at $18.00 - Quantisnow",
+   "summary": "Seaport Therapeutics (SPTX) director Peterson bought 16,666 shares for $300K at $18.00 Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUw2REFDelhEbVdlVjdER0pwMDBEVDZYYnVFTUtGZzFDS0RvQU5VX1pLOEtvRlBmRGt3Um1rejEwYjA2aUZHZnJQQkNOdFJ4TEhET3kxb3BTdGJnM2l2SGxIejEwUk1YVi1saTlDankxOEhlcVo1ak9BcUhfUFZKZWJydmdaNDZneWdzVVFYd1BESVFnX3NyaC1TQ2RweHBZWENZZUphSDg?oc=5",
+   "published": "2026-12-18T12:05:37Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-18T18:15:21Z"
   },
   {
    "id": "510b08bc37051416",
@@ -4305,17 +4316,6 @@
    "first_seen": "2026-12-11T06:00:26Z"
   },
   {
-   "id": "237bc95df97111b0",
-   "company": "Neumora Therapeutics",
-   "title": "With a year or less of cash on hand, 3 biotechs cut staff in California, Massachusetts - BioSpace",
-   "summary": "With a year or less of cash on hand, 3 biotechs cut staff in California, Massachusetts BioSpace",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTF1VDY4ZzJiSlN4UHc5RU1PTFhRNG5UOG1JZjFfMlltalhtamFNOGlSbHhEUmh3T1duSGszeml5Zl9MSUt3YVQ1RGp0ZVpscTVWNTNNTGxVblJwc2VxeWRQVkZ0S1lINDE3V3VObGY5VFY1X0pCZGdFLWd0VEYwR2JHZVFNNlpqQUthTEZscFhzdmp1NDV2a3VreHYzQzJjQnpHNnNqU284RlpMdjZObUFLRTMwVUwtdDZIOQ?oc=5",
-   "published": "2026-12-10T20:21:44Z",
-   "outlet": "BioSpace",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "b3c89586c650b285",
    "company": "Novartis",
    "title": "Director, Real-World Evidence - Neuroscience - Novartis",
@@ -4382,17 +4382,6 @@
    "first_seen": "2026-12-10T19:15:21Z"
   },
   {
-   "id": "8fd7c7b131db7031",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora lays off workers for second time this year as $30M financing funds pivot to new drug - The Business Journals",
-   "summary": "Neumora lays off workers for second time this year as $30M financing funds pivot to new drug The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVjBtWDFCbkJPd29UNklQdmpMbTFka2ljeUlhX1UyQVRlY2hJMklfZllzRjlHM3VldUFKbXdTN3BoQlhYVFpDUF9Ic3pWRVVNSXkwQkhvbWtHZVZNam8zZ1VFa3prX1Z3TE90MGNxUlFXb1RVYktqSWt4Wlc2c1Z2N25lYjA0Sklab0E?oc=5",
-   "published": "2026-12-10T17:42:00Z",
-   "outlet": "The Business Journals",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "3b2f9669faddcade",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health Is Said to Make Hostile Vanda Bid at 64% Premium - Bloomberg",
@@ -4413,17 +4402,6 @@
    "outlet": "Bloomberg",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T13:30:27Z"
-  },
-  {
-   "id": "ce679d25864196e7",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill - Bloomberg.com",
-   "summary": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHdMSjVBT0JFTlYtWUhncmNmd0RYUlo5UHBEWE15RzNSNHAxSzdZWTZXLVhwR1dKbElMQUxhbjhlZHRWeGE1QWViVU9YQVkyUWliNmNKNVlWMlJYY2tFS2FWNXl4ZWE1NHJsQ2NnV0hNQmVSRHM3SGFrMktjVmNJZ1VUQkVKY01XcHNkZW1UR0syVTVXdjF3eWZIMExOVUdNLTVoOF9jNXZJRExjRmRLU0FB?oc=5",
-   "published": "2026-12-10T17:36:48Z",
-   "outlet": "Bloomberg.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T15:30:22Z"
   },
   {
    "id": "e9f9bc3cb2643088",
@@ -4712,17 +4690,6 @@
    "first_seen": "2026-12-11T03:00:36Z"
   },
   {
-   "id": "bc29913173507b3d",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora Therapeutics, Inc. Reports Private Placement and Pipeline Updates - Nasdaq",
-   "summary": "Neumora Therapeutics, Inc. Reports Private Placement and Pipeline Updates Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0RzVjJ5cVRYclNoZVBWYlE5X2JrMjB3dVBzel9oT3hyWGMwdl9iNU4wcC1sbVFZUFhMcGJhc0V3aDZxUGhnRmRQWnpITWVxR2dfMUJnY0lxV2FrdXZtNGQzTnRFemZTa0s3Y3ZmQ2dGSmZ6X2JtaGlqUEJ2UDUtTHZNUl9Vc3ZLcnlMOUlJMjFmRjRmOTlOM1FzZTlndUo3X1U5Y3JR?oc=5",
-   "published": "2026-12-10T14:28:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T15:15:21Z"
-  },
-  {
    "id": "e72e2e664da6b50d",
    "company": "Neumora Therapeutics",
    "title": "Neumora Therapeutics Cuts 66% of Workforce and Raises $30M From ARCH Venture to Fund Obesity Drug NMRA-215 - MLQ.ai",
@@ -4864,17 +4831,6 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T13:00:33Z"
-  },
-  {
-   "id": "f98e37d2e33693ce",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora Therapeutics Announces $30 Million Private Placement and 66% Workforce Reduction - citybiz",
-   "summary": "Neumora Therapeutics Announces $30 Million Private Placement and 66% Workforce Reduction citybiz",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZFZNcEJOdTdIWnBwaTBaNXV2SGlVUmVqdUYyLXV6eGllTXJIeF9aZ0JiNHFLd2U5WkhEWHpkNENPWGNGU0otM2Y1TS05LXhXREkyMWQ3cFlSd25ZWHg3R0tucGs1cV95aGRyQTR1UXVkUkwzbWkxV2owMThuWXVpX29aQ2xsMndqemV5UFNfUzVMWG55ZWlQSEF6X1RONmZzSVBpN3lQdFdIUWdUQ0VnSmtNNEF4TVdGaW83RzJGc1VndmM?oc=5",
-   "published": "2026-12-10T13:48:35Z",
-   "outlet": "citybiz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T13:45:20Z"
   },
   {
    "id": "fa209c11b2e19827",
@@ -5073,6 +5029,61 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "237bc95df97111b0",
+   "company": "Neumora Therapeutics",
+   "title": "With a year or less of cash on hand, 3 biotechs cut staff in California, Massachusetts - BioSpace",
+   "summary": "With a year or less of cash on hand, 3 biotechs cut staff in California, Massachusetts BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTF1VDY4ZzJiSlN4UHc5RU1PTFhRNG5UOG1JZjFfMlltalhtamFNOGlSbHhEUmh3T1duSGszeml5Zl9MSUt3YVQ1RGp0ZVpscTVWNTNNTGxVblJwc2VxeWRQVkZ0S1lINDE3V3VObGY5VFY1X0pCZGdFLWd0VEYwR2JHZVFNNlpqQUthTEZscFhzdmp1NDV2a3VreHYzQzJjQnpHNnNqU284RlpMdjZObUFLRTMwVUwtdDZIOQ?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
+   "id": "8fd7c7b131db7031",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora lays off workers for second time this year as $30M financing funds pivot to new drug - The Business Journals",
+   "summary": "Neumora lays off workers for second time this year as $30M financing funds pivot to new drug The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVjBtWDFCbkJPd29UNklQdmpMbTFka2ljeUlhX1UyQVRlY2hJMklfZllzRjlHM3VldUFKbXdTN3BoQlhYVFpDUF9Ic3pWRVVNSXkwQkhvbWtHZVZNam8zZ1VFa3prX1Z3TE90MGNxUlFXb1RVYktqSWt4Wlc2c1Z2N25lYjA0Sklab0E?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "The Business Journals",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
+   "id": "ce679d25864196e7",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill - Bloomberg.com",
+   "summary": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHdMSjVBT0JFTlYtWUhncmNmd0RYUlo5UHBEWE15RzNSNHAxSzdZWTZXLVhwR1dKbElMQUxhbjhlZHRWeGE1QWViVU9YQVkyUWliNmNKNVlWMlJYY2tFS2FWNXl4ZWE1NHJsQ2NnV0hNQmVSRHM3SGFrMktjVmNJZ1VUQkVKY01XcHNkZW1UR0syVTVXdjF3eWZIMExOVUdNLTVoOF9jNXZJRExjRmRLU0FB?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "Bloomberg.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T15:30:22Z"
+  },
+  {
+   "id": "bc29913173507b3d",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora Therapeutics, Inc. Reports Private Placement and Pipeline Updates - Nasdaq",
+   "summary": "Neumora Therapeutics, Inc. Reports Private Placement and Pipeline Updates Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNU0RzVjJ5cVRYclNoZVBWYlE5X2JrMjB3dVBzel9oT3hyWGMwdl9iNU4wcC1sbVFZUFhMcGJhc0V3aDZxUGhnRmRQWnpITWVxR2dfMUJnY0lxV2FrdXZtNGQzTnRFemZTa0s3Y3ZmQ2dGSmZ6X2JtaGlqUEJ2UDUtTHZNUl9Vc3ZLcnlMOUlJMjFmRjRmOTlOM1FzZTlndUo3X1U5Y3JR?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T15:15:21Z"
+  },
+  {
+   "id": "f98e37d2e33693ce",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora Therapeutics Announces $30 Million Private Placement and 66% Workforce Reduction - citybiz",
+   "summary": "Neumora Therapeutics Announces $30 Million Private Placement and 66% Workforce Reduction citybiz",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZFZNcEJOdTdIWnBwaTBaNXV2SGlVUmVqdUYyLXV6eGllTXJIeF9aZ0JiNHFLd2U5WkhEWHpkNENPWGNGU0otM2Y1TS05LXhXREkyMWQ3cFlSd25ZWHg3R0tucGs1cV95aGRyQTR1UXVkUkwzbWkxV2owMThuWXVpX29aQ2xsMndqemV5UFNfUzVMWG55ZWlQSEF6X1RONmZzSVBpN3lQdFdIUWdUQ0VnSmtNNEF4TVdGaW83RzJGc1VndmM?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "citybiz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T13:45:20Z"
   },
   {
    "id": "02d21e69319cf6ae",
@@ -5460,17 +5471,6 @@
    "first_seen": "2026-12-10T00:11:13Z"
   },
   {
-   "id": "2e0df191de8f2348",
-   "company": "Eli Lilly",
-   "title": "Lilly hits high note as psychedelic-based cheek film eases depression symptoms - BioSpace",
-   "summary": "Lilly hits high note as psychedelic-based cheek film eases depression symptoms BioSpace",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNHVjVGxZMndCUHliRnNnOGdWdVJRbjZTOUtRRXczVEdaOGZ5d1hDVGtVX3hJSmZMR1BLaEFPWEZDZkVnai1fSi1KYkRaMTQ0MW5yRi1sdDZJTDV2c2k5cm00aVdIbUpPY2s3M1VWNXJmOF9VRTRIZ2ZIaTVDckhRNWo3enFEenM4bm44MFllMm55aUdiWjV5SGtkMXNVb0lHSVRpNjhZcDl3ZnpqcnBfcU9TWmd3VWFIWWFMdQ?oc=5",
-   "published": "2026-12-09T15:56:34Z",
-   "outlet": "BioSpace",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T21:15:20Z"
-  },
-  {
    "id": "04ea9f65e5dd4f52",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics (TGTX) Up 4.8% Since Last Earnings Report: Can It Continue? - Nasdaq",
@@ -5568,6 +5568,17 @@
    "outlet": "Stocktwits",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T22:00:34Z"
+  },
+  {
+   "id": "2e0df191de8f2348",
+   "company": "Eli Lilly",
+   "title": "Lilly hits high note as psychedelic-based cheek film eases depression symptoms - BioSpace",
+   "summary": "Lilly hits high note as psychedelic-based cheek film eases depression symptoms BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNHVjVGxZMndCUHliRnNnOGdWdVJRbjZTOUtRRXczVEdaOGZ5d1hDVGtVX3hJSmZMR1BLaEFPWEZDZkVnai1fSi1KYkRaMTQ0MW5yRi1sdDZJTDV2c2k5cm00aVdIbUpPY2s3M1VWNXJmOF9VRTRIZ2ZIaTVDckhRNWo3enFEenM4bm44MFllMm55aUdiWjV5SGtkMXNVb0lHSVRpNjhZcDl3ZnpqcnBfcU9TWmd3VWFIWWFMdQ?oc=5",
+   "published": "2026-12-09T08:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T21:15:20Z"
   },
   {
    "id": "f8040a65781eb332",
@@ -33928,6 +33939,17 @@
    "first_seen": null
   },
   {
+   "id": "a8f5c5d41f4e49f6",
+   "company": "Regeneron",
+   "title": "EAN 2026: Regeneron highlights disease control potential of cemdisiran in gMG - Clinical Trials Arena",
+   "summary": "EAN 2026: Regeneron highlights disease control potential of cemdisiran in gMG Clinical Trials Arena",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSnZrODBiNUpwajJmck1PbWFkUDBqUnpSN3k1bWVEbTZPTENRQ3VXVW9fdGRhV3hMYlMzOUFDM3hBQWhRRG1vYnpRMFpoV0dicmxlWUp4VmpEaVdEN2xHekVmZ1hCTjhpT1NYcGltVnUtejBSaHhkclBwVnNYY1Z3UUNpTQ?oc=5",
+   "published": "2026-06-30T07:00:00Z",
+   "outlet": "Clinical Trials Arena",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "995263ea25dbcf15",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics Receives FDA Clearance of IND to Advance GT-02287 into Phase 2 Clinical Development for Parkinson’s Disease - Gain Therapeutics",
@@ -40861,7 +40883,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
