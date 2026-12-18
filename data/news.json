@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:00:48Z",
+ "updated": "2026-12-18T20:15:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -4316,17 +4316,6 @@
    "first_seen": "2026-12-11T06:00:26Z"
   },
   {
-   "id": "237bc95df97111b0",
-   "company": "Neumora Therapeutics",
-   "title": "With a year or less of cash on hand, 3 biotechs cut staff in California, Massachusetts - BioSpace",
-   "summary": "With a year or less of cash on hand, 3 biotechs cut staff in California, Massachusetts BioSpace",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTF1VDY4ZzJiSlN4UHc5RU1PTFhRNG5UOG1JZjFfMlltalhtamFNOGlSbHhEUmh3T1duSGszeml5Zl9MSUt3YVQ1RGp0ZVpscTVWNTNNTGxVblJwc2VxeWRQVkZ0S1lINDE3V3VObGY5VFY1X0pCZGdFLWd0VEYwR2JHZVFNNlpqQUthTEZscFhzdmp1NDV2a3VreHYzQzJjQnpHNnNqU284RlpMdjZObUFLRTMwVUwtdDZIOQ?oc=5",
-   "published": "2026-12-10T20:21:44Z",
-   "outlet": "BioSpace",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "b3c89586c650b285",
    "company": "Novartis",
    "title": "Director, Real-World Evidence - Neuroscience - Novartis",
@@ -4402,17 +4391,6 @@
    "outlet": "Bloomberg",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T17:30:32Z"
-  },
-  {
-   "id": "b52e7e3291638990",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill - Bloomberg",
-   "summary": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHdMSjVBT0JFTlYtWUhncmNmd0RYUlo5UHBEWE15RzNSNHAxSzdZWTZXLVhwR1dKbElMQUxhbjhlZHRWeGE1QWViVU9YQVkyUWliNmNKNVlWMlJYY2tFS2FWNXl4ZWE1NHJsQ2NnV0hNQmVSRHM3SGFrMktjVmNJZ1VUQkVKY01XcHNkZW1UR0syVTVXdjF3eWZIMExOVUdNLTVoOF9jNXZJRExjRmRLU0FB?oc=5",
-   "published": "2026-12-10T17:36:48Z",
-   "outlet": "Bloomberg",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-11T13:30:27Z"
   },
   {
    "id": "e9f9bc3cb2643088",
@@ -5040,6 +5018,28 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "237bc95df97111b0",
+   "company": "Neumora Therapeutics",
+   "title": "With a year or less of cash on hand, 3 biotechs cut staff in California, Massachusetts - BioSpace",
+   "summary": "With a year or less of cash on hand, 3 biotechs cut staff in California, Massachusetts BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNTF1VDY4ZzJiSlN4UHc5RU1PTFhRNG5UOG1JZjFfMlltalhtamFNOGlSbHhEUmh3T1duSGszeml5Zl9MSUt3YVQ1RGp0ZVpscTVWNTNNTGxVblJwc2VxeWRQVkZ0S1lINDE3V3VObGY5VFY1X0pCZGdFLWd0VEYwR2JHZVFNNlpqQUthTEZscFhzdmp1NDV2a3VreHYzQzJjQnpHNnNqU284RlpMdjZObUFLRTMwVUwtdDZIOQ?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
+   "id": "b52e7e3291638990",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill - Bloomberg",
+   "summary": "Vanda Rejects Hostile Bausch Health Bid and Adopts Poison Pill Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHdMSjVBT0JFTlYtWUhncmNmd0RYUlo5UHBEWE15RzNSNHAxSzdZWTZXLVhwR1dKbElMQUxhbjhlZHRWeGE1QWViVU9YQVkyUWliNmNKNVlWMlJYY2tFS2FWNXl4ZWE1NHJsQ2NnV0hNQmVSRHM3SGFrMktjVmNJZ1VUQkVKY01XcHNkZW1UR0syVTVXdjF3eWZIMExOVUdNLTVoOF9jNXZJRExjRmRLU0FB?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "Bloomberg",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T13:30:27Z"
   },
   {
    "id": "bc29913173507b3d",
@@ -11910,7 +11910,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -40905,7 +40905,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -40975,6 +40975,17 @@
    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1RYZk9FSS1uYUpBV3Rqa0s5cVVEd2V0NGpuR0JJZURvUVRrTTF1Q0g1emo4ZG1PT09VeUJYbnUtck0zMm5tTXFBMk50R0JkdjdhQWZrcjd6UVNxeW9GNzhSNGNkMHJVUUEzNXFaZU1waWZLRXdFQjFVTjZkMEhMUGEwWkpjWVpQSXBEeDNIekpYbm8xQ2t6RG4yNnlBU1U2cThqWDVIdEdYNGM?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "Psychedelic Alpha",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "39deccee9709c137",
+   "company": "Medtronic",
+   "title": "Medtronic Launches Adaptive Deep Brain Stimulation System for Parkinson’s Patients in India - Medtronic",
+   "summary": "Medtronic Launches Adaptive Deep Brain Stimulation System for Parkinson’s Patients in India Medtronic",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdHY1aHhXR2lMRFVHdHcwOWRMZnoyT3NRM3VNZzhWbjdTSE01UnBBTl9PSy15cVdqMG5uNjlkWE51SEp2UmU4UWFJVmdWajFxLW5nYnpfSDJSV2h3RlFCX1pOX3VJVDRsaEtrdDJzZnE1MFJKLTlHblpXQ21fUkUzWXBrUVBWd1hSQmw0TzFhYmJ2TlYwZzY3QU5jaDBDQzVyUklsOUQxcWpsRnBQUGFUTF93QkU0X1hN?oc=5",
+   "published": "2026-04-24T07:00:00Z",
+   "outlet": "Medtronic",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
