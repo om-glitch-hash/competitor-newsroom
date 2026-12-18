@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:00:32Z",
+ "updated": "2026-12-18T17:15:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2941,6 +2941,17 @@
    "first_seen": "2026-12-16T18:30:22Z"
   },
   {
+   "id": "f4ed7af87aa9c45f",
+   "company": "AC Immune",
+   "title": "AC Immune Reports Strongly Selective Binding of Antibodies - GlobeNewswire",
+   "summary": "AC Immune Reports Strongly Selective Binding of Antibodies GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQdFd0RjhIZzBqOG1HV3Vtb25BZm9CU3NDc2FzYk1KLWlzVUF2QWpMZ2duanFxZGJsLURPY18yYkM1cHB4Z1Y5cjROSzRVV1IxZWhGd0ktb0Y1aW5fdGEtcDlvaFYtelpweWdRNzVPakVnRnljal9vamZwa1dGOEZuaE92Z0E4d0FPTTVjRlZ4ZUlpdDRDZlgweG9KcEtiR1RkOVdTSVpKcFlCb1laWC1XNTJOLUQtMkJNVW1rbXZkS0hFYU1uUnVZd3JkRlRTRnpuYnJoWDN3NFFOd1d4OHlndWg5OFhpZmFRWGotaGVUYlZoMTJWeERmc25rWHB4UHJwdnhnbjk2QU1lcWN1aUM1SUhZdzNyWFEt?oc=5",
+   "published": "2026-12-16T12:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-18T17:15:27Z"
+  },
+  {
    "id": "a5d3c941b8ce7936",
    "company": "Gain Therapeutics",
    "title": "GANX: Gain Therapeutics Inc. filed SEC Form 8-K: Other Events - Quantisnow",
@@ -4371,6 +4382,17 @@
    "first_seen": "2026-12-10T19:15:21Z"
   },
   {
+   "id": "8fd7c7b131db7031",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora lays off workers for second time this year as $30M financing funds pivot to new drug - The Business Journals",
+   "summary": "Neumora lays off workers for second time this year as $30M financing funds pivot to new drug The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVjBtWDFCbkJPd29UNklQdmpMbTFka2ljeUlhX1UyQVRlY2hJMklfZllzRjlHM3VldUFKbXdTN3BoQlhYVFpDUF9Ic3pWRVVNSXkwQkhvbWtHZVZNam8zZ1VFa3prX1Z3TE90MGNxUlFXb1RVYktqSWt4Wlc2c1Z2N25lYjA0Sklab0E?oc=5",
+   "published": "2026-12-10T17:42:00Z",
+   "outlet": "The Business Journals",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
    "id": "3b2f9669faddcade",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health Is Said to Make Hostile Vanda Bid at 64% Premium - Bloomberg",
@@ -4844,6 +4866,17 @@
    "first_seen": "2026-12-10T13:00:33Z"
   },
   {
+   "id": "f98e37d2e33693ce",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora Therapeutics Announces $30 Million Private Placement and 66% Workforce Reduction - citybiz",
+   "summary": "Neumora Therapeutics Announces $30 Million Private Placement and 66% Workforce Reduction citybiz",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZFZNcEJOdTdIWnBwaTBaNXV2SGlVUmVqdUYyLXV6eGllTXJIeF9aZ0JiNHFLd2U5WkhEWHpkNENPWGNGU0otM2Y1TS05LXhXREkyMWQ3cFlSd25ZWHg3R0tucGs1cV95aGRyQTR1UXVkUkwzbWkxV2owMThuWXVpX29aQ2xsMndqemV5UFNfUzVMWG55ZWlQSEF6X1RONmZzSVBpN3lQdFdIUWdUQ0VnSmtNNEF4TVdGaW83RzJGc1VndmM?oc=5",
+   "published": "2026-12-10T13:48:35Z",
+   "outlet": "citybiz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T13:45:20Z"
+  },
+  {
    "id": "fa209c11b2e19827",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health Proposes $7 Per Share Acquisition Of Vanda Pharmaceuticals At 66% Premium - Pulse 2.0",
@@ -5051,28 +5084,6 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
-  },
-  {
-   "id": "8fd7c7b131db7031",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora lays off workers for second time this year as $30M financing funds pivot to new drug - The Business Journals",
-   "summary": "Neumora lays off workers for second time this year as $30M financing funds pivot to new drug The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVjBtWDFCbkJPd29UNklQdmpMbTFka2ljeUlhX1UyQVRlY2hJMklfZllzRjlHM3VldUFKbXdTN3BoQlhYVFpDUF9Ic3pWRVVNSXkwQkhvbWtHZVZNam8zZ1VFa3prX1Z3TE90MGNxUlFXb1RVYktqSWt4Wlc2c1Z2N25lYjA0Sklab0E?oc=5",
-   "published": "2026-12-10T08:00:00Z",
-   "outlet": "The Business Journals",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
-   "id": "f98e37d2e33693ce",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora Therapeutics Announces $30 Million Private Placement and 66% Workforce Reduction - citybiz",
-   "summary": "Neumora Therapeutics Announces $30 Million Private Placement and 66% Workforce Reduction citybiz",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZFZNcEJOdTdIWnBwaTBaNXV2SGlVUmVqdUYyLXV6eGllTXJIeF9aZ0JiNHFLd2U5WkhEWHpkNENPWGNGU0otM2Y1TS05LXhXREkyMWQ3cFlSd25ZWHg3R0tucGs1cV95aGRyQTR1UXVkUkwzbWkxV2owMThuWXVpX29aQ2xsMndqemV5UFNfUzVMWG55ZWlQSEF6X1RONmZzSVBpN3lQdFdIUWdUQ0VnSmtNNEF4TVdGaW83RzJGc1VndmM?oc=5",
-   "published": "2026-12-10T08:00:00Z",
-   "outlet": "citybiz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T13:45:20Z"
   },
   {
    "id": "fae785ddb5092900",
@@ -25916,6 +25927,17 @@
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMlRveV9ZOWdVdDd0a0xCZnVwSTdXMUdsUWFqSGZCeVVVUGtjN2hEbGMwTUM3V3UxbS1tdVJGR2VuUUtKLXIybXVmbVAtSmtYcnhDaFQ3VUhxN0hqeTBYbF80bmFIN1N0aG15eUdZb21HUU9zYW90ZnR3aklMbzY5MGZRT0dmYVVCX3A2eERuUE4zYk1ZRnJXcHpRb2RBcGZrd25iMjFMMXRNWTN6RGlyTExwdjlVTllsT1p4Z3I4NHhETFlfZlFqdA?oc=5",
    "published": "2026-09-09T07:00:00Z",
    "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "6ffb491f4084ce81",
+   "company": "MapLight Therapeutics",
+   "title": "MapLight Therapeutics files prospectus for 13.2m share resale - scanx.trade",
+   "summary": "MapLight Therapeutics files prospectus for 13.2m share resale scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ1dnM1JleWxKREFUWEl6Skxnby13RXRNUGtKX0FQN3NkUFNvWTdlQnZOSGVIQUdEMDhtOVhKYWZWZHJlRXJ5SDB1YVE3dW9JY3dXSUhjY0EwZzc3R3VBbDVtQ2Q3Y09fMmYzU0FpRVpSb3VkSnFqeEVGbTV6MkRSQWRHcG1JdlZWOUxENG5FT25XazJaZy1nbmxubGF2aUM2UHlZVkhWOVNFRWJzZG9fcUZRRnQ?oc=5",
+   "published": "2026-09-09T07:00:00Z",
+   "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
