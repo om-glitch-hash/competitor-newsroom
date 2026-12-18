@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:30:31Z",
+ "updated": "2026-12-18T19:45:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -3720,6 +3720,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T11:50:00Z"
+  },
+  {
+   "id": "d197bb7085cdeb7f",
+   "company": "Spinogenix",
+   "title": "Spinogenix - 2026 Funding Rounds & List of Investors - Tracxn",
+   "summary": "Spinogenix - 2026 Funding Rounds & List of Investors Tracxn",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbExIMmY4bFQzSnF5V2lRX25rNkZiTmM4aEwzSV9GMXYxdXFIX1RaT3g1TTNLOWM5WmRWTlJBNmxkbWxjc3Q1UkNoRXhaSWRFNU5BWGZlbTZjUE9wT3dMQWI3VlpyQWhXZ0JiT1BQSVktZmx5V3M5TjBxUmVxU00yYk5jelJoOWlxVUl2ZXVrSW1RTkM4clZSaGx0RVB3UTY5N0JaanZhV001VFRuRXc?oc=5",
+   "published": "2026-12-13T03:30:11Z",
+   "outlet": "Tracxn",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "32a15ab91fe9ad5b",
@@ -9561,17 +9572,6 @@
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-26T01:52:54Z"
-  },
-  {
-   "id": "d197bb7085cdeb7f",
-   "company": "Spinogenix",
-   "title": "Spinogenix - 2026 Funding Rounds & List of Investors - Tracxn",
-   "summary": "Spinogenix - 2026 Funding Rounds & List of Investors Tracxn",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbExIMmY4bFQzSnF5V2lRX25rNkZiTmM4aEwzSV9GMXYxdXFIX1RaT3g1TTNLOWM5WmRWTlJBNmxkbWxjc3Q1UkNoRXhaSWRFNU5BWGZlbTZjUE9wT3dMQWI3VlpyQWhXZ0JiT1BQSVktZmx5V3M5TjBxUmVxU00yYk5jelJoOWlxVUl2ZXVrSW1RTkM4clZSaGx0RVB3UTY5N0JaanZhV001VFRuRXc?oc=5",
-   "published": "2026-11-25T21:39:18Z",
-   "outlet": "Tracxn",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "ba2b28579f8f084f",
@@ -40905,7 +40905,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
