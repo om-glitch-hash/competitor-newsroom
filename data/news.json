@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:30:30Z",
+ "updated": "2026-12-18T21:39:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1819,6 +1819,17 @@
    "first_seen": "2026-12-16T00:18:18Z"
   },
   {
+   "id": "7f95864de27ffbed",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI - scanx.trade",
+   "summary": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3ZCck5DaVlHb1hvTkE1eEN4TVVpcWRrMUE1TGxibG1WbFM1VFBwOXZoTnU3VDBYQWhaa0tDdjRkMWdKblBYeUpsOVpWX25ZcUYyNXZGYjQxS3dTekRiX3hBbFM3TVdEVkxLcHdRMWJuYlBKQ29GWGdhemk5TWlLMDVXR2E5elcwTlV5S05xbXlnaVNuX3BRYWlRZElnSTRtU3YwQUU2YmRVOEVlNnl6Q0tmOEJyY2dRYTNJNjVYTWIybUU?oc=5",
+   "published": "2026-12-18T05:41:13Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T01:15:21Z"
+  },
+  {
    "id": "27467aa4ab98da65",
    "company": "Incannex Healthcare",
    "title": "Incannex Healthcare Inc. Reports Voting Results from its 2026 Annual Meeting - Nasdaq",
@@ -3280,17 +3291,6 @@
    "outlet": "TMX Newsfile",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T13:30:26Z"
-  },
-  {
-   "id": "7f95864de27ffbed",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI - scanx.trade",
-   "summary": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3ZCck5DaVlHb1hvTkE1eEN4TVVpcWRrMUE1TGxibG1WbFM1VFBwOXZoTnU3VDBYQWhaa0tDdjRkMWdKblBYeUpsOVpWX25ZcUYyNXZGYjQxS3dTekRiX3hBbFM3TVdEVkxLcHdRMWJuYlBKQ29GWGdhemk5TWlLMDVXR2E5elcwTlV5S05xbXlnaVNuX3BRYWlRZElnSTRtU3YwQUU2YmRVOEVlNnl6Q0tmOEJyY2dRYTNJNjVYTWIybUU?oc=5",
-   "published": "2026-12-15T13:11:47Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T01:15:21Z"
   },
   {
    "id": "307f1c47482cf7dc",
@@ -8173,6 +8173,17 @@
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOXM2UWhfeDQxbngxNzFJU21OMmtYWV96WUhQZ005X2s2NHhVTlcyVjhBUkZhVEtuMFhmcFlWelJmajVJM0tsdW01aFpNdE41N0szOGxsalJNSzdnOWR1Y1NXQlJveDVEU2RCbTBHUGoxTXhncVE3a1RGNHJhZ0hmMVQ2TjlDOWFvV2R3bmNKemo?oc=5",
    "published": "2026-12-02T08:00:00Z",
    "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "8b7b0a06cf338fc0",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - GlobeNewswire",
+   "summary": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNaU54VTgtYXRWVW5PRmlaTWZQYUdMUzhWdHJ4RDRWUnJrNVRJOHVTR3pNejFpU1ZrWTYxT0hOc2JBV1pLRmVDNFdFUFNJRldpUVRMN3hOYzUtNjUtVXlrN3k0ZklaZHRHMkctX09hN1hXMllnZHRvT3BOZjhwa09SUkFwbmcxVEIzZ3lGZmZiMnRpdFc4Tkc1ZmFOWXduVHVuMm5ZdWNLUm1WWjBVRmoydGh0RWRYNV8xWGhQb1VacTR5cVpvVU9lTHZqSWhpXzNYR3VfanJvQ1NSdy1DN3BfOEJqZnZjVVNN?oc=5",
+   "published": "2026-12-02T08:00:00Z",
+   "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -41034,6 +41045,17 @@
    "first_seen": null
   },
   {
+   "id": "d85c52b61609a24e",
+   "company": "Regeneron",
+   "title": "Regeneron Nets Accelerated Approval From FDA for Otoferlin-Related Hearing Loss Gene Therapy Lunsotogene Parvec - CGTLive®",
+   "summary": "Regeneron Nets Accelerated Approval From FDA for Otoferlin-Related Hearing Loss Gene Therapy Lunsotogene Parvec CGTLive®",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZEdkQTFKemxfaDlZdFZiR3ZpMm8tbVZRUzFfX1VNTFlSdVBvOUFqU2JrUU8zNmxWV3dHSEJmdk1SVmVXQzJDdmFPaEhYR3hTZE45R3BCMEdxYUpZTW1ONzJOdVU1X3pqN056YUlEUjd2NW1LME9rQTJqZW1NVF9vWkFwMHNJWW1iYklKVWVxc1dFV3hxRDBNRDlFaVB3OWJGOGhrSGhya1NZUzJzSm1IWDQ5cGFpa0pvMERWNHBRLVFSbFIxUWY0cWR3cw?oc=5",
+   "published": "2026-04-24T07:00:00Z",
+   "outlet": "CGTLive®",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "e212d250f0623af7",
    "company": "Reviva Pharmaceuticals",
    "title": "Reviva to Participate in a Fireside Chat Hosted by A.G.P. on Brilaroxazine’s Potential Across Multiple Neuropsychiatric Indications",
@@ -43468,7 +43490,7 @@
    "id": "2055e117c59dbabd",
    "company": "Otsuka",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - Pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "Pharmaphorum",
