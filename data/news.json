@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:30:28Z",
+ "updated": "2026-12-18T04:45:39Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2149,6 +2149,17 @@
    "first_seen": "2026-12-16T22:30:23Z"
   },
   {
+   "id": "d84890ebbec77d32",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics CEO to attend BTIG Biotechnology Conference - scanx.trade",
+   "summary": "Alterity Therapeutics CEO to attend BTIG Biotechnology Conference scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFV1TnVxYTNuczZuVVI4UEt3Qzk0MVRiY2Zqam9DOFJwQjVaNTlqVFJFc0otTTRMeXhtdm9vOGNldm42TXVDcWVfeVd2YkxzcXpxUlFVX0tBYnRZQWQ4QWRKVExxVGVZSDVUeXpBdGcxbS1FMmR1T3hhMDhSV2NBdHZwOHlCWnA4SjFoWWE0N05nWW9HSlljWEpHNWtLbHU2RDZCRjVDLWlsWktVZXhWUERVWXJwcHpyY2Q5Wk1jSQ?oc=5",
+   "published": "2026-12-16T22:48:19Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T15:45:19Z"
+  },
+  {
    "id": "86ea7829ddf25561",
    "company": "BioVie",
    "title": "BioVie reports positive Phase 2 results for bezisterim in early Parkinson’s disease - scanx.trade",
@@ -3104,17 +3115,6 @@
    "outlet": "PR Newswire Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T13:15:20Z"
-  },
-  {
-   "id": "d84890ebbec77d32",
-   "company": "Alterity Therapeutics",
-   "title": "Alterity Therapeutics CEO to attend BTIG Biotechnology Conference - scanx.trade",
-   "summary": "Alterity Therapeutics CEO to attend BTIG Biotechnology Conference scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFV1TnVxYTNuczZuVVI4UEt3Qzk0MVRiY2Zqam9DOFJwQjVaNTlqVFJFc0otTTRMeXhtdm9vOGNldm42TXVDcWVfeVd2YkxzcXpxUlFVX0tBYnRZQWQ4QWRKVExxVGVZSDVUeXpBdGcxbS1FMmR1T3hhMDhSV2NBdHZwOHlCWnA4SjFoWWE0N05nWW9HSlljWEpHNWtLbHU2RDZCRjVDLWlsWktVZXhWUERVWXJwcHpyY2Q5Wk1jSQ?oc=5",
-   "published": "2026-12-15T12:48:45Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-15T15:45:19Z"
   },
   {
    "id": "f54df432fcfa0874",
@@ -36579,17 +36579,6 @@
    "first_seen": null
   },
   {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T13:07:30Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -36598,6 +36587,17 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
