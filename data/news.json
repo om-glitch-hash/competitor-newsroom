@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:39:33Z",
+ "updated": "2026-12-18T21:45:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,17 @@
   }
  },
  "items": [
+  {
+   "id": "804e85d71c484406",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Chief Medical Officer Kenney Sells 5,304 Shares - StockTitan",
+   "summary": "Xenon Chief Medical Officer Kenney Sells 5,304 Shares StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMDF4OEFReHFiMlRXN1hBMjhMcHFBejlXakM0TVF5RHNVT0tkTjd1d0NWVG84dHNiTFE2a05sUmtxZlJVOTRCV3FJMGFZRkJMaVVsTXE2M1I5WVRaaEtyZEZvdW9xbjNiNlV3N1dhNi1WTWRNU01kVnFYRWdiUGtiazM2NW95b2prdHhTNlN6RlljemMyNXRKSWZ4bU5HQWJMTTlqVUctVWV1ZmtSSDFDNmZQZkFIWDNLQlJF?oc=5",
+   "published": "2026-12-18T21:40:47Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-18T21:45:27Z"
+  },
   {
    "id": "dafb5369a53795f2",
    "company": "Reviva Pharmaceuticals",
@@ -4371,6 +4382,17 @@
    "first_seen": "2026-12-11T06:00:26Z"
   },
   {
+   "id": "29c6d4d117eae303",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda rejects Bausch Health takeover bid, adopts poison pill - Reuters",
+   "summary": "Vanda rejects Bausch Health takeover bid, adopts poison pill Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdU1iRlJRSTVxeWNYOHhVWWdHYjdpdVpnbVRpR0J2bUhrbkFlSi1HRC1iRmllODJQWERZUFoteFRoc2FmZEJVTEZfZGlEQVVIZkpMaEhuSWhqZGcwWWdaUElRTWVpWWFodG5wZXYtQVBNN2FNa2ItbG9PT3NpSnlvQ1ZBQ0hQM0Z5Z1BrZnlMYlRnc2lCY3JRckNkMDBmaHdTd2tZcG15RXVHc2lh?oc=5",
+   "published": "2026-12-10T19:42:32Z",
+   "outlet": "Reuters",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T19:00:38Z"
+  },
+  {
    "id": "61f6aff1183995f0",
    "company": "AC Immune",
    "title": "AC Immune Announces Exclusive Global Licensing Agreement with... - Quantisnow",
@@ -4512,6 +4534,17 @@
    "outlet": "Neumora",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-10T16:45:19Z"
+  },
+  {
+   "id": "f08565a858077bcf",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan - WSJ",
+   "summary": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
+   "published": "2026-12-10T16:43:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T17:15:19Z"
   },
   {
    "id": "cc6302eacff22dd7",
@@ -5042,17 +5075,6 @@
    "first_seen": "2026-12-10T12:15:21Z"
   },
   {
-   "id": "f08565a858077bcf",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan - WSJ",
-   "summary": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
-   "published": "2026-12-10T08:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T17:15:19Z"
-  },
-  {
    "id": "237bc95df97111b0",
    "company": "Neumora Therapeutics",
    "title": "With a year or less of cash on hand, 3 biotechs cut staff in California, Massachusetts - BioSpace",
@@ -5062,17 +5084,6 @@
    "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
-   "id": "29c6d4d117eae303",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda rejects Bausch Health takeover bid, adopts poison pill - Reuters",
-   "summary": "Vanda rejects Bausch Health takeover bid, adopts poison pill Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdU1iRlJRSTVxeWNYOHhVWWdHYjdpdVpnbVRpR0J2bUhrbkFlSi1HRC1iRmllODJQWERZUFoteFRoc2FmZEJVTEZfZGlEQVVIZkpMaEhuSWhqZGcwWWdaUElRTWVpWWFodG5wZXYtQVBNN2FNa2ItbG9PT3NpSnlvQ1ZBQ0hQM0Z5Z1BrZnlMYlRnc2lCY3JRckNkMDBmaHdTd2tZcG15RXVHc2lh?oc=5",
-   "published": "2026-12-10T08:00:00Z",
-   "outlet": "Reuters",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T19:00:38Z"
   },
   {
    "id": "bc29913173507b3d",
@@ -43490,7 +43501,7 @@
    "id": "2055e117c59dbabd",
    "company": "Otsuka",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - Pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "Pharmaphorum",
