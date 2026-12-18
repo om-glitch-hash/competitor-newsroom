@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:00:29Z",
+ "updated": "2026-12-18T00:15:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2149,6 +2149,17 @@
    "first_seen": "2026-12-17T12:00:25Z"
   },
   {
+   "id": "3fb4f0eca2c181ca",
+   "company": "XellSmart",
+   "title": "Biolexis’ once-daily GLP-1 pill takes its first real test - Longevity.Technology",
+   "summary": "Biolexis’ once-daily GLP-1 pill takes its first real test Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObkFJZ0RmRFpZZlhrbi1SSlZTVm5zSU9FbkRJWmVtYkxiOXlzYnd6NmZSeDBaZDc0b25BWTdaX2NUTkJwNEVIaWVOei1OV2RpTTRFc3pZR3g5cWktQ3k2SGhqc2lkanpIcldmazA4b0pHUEY0V2NoNDhpa1dpTXc3dENLck9kNnA3ZXlyUTktQWhNWWZ2SkE?oc=5",
+   "published": "2026-12-16T21:22:58Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T00:00:28Z"
+  },
+  {
    "id": "9899c75343f5b22a",
    "company": "Xenon Pharmaceuticals",
    "title": "The Surprise Reason Xenon Pharmaceuticals Just Catapulted 25% - Investor's Business Daily",
@@ -2268,17 +2279,6 @@
    "outlet": "BigGo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T18:15:19Z"
-  },
-  {
-   "id": "3fb4f0eca2c181ca",
-   "company": "XellSmart",
-   "title": "Biolexis’ once-daily GLP-1 pill takes its first real test - Longevity.Technology",
-   "summary": "Biolexis’ once-daily GLP-1 pill takes its first real test Longevity.Technology",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObkFJZ0RmRFpZZlhrbi1SSlZTVm5zSU9FbkRJWmVtYkxiOXlzYnd6NmZSeDBaZDc0b25BWTdaX2NUTkJwNEVIaWVOei1OV2RpTTRFc3pZR3g5cWktQ3k2SGhqc2lkanpIcldmazA4b0pHUEY0V2NoNDhpa1dpTXc3dENLck9kNnA3ZXlyUTktQWhNWWZ2SkE?oc=5",
-   "published": "2026-12-16T17:52:37Z",
-   "outlet": "Longevity.Technology",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-17T00:00:28Z"
   },
   {
    "id": "1317d20b2d4f25d2",
@@ -5768,17 +5768,6 @@
    "first_seen": null
   },
   {
-   "id": "02ed073f68c86ee7",
-   "company": "XellSmart",
-   "title": "FDA Grants RMAT Designation to XellSmart’s XS411 Cell Therapy for Parkinson’s Disease - BioPharma APAC",
-   "summary": "FDA Grants RMAT Designation to XellSmart’s XS411 Cell Therapy for Parkinson’s Disease BioPharma APAC",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNzBQQ2l4dUNzX2Y3b3o2MHY3SnR1TmtpdDRhblRkYVhobFhBNWxQd285S250U0lPQkxWZ05KTFhjeVIyTlBfenp0cV9VTU1vZUY2bFVZbFdKMC1zbncyUlV0LUc5MXZqNEY1NVNjX3Y0Vll3NkRjczdnYlY0NEdVX2V4SXpWR1VMSHFiMXRkZmY1MGt3emhIang5eUFOUVlIdm84bGxFeVdZV0VLMHdMQ0lCUTV2cHYzc2pNQVJqcWpORHBOUlE?oc=5",
-   "published": "2026-12-08T08:00:00Z",
-   "outlet": "BioPharma APAC",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T03:00:26Z"
-  },
-  {
    "id": "8644a3fc780f60e6",
    "company": "Novartis",
    "title": "Brand Manager, Immunology - Novartis",
@@ -5832,6 +5821,17 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-07T23:45:17Z"
+  },
+  {
+   "id": "02ed073f68c86ee7",
+   "company": "XellSmart",
+   "title": "FDA Grants RMAT Designation to XellSmart’s XS411 Cell Therapy for Parkinson’s Disease - BioPharma APAC",
+   "summary": "FDA Grants RMAT Designation to XellSmart’s XS411 Cell Therapy for Parkinson’s Disease BioPharma APAC",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNzBQQ2l4dUNzX2Y3b3o2MHY3SnR1TmtpdDRhblRkYVhobFhBNWxQd285S250U0lPQkxWZ05KTFhjeVIyTlBfenp0cV9VTU1vZUY2bFVZbFdKMC1zbncyUlV0LUc5MXZqNEY1NVNjX3Y0Vll3NkRjczdnYlY0NEdVX2V4SXpWR1VMSHFiMXRkZmY1MGt3emhIang5eUFOUVlIdm84bGxFeVdZV0VLMHdMQ0lCUTV2cHYzc2pNQVJqcWpORHBOUlE?oc=5",
+   "published": "2026-12-07T20:55:51Z",
+   "outlet": "BioPharma APAC",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T03:00:26Z"
   },
   {
    "id": "9a1821eb866ad9bc",
@@ -6037,7 +6037,7 @@
    "title": "XellSmart’s RMAT Win Is the Easy Part: What XS411’s iPSC Cell Therapy Must Prove Next - The Clinical Trial Vanguard",
    "summary": "XellSmart’s RMAT Win Is the Easy Part: What XS411’s iPSC Cell Therapy Must Prove Next The Clinical Trial Vanguard",
    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcHNDR3RGNmxlUERCeU01NGN1MVVaYkZ3M0FkTUl2LTh4bU02OHd5UlFYMHhLUUJ6aTZrS1B2ZDl5Z055UzJlajY2Z3Q0Z3JKbU1RVWx2SkZ2ZEtDVkh4a0JhTmlaR3dBTk1jYlI0dUZRUVZDSzRtRm9SVHR5WHFPaU8tem9Kd1p6ZTlTeEJUajQ5VVZ6NU1IMGZYSGdrVlRGaXQxSVNHTFUxcFdWSktBdGpOdmVIekYxR1c0YVhub1c4Zm5fVU1TUUJLQmJXMFVKcTI2N0VzQUo1S29RdWUtNg?oc=5",
-   "published": "2026-12-07T08:21:43Z",
+   "published": "2026-12-07T08:00:00Z",
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-07T08:24:41Z"
@@ -36956,7 +36956,7 @@
    "id": "fcfe88e2cca4b407",
    "company": "Biogen",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
