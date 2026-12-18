@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:45:22Z",
+ "updated": "2026-12-18T01:55:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2127,17 +2127,6 @@
    "first_seen": "2026-12-16T22:30:23Z"
   },
   {
-   "id": "d84890ebbec77d32",
-   "company": "Alterity Therapeutics",
-   "title": "Alterity Therapeutics CEO to attend BTIG Biotechnology Conference - scanx.trade",
-   "summary": "Alterity Therapeutics CEO to attend BTIG Biotechnology Conference scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFV1TnVxYTNuczZuVVI4UEt3Qzk0MVRiY2Zqam9DOFJwQjVaNTlqVFJFc0otTTRMeXhtdm9vOGNldm42TXVDcWVfeVd2YkxzcXpxUlFVX0tBYnRZQWQ4QWRKVExxVGVZSDVUeXpBdGcxbS1FMmR1T3hhMDhSV2NBdHZwOHlCWnA4SjFoWWE0N05nWW9HSlljWEpHNWtLbHU2RDZCRjVDLWlsWktVZXhWUERVWXJwcHpyY2Q5Wk1jSQ?oc=5",
-   "published": "2026-12-16T22:48:19Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-15T15:45:19Z"
-  },
-  {
    "id": "86ea7829ddf25561",
    "company": "BioVie",
    "title": "BioVie reports positive Phase 2 results for bezisterim in early Parkinson’s disease - scanx.trade",
@@ -2224,6 +2213,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T00:18:18Z"
+  },
+  {
+   "id": "875783e1d335614f",
+   "company": "TG Therapeutics",
+   "title": "HC Wainwright raises TG Therapeutics target to $77 - scanx.trade",
+   "summary": "HC Wainwright raises TG Therapeutics target to $77 scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVMzNW5MeHFuWkcyb2VId3dCSGN0bVk3X1NHZEdxUXlUMk1JRnFINElJZUF1YUl0VFRxVm94ZTh1WTRvcEdiXzZEWVhHaW1yV2h1Nk9oZ1dFbE5pUU1tMTRDRmI5aGw0VXJCa0VPbC1lY1EzRVpmT0ozQlhsdmpWT1RlcXBiYWd6VC1tSlBhVC1SNHNkSmY3M0ZHNU54eEhKWFJVTHNFVGtMblBOZHZlZ2NiSmc5Z1MtMEh1SGx2UjdWZw?oc=5",
+   "published": "2026-12-16T19:05:22Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T04:45:19Z"
   },
   {
    "id": "ac4b66a2ada042ba",
@@ -2450,8 +2450,8 @@
    "company": "Alkermes",
    "title": "Alkermes Soars 14% on Positive Sleep Disorder Trial Results: “An Exciting Development” - TIKR.com",
    "summary": "Alkermes Soars 14% on Positive Sleep Disorder Trial Results: “An Exciting Development” TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZWFTZGo2NVFvZTBZZlpjV3RBWjQyWUlYMzExRVlmS3NMdXFCNlF2bDlyaElpUUoxNDhQNXh5YnA3WVpWU2RLa0xzN2ZOLWpwS2d5MTJvOXFvd3pRQXM3Qm5IR1d4YmJJeklTOU95cDlkUks2clpIX2czV082RVVDNVh6dERRc2tLUllUb0gzbnNVazhXek82WVpUVVR6dEQzUmV0Rzc3NVl0cnVnUWUxWVZBdVN1clY1dUtTX1FNUUZkUE5NTEtXb3ZjMk1BWlN0UWljX29rem1oaUpZVmZSRndXMA?oc=5",
-   "published": "2026-12-16T14:48:38Z",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdmh5ckZzXzJtN2NHVVBsTGZsQWIyeFI0Wk5TV1YwUUVvYkp5VnlvNEt5M29RMWZVcTlMRWFta2dFWURVc0VmY09lVG9QRGQ5R1VzUXhxRk0tc3UyNlE5bF8xbFdIcDJJcm03TlFuN3QySnpDdmtuZ21XeUZDWTR5WW8xSVR0ZURQSFE0bVhDLXdncUo2WmJSWndPUWMyUEMwQ3BSalJ1Um03WmlJ?oc=5",
+   "published": "2026-12-16T14:51:01Z",
    "outlet": "TIKR.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T14:53:54Z"
@@ -2587,6 +2587,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T20:30:22Z"
+  },
+  {
+   "id": "4f5b4cb21b695fb1",
+   "company": "Alkermes",
+   "title": "Alkermes Reports Positive Phase 2 Results For Alixorexton In Idiopathic Hypersomnia; Stock Up - Nasdaq",
+   "summary": "Alkermes Reports Positive Phase 2 Results For Alixorexton In Idiopathic Hypersomnia; Stock Up Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNWV6ck9NVEdtTzBjWVVRdmRGSVdPQUFFaDNiUndFcG5EdG1EOGdzb2pYbTNtME4xNUVvVDItQjJuYUlHTlQ1M2JIdDBtZ2RhMHBRRng5NmZLZzhJTERxcm5lcEZPMFZNeHRiU1Ryd1hud09VcUgxWFVIWHYtaEhMa2tNbXpGaTJPY3NMMWN6TGo2SGI0NWlCNWk3MEt6RDhxbkg1YWI2U3pIM2p0VVVGbU91TWU?oc=5",
+   "published": "2026-12-16T13:32:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-18T01:55:33Z"
   },
   {
    "id": "edab888f07031f95",
@@ -2941,17 +2952,6 @@
    "first_seen": "2026-12-16T21:42:26Z"
   },
   {
-   "id": "875783e1d335614f",
-   "company": "TG Therapeutics",
-   "title": "HC Wainwright raises TG Therapeutics target to $77 - scanx.trade",
-   "summary": "HC Wainwright raises TG Therapeutics target to $77 scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVMzNW5MeHFuWkcyb2VId3dCSGN0bVk3X1NHZEdxUXlUMk1JRnFINElJZUF1YUl0VFRxVm94ZTh1WTRvcEdiXzZEWVhHaW1yV2h1Nk9oZ1dFbE5pUU1tMTRDRmI5aGw0VXJCa0VPbC1lY1EzRVpmT0ozQlhsdmpWT1RlcXBiYWd6VC1tSlBhVC1SNHNkSmY3M0ZHNU54eEhKWFJVTHNFVGtMblBOZHZlZ2NiSmc5Z1MtMEh1SGx2UjdWZw?oc=5",
-   "published": "2026-12-15T20:38:14Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T04:45:19Z"
-  },
-  {
    "id": "1cb3a57f61583ee4",
    "company": "Rapport Therapeutics",
    "title": "RAPP Breaks Below $25.65 Support - Stock Traders Daily",
@@ -3082,6 +3082,17 @@
    "outlet": "PR Newswire Canada",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T13:15:20Z"
+  },
+  {
+   "id": "d84890ebbec77d32",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics CEO to attend BTIG Biotechnology Conference - scanx.trade",
+   "summary": "Alterity Therapeutics CEO to attend BTIG Biotechnology Conference scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFV1TnVxYTNuczZuVVI4UEt3Qzk0MVRiY2Zqam9DOFJwQjVaNTlqVFJFc0otTTRMeXhtdm9vOGNldm42TXVDcWVfeVd2YkxzcXpxUlFVX0tBYnRZQWQ4QWRKVExxVGVZSDVUeXpBdGcxbS1FMmR1T3hhMDhSV2NBdHZwOHlCWnA4SjFoWWE0N05nWW9HSlljWEpHNWtLbHU2RDZCRjVDLWlsWktVZXhWUERVWXJwcHpyY2Q5Wk1jSQ?oc=5",
+   "published": "2026-12-15T12:48:45Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T15:45:19Z"
   },
   {
    "id": "f54df432fcfa0874",
@@ -17732,6 +17743,17 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9oSHlHTHlGNkRSS0cwaVlZbDhfaGNPb196TkhVZWtsZGNuQWxlT3NkQ1I1NmdWbmhnV2F1dVZaSmF0V3FiUXlfUlBkekJfTE9IQ2hwQWY4VjBQMXJHR09WcTlHVDRGdWJZdnNsaENVd3lxb2ZoYnI2aGd30gF_QVVfeXFMUE9ZdU8xVmFzQUVCN1FYdndPVnRWb3BlU0lZTVl0Z3JvNkZTa2k4VW5mNENBQnNMR3FMcDBXYzBBUk45N2lNeExZeDN0SjRzTTVFWGRaRXIweWE0M0o2YUl2OW5fVXdSN19SWWV0bFJMa2Z2WjZGR1hUNkRNRmNwUQ?oc=5",
    "published": "2026-10-28T07:00:00Z",
    "outlet": "NewsNation",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "b0bbef50e58b4a23",
+   "company": "Boston Scientific",
+   "title": "Boston Scientific Q3 2026 Earnings: Sales Up 1.5%, Margins Contract - TradingKey",
+   "summary": "Boston Scientific Q3 2026 Earnings: Sales Up 1.5%, Margins Contract TradingKey",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10SW4zWnJJcS1Ja3JPNjRLT3RTTUZ6bk9GTU1TVldLMlpVZWdyZ2ZpZTdJWTRaU1I1d0Y5aGZEbmtmS1JhNWh1SzJxQllURGJvYVVySG1jY3BzblAteXB5VWRZUjhQbEh4QTJWRmZ3?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "outlet": "TradingKey",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -36469,6 +36491,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -36477,17 +36510,6 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
