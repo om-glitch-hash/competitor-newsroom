@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:15:23Z",
+ "updated": "2026-12-19T17:30:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2589,6 +2589,17 @@
    "first_seen": "2026-12-16T22:30:23Z"
   },
   {
+   "id": "875783e1d335614f",
+   "company": "TG Therapeutics",
+   "title": "HC Wainwright raises TG Therapeutics target to $77 - scanx.trade",
+   "summary": "HC Wainwright raises TG Therapeutics target to $77 scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVMzNW5MeHFuWkcyb2VId3dCSGN0bVk3X1NHZEdxUXlUMk1JRnFINElJZUF1YUl0VFRxVm94ZTh1WTRvcEdiXzZEWVhHaW1yV2h1Nk9oZ1dFbE5pUU1tMTRDRmI5aGw0VXJCa0VPbC1lY1EzRVpmT0ozQlhsdmpWT1RlcXBiYWd6VC1tSlBhVC1SNHNkSmY3M0ZHNU54eEhKWFJVTHNFVGtMblBOZHZlZ2NiSmc5Z1MtMEh1SGx2UjdWZw?oc=5",
+   "published": "2026-12-16T19:05:22Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T04:45:19Z"
+  },
+  {
    "id": "ac4b66a2ada042ba",
    "company": "Supernus",
    "title": "Kahn Swick & Foti probes Supernus sale to Indivior for fair value - scanx.trade",
@@ -3346,17 +3357,6 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T21:42:26Z"
-  },
-  {
-   "id": "875783e1d335614f",
-   "company": "TG Therapeutics",
-   "title": "HC Wainwright raises TG Therapeutics target to $77 - scanx.trade",
-   "summary": "HC Wainwright raises TG Therapeutics target to $77 scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVMzNW5MeHFuWkcyb2VId3dCSGN0bVk3X1NHZEdxUXlUMk1JRnFINElJZUF1YUl0VFRxVm94ZTh1WTRvcEdiXzZEWVhHaW1yV2h1Nk9oZ1dFbE5pUU1tMTRDRmI5aGw0VXJCa0VPbC1lY1EzRVpmT0ozQlhsdmpWT1RlcXBiYWd6VC1tSlBhVC1SNHNkSmY3M0ZHNU54eEhKWFJVTHNFVGtMblBOZHZlZ2NiSmc5Z1MtMEh1SGx2UjdWZw?oc=5",
-   "published": "2026-12-15T20:38:14Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T04:45:19Z"
   },
   {
    "id": "1cb3a57f61583ee4",
@@ -4151,17 +4151,6 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
-   "id": "1f474ed235594700",
-   "company": "Vanda Pharmaceuticals",
-   "title": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer - The Business Journals",
-   "summary": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUUlwdGRqbTdMODZuM3RSeTZDQ3ZTdlphMWZHdGZJNl94WVZzRTU3cVRwWHh2LU5LRVg1UjZxR1c1TGw4bHZrMDhjUEtpcGZFUHF2aFNWd3BVUkFvWDc0T3p6SmQ2Z3JlOWhTbDM4U2RIRV9OOWc2UkNuVHFwR3VnOUdCWWFiSE5qRGNmU0dmSGc0UGdYMGN6NUxldkhKWklidllyQg?oc=5",
-   "published": "2026-12-11T20:23:00Z",
-   "outlet": "The Business Journals",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "4ee92061b5b72c19",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda Pharmaceuticals Implements Defensive Measures Against $423 Million Bausch Health Bid - GeneOnline",
@@ -4358,6 +4347,17 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
+   "id": "1f474ed235594700",
+   "company": "Vanda Pharmaceuticals",
+   "title": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer - The Business Journals",
+   "summary": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUUlwdGRqbTdMODZuM3RSeTZDQ3ZTdlphMWZHdGZJNl94WVZzRTU3cVRwWHh2LU5LRVg1UjZxR1c1TGw4bHZrMDhjUEtpcGZFUHF2aFNWd3BVUkFvWDc0T3p6SmQ2Z3JlOWhTbDM4U2RIRV9OOWc2UkNuVHFwR3VnOUdCWWFiSE5qRGNmU0dmSGc0UGdYMGN6NUxldkhKWklidllyQg?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "The Business Journals",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "75a59ae02594e5d2",
@@ -12196,7 +12196,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -50666,61 +50666,6 @@
    "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPalVnV18wQlJ6dEdCSWN2bDV4S1lmSWVLdzVoaWk2X1dnVEI2MzRtbE1ZcUFPa2FrdkFEblpoZkpMZ1p0UzBaRko4MUdkdzFUQW1YcDlCamNrNUxOV09sRlB4bC1Ra2FkMUNZMVJ1a3p1VGRBNmg0cWR6bWprUm5sMU9WdXYyTUpLQlI1MDNTdHA1Sk5mN0Q4b1gwUVBaRUpPXzJSTEVUbjNON1dLQU1DQjNwUjdoZ0VXaW9vbWpmS0JldXZjNWx3N2NFZzEwVS1KSk1leXJnbFVJSVJQN2Q0VERXVGZuZjJ5aUtDVG9RZWtscWw3WFFSOTVBaEQxbzQ1YWI0ZFN3?oc=5",
    "published": "2025-12-22T08:00:00Z",
    "outlet": "Newron Pharmaceuticals SPA",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "95f5440c5ca81832",
-   "company": "Eli Lilly",
-   "title": "Alzheimer's disease: - Eli Lilly",
-   "summary": "Alzheimer's disease: Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJZ041M05NRGtaWlRLdE9IdEs5SGMzSUhLclJPbVhHMkIzc3MxTHhXbzRUUUx2OHhuOHd2SDJxY3pDSDh3ZExieEF4dy1fdzRUaG5NbFo2S3dtV2ZjSnhzZg?oc=5",
-   "published": "2025-12-19T17:15:47Z",
-   "outlet": "Eli Lilly",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "ac678276c05c7633",
-   "company": "Eli Lilly",
-   "title": "What are the stages of Alzheimer's disease? - Eli Lilly",
-   "summary": "What are the stages of Alzheimer's disease? Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJZ041M05NRGtaWlRLdE9IdEs5SGMzSUhLclJPbVhHMkIzc3MxTHhXbzRUUUx2OHhuOHd2SDJxY3pDSDh3ZExieEF4dy1fdzRUaG5NbFo2S3dtV2ZjSnhzZg?oc=5",
-   "published": "2025-12-19T17:15:47Z",
-   "outlet": "Eli Lilly",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "b46e7573cceffa99",
-   "company": "Eli Lilly",
-   "title": "Stages of Alzheimer's disease - Eli Lilly",
-   "summary": "Stages of Alzheimer's disease Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJZ041M05NRGtaWlRLdE9IdEs5SGMzSUhLclJPbVhHMkIzc3MxTHhXbzRUUUx2OHhuOHd2SDJxY3pDSDh3ZExieEF4dy1fdzRUaG5NbFo2S3dtV2ZjSnhzZg?oc=5",
-   "published": "2025-12-19T17:15:47Z",
-   "outlet": "Eli Lilly",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "f1c4e3441c0b9218",
-   "company": "Eli Lilly",
-   "title": "Alzheimer's disease: Brain changes can start up to 20 years before symptoms appear - Eli Lilly",
-   "summary": "Alzheimer's disease: Brain changes can start up to 20 years before symptoms appear Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJZ041M05NRGtaWlRLdE9IdEs5SGMzSUhLclJPbVhHMkIzc3MxTHhXbzRUUUx2OHhuOHd2SDJxY3pDSDh3ZExieEF4dy1fdzRUaG5NbFo2S3dtV2ZjSnhzZg?oc=5",
-   "published": "2025-12-19T17:15:47Z",
-   "outlet": "Eli Lilly",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "83d14a124379e0f2",
-   "company": "Eli Lilly",
-   "title": "What are the stages of Alzheimer's disease? - Eli Lilly and Company",
-   "summary": "What are the stages of Alzheimer's disease? Eli Lilly and Company",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJZ041M05NRGtaWlRLdE9IdEs5SGMzSUhLclJPbVhHMkIzc3MxTHhXbzRUUUx2OHhuOHd2SDJxY3pDSDh3ZExieEF4dy1fdzRUaG5NbFo2S3dtV2ZjSnhzZg?oc=5",
-   "published": "2025-12-19T17:15:47Z",
-   "outlet": "Eli Lilly and Company",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   }
