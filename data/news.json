@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:30:24Z",
+ "updated": "2026-12-19T02:45:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1863,17 +1863,6 @@
    "first_seen": "2026-12-16T00:18:18Z"
   },
   {
-   "id": "7f95864de27ffbed",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI - scanx.trade",
-   "summary": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3ZCck5DaVlHb1hvTkE1eEN4TVVpcWRrMUE1TGxibG1WbFM1VFBwOXZoTnU3VDBYQWhaa0tDdjRkMWdKblBYeUpsOVpWX25ZcUYyNXZGYjQxS3dTekRiX3hBbFM3TVdEVkxLcHdRMWJuYlBKQ29GWGdhemk5TWlLMDVXR2E5elcwTlV5S05xbXlnaVNuX3BRYWlRZElnSTRtU3YwQUU2YmRVOEVlNnl6Q0tmOEJyY2dRYTNJNjVYTWIybUU?oc=5",
-   "published": "2026-12-18T05:41:13Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T01:15:21Z"
-  },
-  {
    "id": "27467aa4ab98da65",
    "company": "Incannex Healthcare",
    "title": "Incannex Healthcare Inc. Reports Voting Results from its 2026 Annual Meeting - Nasdaq",
@@ -2611,17 +2600,6 @@
    "first_seen": "2026-12-16T12:15:23Z"
   },
   {
-   "id": "acce22fad47ed232",
-   "company": "Xenon Pharmaceuticals",
-   "title": "Xenon Pharmaceuticals Soars 25% on Positive Phase 3 Depression Data: CEO Eyes Push “Into Psychiatry” - TIKR.com",
-   "summary": "Xenon Pharmaceuticals Soars 25% on Positive Phase 3 Depression Data: CEO Eyes Push “Into Psychiatry” TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRHhWZTZsQXVkMTk1RGJuTlFZMWZEMU04TmlIVXotWm5MMkdOTzVEYkFzTkdYckQwRWdwak0xRFhuSkN3dGhld0JwVTJqMnlYX1NvTDcyWlVJdnhpRUZwVmNPTDI4RTUxMmo4RDQxbDNEWVB6Z3psQ2t6Y0x2dUMyZTlYUVlrMDdjaGNuV29xUkI0bXVHNEt3cHlLT0lkTi1PMWpyNVpCeVV6c3pzcUZPa2UzUDZOVkZHYWx1NDh5bw?oc=5",
-   "published": "2026-12-16T16:39:36Z",
-   "outlet": "TIKR.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T18:00:25Z"
-  },
-  {
    "id": "1d20d6721fd3abbd",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder - Nasdaq",
@@ -2719,6 +2697,17 @@
    "outlet": "International Business Times Australia",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T15:30:25Z"
+  },
+  {
+   "id": "acce22fad47ed232",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals Soars 25% on Positive Phase 3 Depression Data: CEO Eyes Push “Into Psychiatry” - TIKR.com",
+   "summary": "Xenon Pharmaceuticals Soars 25% on Positive Phase 3 Depression Data: CEO Eyes Push “Into Psychiatry” TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX1dTRWtIejB5T2NxNFpzSHVvSUFOTk9henFTVWtYelA2X21jVkxydl96QXFvV0JwYkpCUDZ4WWloZ21BeldUNVRvSWFOUkIzT0gxb3I4RVpraUV5QlljM1AwUWRDc2lUUGM4ZFhTZ3Q1dk53MWxRUG9TMWxuUENMUHZjanpfX1UwTVhxX1ktUGNreVRGb1FzekVSbF9rRHBzbkZSWVkyTkl1S0RBVmpzOU9yelgxSHdVOHdLb3d3VVY?oc=5",
+   "published": "2026-12-16T14:52:43Z",
+   "outlet": "TIKR.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T18:00:25Z"
   },
   {
    "id": "8c8e20dc9c3d493b",
@@ -3368,6 +3357,17 @@
    "outlet": "TMX Newsfile",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T13:30:26Z"
+  },
+  {
+   "id": "7f95864de27ffbed",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI - scanx.trade",
+   "summary": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3ZCck5DaVlHb1hvTkE1eEN4TVVpcWRrMUE1TGxibG1WbFM1VFBwOXZoTnU3VDBYQWhaa0tDdjRkMWdKblBYeUpsOVpWX25ZcUYyNXZGYjQxS3dTekRiX3hBbFM3TVdEVkxLcHdRMWJuYlBKQ29GWGdhemk5TWlLMDVXR2E5elcwTlV5S05xbXlnaVNuX3BRYWlRZElnSTRtU3YwQUU2YmRVOEVlNnl6Q0tmOEJyY2dRYTNJNjVYTWIybUU?oc=5",
+   "published": "2026-12-15T13:11:47Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T01:15:21Z"
   },
   {
    "id": "307f1c47482cf7dc",
@@ -4492,17 +4492,6 @@
    "first_seen": "2026-12-10T17:30:32Z"
   },
   {
-   "id": "e9f9bc3cb2643088",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals Shares Surge 31% Following $7-Per-Share Hostile Takeover Bid From Bausch Health - citybiz",
-   "summary": "Vanda Pharmaceuticals Shares Surge 31% Following $7-Per-Share Hostile Takeover Bid From Bausch Health citybiz",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTUpzcnVOZlFFaU53R1NwU3RCN2p1VmtBems4OTRDZ0ZPWkkwNWhsWnowSVNvd3RkTjRkYUlua20xQkh2LUt1c19KbXVHdTBxZHRvWTUzdnp4WHNLTUZQaWc5MFFndVRKRXRfMVdRXzBwWE0yZDRrQThHNnV2NUFwbC1DZFBsdVRLeVIwTHRzNUVsVzZTSmp6VnN2WVdVQ08yOThRaEc5ZGExS3FHWjVLNTJycDRNbklQU1F6dnFNbGwtRk9NZGo4eVhBTW40azhZbUxhaQ?oc=5",
-   "published": "2026-12-10T17:18:35Z",
-   "outlet": "citybiz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T17:30:32Z"
-  },
-  {
    "id": "01b1954f679d8b4a",
    "company": "Neumora Therapeutics",
    "title": "Neumora cuts 66% of workforce, raises USD 30M to focus on NLRP3 program after Phase 3 failures - AllSci",
@@ -5106,6 +5095,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "e9f9bc3cb2643088",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals Shares Surge 31% Following $7-Per-Share Hostile Takeover Bid From Bausch Health - citybiz",
+   "summary": "Vanda Pharmaceuticals Shares Surge 31% Following $7-Per-Share Hostile Takeover Bid From Bausch Health citybiz",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTUpzcnVOZlFFaU53R1NwU3RCN2p1VmtBems4OTRDZ0ZPWkkwNWhsWnowSVNvd3RkTjRkYUlua20xQkh2LUt1c19KbXVHdTBxZHRvWTUzdnp4WHNLTUZQaWc5MFFndVRKRXRfMVdRXzBwWE0yZDRrQThHNnV2NUFwbC1DZFBsdVRLeVIwTHRzNUVsVzZTSmp6VnN2WVdVQ08yOThRaEc5ZGExS3FHWjVLNTJycDRNbklQU1F6dnFNbGwtRk9NZGo4eVhBTW40azhZbUxhaQ?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "citybiz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T17:30:32Z"
   },
   {
    "id": "0bf211bef8e08bfc",
@@ -43589,7 +43589,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -49498,7 +49498,7 @@
    "title": "Exclusive | Eli Lilly Nears Deal for Biotech Ventyx - WSJ",
    "summary": "Exclusive | Eli Lilly Nears Deal for Biotech Ventyx WSJ",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMXFzOEV1bmZrbHlHb2RQQ25TM29rSFdXRnZhNEFlcnpsS3lTYWVhZnJZd3BwdXRPeldJV182c0c5X1Q3LUo3UXZjZnAtYkdYUzV1MnJTX3FBdjROYzhrSl96NFJXR1dyTFUxT09fY3NkNDk4d0hWYW1Rc2JXc0o0dEo4WDlhTXBVY0E?oc=5",
-   "published": "2026-01-07T08:00:00Z",
+   "published": "2026-01-06T20:41:43Z",
    "outlet": "WSJ",
    "method": "news search (no newsroom found)",
    "first_seen": null
