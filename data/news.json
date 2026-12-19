@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:15:27Z",
+ "updated": "2026-12-19T15:30:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2567,17 +2567,6 @@
    "first_seen": "2026-12-16T22:30:23Z"
   },
   {
-   "id": "875783e1d335614f",
-   "company": "TG Therapeutics",
-   "title": "HC Wainwright raises TG Therapeutics target to $77 - scanx.trade",
-   "summary": "HC Wainwright raises TG Therapeutics target to $77 scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVMzNW5MeHFuWkcyb2VId3dCSGN0bVk3X1NHZEdxUXlUMk1JRnFINElJZUF1YUl0VFRxVm94ZTh1WTRvcEdiXzZEWVhHaW1yV2h1Nk9oZ1dFbE5pUU1tMTRDRmI5aGw0VXJCa0VPbC1lY1EzRVpmT0ozQlhsdmpWT1RlcXBiYWd6VC1tSlBhVC1SNHNkSmY3M0ZHNU54eEhKWFJVTHNFVGtMblBOZHZlZ2NiSmc5Z1MtMEh1SGx2UjdWZw?oc=5",
-   "published": "2026-12-16T19:05:22Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T04:45:19Z"
-  },
-  {
    "id": "ac4b66a2ada042ba",
    "company": "Supernus",
    "title": "Kahn Swick & Foti probes Supernus sale to Indivior for fair value - scanx.trade",
@@ -3335,6 +3324,17 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T21:42:26Z"
+  },
+  {
+   "id": "875783e1d335614f",
+   "company": "TG Therapeutics",
+   "title": "HC Wainwright raises TG Therapeutics target to $77 - scanx.trade",
+   "summary": "HC Wainwright raises TG Therapeutics target to $77 scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVMzNW5MeHFuWkcyb2VId3dCSGN0bVk3X1NHZEdxUXlUMk1JRnFINElJZUF1YUl0VFRxVm94ZTh1WTRvcEdiXzZEWVhHaW1yV2h1Nk9oZ1dFbE5pUU1tMTRDRmI5aGw0VXJCa0VPbC1lY1EzRVpmT0ozQlhsdmpWT1RlcXBiYWd6VC1tSlBhVC1SNHNkSmY3M0ZHNU54eEhKWFJVTHNFVGtMblBOZHZlZ2NiSmc5Z1MtMEh1SGx2UjdWZw?oc=5",
+   "published": "2026-12-15T20:38:14Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T04:45:19Z"
   },
   {
    "id": "1cb3a57f61583ee4",
@@ -9065,6 +9065,17 @@
    "published": "2026-11-30T21:31:23Z",
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "fced2dcfd7da4ffd",
+   "company": "Arvinas",
+   "title": "Arvinas to Present at Piper Sandler 38th Annual Healthcare Conference - The Manila Times",
+   "summary": "Arvinas to Present at Piper Sandler 38th Annual Healthcare Conference The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTy1NN3UtX1UyZTJRcEdRT01KRjVod3VfN09TTzhIdElVZTE2czZ5V1RBREZYcEtXdWZFTWh1bHpmcnp5RzNmMjZ6TEplaTF2TXZqVy04TkJGM3M4bnV2WHVGYlpyOTR1aE1xWk9UbFNUUWdEeUFhbEEyNWFKRU5jWEJycTB1TkZjZmpzSE1jYS1VOFRWdklna3JtSDNGOU4yUGxOUUlIQkVUTzBLX01oMlBjbTZPZFNJak51WV85dGZCbVA3R1pRalRkVnRLcUZRelhKZFVoT1lMX3PSAeABQVVfeXFMT1JKTndsU2N1dzY1ajZ6UWhDUmpjNnFWbFRHc0RldmVSeDdQVjdIQzlqTnNacHJqSEpIdDhwa2tJNDJyZUJPd3ZNaE1DRUE5ZFhtTnI2WGdwZWJkd21KZ1ZWWUtUcWJvTkhRT2JHY2xrLWtvUzZnWld6TDVENFVrUXp2VnZuZmlQeUJJNEpNNk1xTXF5eFBUXzhaT2pPdHhrNU9WcUIyWU5aeTlIRDROTjZsdFo4N0xZR2Z1Yjl5d2h1RGFjdVBCNzFfVWp4bElxRERWdE1LZ0d3c1h3dFFqRGY?oc=5",
+   "published": "2026-11-30T21:13:22Z",
+   "outlet": "The Manila Times",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -18928,17 +18939,6 @@
    "company": "Stada",
    "title": "CapVest completes acquistion of Stada - PEI Private Equity - PEI Private Equity",
    "summary": "CapVest completes acquistion of Stada - PEI Private Equity PEI Private Equity",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbElSNmNzTlhaZm9hWjZmcU5kWVhGT2xaaXYzWTlGOTNmMEZjQmlZMGFPbENhcTlMbDEwZFkzOW5uUDA2dzEzX1VjakdNRVloTGlrRnVFNHAtMDRsOGNTSjVXa0xXRTFGLWFoZmF2R0FaQS1lOGtxcVRHUEhlOWNoVzVISk9UZWVh?oc=5",
-   "published": "2026-10-23T18:03:58Z",
-   "outlet": "PEI Private Equity",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "3a32de58e91b698d",
-   "company": "Stada",
-   "title": "CapVest completes acquistion of Stada - PEI Private Equity",
-   "summary": "CapVest completes acquistion of Stada PEI Private Equity",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbElSNmNzTlhaZm9hWjZmcU5kWVhGT2xaaXYzWTlGOTNmMEZjQmlZMGFPbENhcTlMbDEwZFkzOW5uUDA2dzEzX1VjakdNRVloTGlrRnVFNHAtMDRsOGNTSjVXa0xXRTFGLWFoZmF2R0FaQS1lOGtxcVRHUEhlOWNoVzVISk9UZWVh?oc=5",
    "published": "2026-10-23T18:03:58Z",
    "outlet": "PEI Private Equity",
@@ -43363,6 +43363,17 @@
    "published": "2026-03-31T09:46:36Z",
    "outlet": "Helus Pharma",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "3a32de58e91b698d",
+   "company": "Stada",
+   "title": "CapVest completes acquistion of Stada - PEI Private Equity",
+   "summary": "CapVest completes acquistion of Stada PEI Private Equity",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbElSNmNzTlhaZm9hWjZmcU5kWVhGT2xaaXYzWTlGOTNmMEZjQmlZMGFPbENhcTlMbDEwZFkzOW5uUDA2dzEzX1VjakdNRVloTGlrRnVFNHAtMDRsOGNTSjVXa0xXRTFGLWFoZmF2R0FaQS1lOGtxcVRHUEhlOWNoVzVISk9UZWVh?oc=5",
+   "published": "2026-03-31T07:00:00Z",
+   "outlet": "PEI Private Equity",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
