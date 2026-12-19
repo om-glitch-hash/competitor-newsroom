@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:45:27Z",
+ "updated": "2026-12-19T00:58:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1852,17 +1852,6 @@
    "first_seen": "2026-12-16T00:18:18Z"
   },
   {
-   "id": "7f95864de27ffbed",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI - scanx.trade",
-   "summary": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3ZCck5DaVlHb1hvTkE1eEN4TVVpcWRrMUE1TGxibG1WbFM1VFBwOXZoTnU3VDBYQWhaa0tDdjRkMWdKblBYeUpsOVpWX25ZcUYyNXZGYjQxS3dTekRiX3hBbFM3TVdEVkxLcHdRMWJuYlBKQ29GWGdhemk5TWlLMDVXR2E5elcwTlV5S05xbXlnaVNuX3BRYWlRZElnSTRtU3YwQUU2YmRVOEVlNnl6Q0tmOEJyY2dRYTNJNjVYTWIybUU?oc=5",
-   "published": "2026-12-18T05:41:13Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T01:15:21Z"
-  },
-  {
    "id": "27467aa4ab98da65",
    "company": "Incannex Healthcare",
    "title": "Incannex Healthcare Inc. Reports Voting Results from its 2026 Annual Meeting - Nasdaq",
@@ -2897,17 +2886,6 @@
    "first_seen": "2026-12-17T11:15:18Z"
   },
   {
-   "id": "c9dab27d237bb8a8",
-   "company": "AC Immune",
-   "title": "AC Immune Reports Strongly Selective Binding of Antibodies to Pathologic Alpha-synuclein Following ACI-7104 Treatment - AC Immune SA",
-   "summary": "AC Immune Reports Strongly Selective Binding of Antibodies to Pathologic Alpha-synuclein Following ACI-7104 Treatment AC Immune SA",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB0MmVidWZrSFg4TEd5RFlERUdmVTJ5VFNkTDgwV0ZrbGVnc2tjQndWRDlQSU5VampaWHltMDlWc3l1VWg4VnY3WWtWUnZ6cHM?oc=5",
-   "published": "2026-12-16T13:27:30Z",
-   "outlet": "AC Immune SA",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-18T23:30:53Z"
-  },
-  {
    "id": "a7e8bebb79fa9a4e",
    "company": "Incannex Healthcare",
    "title": "The DReAMzz sleep apnea study began dosing in 2... - Pluang",
@@ -3027,6 +3005,17 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T12:15:23Z"
+  },
+  {
+   "id": "c9dab27d237bb8a8",
+   "company": "AC Immune",
+   "title": "AC Immune Reports Strongly Selective Binding of Antibodies to Pathologic Alpha-synuclein Following ACI-7104 Treatment - AC Immune SA",
+   "summary": "AC Immune Reports Strongly Selective Binding of Antibodies to Pathologic Alpha-synuclein Following ACI-7104 Treatment AC Immune SA",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFg2TDZXYUc1d1l2VVl1TVRDOTVhSTNaM29hcU5kRkYyMHdUYTJXR3J4dmROanRfQXVLQmxFV3Z4UF95Ykh1aDBhYkJCbkxHVDhZYmVQdll6b0Nza0M2cFc0XzB5aUtVQXhvY3BDdy1PdEFGeGhYZms1MTlNUU5KRjRyeWJVOUlFNnFuSHN4bi1GNDhlTVNlQlhFMVlGN09BbFd6Q09GZTIzZ2xfR25EajVSckg?oc=5",
+   "published": "2026-12-16T12:00:54Z",
+   "outlet": "AC Immune SA",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-18T23:30:53Z"
   },
   {
    "id": "194fd9919193a994",
@@ -3357,6 +3346,17 @@
    "outlet": "TMX Newsfile",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T13:30:26Z"
+  },
+  {
+   "id": "7f95864de27ffbed",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI - scanx.trade",
+   "summary": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3ZCck5DaVlHb1hvTkE1eEN4TVVpcWRrMUE1TGxibG1WbFM1VFBwOXZoTnU3VDBYQWhaa0tDdjRkMWdKblBYeUpsOVpWX25ZcUYyNXZGYjQxS3dTekRiX3hBbFM3TVdEVkxLcHdRMWJuYlBKQ29GWGdhemk5TWlLMDVXR2E5elcwTlV5S05xbXlnaVNuX3BRYWlRZElnSTRtU3YwQUU2YmRVOEVlNnl6Q0tmOEJyY2dRYTNJNjVYTWIybUU?oc=5",
+   "published": "2026-12-15T13:11:47Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T01:15:21Z"
   },
   {
    "id": "307f1c47482cf7dc",
