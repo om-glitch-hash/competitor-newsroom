@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T16:00:33Z",
+ "updated": "2026-12-19T16:20:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2589,6 +2589,17 @@
    "first_seen": "2026-12-16T22:30:23Z"
   },
   {
+   "id": "875783e1d335614f",
+   "company": "TG Therapeutics",
+   "title": "HC Wainwright raises TG Therapeutics target to $77 - scanx.trade",
+   "summary": "HC Wainwright raises TG Therapeutics target to $77 scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVMzNW5MeHFuWkcyb2VId3dCSGN0bVk3X1NHZEdxUXlUMk1JRnFINElJZUF1YUl0VFRxVm94ZTh1WTRvcEdiXzZEWVhHaW1yV2h1Nk9oZ1dFbE5pUU1tMTRDRmI5aGw0VXJCa0VPbC1lY1EzRVpmT0ozQlhsdmpWT1RlcXBiYWd6VC1tSlBhVC1SNHNkSmY3M0ZHNU54eEhKWFJVTHNFVGtMblBOZHZlZ2NiSmc5Z1MtMEh1SGx2UjdWZw?oc=5",
+   "published": "2026-12-16T19:05:22Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T04:45:19Z"
+  },
+  {
    "id": "ac4b66a2ada042ba",
    "company": "Supernus",
    "title": "Kahn Swick & Foti probes Supernus sale to Indivior for fair value - scanx.trade",
@@ -3346,17 +3357,6 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T21:42:26Z"
-  },
-  {
-   "id": "875783e1d335614f",
-   "company": "TG Therapeutics",
-   "title": "HC Wainwright raises TG Therapeutics target to $77 - scanx.trade",
-   "summary": "HC Wainwright raises TG Therapeutics target to $77 scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVMzNW5MeHFuWkcyb2VId3dCSGN0bVk3X1NHZEdxUXlUMk1JRnFINElJZUF1YUl0VFRxVm94ZTh1WTRvcEdiXzZEWVhHaW1yV2h1Nk9oZ1dFbE5pUU1tMTRDRmI5aGw0VXJCa0VPbC1lY1EzRVpmT0ozQlhsdmpWT1RlcXBiYWd6VC1tSlBhVC1SNHNkSmY3M0ZHNU54eEhKWFJVTHNFVGtMblBOZHZlZ2NiSmc5Z1MtMEh1SGx2UjdWZw?oc=5",
-   "published": "2026-12-15T20:38:14Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T04:45:19Z"
   },
   {
    "id": "1cb3a57f61583ee4",
@@ -4272,17 +4272,6 @@
    "first_seen": "2026-12-11T15:47:25Z"
   },
   {
-   "id": "75a59ae02594e5d2",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health - Nasdaq",
-   "summary": "Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSUxoWVVUamhiX3lSaGx5RHpCNVMtckJhSEhZTTB6WkRLbWFTYXNxMk1rLTdRM184OWtWV0s1WWdKRUpsWkN1cEp5cGpjNllQd19ndXNHT1dTQkFTTURuYzEzSElqUGZWSlA4ZVh4SDBOd1k2LVRibG5rbWdya2dqSllocXBnU0JPZFE0RHVlQ2t4TEJmZUg4eGFCeml6eG9wbTFRdzdBc2ZycHdq?oc=5",
-   "published": "2026-12-11T15:08:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "ef52ebd80a0d02d6",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda raises guards against Bausch’s unsolicited $423M bid - BioSpace",
@@ -4369,6 +4358,17 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
+   "id": "75a59ae02594e5d2",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health - Nasdaq",
+   "summary": "Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSUxoWVVUamhiX3lSaGx5RHpCNVMtckJhSEhZTTB6WkRLbWFTYXNxMk1rLTdRM184OWtWV0s1WWdKRUpsWkN1cEp5cGpjNllQd19ndXNHT1dTQkFTTURuYzEzSElqUGZWSlA4ZVh4SDBOd1k2LVRibG5rbWdya2dqSllocXBnU0JPZFE0RHVlQ2t4TEJmZUg4eGFCeml6eG9wbTFRdzdBc2ZycHdq?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "c933f57efbb5d7fe",
@@ -5020,17 +5020,6 @@
    "first_seen": "2026-12-12T23:30:30Z"
   },
   {
-   "id": "688bcce9940b70c2",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "Researchers identified a toxic protein in spinal fluid from 70% of ALS patients seen at NIH. NRx will discuss it Dec. 17. - StockTitan",
-   "summary": "Researchers identified a toxic protein in spinal fluid from 70% of ALS patients seen at NIH. NRx will discuss it Dec. 17. StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVnU4ZVc1V3JfZThzaHl5cDl5dExzUTgwODlUZHp5aUtLaXItUFFTNE9lRGVLR0NEaVRmaWViaUl3cnN0WW1mX2JOT3pUcU9iR1NKSTR1YnBkV2VfQUlIX196LTVLdjNEYjRpMXBrVkR6T3FBQUJoNURIMldJSEFlOGZzd0xLLUkzN2V0d2lLd21vOFlDaHl1NmR2bHNUZTVPcVZLNjFlSTFfN2lEazBKSFdxLVM5eGJSSGJn?oc=5",
-   "published": "2026-12-10T13:30:00Z",
-   "outlet": "StockTitan",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "bc6eafe3c47b36c6",
    "company": "Neumora Therapeutics",
    "title": "Neumora expects a $30 million private placement... - Pluang",
@@ -5194,6 +5183,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "688bcce9940b70c2",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "Researchers identified a toxic protein in spinal fluid from 70% of ALS patients seen at NIH. NRx will discuss it Dec. 17. - StockTitan",
+   "summary": "Researchers identified a toxic protein in spinal fluid from 70% of ALS patients seen at NIH. NRx will discuss it Dec. 17. StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVnU4ZVc1V3JfZThzaHl5cDl5dExzUTgwODlUZHp5aUtLaXItUFFTNE9lRGVLR0NEaVRmaWViaUl3cnN0WW1mX2JOT3pUcU9iR1NKSTR1YnBkV2VfQUlIX196LTVLdjNEYjRpMXBrVkR6T3FBQUJoNURIMldJSEFlOGZzd0xLLUkzN2V0d2lLd21vOFlDaHl1NmR2bHNUZTVPcVZLNjFlSTFfN2lEazBKSFdxLVM5eGJSSGJn?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "15119b2412315629",
