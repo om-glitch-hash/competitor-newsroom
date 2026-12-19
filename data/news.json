@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:30:24Z",
+ "updated": "2026-12-19T12:45:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -32355,17 +32355,6 @@
    "first_seen": null
   },
   {
-   "id": "ff210f67bf52f562",
-   "company": "AtaiBeckley (Atai Beckley)",
-   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
-   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
-   "published": "2026-07-17T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "c9432bac982c1e60",
    "company": "Eli Lilly",
    "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
@@ -32396,6 +32385,17 @@
    "published": "2026-07-16T12:32:59Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "ff210f67bf52f562",
+   "company": "AtaiBeckley (Atai Beckley)",
+   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
+   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -43721,7 +43721,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -43754,7 +43754,7 @@
    "id": "2055e117c59dbabd",
    "company": "Otsuka",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - Pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "Pharmaphorum",
@@ -49652,7 +49652,7 @@
    "title": "Exclusive | Eli Lilly Nears Deal for Biotech Ventyx - WSJ",
    "summary": "Exclusive | Eli Lilly Nears Deal for Biotech Ventyx WSJ",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMXFzOEV1bmZrbHlHb2RQQ25TM29rSFdXRnZhNEFlcnpsS3lTYWVhZnJZd3BwdXRPeldJV182c0c5X1Q3LUo3UXZjZnAtYkdYUzV1MnJTX3FBdjROYzhrSl96NFJXR1dyTFUxT09fY3NkNDk4d0hWYW1Rc2JXc0o0dEo4WDlhTXBVY0E?oc=5",
-   "published": "2026-01-07T08:00:00Z",
+   "published": "2026-01-06T20:41:43Z",
    "outlet": "WSJ",
    "method": "news search (no newsroom found)",
    "first_seen": null
