@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:00:34Z",
+ "updated": "2026-12-19T17:15:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2589,17 +2589,6 @@
    "first_seen": "2026-12-16T22:30:23Z"
   },
   {
-   "id": "875783e1d335614f",
-   "company": "TG Therapeutics",
-   "title": "HC Wainwright raises TG Therapeutics target to $77 - scanx.trade",
-   "summary": "HC Wainwright raises TG Therapeutics target to $77 scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVMzNW5MeHFuWkcyb2VId3dCSGN0bVk3X1NHZEdxUXlUMk1JRnFINElJZUF1YUl0VFRxVm94ZTh1WTRvcEdiXzZEWVhHaW1yV2h1Nk9oZ1dFbE5pUU1tMTRDRmI5aGw0VXJCa0VPbC1lY1EzRVpmT0ozQlhsdmpWT1RlcXBiYWd6VC1tSlBhVC1SNHNkSmY3M0ZHNU54eEhKWFJVTHNFVGtMblBOZHZlZ2NiSmc5Z1MtMEh1SGx2UjdWZw?oc=5",
-   "published": "2026-12-16T19:05:22Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T04:45:19Z"
-  },
-  {
    "id": "ac4b66a2ada042ba",
    "company": "Supernus",
    "title": "Kahn Swick & Foti probes Supernus sale to Indivior for fair value - scanx.trade",
@@ -3357,6 +3346,17 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T21:42:26Z"
+  },
+  {
+   "id": "875783e1d335614f",
+   "company": "TG Therapeutics",
+   "title": "HC Wainwright raises TG Therapeutics target to $77 - scanx.trade",
+   "summary": "HC Wainwright raises TG Therapeutics target to $77 scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVMzNW5MeHFuWkcyb2VId3dCSGN0bVk3X1NHZEdxUXlUMk1JRnFINElJZUF1YUl0VFRxVm94ZTh1WTRvcEdiXzZEWVhHaW1yV2h1Nk9oZ1dFbE5pUU1tMTRDRmI5aGw0VXJCa0VPbC1lY1EzRVpmT0ozQlhsdmpWT1RlcXBiYWd6VC1tSlBhVC1SNHNkSmY3M0ZHNU54eEhKWFJVTHNFVGtMblBOZHZlZ2NiSmc5Z1MtMEh1SGx2UjdWZw?oc=5",
+   "published": "2026-12-15T20:38:14Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T04:45:19Z"
   },
   {
    "id": "1cb3a57f61583ee4",
@@ -12196,7 +12196,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -32421,6 +32421,17 @@
    "first_seen": null
   },
   {
+   "id": "c9432bac982c1e60",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
+   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "53df4fa4ea65cb6d",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics CEO Gene Mack Issues Letter to Shareholders and Provides Operational Update - Gain Therapeutics",
@@ -32440,17 +32451,6 @@
    "published": "2026-07-16T12:32:59Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "c9432bac982c1e60",
-   "company": "Eli Lilly",
-   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
-   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
-   "published": "2026-07-16T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -41743,7 +41743,7 @@
    "title": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s - Roche",
    "summary": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s Roche",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5acnhmWHFLc09TQWI0YWJGdjVTUFVFRzRkZ1ZpWkZNdFc4MHF2MHk1RDh2R0R3aHN2ZjFRYm1zRllkOTlCUmJoNkdNODY0dWdka0N5MFUtbEVscVlldFJ1aTNDcDNKNGI4Zy00aDJ5eHVoNDJQcnZKNQ?oc=5",
-   "published": "2026-04-21T07:00:00Z",
+   "published": "2026-04-21T09:05:27Z",
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
