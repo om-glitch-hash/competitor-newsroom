@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:00:51Z",
+ "updated": "2026-12-19T00:15:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1918,17 +1918,6 @@
    "first_seen": "2026-12-18T00:00:29Z"
   },
   {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-17T22:32:55Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
-  },
-  {
    "id": "41d10665658cd5a2",
    "company": "Incannex Healthcare",
    "title": "IXHL: Incannex Healthcare Inc. filed SEC Form 8-K: Submission of Matters to a Vote of Security Holders - Quantisnow",
@@ -3104,6 +3093,17 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T17:39:20Z"
+  },
+  {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-16T08:42:13Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "86ea7829ddf25561",
@@ -41037,7 +41037,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -49229,17 +49229,6 @@
    "first_seen": null
   },
   {
-   "id": "fb1c84fa66c6fcf1",
-   "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
-   "title": "Exclusive | Eli Lilly Nears Deal for Biotech Ventyx - WSJ",
-   "summary": "Exclusive | Eli Lilly Nears Deal for Biotech Ventyx WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMXFzOEV1bmZrbHlHb2RQQ25TM29rSFdXRnZhNEFlcnpsS3lTYWVhZnJZd3BwdXRPeldJV182c0c5X1Q3LUo3UXZjZnAtYkdYUzV1MnJTX3FBdjROYzhrSl96NFJXR1dyTFUxT09fY3NkNDk4d0hWYW1Rc2JXc0o0dEo4WDlhTXBVY0E?oc=5",
-   "published": "2026-01-07T08:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (no newsroom found)",
-   "first_seen": null
-  },
-  {
    "id": "09e226b095adaa66",
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Lilly moves beyond blockbuster obesity drugs with $1.2 billion Ventyx buy - Reuters",
@@ -49445,6 +49434,17 @@
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlV6UmxXTWNkbk1hbVlMSml6WW94RExYaFEzdnA2LTNFbmNZc2k1Zy1VSTc1YWduWmdPdWVXS3M2MElUclVKaGV3cXV2cGxRV0VIWGNwZlNnM2Rrb2QycUpOSnpHN0h5MWhMa3JZSk12TWxIS0pRM1JqbWZ6TGt1M2VZVlU2SVQ2cWF2S1pseW5yeXgwa3M2eVZCYmdHclNhRE1ZLUhTcGg5ZlRiaktWSA?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "Bloomberg",
+   "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
+   "id": "fb1c84fa66c6fcf1",
+   "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
+   "title": "Exclusive | Eli Lilly Nears Deal for Biotech Ventyx - WSJ",
+   "summary": "Exclusive | Eli Lilly Nears Deal for Biotech Ventyx WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMXFzOEV1bmZrbHlHb2RQQ25TM29rSFdXRnZhNEFlcnpsS3lTYWVhZnJZd3BwdXRPeldJV182c0c5X1Q3LUo3UXZjZnAtYkdYUzV1MnJTX3FBdjROYzhrSl96NFJXR1dyTFUxT09fY3NkNDk4d0hWYW1Rc2JXc0o0dEo4WDlhTXBVY0E?oc=5",
+   "published": "2026-01-06T20:41:43Z",
+   "outlet": "WSJ",
    "method": "news search (no newsroom found)",
    "first_seen": null
   },
