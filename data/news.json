@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T20:15:25Z",
+ "updated": "2026-12-19T20:30:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2644,17 +2644,6 @@
    "first_seen": "2026-12-16T22:30:23Z"
   },
   {
-   "id": "875783e1d335614f",
-   "company": "TG Therapeutics",
-   "title": "HC Wainwright raises TG Therapeutics target to $77 - scanx.trade",
-   "summary": "HC Wainwright raises TG Therapeutics target to $77 scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVMzNW5MeHFuWkcyb2VId3dCSGN0bVk3X1NHZEdxUXlUMk1JRnFINElJZUF1YUl0VFRxVm94ZTh1WTRvcEdiXzZEWVhHaW1yV2h1Nk9oZ1dFbE5pUU1tMTRDRmI5aGw0VXJCa0VPbC1lY1EzRVpmT0ozQlhsdmpWT1RlcXBiYWd6VC1tSlBhVC1SNHNkSmY3M0ZHNU54eEhKWFJVTHNFVGtMblBOZHZlZ2NiSmc5Z1MtMEh1SGx2UjdWZw?oc=5",
-   "published": "2026-12-16T19:05:22Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T04:45:19Z"
-  },
-  {
    "id": "ac4b66a2ada042ba",
    "company": "Supernus",
    "title": "Kahn Swick & Foti probes Supernus sale to Indivior for fair value - scanx.trade",
@@ -3412,6 +3401,17 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T21:42:26Z"
+  },
+  {
+   "id": "875783e1d335614f",
+   "company": "TG Therapeutics",
+   "title": "HC Wainwright raises TG Therapeutics target to $77 - scanx.trade",
+   "summary": "HC Wainwright raises TG Therapeutics target to $77 scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVMzNW5MeHFuWkcyb2VId3dCSGN0bVk3X1NHZEdxUXlUMk1JRnFINElJZUF1YUl0VFRxVm94ZTh1WTRvcEdiXzZEWVhHaW1yV2h1Nk9oZ1dFbE5pUU1tMTRDRmI5aGw0VXJCa0VPbC1lY1EzRVpmT0ozQlhsdmpWT1RlcXBiYWd6VC1tSlBhVC1SNHNkSmY3M0ZHNU54eEhKWFJVTHNFVGtMblBOZHZlZ2NiSmc5Z1MtMEh1SGx2UjdWZw?oc=5",
+   "published": "2026-12-15T20:38:14Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T04:45:19Z"
   },
   {
    "id": "1cb3a57f61583ee4",
@@ -6692,6 +6692,17 @@
    "first_seen": null
   },
   {
+   "id": "16bda980041a11f2",
+   "company": "Rapport Therapeutics",
+   "title": "Rapport Therapeutics (NDQ:RAPP): The Market Is Waiting For Phase 3, But RAP-219 Is Already Much Bigger Than An Epilepsy Drug - Stocks Down Under",
+   "summary": "Rapport Therapeutics (NDQ:RAPP): The Market Is Waiting For Phase 3, But RAP-219 Is Already Much Bigger Than An Epilepsy Drug Stocks Down Under",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XMk1rMGVZSTY0MXRNTGVvVV9GTmhydEFxVmYwZDNTT0p3MVhmWFNsemljVmh2WENwMEtSZ1k4TTA3X3VvTmNtZGNGcW51SGVKV1dWdnlHWmtaSld2OXBlbFBHbG9Tdll5OTdjaHc4bw?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "outlet": "Stocks Down Under",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
+  },
+  {
    "id": "13355a41349f2562",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics (GANX) Stock Chart - Stock Titan",
@@ -6820,17 +6831,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLYS1haFViZVBLbHkyck5UcS01NUNuSE1RWGlJT2FkQks3aWhOR3FRT3NsRG9yYUpMcDV0WGktTldwUXJMS25nczhjamt6UTVu?oc=5",
    "published": "2026-12-07T00:08:19Z",
    "outlet": "Stock Titan",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
-   "id": "16bda980041a11f2",
-   "company": "Rapport Therapeutics",
-   "title": "Rapport Therapeutics (NDQ:RAPP): The Market Is Waiting For Phase 3, But RAP-219 Is Already Much Bigger Than An Epilepsy Drug - Stocks Down Under",
-   "summary": "Rapport Therapeutics (NDQ:RAPP): The Market Is Waiting For Phase 3, But RAP-219 Is Already Much Bigger Than An Epilepsy Drug Stocks Down Under",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XMk1rMGVZSTY0MXRNTGVvVV9GTmhydEFxVmYwZDNTT0p3MVhmWFNsemljVmh2WENwMEtSZ1k4TTA3X3VvTmNtZGNGcW51SGVKV1dWdnlHWmtaSld2OXBlbFBHbG9Tdll5OTdjaHc4bw?oc=5",
-   "published": "2026-12-06T18:50:30Z",
-   "outlet": "Stocks Down Under",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T04:30:21Z"
   },
@@ -7913,6 +7913,17 @@
    "first_seen": "2026-12-03T00:09:07Z"
   },
   {
+   "id": "7a558d9928f11c35",
+   "company": "Supernus",
+   "title": "Indivior PLC Affiliate Supernus, Inc. Completes Sale of SUBUTEX Business on December 2, 2026 - Nasdaq",
+   "summary": "Indivior PLC Affiliate Supernus, Inc. Completes Sale of SUBUTEX Business on December 2, 2026 Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOUphSkVzOV9PWGRiMlJjVjZGYXpDQ1BQR05ERnFYNmhYb09iOXBOU2hocjVwRUFOSnExV0s3NnpKSmMyUTBFZ1hvZVcyelVLSmpSNmVOT1FsRlNJTGFoVDZyU1dwU1R4QTdhaFpqeThtZmQ3UElGN29wX2dwWVlyQl9BQlVvR1BXOVVpZk9wRUozbWFjdFdJSF9mQVN2QkZKZ2IySThxTlR3aFQxVW5zZmVuTDdzZw?oc=5",
+   "published": "2026-12-02T23:08:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "4cdf50e24af2bae8",
    "company": "Novartis",
    "title": "Director, Scientific Portfolio Strategy and Project Management - Novartis",
@@ -8284,17 +8295,6 @@
    "published": "2026-12-02T08:42:25Z",
    "outlet": "Helus Pharma",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "7a558d9928f11c35",
-   "company": "Supernus",
-   "title": "Indivior PLC Affiliate Supernus, Inc. Completes Sale of SUBUTEX Business on December 2, 2026 - Nasdaq",
-   "summary": "Indivior PLC Affiliate Supernus, Inc. Completes Sale of SUBUTEX Business on December 2, 2026 Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOUphSkVzOV9PWGRiMlJjVjZGYXpDQ1BQR05ERnFYNmhYb09iOXBOU2hocjVwRUFOSnExV0s3NnpKSmMyUTBFZ1hvZVcyelVLSmpSNmVOT1FsRlNJTGFoVDZyU1dwU1R4QTdhaFpqeThtZmQ3UElGN29wX2dwWVlyQl9BQlVvR1BXOVVpZk9wRUozbWFjdFdJSF9mQVN2QkZKZ2IySThxTlR3aFQxVW5zZmVuTDdzZw?oc=5",
-   "published": "2026-12-02T08:00:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -41853,7 +41853,7 @@
    "title": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s - Roche",
    "summary": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s Roche",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5acnhmWHFLc09TQWI0YWJGdjVTUFVFRzRkZ1ZpWkZNdFc4MHF2MHk1RDh2R0R3aHN2ZjFRYm1zRllkOTlCUmJoNkdNODY0dWdka0N5MFUtbEVscVlldFJ1aTNDcDNKNGI4Zy00aDJ5eHVoNDJQcnZKNQ?oc=5",
-   "published": "2026-04-21T09:05:27Z",
+   "published": "2026-04-21T07:00:00Z",
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
