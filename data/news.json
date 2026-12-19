@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:45:21Z",
+ "updated": "2026-12-19T23:00:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2050,17 +2050,6 @@
    "first_seen": "2026-12-18T04:30:28Z"
   },
   {
-   "id": "6002a74f0b5c8f4d",
-   "company": "BioVie",
-   "title": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial - scanx.trade",
-   "summary": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5",
-   "published": "2026-12-18T01:34:01Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-15T20:15:20Z"
-  },
-  {
    "id": "1e0cbdb76604dc9d",
    "company": "Alkermes",
    "title": "Alkermes appoints Anne Whitaker as independent director - scanx.trade",
@@ -3577,6 +3566,17 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-15T12:00:26Z"
+  },
+  {
+   "id": "6002a74f0b5c8f4d",
+   "company": "BioVie",
+   "title": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial - scanx.trade",
+   "summary": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5",
+   "published": "2026-12-15T09:02:53Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T20:15:20Z"
   },
   {
    "id": "9734fdc794f592a4",
@@ -32564,17 +32564,6 @@
    "first_seen": null
   },
   {
-   "id": "c9432bac982c1e60",
-   "company": "Eli Lilly",
-   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
-   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
-   "published": "2026-07-17T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "53df4fa4ea65cb6d",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics CEO Gene Mack Issues Letter to Shareholders and Provides Operational Update - Gain Therapeutics",
@@ -32594,6 +32583,17 @@
    "published": "2026-07-16T12:32:59Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "c9432bac982c1e60",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
+   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -34364,6 +34364,17 @@
    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQblcxU29FYWZ0WjhWc2pzMmxRZ0ViY2lOWG5pdnRyNXhYaUUxa3h2Sl9fSHR3el9TZlZocmNVNlZrdlpXVk9ZN0pGcmMwSzl4VXBLbldFQ2dFc0RXWHJWMzh1MDdPWk5yM1FCLTE2NEU4a1JSc2RrZGVfYjVYVHptM3BoTlEyVEFDTkd3MlZmdEt3R2lqOExIRVd6S3p5YWRfMGMyb3JGQnNzWmFlUzhXd01DZnZmR1hzdTFuVE9GQ3haOGRhSEtyM1BOd2JTMFdoODMyTTVBV2liWTNtNUZmRVF2V1JOU1U?oc=5",
    "published": "2026-07-01T07:00:00Z",
    "outlet": "Stocktwits",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "a06acd38e4bc092c",
+   "company": "S.Biomedics",
+   "title": "Parkinson's Disease Cell Transplantation Therapy: A New Dawn With Pluripotent Stem Cell–Based Therapy - Wiley Online Library",
+   "summary": "Parkinson's Disease Cell Transplantation Therapy: A New Dawn With Pluripotent Stem Cell–Based Therapy Wiley Online Library",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CMUxLdGJVcVlxaEdlb01rZnBRdU4wbXpQY1VDeXVTT2dnTWt4aFpvdUxvbWp3UmVxMUNMY3pUZHplQTNWc3BaalpIU1kzcXNSUlpxVEtvdzhzOFhJSjhxNnFia01kZERfTUE?oc=5",
+   "published": "2026-07-01T07:00:00Z",
+   "outlet": "Wiley Online Library",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
