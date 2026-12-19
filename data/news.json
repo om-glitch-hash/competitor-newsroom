@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:15:24Z",
+ "updated": "2026-12-19T18:30:28Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5031,17 +5031,6 @@
    "first_seen": "2026-12-12T23:30:30Z"
   },
   {
-   "id": "688bcce9940b70c2",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "Researchers identified a toxic protein in spinal fluid from 70% of ALS patients seen at NIH. NRx will discuss it Dec. 17. - StockTitan",
-   "summary": "Researchers identified a toxic protein in spinal fluid from 70% of ALS patients seen at NIH. NRx will discuss it Dec. 17. StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVnU4ZVc1V3JfZThzaHl5cDl5dExzUTgwODlUZHp5aUtLaXItUFFTNE9lRGVLR0NEaVRmaWViaUl3cnN0WW1mX2JOT3pUcU9iR1NKSTR1YnBkV2VfQUlIX196LTVLdjNEYjRpMXBrVkR6T3FBQUJoNURIMldJSEFlOGZzd0xLLUkzN2V0d2lLd21vOFlDaHl1NmR2bHNUZTVPcVZLNjFlSTFfN2lEazBKSFdxLVM5eGJSSGJn?oc=5",
-   "published": "2026-12-10T13:30:00Z",
-   "outlet": "StockTitan",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "bc6eafe3c47b36c6",
    "company": "Neumora Therapeutics",
    "title": "Neumora expects a $30 million private placement... - Pluang",
@@ -5205,6 +5194,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "688bcce9940b70c2",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "Researchers identified a toxic protein in spinal fluid from 70% of ALS patients seen at NIH. NRx will discuss it Dec. 17. - StockTitan",
+   "summary": "Researchers identified a toxic protein in spinal fluid from 70% of ALS patients seen at NIH. NRx will discuss it Dec. 17. StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVnU4ZVc1V3JfZThzaHl5cDl5dExzUTgwODlUZHp5aUtLaXItUFFTNE9lRGVLR0NEaVRmaWViaUl3cnN0WW1mX2JOT3pUcU9iR1NKSTR1YnBkV2VfQUlIX196LTVLdjNEYjRpMXBrVkR6T3FBQUJoNURIMldJSEFlOGZzd0xLLUkzN2V0d2lLd21vOFlDaHl1NmR2bHNUZTVPcVZLNjFlSTFfN2lEazBKSFdxLVM5eGJSSGJn?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "15119b2412315629",
@@ -11400,6 +11400,17 @@
    "first_seen": null
   },
   {
+   "id": "ebe82b4268918353",
+   "company": "Prevail Therapeutics (Lilly)",
+   "title": "Marcos concludes 3-day China trip for APEC 2026 summit - GMA Network",
+   "summary": "Marcos concludes 3-day China trip for APEC 2026 summit GMA Network",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbnlVTnBjdk5kWGwzSzY0b3lOZG1QMVNhYXM3UTJ5bTIzbWpQNGdQMl9OWFBla1ItQmcwUDYyNk51cERMMnY1RUNvU3NFRmY1Q2xLRUZNbEdtYklCNGpPZDA0NVNYalhOdV9nUjE4TThCRld6aFRCNjVrcG9rYkVqZHljeE8zWXZIbGs0cVJpR2Q1dWpwMmN2YUFtNnVXekV4NkxfSGlFcElGV2M5Nl9raFhCQUFySFJvd1pv0gHAAUFVX3lxTE5pd29ZbjlEb0cxRFBIU1N4c3JCUGNOTUNIbDZOMU5veVlGVC0yd01hMklESjRfWnlobTFpcTRZRnVzM3hCWDJNVkhkU2UyaUZscnd6aXdqZ0JhRWIxTWFwLXpEZjFRUWIxbnhCTmhOb2l5c0tROTdPM1pQTzlHUmQ0TTRRd2E0NWIwWDg1ODFGb1lyNDVLTmhWdzZUUExiaHBWczVCYUVYWnhvVUJMcDdSUUNmNnJyYUVQaGJWVTl2dQ?oc=5",
+   "published": "2026-11-20T08:00:00Z",
+   "outlet": "GMA Network",
+   "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
    "id": "b3ffd1c25f688be7",
    "company": "Novartis",
    "title": "Communication Specialist - Novartis",
@@ -12207,7 +12218,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -20043,6 +20054,17 @@
    "published": "2026-10-18T07:00:00Z",
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
+   "id": "23525fd257cf7a70",
+   "company": "XellSmart",
+   "title": "New Progress -- XellSmart Unveiled Phase I Results of Off-the-Shelf Parkinson's Disease Cell Therapy at MDS & Completed Blinded Phase II Enrollment - BioSpace",
+   "summary": "New Progress -- XellSmart Unveiled Phase I Results of Off-the-Shelf Parkinson's Disease Cell Therapy at MDS & Completed Blinded Phase II Enrollment BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNRkFobkRBRF9xTzd4X0FiT0F1d0FYaXNRZTZIWW9YcHVkMUIxMmFpUDJzaW5jUmMyZUJ3ZFduWFQ1R1pjcm5WNkJVVkkydlptWVlJVVRxLUhxWVVFZ2xWX3djYWNZN2Z1Z25IUlZwRzBmNXhveTJMT3JwQVBvRlJfRHd4akV5Z2tTRlFTWjlqbk45czl2WFk4Tng4eTRPOERHOXlibC10LU10ODBxeXhhcGZhWFE2M3ZTSE9kcHdYZWROTU5LaFFWMlVDNlRZUnNOS0V2WEFEeGR3VWpfbHhZNXlaQVdNa2hPdkJ5T0F2Yk50SkJRRXRRdE1DcFhjWjhMVE4zRjRWZHp0QmxaSkE?oc=5",
+   "published": "2026-10-18T07:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
