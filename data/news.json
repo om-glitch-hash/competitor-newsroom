@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:33:13Z",
+ "updated": "2026-12-19T17:45:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -4162,6 +4162,17 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
+   "id": "1f474ed235594700",
+   "company": "Vanda Pharmaceuticals",
+   "title": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer - The Business Journals",
+   "summary": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUUlwdGRqbTdMODZuM3RSeTZDQ3ZTdlphMWZHdGZJNl94WVZzRTU3cVRwWHh2LU5LRVg1UjZxR1c1TGw4bHZrMDhjUEtpcGZFUHF2aFNWd3BVUkFvWDc0T3p6SmQ2Z3JlOWhTbDM4U2RIRV9OOWc2UkNuVHFwR3VnOUdCWWFiSE5qRGNmU0dmSGc0UGdYMGN6NUxldkhKWklidllyQg?oc=5",
+   "published": "2026-12-11T20:23:00Z",
+   "outlet": "The Business Journals",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
    "id": "4ee92061b5b72c19",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda Pharmaceuticals Implements Defensive Measures Against $423 Million Bausch Health Bid - GeneOnline",
@@ -4358,17 +4369,6 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
-  },
-  {
-   "id": "1f474ed235594700",
-   "company": "Vanda Pharmaceuticals",
-   "title": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer - The Business Journals",
-   "summary": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer The Business Journals",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUUlwdGRqbTdMODZuM3RSeTZDQ3ZTdlphMWZHdGZJNl94WVZzRTU3cVRwWHh2LU5LRVg1UjZxR1c1TGw4bHZrMDhjUEtpcGZFUHF2aFNWd3BVUkFvWDc0T3p6SmQ2Z3JlOWhTbDM4U2RIRV9OOWc2UkNuVHFwR3VnOUdCWWFiSE5qRGNmU0dmSGc0UGdYMGN6NUxldkhKWklidllyQg?oc=5",
-   "published": "2026-12-11T08:00:00Z",
-   "outlet": "The Business Journals",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "75a59ae02594e5d2",
@@ -7869,6 +7869,17 @@
    "first_seen": "2026-12-03T00:09:07Z"
   },
   {
+   "id": "7a558d9928f11c35",
+   "company": "Supernus",
+   "title": "Indivior PLC Affiliate Supernus, Inc. Completes Sale of SUBUTEX Business on December 2, 2026 - Nasdaq",
+   "summary": "Indivior PLC Affiliate Supernus, Inc. Completes Sale of SUBUTEX Business on December 2, 2026 Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOUphSkVzOV9PWGRiMlJjVjZGYXpDQ1BQR05ERnFYNmhYb09iOXBOU2hocjVwRUFOSnExV0s3NnpKSmMyUTBFZ1hvZVcyelVLSmpSNmVOT1FsRlNJTGFoVDZyU1dwU1R4QTdhaFpqeThtZmQ3UElGN29wX2dwWVlyQl9BQlVvR1BXOVVpZk9wRUozbWFjdFdJSF9mQVN2QkZKZ2IySThxTlR3aFQxVW5zZmVuTDdzZw?oc=5",
+   "published": "2026-12-02T23:08:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "4cdf50e24af2bae8",
    "company": "Novartis",
    "title": "Director, Scientific Portfolio Strategy and Project Management - Novartis",
@@ -8240,17 +8251,6 @@
    "published": "2026-12-02T08:42:25Z",
    "outlet": "Helus Pharma",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "7a558d9928f11c35",
-   "company": "Supernus",
-   "title": "Indivior PLC Affiliate Supernus, Inc. Completes Sale of SUBUTEX Business on December 2, 2026 - Nasdaq",
-   "summary": "Indivior PLC Affiliate Supernus, Inc. Completes Sale of SUBUTEX Business on December 2, 2026 Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOUphSkVzOV9PWGRiMlJjVjZGYXpDQ1BQR05ERnFYNmhYb09iOXBOU2hocjVwRUFOSnExV0s3NnpKSmMyUTBFZ1hvZVcyelVLSmpSNmVOT1FsRlNJTGFoVDZyU1dwU1R4QTdhaFpqeThtZmQ3UElGN29wX2dwWVlyQl9BQlVvR1BXOVVpZk9wRUozbWFjdFdJSF9mQVN2QkZKZ2IySThxTlR3aFQxVW5zZmVuTDdzZw?oc=5",
-   "published": "2026-12-02T08:00:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -32443,6 +32443,17 @@
    "first_seen": null
   },
   {
+   "id": "c9432bac982c1e60",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
+   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "53df4fa4ea65cb6d",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics CEO Gene Mack Issues Letter to Shareholders and Provides Operational Update - Gain Therapeutics",
@@ -32462,17 +32473,6 @@
    "published": "2026-07-16T12:32:59Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "c9432bac982c1e60",
-   "company": "Eli Lilly",
-   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
-   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
-   "published": "2026-07-16T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -41754,7 +41754,7 @@
    "title": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s - Roche",
    "summary": "50 Years Forward: Roche’s Relentless Pursuit of Parkinson’s Roche",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5acnhmWHFLc09TQWI0YWJGdjVTUFVFRzRkZ1ZpWkZNdFc4MHF2MHk1RDh2R0R3aHN2ZjFRYm1zRllkOTlCUmJoNkdNODY0dWdka0N5MFUtbEVscVlldFJ1aTNDcDNKNGI4Zy00aDJ5eHVoNDJQcnZKNQ?oc=5",
-   "published": "2026-04-21T09:05:27Z",
+   "published": "2026-04-21T07:00:00Z",
    "outlet": "Roche",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
