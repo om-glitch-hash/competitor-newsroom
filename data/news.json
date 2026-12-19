@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:00:35Z",
+ "updated": "2026-12-19T04:15:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1753,6 +1753,17 @@
    "first_seen": "2026-12-18T23:45:22Z"
   },
   {
+   "id": "d84890ebbec77d32",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics CEO to attend BTIG Biotechnology Conference - scanx.trade",
+   "summary": "Alterity Therapeutics CEO to attend BTIG Biotechnology Conference scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFV1TnVxYTNuczZuVVI4UEt3Qzk0MVRiY2Zqam9DOFJwQjVaNTlqVFJFc0otTTRMeXhtdm9vOGNldm42TXVDcWVfeVd2YkxzcXpxUlFVX0tBYnRZQWQ4QWRKVExxVGVZSDVUeXpBdGcxbS1FMmR1T3hhMDhSV2NBdHZwOHlCWnA4SjFoWWE0N05nWW9HSlljWEpHNWtLbHU2RDZCRjVDLWlsWktVZXhWUERVWXJwcHpyY2Q5Wk1jSQ?oc=5",
+   "published": "2026-12-18T19:40:07Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T15:45:19Z"
+  },
+  {
    "id": "214415c1b6436573",
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "Trial status changed Recruiting → Active not recruiting: Phase 3 Study of Adjunctive Treatment With Seltorexant in Adult and Elderly Participants With Major Depressive Disorder and Insomnia Symptoms",
@@ -2433,17 +2444,6 @@
    "outlet": "FirstWord Pharma",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T22:30:23Z"
-  },
-  {
-   "id": "d84890ebbec77d32",
-   "company": "Alterity Therapeutics",
-   "title": "Alterity Therapeutics CEO to attend BTIG Biotechnology Conference - scanx.trade",
-   "summary": "Alterity Therapeutics CEO to attend BTIG Biotechnology Conference scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaFV1TnVxYTNuczZuVVI4UEt3Qzk0MVRiY2Zqam9DOFJwQjVaNTlqVFJFc0otTTRMeXhtdm9vOGNldm42TXVDcWVfeVd2YkxzcXpxUlFVX0tBYnRZQWQ4QWRKVExxVGVZSDVUeXpBdGcxbS1FMmR1T3hhMDhSV2NBdHZwOHlCWnA4SjFoWWE0N05nWW9HSlljWEpHNWtLbHU2RDZCRjVDLWlsWktVZXhWUERVWXJwcHpyY2Q5Wk1jSQ?oc=5",
-   "published": "2026-12-16T22:48:19Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-15T15:45:19Z"
   },
   {
    "id": "3fb4f0eca2c181ca",
@@ -4514,17 +4514,6 @@
    "first_seen": "2026-12-10T17:30:32Z"
   },
   {
-   "id": "e9f9bc3cb2643088",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals Shares Surge 31% Following $7-Per-Share Hostile Takeover Bid From Bausch Health - citybiz",
-   "summary": "Vanda Pharmaceuticals Shares Surge 31% Following $7-Per-Share Hostile Takeover Bid From Bausch Health citybiz",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTUpzcnVOZlFFaU53R1NwU3RCN2p1VmtBems4OTRDZ0ZPWkkwNWhsWnowSVNvd3RkTjRkYUlua20xQkh2LUt1c19KbXVHdTBxZHRvWTUzdnp4WHNLTUZQaWc5MFFndVRKRXRfMVdRXzBwWE0yZDRrQThHNnV2NUFwbC1DZFBsdVRLeVIwTHRzNUVsVzZTSmp6VnN2WVdVQ08yOThRaEc5ZGExS3FHWjVLNTJycDRNbklQU1F6dnFNbGwtRk9NZGo4eVhBTW40azhZbUxhaQ?oc=5",
-   "published": "2026-12-10T17:18:35Z",
-   "outlet": "citybiz",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T17:30:32Z"
-  },
-  {
    "id": "01b1954f679d8b4a",
    "company": "Neumora Therapeutics",
    "title": "Neumora cuts 66% of workforce, raises USD 30M to focus on NLRP3 program after Phase 3 failures - AllSci",
@@ -5128,6 +5117,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "e9f9bc3cb2643088",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals Shares Surge 31% Following $7-Per-Share Hostile Takeover Bid From Bausch Health - citybiz",
+   "summary": "Vanda Pharmaceuticals Shares Surge 31% Following $7-Per-Share Hostile Takeover Bid From Bausch Health citybiz",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTUpzcnVOZlFFaU53R1NwU3RCN2p1VmtBems4OTRDZ0ZPWkkwNWhsWnowSVNvd3RkTjRkYUlua20xQkh2LUt1c19KbXVHdTBxZHRvWTUzdnp4WHNLTUZQaWc5MFFndVRKRXRfMVdRXzBwWE0yZDRrQThHNnV2NUFwbC1DZFBsdVRLeVIwTHRzNUVsVzZTSmp6VnN2WVdVQ08yOThRaEc5ZGExS3FHWjVLNTJycDRNbklQU1F6dnFNbGwtRk9NZGo4eVhBTW40azhZbUxhaQ?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "citybiz",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T17:30:32Z"
   },
   {
    "id": "0bf211bef8e08bfc",
