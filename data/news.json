@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:15:30Z",
+ "updated": "2026-12-20T09:30:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -16292,6 +16292,17 @@
    "published": "2026-11-09T08:00:00Z",
    "outlet": "Clinical Leader",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "13c583ff9a86343b",
+   "company": "Resilient Pharmaceuticals (ex-Lykos)",
+   "title": "PharmAla Biotech Signs MDMA Supply and Data Deal With Danish Hospital for Veterans PTSD Trial - Tech Times",
+   "summary": "PharmAla Biotech Signs MDMA Supply and Data Deal With Danish Hospital for Veterans PTSD Trial Tech Times",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT0VuQkgtQ2FjdmMza1FfVUtibU42VGVPT2REYWdaT0pTZDMzYjBxOGVIMmJ1MXZJbDVqdC13MTVnUVNFd1ByWEsxcFpuclBuQ1g0YThRRFo0UUY4c1pidHdtMWVWMDVzM2k1Mkt2Q0pNb0NMdFdsMEVXNVZSaFFkNlZVZEJWN0JPM3ZJcE1pN2daRG44NW5IUXBFSVRVcGE3by1sRlJ4N2EwQnVIdm5EX19ySE8wZTBEWFNKMFNyR0ZFT0l4Vi1RbVhDV2RWQVZF?oc=5",
+   "published": "2026-11-09T08:00:00Z",
+   "outlet": "Tech Times",
+   "method": "news search (no newsroom found)",
    "first_seen": null
   },
   {
@@ -33389,17 +33400,6 @@
    "first_seen": null
   },
   {
-   "id": "c9432bac982c1e60",
-   "company": "Eli Lilly",
-   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
-   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
-   "published": "2026-07-17T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "53df4fa4ea65cb6d",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics CEO Gene Mack Issues Letter to Shareholders and Provides Operational Update - Gain Therapeutics",
@@ -33419,6 +33419,17 @@
    "published": "2026-07-16T12:32:59Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "c9432bac982c1e60",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
+   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
