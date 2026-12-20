@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:00:49Z",
+ "updated": "2026-12-20T10:15:32Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2204,6 +2204,17 @@
    "first_seen": "2026-12-18T04:30:28Z"
   },
   {
+   "id": "6002a74f0b5c8f4d",
+   "company": "BioVie",
+   "title": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial - scanx.trade",
+   "summary": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5",
+   "published": "2026-12-18T01:34:01Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T20:15:20Z"
+  },
+  {
    "id": "1e0cbdb76604dc9d",
    "company": "Alkermes",
    "title": "Alkermes appoints Anne Whitaker as independent director - scanx.trade",
@@ -3929,17 +3940,6 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-15T12:00:26Z"
-  },
-  {
-   "id": "6002a74f0b5c8f4d",
-   "company": "BioVie",
-   "title": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial - scanx.trade",
-   "summary": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5",
-   "published": "2026-12-15T09:02:53Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-15T20:15:20Z"
   },
   {
    "id": "9734fdc794f592a4",
@@ -8327,6 +8327,17 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTWk2M1ViaTB5bnJlWkVfcWhubWhRMTBwSVNJX0Vqd0Raemkyc0VwNld0VnNBaHpUY3ZzLXQwY1JqXzRhZGhjUG5mekZTSDlEYlA1NmlUZTVXZVFKQ0twcXJlclYzN2x6cVVOWlVaUGlnbXlBdDZSSVNvZlY5blJ0Y1V5dWUyckNNLTJoc01OeWdvdkpuZjQ4cGkwZ1NzSzFVUmJEWk5JbEIxQkRK?oc=5",
    "published": "2026-12-03T08:00:00Z",
    "outlet": "Tracxn",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "4e5cafc8bdcb44aa",
+   "company": "XellSmart",
+   "title": "ROKIT’s organ-rebuilding AI now wants your memory - Longevity.Technology",
+   "summary": "ROKIT’s organ-rebuilding AI now wants your memory Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQekxCUGl6elhhaHowWjl4VWgxUWhVdWFFaTJBNEpwQVRsaE1pdXNwaEk4Zjk0a0ZCdW9RM0JhSDVHUFVON1J0X0N5UGVSV3BBWXNqMUx3cWJkRGhfZFpwWlV4QnBQemd4MXVxMnl5NWthWTFXRGZtSGY4RF85UkJjV0tjOEZIUFRzT3Br?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "outlet": "Longevity.Technology",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -16284,17 +16295,6 @@
    "first_seen": null
   },
   {
-   "id": "1fa920bb008d38cf",
-   "company": "Incannex Healthcare",
-   "title": "Firsthand Findings: How Incannex Is Designing Trials That Support Regulatory Approval - Clinical Leader",
-   "summary": "Firsthand Findings: How Incannex Is Designing Trials That Support Regulatory Approval Clinical Leader",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd3RraW55aFlOR3VZdzF6M0lHSWllNlJCSUQyWG50M1k1c29HdjdQWk1NaVAxTlFrcUdBaDVrUVd4QUtCdGh0V1I4Ql9Db2w4RTU0MjZFTVBjU0YtTk1oSGJDTlFlbnF6TVFmMER6REJESEZDdXVhMVpJb29Jcm1PdDhxLWY2aEJHaWNYbm9QcldZZW5vRDJ6TzFfQ1lxaTNZYm1lVnFuQUhzNGhOMkNxU3NfNHVrRXRlTFlMZC1WYkgwQQ?oc=5",
-   "published": "2026-11-09T08:00:00Z",
-   "outlet": "Clinical Leader",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "13c583ff9a86343b",
    "company": "Resilient Pharmaceuticals (ex-Lykos)",
    "title": "PharmAla Biotech Signs MDMA Supply and Data Deal With Danish Hospital for Veterans PTSD Trial - Tech Times",
@@ -16303,6 +16303,17 @@
    "published": "2026-11-09T08:00:00Z",
    "outlet": "Tech Times",
    "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
+   "id": "1fa920bb008d38cf",
+   "company": "Incannex Healthcare",
+   "title": "Firsthand Findings: How Incannex Is Designing Trials That Support Regulatory Approval - Clinical Leader",
+   "summary": "Firsthand Findings: How Incannex Is Designing Trials That Support Regulatory Approval Clinical Leader",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd3RraW55aFlOR3VZdzF6M0lHSWllNlJCSUQyWG50M1k1c29HdjdQWk1NaVAxTlFrcUdBaDVrUVd4QUtCdGh0V1I4Ql9Db2w4RTU0MjZFTVBjU0YtTk1oSGJDTlFlbnF6TVFmMER6REJESEZDdXVhMVpJb29Jcm1PdDhxLWY2aEJHaWNYbm9QcldZZW5vRDJ6TzFfQ1lxaTNZYm1lVnFuQUhzNGhOMkNxU3NfNHVrRXRlTFlMZC1WYkgwQQ?oc=5",
+   "published": "2026-11-09T06:44:30Z",
+   "outlet": "Clinical Leader",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -22605,6 +22616,17 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObDROUXBHaHpjZy13OUxHMnc3VzU2YTFhVmhzVTNDdlIzY0NtRFY2SWFGQjB2U3U0V09PT3ZBNFdsRUtRZEg1S0xWQTlsd2syUTFmV2ZmT3lBSFZtbzVBRDh4Rnc5ZFB0a3VDdlFwMjc0RTlNeTVUUkJ5TFNzMEpPMzBENUhqdjh3?oc=5",
    "published": "2026-10-08T07:00:00Z",
    "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "1fd4cc4a80e45cc9",
+   "company": "Newron Pharmaceuticals",
+   "title": "FDA Hold Review Continues As Newron Advances Phase 3 Evenamide Program - Nasdaq",
+   "summary": "FDA Hold Review Continues As Newron Advances Phase 3 Evenamide Program Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcEdJQ1NJQVlPYTQxbXBjbU9mYmNEa21HS2owRU51OHAwbk5NMVFfak5JcHFKQWlWZ2JWUVpid3RIQ0hpMTh3Z2lvemJVbEl0WjZBR0s1M21MQklNQm9IT1hSYkh5Sk1lT2tmd1pfUV85QmpKMDl5UldMc1BiZk9xRlpCVmhpY2pDWnM1aEQ1Uk80NjVRYVA0X3ZsREN5eXU1?oc=5",
+   "published": "2026-10-08T07:00:00Z",
+   "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -46930,17 +46952,6 @@
    "first_seen": null
   },
   {
-   "id": "9b7898861b84ac7d",
-   "company": "Incannex Healthcare",
-   "title": "Why Did IXHL Stock Tank Over 32% Today? - Stocktwits",
-   "summary": "Why Did IXHL Stock Tank Over 32% Today? Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1lETE5SdUMzdDFxZVBodDdGVXlCbnB4MFdBeDdXcTFZVEFMTm05N1BWNGgwUzdYSUZXd2pZS3lyckMxMmNST2dLZDlNRVBvOHhIbDhEWUV5UGJuNjlKYnZqWHZGQnpaU3hWakRLcHNZZGlIUVI4elhCbjVrUWVlNC1qUXZPZVZOSlpnQmVqcmduTlVZbW5laS1Mb1B4bFE?oc=5",
-   "published": "2026-03-05T08:00:00Z",
-   "outlet": "Stocktwits",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "7cd97deef5351a50",
    "company": "Abli Therapeutics",
    "title": "ABLi Therapeutics to Present at the Citizens Life Sciences Conference",
@@ -47411,6 +47422,17 @@
    "published": "2026-02-26T06:02:11Z",
    "outlet": "UCB",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "9b7898861b84ac7d",
+   "company": "Incannex Healthcare",
+   "title": "Why Did IXHL Stock Tank Over 32% Today? - Stocktwits",
+   "summary": "Why Did IXHL Stock Tank Over 32% Today? Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1lETE5SdUMzdDFxZVBodDdGVXlCbnB4MFdBeDdXcTFZVEFMTm05N1BWNGgwUzdYSUZXd2pZS3lyckMxMmNST2dLZDlNRVBvOHhIbDhEWUV5UGJuNjlKYnZqWHZGQnpaU3hWakRLcHNZZGlIUVI4elhCbjVrUWVlNC1qUXZPZVZOSlpnQmVqcmduTlVZbW5laS1Mb1B4bFE?oc=5",
+   "published": "2026-02-25T14:49:01Z",
+   "outlet": "Stocktwits",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
