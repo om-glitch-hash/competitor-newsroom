@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T04:45:37Z",
+ "updated": "2026-12-20T05:00:44Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -4635,17 +4635,6 @@
    "first_seen": null
   },
   {
-   "id": "4dd63a88b2861360",
-   "company": "Otsuka",
-   "title": "Centanafadine (Simtriyo) Study: New ADHD Drug Effective for Adults and Kids - ADDitude",
-   "summary": "Centanafadine (Simtriyo) Study: New ADHD Drug Effective for Adults and Kids ADDitude",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUEp1R09tbzNQUzk4cUVNRDF5bGp5V3JXNDM2YTd6VTBFeHl6VFFzQmhzQzdhb01WYlZzY01lMEM1M2FnWm8xX3hDT3F6R1NEbjdHd2hhUXdEVDkwZXpoSnB3NjRKSzlBbkpkVTJpVkxvcExFOGlPUVdBd1R3c1VhLURNRQ?oc=5",
-   "published": "2026-12-11T17:22:16Z",
-   "outlet": "ADDitude",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "14af70900eef9fdd",
    "company": "Otsuka",
    "title": "Otsuka’s Urotaront Misses Phase 3 Endpoints in Schizophrenia Trial - International Business Times",
@@ -4776,6 +4765,17 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
+   "id": "4dd63a88b2861360",
+   "company": "Otsuka",
+   "title": "Centanafadine (Simtriyo) Study: New ADHD Drug Effective for Adults and Kids - ADDitude",
+   "summary": "Centanafadine (Simtriyo) Study: New ADHD Drug Effective for Adults and Kids ADDitude",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUEp1R09tbzNQUzk4cUVNRDF5bGp5V3JXNDM2YTd6VTBFeHl6VFFzQmhzQzdhb01WYlZzY01lMEM1M2FnWm8xX3hDT3F6R1NEbjdHd2hhUXdEVDkwZXpoSnB3NjRKSzlBbkpkVTJpVkxvcExFOGlPUVdBd1R3c1VhLURNRQ?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "ADDitude",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "958f9153d026d831",
@@ -6701,6 +6701,17 @@
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-20T12:04:08Z"
+  },
+  {
+   "id": "550f0672cd557bdf",
+   "company": "Alterity Therapeutics",
+   "title": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) - StockTitan",
+   "summary": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaUZuSHJyRFhlVTZ2N2JhNzd5QkRiOHZhSW9qWUZvdFJMeVB3OUVuUjloWUtZb1VVOUlYQXlGeldrNDR6Wm85RlN1cHppWG4tYjdlalBjVnUxUzVUTFpLYzd0QzRSdzJ2NlFGZWFGS0l0Q1VndExOczgwRVlBMWV3c3E1ZnYtaVlramN3cXAtY0NLZjZzblU2NTEzYVlFYzBPcjIxSVpzeGRkMW9uM0FzTDN6OEMyMkNrY21yOXB3?oc=5",
+   "published": "2026-12-08T11:03:58Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "c10e4a4bbe5e4d46",
@@ -9405,17 +9416,6 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjVEUV96dXZ0aFdsR1RJTHpvdzVoM0tjNk54Z2hqLV9XbHpfRmY5S0NMLWN5MDdCdFlXQVhlSTJhQjI3QVNtamFuVl9yX3FYWl9MbDMwd2l5NEsxeTdqa1lETXh1aDVuMkFSeW5MQkNlbi1xemh5R1BmZHc2OFJCOEduRFgwSEYtT1ZZZ1g0em01b0tRdTE4Yg?oc=5",
    "published": "2026-12-01T10:43:34Z",
    "outlet": "Boehringer Ingelheim",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "550f0672cd557bdf",
-   "company": "Alterity Therapeutics",
-   "title": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) - StockTitan",
-   "summary": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3lSVUdxb09zby1uMnpQY3RMYWwzWG0zQVI0dmU3NVFxWlhRR3duTjk5Sm5NbnFGTm9DX0lMbWZQakFXWFJmWmx3YUM1R2UxYjQtZ2p3T2Izb18wZVNhWm5rRXQ4VmJKTEtYSks2Z0U3OFliSDdHY0t5SEpER2thV2VVcVJTdkJHZlN4WEZWZUZac2hHekJ6SzVJZHJtcEZGVnVXWko4bVByTVJuUElTRUNuQXhKRWIza0czTEpB?oc=5",
-   "published": "2026-12-01T08:00:00Z",
-   "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
