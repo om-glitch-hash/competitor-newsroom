@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:30:25Z",
+ "updated": "2026-12-20T07:45:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1753,17 +1753,6 @@
    "first_seen": "2026-12-19T17:33:13Z"
   },
   {
-   "id": "89496cd1e6901928",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma appoints Mark Lawson as independent board chair - scanx.trade",
-   "summary": "Helus Pharma appoints Mark Lawson as independent board chair scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnFDMWFDRTAtd3g2dzRYdDRRZ1hoaTJqaWhWTkY3SzJWMkhqSExOM0NuVVpEczhlam43bzVlQ0taaUtBMFdwWU1qbF9hNHFLQ3VqdGRPOEhxSFB3cGM2S2tTc3FmTmloTGFTdUM1bm1KUWFOOTRRbHBqM1dXNWd6V1dNSFByV1JoSVliRHhjc1l3d3hnOWx5NWVHQUdiMUdKa19RUjNDY1N6blVWOGtORS02ZTQ?oc=5",
-   "published": "2026-12-19T05:11:30Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T20:30:22Z"
-  },
-  {
    "id": "7629b0474ef6b606",
    "company": "Novartis",
    "title": "MSL - Neuroscience (MS) - Eastern Quebec & Ottawa - Novartis",
@@ -3302,6 +3291,17 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T14:30:23Z"
+  },
+  {
+   "id": "89496cd1e6901928",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma appoints Mark Lawson as independent board chair - scanx.trade",
+   "summary": "Helus Pharma appoints Mark Lawson as independent board chair scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnFDMWFDRTAtd3g2dzRYdDRRZ1hoaTJqaWhWTkY3SzJWMkhqSExOM0NuVVpEczhlam43bzVlQ0taaUtBMFdwWU1qbF9hNHFLQ3VqdGRPOEhxSFB3cGM2S2tTc3FmTmloTGFTdUM1bm1KUWFOOTRRbHBqM1dXNWd6V1dNSFByV1JoSVliRHhjc1l3d3hnOWx5NWVHQUdiMUdKa19RUjNDY1N6blVWOGtORS02ZTQ?oc=5",
+   "published": "2026-12-16T13:32:31Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T20:30:22Z"
   },
   {
    "id": "4f5b4cb21b695fb1",
@@ -33367,6 +33367,17 @@
    "first_seen": null
   },
   {
+   "id": "c9432bac982c1e60",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
+   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "53df4fa4ea65cb6d",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics CEO Gene Mack Issues Letter to Shareholders and Provides Operational Update - Gain Therapeutics",
@@ -33386,17 +33397,6 @@
    "published": "2026-07-16T12:32:59Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "c9432bac982c1e60",
-   "company": "Eli Lilly",
-   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
-   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
-   "published": "2026-07-16T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
