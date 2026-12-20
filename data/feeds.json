@@ -108,10 +108,10 @@
   "checked": "2026-12-20T02:15:27Z"
  },
  "IRLAB Therapeutics": {
-  "feed": "https://irlab.se/feed/",
-  "method": "newsroom rss",
+  "feed": "https://news.google.com/rss/search?q=site%3Airlab.se&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.irlab.se/en/news/\", null, null, null]",
-  "checked": "2026-12-19T22:30:42Z"
+  "checked": "2026-12-20T09:00:42Z"
  },
  "Stada": {
   "feed": "https://news.google.com/rss/search?q=%22Stada%22+%28%22Parkinson%22+OR+%22Bain%22+OR+%22NeuroDerm%22+OR+%22ND0612%22+OR+%22Britannia%22+OR+%22apomorphine%22+OR+%22APO-go%22%29&hl=en-US&gl=US&ceid=US:en",
