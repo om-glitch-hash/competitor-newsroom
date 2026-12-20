@@ -452,10 +452,10 @@
   "checked": "2026-12-20T02:15:27Z"
  },
  "NRx Pharmaceuticals (Hope Therapeutics)": {
-  "feed": "https://news.google.com/rss/search?q=site%3Anrxpharma.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://ir.nrxpharma.com/rss.xml",
+  "method": "newsroom rss",
   "sig": "[\"https://ir.nrxpharma.com/news-events/press-releases\", null, null, null]",
-  "checked": "2026-12-20T02:45:41Z"
+  "checked": "2026-12-20T04:45:37Z"
  },
  "Neumora Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22Neumora+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
