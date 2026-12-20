@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:45:36Z",
+ "updated": "2026-12-20T14:00:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2204,6 +2204,17 @@
    "first_seen": "2026-12-18T04:30:28Z"
   },
   {
+   "id": "6002a74f0b5c8f4d",
+   "company": "BioVie",
+   "title": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial - scanx.trade",
+   "summary": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5",
+   "published": "2026-12-18T01:34:01Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T20:15:20Z"
+  },
+  {
    "id": "1e0cbdb76604dc9d",
    "company": "Alkermes",
    "title": "Alkermes appoints Anne Whitaker as independent director - scanx.trade",
@@ -3940,17 +3951,6 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-15T12:00:26Z"
-  },
-  {
-   "id": "6002a74f0b5c8f4d",
-   "company": "BioVie",
-   "title": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial - scanx.trade",
-   "summary": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5",
-   "published": "2026-12-15T09:02:53Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-15T20:15:20Z"
   },
   {
    "id": "9734fdc794f592a4",
@@ -14289,6 +14289,17 @@
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMnZGTWZJUHlzX0tCVnJpM0k0cDJBNnd5Umk1a1ViMHRiZXJwcFJsMlM1akZtQklqS1VxRFRWWWlHcktvQzg3U3lPbDZBSG9MT2ZFaWpYOENwWmFUa3VsR0xIektIWnlhQjduRDVqcFo5SlZfMU5NVkVNZVpMMU1Hem9FOWg2RExTLXc?oc=5",
    "published": "2026-11-16T08:00:00Z",
    "outlet": "Global Banking & Finance Review",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "fe74183ee1b4cc9a",
+   "company": "Denali Therapeutics",
+   "title": "TRIMTECH Therapeutics signs $411m Biogen deal for protein degraders - Manufacturing Chemist",
+   "summary": "TRIMTECH Therapeutics signs $411m Biogen deal for protein degraders Manufacturing Chemist",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVGdOcU8yNV9jQ1BGbjdWODF2TVRPcEh0czJJQ1NYeG1Gc0QxRU9UVTVCX3RPUjdiX2ZDajVyOEh0eUhEMGVVcGtwYXJvMDZWTkdIX0RpeXhxaWtVeV81X2ZHdFkyMzJhZ09OaUEtalk2Ukx3bElhZzBuYWN1cEhMSGY0OGRVa19nR3BtOHJXdTEyU28?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "Manufacturing Chemist",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
