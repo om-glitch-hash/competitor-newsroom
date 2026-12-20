@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:00:35Z",
+ "updated": "2026-12-20T00:15:24Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2182,17 +2182,6 @@
    "first_seen": "2026-12-18T04:30:28Z"
   },
   {
-   "id": "6002a74f0b5c8f4d",
-   "company": "BioVie",
-   "title": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial - scanx.trade",
-   "summary": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5",
-   "published": "2026-12-18T01:34:01Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-15T20:15:20Z"
-  },
-  {
    "id": "1e0cbdb76604dc9d",
    "company": "Alkermes",
    "title": "Alkermes appoints Anne Whitaker as independent director - scanx.trade",
@@ -3874,6 +3863,17 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-15T12:00:26Z"
+  },
+  {
+   "id": "6002a74f0b5c8f4d",
+   "company": "BioVie",
+   "title": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial - scanx.trade",
+   "summary": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5",
+   "published": "2026-12-15T09:02:53Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T20:15:20Z"
   },
   {
    "id": "9734fdc794f592a4",
@@ -6659,6 +6659,17 @@
    "first_seen": "2026-11-20T12:04:08Z"
   },
   {
+   "id": "550f0672cd557bdf",
+   "company": "Alterity Therapeutics",
+   "title": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) - StockTitan",
+   "summary": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaUZuSHJyRFhlVTZ2N2JhNzd5QkRiOHZhSW9qWUZvdFJMeVB3OUVuUjloWUtZb1VVOUlYQXlGeldrNDR6Wm85RlN1cHppWG4tYjdlalBjVnUxUzVUTFpLYzd0QzRSdzJ2NlFGZWFGS0l0Q1VndExOczgwRVlBMWV3c3E1ZnYtaVlramN3cXAtY0NLZjZzblU2NTEzYVlFYzBPcjIxSVpzeGRkMW9uM0FzTDN6OEMyMkNrY21yOXB3?oc=5",
+   "published": "2026-12-08T11:03:58Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "c10e4a4bbe5e4d46",
    "company": "Annovis Bio",
    "title": "Annovis Bio, Inc. (ANVS) Stock Price and Data - Business Insider",
@@ -9350,17 +9361,6 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjVEUV96dXZ0aFdsR1RJTHpvdzVoM0tjNk54Z2hqLV9XbHpfRmY5S0NMLWN5MDdCdFlXQVhlSTJhQjI3QVNtamFuVl9yX3FYWl9MbDMwd2l5NEsxeTdqa1lETXh1aDVuMkFSeW5MQkNlbi1xemh5R1BmZHc2OFJCOEduRFgwSEYtT1ZZZ1g0em01b0tRdTE4Yg?oc=5",
    "published": "2026-12-01T10:43:34Z",
    "outlet": "Boehringer Ingelheim",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "550f0672cd557bdf",
-   "company": "Alterity Therapeutics",
-   "title": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) - StockTitan",
-   "summary": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3lSVUdxb09zby1uMnpQY3RMYWwzWG0zQVI0dmU3NVFxWlhRR3duTjk5Sm5NbnFGTm9DX0lMbWZQakFXWFJmWmx3YUM1R2UxYjQtZ2p3T2Izb18wZVNhWm5rRXQ4VmJKTEtYSks2Z0U3OFliSDdHY0t5SEpER2thV2VVcVJTdkJHZlN4WEZWZUZac2hHekJ6SzVJZHJtcEZGVnVXWko4bVByTVJuUElTRUNuQXhKRWIza0czTEpB?oc=5",
-   "published": "2026-12-01T08:00:00Z",
-   "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -30210,6 +30210,17 @@
    "first_seen": null
   },
   {
+   "id": "2cd13af07ab5f73e",
+   "company": "Minerva Neurosciences",
+   "title": "Minerva Neurosciences Presents Data from its Open-label Safety Trial Evaluating Roluperidone Co-administered with Olanzapine at SIRS 2026 - Minerva Neurosciences",
+   "summary": "Minerva Neurosciences Presents Data from its Open-label Safety Trial Evaluating Roluperidone Co-administered with Olanzapine at SIRS 2026 Minerva Neurosciences",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPck9QMXlwc1dpY1FrRjNVX0hIdG1PYWtaa0tCQ3Mxd0pRaFRKWm9JMjdJSDJEX0FpMVY1V3BpbWQ2TG44UVFKUWtRbWZfVlFqQXd5a3JBV2VGaDNEekh4RjdCVjhKbldSb2diZ1U5MjRYYzRPd2g3Y05keXZWRmxsZDdYcC1IbWthT2NxdGtwOXFYZVBEdUFXYWR6VE54aVZoN3N4OXZ1aTFFUkdkWHRoQlBpSEszeTJNRUwzVF91UnhtNmM3c082OTBSeXJUSW9GNUtwUUtfcXFVaEdFTFpnbTkxTnYya3dneDFSTU84eTN3Q1MtQTZjNkFLVTltM2FxT0dpSXVMamd1VXJ1cFNQMmlnc1o?oc=5",
+   "published": "2026-08-10T16:29:08Z",
+   "outlet": "Minerva Neurosciences",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "2c54adac6cecbe17",
    "company": "Minerva Neurosciences",
    "title": "This article appeared in a journal published by Elsevier. The attached copy is furnished to the author for internal non-commerci - Minerva Neurosciences",
@@ -33246,6 +33257,17 @@
    "first_seen": null
   },
   {
+   "id": "ff210f67bf52f562",
+   "company": "AtaiBeckley (Atai Beckley)",
+   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
+   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "53df4fa4ea65cb6d",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics CEO Gene Mack Issues Letter to Shareholders and Provides Operational Update - Gain Therapeutics",
@@ -33265,17 +33287,6 @@
    "published": "2026-07-16T12:32:59Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "ff210f67bf52f562",
-   "company": "AtaiBeckley (Atai Beckley)",
-   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
-   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
-   "published": "2026-07-16T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
