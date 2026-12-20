@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T18:45:24Z",
+ "updated": "2026-12-20T19:00:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5174,6 +5174,17 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
+   "id": "22ab3587815f0e26",
+   "company": "AC Immune",
+   "title": "AC Immune hands NLRP3 portfolio to Kiniksa for up to CHF 697M as it prioritizes Parkinson’s development - European Biotechnology Magazine",
+   "summary": "AC Immune hands NLRP3 portfolio to Kiniksa for up to CHF 697M as it prioritizes Parkinson’s development European Biotechnology Magazine",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRmJGR0RxRnNQWkhYazB3N0xIUGFqSGZKS252WXBfTjJBNXZSZzZKeUxuakVFOVJ4ZG1KdTlyNDJ2bVVWRGNrMENDMEhnQndlZ0d1LWpGQWFBZGttNUJqVHliZ2VhQUp4YnR5TWpqR1JrWXhOanV3YUp4S3NYU1R1OC03TlpOaWdZSFl2QVZrZ2JjVXpKX2lORGxyN1locER6cnQ4d3JVT2tHdEQ3Uk9uLWJVYWtPRkc2OWFxUUE3UmozRUxCcl9xUUQ1djMzVkJaTFd5X2stRVVYTGN6ZUlLU3hRSC0?oc=5",
+   "published": "2026-12-10T16:43:34Z",
+   "outlet": "European Biotechnology Magazine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:45:19Z"
+  },
+  {
    "id": "9942296c5b47505c",
    "company": "Neumora Therapeutics",
    "title": "Neumora Therapeutics Announces $30 Million Private Placement Financing and Prioritization of NMRA-215 - Neumora",
@@ -5755,17 +5766,6 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
-  },
-  {
-   "id": "22ab3587815f0e26",
-   "company": "AC Immune",
-   "title": "AC Immune hands NLRP3 portfolio to Kiniksa for up to CHF 697M as it prioritizes Parkinson’s development - European Biotechnology Magazine",
-   "summary": "AC Immune hands NLRP3 portfolio to Kiniksa for up to CHF 697M as it prioritizes Parkinson’s development European Biotechnology Magazine",
-   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRmJGR0RxRnNQWkhYazB3N0xIUGFqSGZKS252WXBfTjJBNXZSZzZKeUxuakVFOVJ4ZG1KdTlyNDJ2bVVWRGNrMENDMEhnQndlZ0d1LWpGQWFBZGttNUJqVHliZ2VhQUp4YnR5TWpqR1JrWXhOanV3YUp4S3NYU1R1OC03TlpOaWdZSFl2QVZrZ2JjVXpKX2lORGxyN1locER6cnQ4d3JVT2tHdEQ3Uk9uLWJVYWtPRkc2OWFxUUE3UmozRUxCcl9xUUQ1djMzVkJaTFd5X2stRVVYTGN6ZUlLU3hRSC0?oc=5",
-   "published": "2026-12-10T08:00:00Z",
-   "outlet": "European Biotechnology Magazine",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T16:45:19Z"
   },
   {
    "id": "880fd2389ecbd8ab",
@@ -12101,6 +12101,17 @@
    "published": "2026-11-20T08:00:00Z",
    "outlet": "GMA Network",
    "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
+   "id": "cd24ebb238420e00",
+   "company": "Merz Therapeutics (Inbrija, ex-Acorda)",
+   "title": "Merz Therapeutics: Staying focused while scaling a global neuroscience business - Pharmaceutical Technology",
+   "summary": "Merz Therapeutics: Staying focused while scaling a global neuroscience business Pharmaceutical Technology",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTnFBYlNXSXl1N1VKcUFfTGFId3BpUnZVVUxwR2RnOS1rWVczdUFrZFp1Y1BqY19XVjg0V0lReFJHUzE4VENxdEdXLVRpeENtZTJzZ1JpVTZrc1hua1Myd3U4Nk9IWm00dENwUHlCM081SWk1Tjkyb0FaMmY1cXBZVjNMRjV0VXd2YWRnOTQtdTFQQUNwUFpuMFpJVGc2c2VlbjVhYm1HZEhwN2dCc3VyVGRYZlp0RmhZVlV0ZnF5MTlGb0g3Y0ZSNkFBX2c?oc=5",
+   "published": "2026-11-20T08:00:00Z",
+   "outlet": "Pharmaceutical Technology",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
