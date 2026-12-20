@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:15:22Z",
+ "updated": "2026-12-20T06:30:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2193,6 +2193,17 @@
    "first_seen": "2026-12-18T04:30:28Z"
   },
   {
+   "id": "6002a74f0b5c8f4d",
+   "company": "BioVie",
+   "title": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial - scanx.trade",
+   "summary": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5",
+   "published": "2026-12-18T01:34:01Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T20:15:20Z"
+  },
+  {
    "id": "1e0cbdb76604dc9d",
    "company": "Alkermes",
    "title": "Alkermes appoints Anne Whitaker as independent director - scanx.trade",
@@ -3920,17 +3931,6 @@
    "first_seen": "2026-12-15T12:00:26Z"
   },
   {
-   "id": "6002a74f0b5c8f4d",
-   "company": "BioVie",
-   "title": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial - scanx.trade",
-   "summary": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5",
-   "published": "2026-12-15T09:02:53Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-15T20:15:20Z"
-  },
-  {
    "id": "9734fdc794f592a4",
    "company": "Neumora Therapeutics",
    "title": "Layoff Tracker: Capricor will nearly halve workforce while pushing Duchenne therapy forward - BioSpace",
@@ -4635,6 +4635,17 @@
    "first_seen": null
   },
   {
+   "id": "734db963f363f016",
+   "company": "Otsuka",
+   "title": "Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues - FirstWord Pharma",
+   "summary": "Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM01LVm1PR3NTNGtJdE1CdHYyOFE5Ujc3OUN1MnlDUTd3Vm9qeTRSMjA1VEt5bW8zNFRhOXQ5blZpd292UnVxUGpTY3FqVngtanN3?oc=5",
+   "published": "2026-12-11T17:43:11Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "14af70900eef9fdd",
    "company": "Otsuka",
    "title": "Otsuka’s Urotaront Misses Phase 3 Endpoints in Schizophrenia Trial - International Business Times",
@@ -4765,17 +4776,6 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
-  },
-  {
-   "id": "734db963f363f016",
-   "company": "Otsuka",
-   "title": "Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues - FirstWord Pharma",
-   "summary": "Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues FirstWord Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM01LVm1PR3NTNGtJdE1CdHYyOFE5Ujc3OUN1MnlDUTd3Vm9qeTRSMjA1VEt5bW8zNFRhOXQ5blZpd292UnVxUGpTY3FqVngtanN3?oc=5",
-   "published": "2026-12-11T08:00:00Z",
-   "outlet": "FirstWord Pharma",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "4dd63a88b2861360",
