@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:30:31Z",
+ "updated": "2026-12-20T03:45:24Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -4624,6 +4624,17 @@
    "first_seen": null
   },
   {
+   "id": "4dd63a88b2861360",
+   "company": "Otsuka",
+   "title": "Centanafadine (Simtriyo) Study: New ADHD Drug Effective for Adults and Kids - ADDitude",
+   "summary": "Centanafadine (Simtriyo) Study: New ADHD Drug Effective for Adults and Kids ADDitude",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUEp1R09tbzNQUzk4cUVNRDF5bGp5V3JXNDM2YTd6VTBFeHl6VFFzQmhzQzdhb01WYlZzY01lMEM1M2FnWm8xX3hDT3F6R1NEbjdHd2hhUXdEVDkwZXpoSnB3NjRKSzlBbkpkVTJpVkxvcExFOGlPUVdBd1R3c1VhLURNRQ?oc=5",
+   "published": "2026-12-11T17:22:16Z",
+   "outlet": "ADDitude",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "14af70900eef9fdd",
    "company": "Otsuka",
    "title": "Otsuka’s Urotaront Misses Phase 3 Endpoints in Schizophrenia Trial - International Business Times",
@@ -4745,6 +4756,17 @@
    "first_seen": "2026-12-11T23:00:29Z"
   },
   {
+   "id": "958f9153d026d831",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora sheds two-thirds of employees amid race toward make-or-break obesity data - Fierce Biotech",
+   "summary": "Neumora sheds two-thirds of employees amid race toward make-or-break obesity data Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3ZvUHhOQUtlS2xjOEpYVmVwbWhsWE9na3pwVFhCaWNvNDdFSVpZLXdtalZmTEZ4TVJYRm9WckVsMGZOM0xDd0dmUXpGWmhJUU0zbUFLRjhsYjRxU1lybGJlc1lxYkdVcXpDb0RUSVUycEhnLWdDejRHY3lGSkphdUFHMjNQRmFjUW9Nd1ZKV1YyM20zQWxSN0NxUUtiS2NmcGE4RF9ZWQ?oc=5",
+   "published": "2026-12-11T09:40:00Z",
+   "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
    "id": "94105a5c81fae9a9",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda soars on news of takeover bid from Bausch Health - The Pharma Letter",
@@ -4754,28 +4776,6 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
-  },
-  {
-   "id": "4dd63a88b2861360",
-   "company": "Otsuka",
-   "title": "Centanafadine (Simtriyo) Study: New ADHD Drug Effective for Adults and Kids - ADDitude",
-   "summary": "Centanafadine (Simtriyo) Study: New ADHD Drug Effective for Adults and Kids ADDitude",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUEp1R09tbzNQUzk4cUVNRDF5bGp5V3JXNDM2YTd6VTBFeHl6VFFzQmhzQzdhb01WYlZzY01lMEM1M2FnWm8xX3hDT3F6R1NEbjdHd2hhUXdEVDkwZXpoSnB3NjRKSzlBbkpkVTJpVkxvcExFOGlPUVdBd1R3c1VhLURNRQ?oc=5",
-   "published": "2026-12-11T08:00:00Z",
-   "outlet": "ADDitude",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "958f9153d026d831",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora sheds two-thirds of employees amid race toward make-or-break obesity data - Fierce Biotech",
-   "summary": "Neumora sheds two-thirds of employees amid race toward make-or-break obesity data Fierce Biotech",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc3ZvUHhOQUtlS2xjOEpYVmVwbWhsWE9na3pwVFhCaWNvNDdFSVpZLXdtalZmTEZ4TVJYRm9WckVsMGZOM0xDd0dmUXpGWmhJUU0zbUFLRjhsYjRxU1lybGJlc1lxYkdVcXpDb0RUSVUycEhnLWdDejRHY3lGSkphdUFHMjNQRmFjUW9Nd1ZKV1YyM20zQWxSN0NxUUtiS2NmcGE4RF9ZWQ?oc=5",
-   "published": "2026-12-11T08:00:00Z",
-   "outlet": "Fierce Biotech",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "56c2cf9757ff2645",
@@ -33345,6 +33345,17 @@
    "first_seen": null
   },
   {
+   "id": "ff210f67bf52f562",
+   "company": "AtaiBeckley (Atai Beckley)",
+   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
+   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "53df4fa4ea65cb6d",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics CEO Gene Mack Issues Letter to Shareholders and Provides Operational Update - Gain Therapeutics",
@@ -33364,17 +33375,6 @@
    "published": "2026-07-16T12:32:59Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "ff210f67bf52f562",
-   "company": "AtaiBeckley (Atai Beckley)",
-   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
-   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
-   "published": "2026-07-16T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
