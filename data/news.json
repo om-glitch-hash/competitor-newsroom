@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:15:21Z",
+ "updated": "2026-12-20T07:30:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1753,6 +1753,17 @@
    "first_seen": "2026-12-19T17:33:13Z"
   },
   {
+   "id": "89496cd1e6901928",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma appoints Mark Lawson as independent board chair - scanx.trade",
+   "summary": "Helus Pharma appoints Mark Lawson as independent board chair scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnFDMWFDRTAtd3g2dzRYdDRRZ1hoaTJqaWhWTkY3SzJWMkhqSExOM0NuVVpEczhlam43bzVlQ0taaUtBMFdwWU1qbF9hNHFLQ3VqdGRPOEhxSFB3cGM2S2tTc3FmTmloTGFTdUM1bm1KUWFOOTRRbHBqM1dXNWd6V1dNSFByV1JoSVliRHhjc1l3d3hnOWx5NWVHQUdiMUdKa19RUjNDY1N6blVWOGtORS02ZTQ?oc=5",
+   "published": "2026-12-19T05:11:30Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T20:30:22Z"
+  },
+  {
    "id": "7629b0474ef6b606",
    "company": "Novartis",
    "title": "MSL - Neuroscience (MS) - Eastern Quebec & Ottawa - Novartis",
@@ -3293,17 +3304,6 @@
    "first_seen": "2026-12-16T14:30:23Z"
   },
   {
-   "id": "89496cd1e6901928",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma appoints Mark Lawson as independent board chair - scanx.trade",
-   "summary": "Helus Pharma appoints Mark Lawson as independent board chair scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnFDMWFDRTAtd3g2dzRYdDRRZ1hoaTJqaWhWTkY3SzJWMkhqSExOM0NuVVpEczhlam43bzVlQ0taaUtBMFdwWU1qbF9hNHFLQ3VqdGRPOEhxSFB3cGM2S2tTc3FmTmloTGFTdUM1bm1KUWFOOTRRbHBqM1dXNWd6V1dNSFByV1JoSVliRHhjc1l3d3hnOWx5NWVHQUdiMUdKa19RUjNDY1N6blVWOGtORS02ZTQ?oc=5",
-   "published": "2026-12-16T13:32:31Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T20:30:22Z"
-  },
-  {
    "id": "4f5b4cb21b695fb1",
    "company": "Alkermes",
    "title": "Alkermes Reports Positive Phase 2 Results For Alixorexton In Idiopathic Hypersomnia; Stock Up - Nasdaq",
@@ -4635,6 +4635,17 @@
    "first_seen": null
   },
   {
+   "id": "734db963f363f016",
+   "company": "Otsuka",
+   "title": "Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues - FirstWord Pharma",
+   "summary": "Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM01LVm1PR3NTNGtJdE1CdHYyOFE5Ujc3OUN1MnlDUTd3Vm9qeTRSMjA1VEt5bW8zNFRhOXQ5blZpd292UnVxUGpTY3FqVngtanN3?oc=5",
+   "published": "2026-12-11T17:43:11Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "14af70900eef9fdd",
    "company": "Otsuka",
    "title": "Otsuka’s Urotaront Misses Phase 3 Endpoints in Schizophrenia Trial - International Business Times",
@@ -4765,17 +4776,6 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
-  },
-  {
-   "id": "734db963f363f016",
-   "company": "Otsuka",
-   "title": "Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues - FirstWord Pharma",
-   "summary": "Run of late-stage study failures for Otsuka's ulotaront in schizophrenia continues FirstWord Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqM01LVm1PR3NTNGtJdE1CdHYyOFE5Ujc3OUN1MnlDUTd3Vm9qeTRSMjA1VEt5bW8zNFRhOXQ5blZpd292UnVxUGpTY3FqVngtanN3?oc=5",
-   "published": "2026-12-11T08:00:00Z",
-   "outlet": "FirstWord Pharma",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "4dd63a88b2861360",
@@ -6712,17 +6712,6 @@
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-20T12:04:08Z"
-  },
-  {
-   "id": "550f0672cd557bdf",
-   "company": "Alterity Therapeutics",
-   "title": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) - StockTitan",
-   "summary": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaUZuSHJyRFhlVTZ2N2JhNzd5QkRiOHZhSW9qWUZvdFJMeVB3OUVuUjloWUtZb1VVOUlYQXlGeldrNDR6Wm85RlN1cHppWG4tYjdlalBjVnUxUzVUTFpLYzd0QzRSdzJ2NlFGZWFGS0l0Q1VndExOczgwRVlBMWV3c3E1ZnYtaVlramN3cXAtY0NLZjZzblU2NTEzYVlFYzBPcjIxSVpzeGRkMW9uM0FzTDN6OEMyMkNrY21yOXB3?oc=5",
-   "published": "2026-12-08T11:03:58Z",
-   "outlet": "StockTitan",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "c10e4a4bbe5e4d46",
@@ -9427,6 +9416,17 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjVEUV96dXZ0aFdsR1RJTHpvdzVoM0tjNk54Z2hqLV9XbHpfRmY5S0NMLWN5MDdCdFlXQVhlSTJhQjI3QVNtamFuVl9yX3FYWl9MbDMwd2l5NEsxeTdqa1lETXh1aDVuMkFSeW5MQkNlbi1xemh5R1BmZHc2OFJCOEduRFgwSEYtT1ZZZ1g0em01b0tRdTE4Yg?oc=5",
    "published": "2026-12-01T10:43:34Z",
    "outlet": "Boehringer Ingelheim",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "550f0672cd557bdf",
+   "company": "Alterity Therapeutics",
+   "title": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) - StockTitan",
+   "summary": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3lSVUdxb09zby1uMnpQY3RMYWwzWG0zQVI0dmU3NVFxWlhRR3duTjk5Sm5NbnFGTm9DX0lMbWZQakFXWFJmWmx3YUM1R2UxYjQtZ2p3T2Izb18wZVNhWm5rRXQ4VmJKTEtYSks2Z0U3OFliSDdHY0t5SEpER2thV2VVcVJTdkJHZlN4WEZWZUZac2hHekJ6SzVJZHJtcEZGVnVXWko4bVByTVJuUElTRUNuQXhKRWIza0czTEpB?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -33367,28 +33367,6 @@
    "first_seen": null
   },
   {
-   "id": "c9432bac982c1e60",
-   "company": "Eli Lilly",
-   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
-   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
-   "published": "2026-07-17T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "ff210f67bf52f562",
-   "company": "AtaiBeckley (Atai Beckley)",
-   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
-   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
-   "published": "2026-07-17T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "53df4fa4ea65cb6d",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics CEO Gene Mack Issues Letter to Shareholders and Provides Operational Update - Gain Therapeutics",
@@ -33408,6 +33386,28 @@
    "published": "2026-07-16T12:32:59Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "c9432bac982c1e60",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
+   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "ff210f67bf52f562",
+   "company": "AtaiBeckley (Atai Beckley)",
+   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
+   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
+   "published": "2026-07-16T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
