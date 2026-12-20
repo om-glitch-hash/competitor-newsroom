@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:30:46Z",
+ "updated": "2026-12-20T17:45:21Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1764,17 +1764,6 @@
    "first_seen": "2026-12-19T17:33:13Z"
   },
   {
-   "id": "89496cd1e6901928",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma appoints Mark Lawson as independent board chair - scanx.trade",
-   "summary": "Helus Pharma appoints Mark Lawson as independent board chair scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnFDMWFDRTAtd3g2dzRYdDRRZ1hoaTJqaWhWTkY3SzJWMkhqSExOM0NuVVpEczhlam43bzVlQ0taaUtBMFdwWU1qbF9hNHFLQ3VqdGRPOEhxSFB3cGM2S2tTc3FmTmloTGFTdUM1bm1KUWFOOTRRbHBqM1dXNWd6V1dNSFByV1JoSVliRHhjc1l3d3hnOWx5NWVHQUdiMUdKa19RUjNDY1N6blVWOGtORS02ZTQ?oc=5",
-   "published": "2026-12-19T05:11:30Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T20:30:22Z"
-  },
-  {
    "id": "10ad1185f9c5fee2",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma sets Dec 2 panel on APPROACH trial results - scanx.trade",
@@ -3335,6 +3324,17 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T14:30:23Z"
+  },
+  {
+   "id": "89496cd1e6901928",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma appoints Mark Lawson as independent board chair - scanx.trade",
+   "summary": "Helus Pharma appoints Mark Lawson as independent board chair scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnFDMWFDRTAtd3g2dzRYdDRRZ1hoaTJqaWhWTkY3SzJWMkhqSExOM0NuVVpEczhlam43bzVlQ0taaUtBMFdwWU1qbF9hNHFLQ3VqdGRPOEhxSFB3cGM2S2tTc3FmTmloTGFTdUM1bm1KUWFOOTRRbHBqM1dXNWd6V1dNSFByV1JoSVliRHhjc1l3d3hnOWx5NWVHQUdiMUdKa19RUjNDY1N6blVWOGtORS02ZTQ?oc=5",
+   "published": "2026-12-16T13:32:31Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T20:30:22Z"
   },
   {
    "id": "4f5b4cb21b695fb1",
@@ -50183,6 +50183,17 @@
    "published": "2026-01-13T08:00:00Z",
    "outlet": "C&EN",
    "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
+   "id": "7c50f7b9b7af3e4e",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences Advances Governance and Capital Markets Expertise with Appointment of Mr. Nick Karakochuk to the Board of Directors - Investing News Network",
+   "summary": "Lobe Sciences Advances Governance and Capital Markets Expertise with Appointment of Mr. Nick Karakochuk to the Board of Directors Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQZDFCVWRYUzVQWm83TFlkQVFrbmFSUWdiMjVhTzh1ZV9ad1VfLXB2TVlLbm5xdDVUZUZURER5Mnlfb0FPMDczUEYyLVBicmJ6bGFyM0xyUGNfbWZGS3E3RUplUnBldS1JcGptWm5RUkJqVmlFcXFzdmREM0xMQ2xoM3Rrbk1LVjRJSDVoYlRqS0J5Ykc2Q0JnaEpPeTd2bXVfOW9PMnJjMzBVTHBtMUZUclVsOG1NU3ZVdnc4WG1KV19HVlVSbmNLNWJJMkJ3T3NsT2o3ZG5VNWN1NnZLNnljczh5UEx3VkxuejVB?oc=5",
+   "published": "2026-01-13T08:00:00Z",
+   "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
