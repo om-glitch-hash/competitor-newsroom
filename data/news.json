@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:15:32Z",
+ "updated": "2026-12-20T10:30:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2204,17 +2204,6 @@
    "first_seen": "2026-12-18T04:30:28Z"
   },
   {
-   "id": "6002a74f0b5c8f4d",
-   "company": "BioVie",
-   "title": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial - scanx.trade",
-   "summary": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5",
-   "published": "2026-12-18T01:34:01Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-15T20:15:20Z"
-  },
-  {
    "id": "1e0cbdb76604dc9d",
    "company": "Alkermes",
    "title": "Alkermes appoints Anne Whitaker as independent director - scanx.trade",
@@ -3940,6 +3929,17 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-15T12:00:26Z"
+  },
+  {
+   "id": "6002a74f0b5c8f4d",
+   "company": "BioVie",
+   "title": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial - scanx.trade",
+   "summary": "BioVie reveals distinct Long COVID endotypes in ADDRESS-LC trial scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeUo2YndnQ0MxNVFzb1RWSGl3bF9HdmpzMXdQSjZJVzRBLVdoeU5PYkszUzF6MFR2MjdiVDRxZlNBRGlDb040cUNpZXlDWGQ4Ynp3czJVVWsyTGV1VWd1OGVXTFhqV2pXX1pjem5PNFhXV3BDX3RzU1IyUkhXaG9KZFhDTmEyV3pXclZxWFdMRDZ3VXJOWGdyYTlRU1JIUFdTZlNBVmlPcmQ0MGF2M293Snpna3dkZVZDMGc?oc=5",
+   "published": "2026-12-15T09:02:53Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T20:15:20Z"
   },
   {
    "id": "9734fdc794f592a4",
@@ -16311,7 +16311,7 @@
    "title": "Firsthand Findings: How Incannex Is Designing Trials That Support Regulatory Approval - Clinical Leader",
    "summary": "Firsthand Findings: How Incannex Is Designing Trials That Support Regulatory Approval Clinical Leader",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd3RraW55aFlOR3VZdzF6M0lHSWllNlJCSUQyWG50M1k1c29HdjdQWk1NaVAxTlFrcUdBaDVrUVd4QUtCdGh0V1I4Ql9Db2w4RTU0MjZFTVBjU0YtTk1oSGJDTlFlbnF6TVFmMER6REJESEZDdXVhMVpJb29Jcm1PdDhxLWY2aEJHaWNYbm9QcldZZW5vRDJ6TzFfQ1lxaTNZYm1lVnFuQUhzNGhOMkNxU3NfNHVrRXRlTFlMZC1WYkgwQQ?oc=5",
-   "published": "2026-11-09T06:44:30Z",
+   "published": "2026-11-09T08:00:00Z",
    "outlet": "Clinical Leader",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
@@ -46952,6 +46952,17 @@
    "first_seen": null
   },
   {
+   "id": "9b7898861b84ac7d",
+   "company": "Incannex Healthcare",
+   "title": "Why Did IXHL Stock Tank Over 32% Today? - Stocktwits",
+   "summary": "Why Did IXHL Stock Tank Over 32% Today? Stocktwits",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1lETE5SdUMzdDFxZVBodDdGVXlCbnB4MFdBeDdXcTFZVEFMTm05N1BWNGgwUzdYSUZXd2pZS3lyckMxMmNST2dLZDlNRVBvOHhIbDhEWUV5UGJuNjlKYnZqWHZGQnpaU3hWakRLcHNZZGlIUVI4elhCbjVrUWVlNC1qUXZPZVZOSlpnQmVqcmduTlVZbW5laS1Mb1B4bFE?oc=5",
+   "published": "2026-03-05T08:00:00Z",
+   "outlet": "Stocktwits",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "7cd97deef5351a50",
    "company": "Abli Therapeutics",
    "title": "ABLi Therapeutics to Present at the Citizens Life Sciences Conference",
@@ -47422,17 +47433,6 @@
    "published": "2026-02-26T06:02:11Z",
    "outlet": "UCB",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "9b7898861b84ac7d",
-   "company": "Incannex Healthcare",
-   "title": "Why Did IXHL Stock Tank Over 32% Today? - Stocktwits",
-   "summary": "Why Did IXHL Stock Tank Over 32% Today? Stocktwits",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1lETE5SdUMzdDFxZVBodDdGVXlCbnB4MFdBeDdXcTFZVEFMTm05N1BWNGgwUzdYSUZXd2pZS3lyckMxMmNST2dLZDlNRVBvOHhIbDhEWUV5UGJuNjlKYnZqWHZGQnpaU3hWakRLcHNZZGlIUVI4elhCbjVrUWVlNC1qUXZPZVZOSlpnQmVqcmduTlVZbW5laS1Mb1B4bFE?oc=5",
-   "published": "2026-02-25T14:49:01Z",
-   "outlet": "Stocktwits",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
