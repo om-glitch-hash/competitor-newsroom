@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:45:41Z",
+ "updated": "2026-12-20T00:51:54Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -6659,6 +6659,17 @@
    "first_seen": "2026-11-20T12:04:08Z"
   },
   {
+   "id": "550f0672cd557bdf",
+   "company": "Alterity Therapeutics",
+   "title": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) - StockTitan",
+   "summary": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaUZuSHJyRFhlVTZ2N2JhNzd5QkRiOHZhSW9qWUZvdFJMeVB3OUVuUjloWUtZb1VVOUlYQXlGeldrNDR6Wm85RlN1cHppWG4tYjdlalBjVnUxUzVUTFpLYzd0QzRSdzJ2NlFGZWFGS0l0Q1VndExOczgwRVlBMWV3c3E1ZnYtaVlramN3cXAtY0NLZjZzblU2NTEzYVlFYzBPcjIxSVpzeGRkMW9uM0FzTDN6OEMyMkNrY21yOXB3?oc=5",
+   "published": "2026-12-08T11:03:58Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "c10e4a4bbe5e4d46",
    "company": "Annovis Bio",
    "title": "Annovis Bio, Inc. (ANVS) Stock Price and Data - Business Insider",
@@ -9350,17 +9361,6 @@
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjVEUV96dXZ0aFdsR1RJTHpvdzVoM0tjNk54Z2hqLV9XbHpfRmY5S0NMLWN5MDdCdFlXQVhlSTJhQjI3QVNtamFuVl9yX3FYWl9MbDMwd2l5NEsxeTdqa1lETXh1aDVuMkFSeW5MQkNlbi1xemh5R1BmZHc2OFJCOEduRFgwSEYtT1ZZZ1g0em01b0tRdTE4Yg?oc=5",
    "published": "2026-12-01T10:43:34Z",
    "outlet": "Boehringer Ingelheim",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "550f0672cd557bdf",
-   "company": "Alterity Therapeutics",
-   "title": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) - StockTitan",
-   "summary": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc3lSVUdxb09zby1uMnpQY3RMYWwzWG0zQVI0dmU3NVFxWlhRR3duTjk5Sm5NbnFGTm9DX0lMbWZQakFXWFJmWmx3YUM1R2UxYjQtZ2p3T2Izb18wZVNhWm5rRXQ4VmJKTEtYSks2Z0U3OFliSDdHY0t5SEpER2thV2VVcVJTdkJHZlN4WEZWZUZac2hHekJ6SzVJZHJtcEZGVnVXWko4bVByTVJuUElTRUNuQXhKRWIza0czTEpB?oc=5",
-   "published": "2026-12-01T08:00:00Z",
-   "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -14430,6 +14430,17 @@
    "title": "Partnering - Zambon",
    "summary": "Partnering Zambon",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ES0dTaEVnMXpLZzhJZ1I4SDY3QUpmcVNsM0NMMkNHYTFHNHEzVnpmaFRXT2tiaG5SSml6TzhDZEEtRTBXaEs0RWVhdVFMNEhnVnNYd0VQX2J3QUU?oc=5",
+   "published": "2026-11-14T08:00:00Z",
+   "outlet": "Zambon",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "c06512f3d81df105",
+   "company": "Zambon",
+   "title": "Zoé Foundation - Zambon",
+   "summary": "Zoé Foundation Zambon",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pOHVWSmNUR21VV1ZBTnVCY0x1X2ZqZDNqSXZnbzFNVDBHVEN4SkFPNW9fMmZFU25TU1I2emJaS3RWSXZNSWUxZnpGMlcwN1JWTjFxU2pmaVpmZw?oc=5",
    "published": "2026-11-14T08:00:00Z",
    "outlet": "Zambon",
    "method": "newsroom via Google News (site:)",
@@ -33257,6 +33268,17 @@
    "first_seen": null
   },
   {
+   "id": "ff210f67bf52f562",
+   "company": "AtaiBeckley (Atai Beckley)",
+   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
+   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "53df4fa4ea65cb6d",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics CEO Gene Mack Issues Letter to Shareholders and Provides Operational Update - Gain Therapeutics",
@@ -33276,17 +33298,6 @@
    "published": "2026-07-16T12:32:59Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "ff210f67bf52f562",
-   "company": "AtaiBeckley (Atai Beckley)",
-   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
-   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
-   "published": "2026-07-16T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -50597,7 +50608,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases - Eli Lilly",
    "summary": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MHZlRnFhQUVIclZpX19KdS00Rk1kX2R5SERTa3ZqT3FhMDNWc083ckYtRnZsaWt4eTM1ZDlHZWdjUi1GazVwTlJnZHdEdjNKMUk0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjdwYWFSNE1WN3JMRkFzUnk5NGk4cWo3N05TMGhrdHphaFJDajVYeUZDRnR3TG43Q0ZXUm1lZXN6QXM4LURmWldsX1NkaWgyY3R5VWpjd2Z4RmZOY1ZuZWZ3NjNYLUVYUm5NdHg0dFVURlpMbnY1dU5mUVJtV0lOLUVlNEk2U0RDMklxSXNrcEVIUW8yUWNYeE05TUZQOWhVMXhvaFZfaWdwbXJYUlVOUGZ4Z2h3UXA5?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
