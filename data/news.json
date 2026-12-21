@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:00:31Z",
+ "updated": "2026-12-21T06:15:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2191,6 +2191,17 @@
    "outlet": "Boston Scientific",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-19T23:30:30Z"
+  },
+  {
+   "id": "8dc50bbdca4b4dc6",
+   "company": "Vanda Pharmaceuticals",
+   "title": "VNDA - Vanda Pharmaceuticals, Inc. | News - OTC Markets",
+   "summary": "VNDA - Vanda Pharmaceuticals, Inc. | News OTC Markets",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOelVPaTRmNHNtWGtXazBTay1GS1RwRG00bFV3emxBb2NkVlg3cWZHSjVRdnhvem1ZRUFZdUpoQkpVbm5Pa1lCWFNIVTZMVlFIc2FwbkdDejhKMHhGQ0thMEVrU2g3NndXclRsRnByUEpESVFiNVBWQlpfaF9uUmN3VHNOTVVneFVCeV9ZVkpqbUg2blp0dGwxTDVfSFEzV1htSUlBWkx6MWltVVF0Ykh5eEh1YnhVRTA?oc=5",
+   "published": "2026-12-18T08:00:00Z",
+   "outlet": "OTC Markets",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-21T06:15:20Z"
   },
   {
    "id": "37a152145202bec3",
@@ -10077,6 +10088,17 @@
    "published": "2026-11-30T08:00:00Z",
    "outlet": "In Vivo",
    "method": "news search (no newsroom found)",
+   "first_seen": null
+  },
+  {
+   "id": "9b4e5a5cc04b5577",
+   "company": "Newron Pharmaceuticals",
+   "title": "Med Check: Rapport's RAP-219 Advances to Phase 3 for Mania, Alkermes Launches Phase 2 for Novel OX2R for MDD, Newron’s Evenamide Trial Deaths Prompts Investigation, and More - Psychiatry Online",
+   "summary": "Med Check: Rapport's RAP-219 Advances to Phase 3 for Mania, Alkermes Launches Phase 2 for Novel OX2R for MDD, Newron’s Evenamide Trial Deaths Prompts Investigation, and More Psychiatry Online",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85bmVrUWJ0Z19DQTN6TjFUaXhMdF9mcVRueXZLOXJrSjhOWWwzVGZpWUZsQVlaTHJHZXhaQWhaU3BlUnpPdnI5emxIczdQUTg1TFRSYXQtVC01WThDVzZkNnBMclNjUHFLazRIRGp3?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "outlet": "Psychiatry Online",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
