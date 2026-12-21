@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:15:23Z",
+ "updated": "2026-12-21T21:30:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1707,6 +1707,28 @@
    "outlet": "GazetteXtra",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-21T21:15:23Z"
+  },
+  {
+   "id": "5a36c72443452f0a",
+   "company": "Alkermes",
+   "title": "ALKERMES - Black Hills Pioneer",
+   "summary": "ALKERMES Black Hills Pioneer",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ211c2xGWVhNWFJjYzd5NFViSjBjWlVDRE1HaXFyN0d5bWF0eFdNeW1FUXhfVDY3RXFEQ1dMWWdWVUdHLUVBdzNaNjA4M1d5aEhzcVM4TTRqenBKQ1Z0MlpMOEpxa0Z1bGlRbGtBTFVXS3hwby05RFUtbldiT2FnOUI4eXdsdGFOblVnUWJSLTFpcUwzLVhpS08zc2Q?oc=5",
+   "published": "2026-12-21T21:00:27Z",
+   "outlet": "Black Hills Pioneer",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-21T21:30:33Z"
+  },
+  {
+   "id": "4e33e1ff8c884e3f",
+   "company": "Alkermes",
+   "title": "Alkermes Announces Appointment of Ludwig Hantson, Ph.D. to Board of Directors - The Joplin Globe",
+   "summary": "Alkermes Announces Appointment of Ludwig Hantson, Ph.D. to Board of Directors The Joplin Globe",
+   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNX0U4Wmx1SW1TSEU1eVNRYm9HLV9RZmdxVDZZYlBnTUMzQThidkxhQ2U3cElnQnZLczc1cUt0SUxscUNWanJTdnhoOWpwdUs5b3hQYWxQUE1KR19YUUNNbnN6NmY0NFktUWVfMlFobXRnS3JkbkVCazJZRzViTG9PTDN5QmdDaHAxdXRxWHpja2Q5dUllaGZjcGNodEcyQ05Zc2hGclYtcUFzaVh6OFBBOTNXRVo2a19oRWotTHBwY2RNMFh6ZkY4ZXRBOG9ZOUJxLS1WQldGZHo1TjdLS1ltTGZEdVExdXhoTjVYcGFTS0QwWnFyUFBubGFaSUwwUi1iaTN0MFFjbGN3dw?oc=5",
+   "published": "2026-12-21T21:00:27Z",
+   "outlet": "The Joplin Globe",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-21T21:30:33Z"
   },
   {
    "id": "19a96ceb1aabe852",
@@ -27977,17 +27999,6 @@
    "first_seen": null
   },
   {
-   "id": "8bd06943f7d6b86e",
-   "company": "Novartis",
-   "title": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division - BigGo Finance",
-   "summary": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbndhNEo5bUQ3Wi1zWGF3bjBZUlp6TmNXNU1XV3pPZ3B3UDc1QzNGNzBKb1EzZE95VU9BRWdxRnRFMHotcHN4cWVCeXB5N3FjdFFMMGFXUnZReU15c1B6b3pQYm1RaXVEQ1dBLVIyX3hkMEhSUUE?oc=5",
-   "published": "2026-09-08T03:10:15Z",
-   "outlet": "BigGo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "d08ab66bdfae19bb",
    "company": "Newronika",
    "title": "AlphaDBS System - Newronika",
@@ -27996,6 +28007,17 @@
    "published": "2026-09-07T12:37:37Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "8bd06943f7d6b86e",
+   "company": "Novartis",
+   "title": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division - BigGo Finance",
+   "summary": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbndhNEo5bUQ3Wi1zWGF3bjBZUlp6TmNXNU1XV3pPZ3B3UDc1QzNGNzBKb1EzZE95VU9BRWdxRnRFMHotcHN4cWVCeXB5N3FjdFFMMGFXUnZReU15c1B6b3pQYm1RaXVEQ1dBLVIyX3hkMEhSUUE?oc=5",
+   "published": "2026-09-07T07:00:00Z",
+   "outlet": "BigGo Finance",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -36417,7 +36439,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -42467,7 +42489,7 @@
    "id": "accada9278ffd173",
    "company": "Remepy",
    "title": "Merck partners Remepy in PDURS-focused alliance - pharmaphorum",
-   "summary": "Merck partners Remepy in PDURS-focused alliance Pharmaphorum",
+   "summary": "Merck partners Remepy in PDURS-focused alliance pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zbWZHQU1OTjBPbW93LWhvSmpmWU96aVBMUjhhZjlZNkJxR0JsM2lPT0lfaUJoQi05a3FuUklMLVRfQ0R2N1c2M0IzbjVGT0VqSlFtb25rTEpKSXRVdVZwVzA1d0M3Z1E0dGJybEFPLVB2N2QwNzdBcEt2SDduWjQ?oc=5",
    "published": "2026-04-28T07:00:00Z",
    "outlet": "pharmaphorum",
