@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:30:30Z",
+ "updated": "2026-12-21T19:45:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1713,8 +1713,8 @@
    "company": "Neuphoria Therapeutics",
    "title": "Form F-4 Declared Effective by the U.S. Securities and Exchange... - Quantisnow",
    "summary": "Form F-4 Declared Effective by the U.S. Securities and Exchange... Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNXFZNlA3SDdSRE5zekNKVVdLRjhwQ2R0TFZKWmZCM3J5a1RTRXRyMmxaZ2VsRnhUdk1SV1ctcTBHdjZfYnh2aUdGSDY5Y25kMjVteUVWQmI3NlJyREE3OWZkVmlEZ3B2U2NIQ1Rlc0dKa0phejNoeW5SbV9SOGxVU2lJM0FMaTg1eW9VaG8wUnpvSHdJTlptcWNNcHp2S3FGU2c?oc=5",
-   "published": "2026-12-21T13:44:43Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX0NZT0pQWHJUNDQ3T2FqYlhvb01lQ190QUg2MEFad0NjUlVaOFFHN2dDR0JIbDZKRnlvUGg1eXJmXzdramNJQzU5c2dqaGtrMnNVM1hmQjd1RDgwOEhYUDUxcjNjaTVnOHloWXNTYmpydTc1aG9zcnAtZUo2bkhIS2dHZFIzdkZ4VkpDX2JDWFhLYWhZa09Sdm82NHZTdU5rdXZ5WmhwOA?oc=5",
+   "published": "2026-12-21T13:44:33Z",
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-21T14:00:37Z"
@@ -1993,17 +1993,6 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T03:43:46Z"
-  },
-  {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-19T03:01:21Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "86ea7829ddf25561",
@@ -2499,6 +2488,17 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T07:15:26Z"
+  },
+  {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-17T22:32:55Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "41d10665658cd5a2",
@@ -4833,17 +4833,6 @@
    "first_seen": "2026-12-12T10:30:32Z"
   },
   {
-   "id": "064b6023b3755a7b",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda's rare skin disease drug hits US FDA roadblock on manufacturing issues - Reuters",
-   "summary": "Vanda's rare skin disease drug hits US FDA roadblock on manufacturing issues Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNWRWVFlvR2FvU3ZiUW9wTk82Z2FleWNNX1VYdFBxT1liNUs2Rm41QzV4N2NqRXFRYVlpUHpDMjZxdElNMUM0M1VLbk5NYlJGaU12TzRObjlleWNyUHBhcmxtRDdjbmdVYUxaaUJhRTJKSE14ZmRaLUhNNzJJU3Vfb04xODRuZTltSGp2SXEzX1FCbzBqMExfb3FibklTSW5tRWJOai1lMEF3V3Fqa1BkTmY3N0dFTmpLcmpfRk9xTWY3ZllGNFRJ?oc=5",
-   "published": "2026-12-11T23:15:03Z",
-   "outlet": "Reuters",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "5f9878cf6f26caa7",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda Pharmaceuticals Receives FDA Complete Response Letter for QUIMILZA™ Citing Third-Party Manufacturing Issues - The Journal Gazette",
@@ -5040,6 +5029,17 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
+   "id": "064b6023b3755a7b",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda's rare skin disease drug hits US FDA roadblock on manufacturing issues - Reuters",
+   "summary": "Vanda's rare skin disease drug hits US FDA roadblock on manufacturing issues Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNWRWVFlvR2FvU3ZiUW9wTk82Z2FleWNNX1VYdFBxT1liNUs2Rm41QzV4N2NqRXFRYVlpUHpDMjZxdElNMUM0M1VLbk5NYlJGaU12TzRObjlleWNyUHBhcmxtRDdjbmdVYUxaaUJhRTJKSE14ZmRaLUhNNzJJU3Vfb04xODRuZTltSGp2SXEzX1FCbzBqMExfb3FibklTSW5tRWJOai1lMEF3V3Fqa1BkTmY3N0dFTmpLcmpfRk9xTWY3ZllGNFRJ?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "Reuters",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "7e1bf5044f18bac5",
@@ -27878,6 +27878,17 @@
    "first_seen": null
   },
   {
+   "id": "8bd06943f7d6b86e",
+   "company": "Novartis",
+   "title": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division - BigGo Finance",
+   "summary": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbndhNEo5bUQ3Wi1zWGF3bjBZUlp6TmNXNU1XV3pPZ3B3UDc1QzNGNzBKb1EzZE95VU9BRWdxRnRFMHotcHN4cWVCeXB5N3FjdFFMMGFXUnZReU15c1B6b3pQYm1RaXVEQ1dBLVIyX3hkMEhSUUE?oc=5",
+   "published": "2026-09-08T03:10:15Z",
+   "outlet": "BigGo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "d08ab66bdfae19bb",
    "company": "Newronika",
    "title": "AlphaDBS System - Newronika",
@@ -27886,17 +27897,6 @@
    "published": "2026-09-07T12:37:37Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "8bd06943f7d6b86e",
-   "company": "Novartis",
-   "title": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division - BigGo Finance",
-   "summary": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbndhNEo5bUQ3Wi1zWGF3bjBZUlp6TmNXNU1XV3pPZ3B3UDc1QzNGNzBKb1EzZE95VU9BRWdxRnRFMHotcHN4cWVCeXB5N3FjdFFMMGFXUnZReU15c1B6b3pQYm1RaXVEQ1dBLVIyX3hkMEhSUUE?oc=5",
-   "published": "2026-09-07T07:00:00Z",
-   "outlet": "BigGo Finance",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -36318,7 +36318,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
