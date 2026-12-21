@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:15:26Z",
+ "updated": "2026-12-21T22:30:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2094,6 +2094,17 @@
    "first_seen": "2026-12-19T03:43:46Z"
   },
   {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-19T03:01:21Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
+  },
+  {
    "id": "86ea7829ddf25561",
    "company": "BioVie",
    "title": "BioVie reports positive Phase 2 results for bezisterim in early Parkinson’s disease - scanx.trade",
@@ -2598,17 +2609,6 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T07:15:26Z"
-  },
-  {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-17T22:32:55Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "41d10665658cd5a2",
@@ -10993,17 +10993,6 @@
    "first_seen": "2026-11-27T19:44:14Z"
   },
   {
-   "id": "2fd0a182508127f7",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Secures European Patent for Evenamide Through 2044 - Voice of Healthcare",
-   "summary": "Newron Secures European Patent for Evenamide Through 2044 Voice of Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb085RzFCTVdOY1FwSjl4VUZnYXp0NFFZMWtUeUhqd3R5dU0ycjY2WFZIYVpoLUNveWFycVJOcUt0SEhvWDdtX2lnMVZ1Um5sOVZFWlFBZGNSUTJjSUxESklrYnpBaHpTZ3lkeElSbGYxSnJ0ejdoS0ZLbjNXaHdJV0RialktYmdLYVFr?oc=5",
-   "published": "2026-11-25T13:30:00Z",
-   "outlet": "Voice of Healthcare",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T14:18:57Z"
-  },
-  {
    "id": "b8ffd1837bafd8c0",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics to Participate in the 9th Annual Evercore Healthcare Conference - Business Wire",
@@ -11101,6 +11090,17 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
+  },
+  {
+   "id": "2fd0a182508127f7",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Secures European Patent for Evenamide Through 2044 - Voice of Healthcare",
+   "summary": "Newron Secures European Patent for Evenamide Through 2044 Voice of Healthcare",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb085RzFCTVdOY1FwSjl4VUZnYXp0NFFZMWtUeUhqd3R5dU0ycjY2WFZIYVpoLUNveWFycVJOcUt0SEhvWDdtX2lnMVZ1Um5sOVZFWlFBZGNSUTJjSUxESklrYnpBaHpTZ3lkeElSbGYxSnJ0ejdoS0ZLbjNXaHdJV0RialktYmdLYVFr?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "Voice of Healthcare",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T14:18:57Z"
   },
   {
    "id": "dfc39c80a27582f4",
@@ -15147,6 +15147,17 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9mTkpta0U1SGEyWk1TZEhPNWNyX0d4VV9hQVJLcHRueDZod3lsaEJlU3JETERCeDM1eHRIcnVxTjNYdkIyUmNleEZkWlZMaDNxbmk4WU9rTUNuaGNoT1RZNXotcUNhWjA5UnFWSDJUM0d3N2hZNGZ3OU1B?oc=5",
    "published": "2026-11-13T08:00:00Z",
    "outlet": "The Microdose",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "639ebb55634e6a82",
+   "company": "MapLight Therapeutics",
+   "title": "MapLight Therapeutics rises 2.55% in Friday's session - Global Banking & Finance Review",
+   "summary": "MapLight Therapeutics rises 2.55% in Friday's session Global Banking & Finance Review",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHVOb05NYUxjaXhYcjluQmtYYm01UkNyZ1JVZXN3b3Z4X2JRQlg4MlhXT2pJYnE2c2pZd3drLWd6Mk9Ud3A3TFJDOFFsYXhvcmxIalVrUmZKTnlqcG9KZGRzUm5adXVuTFdVcUtaLWpyZkF1UVZCNmg0VUg3ZFgxd0NzVURsU21nZTVWLQ?oc=5",
+   "published": "2026-11-13T08:00:00Z",
+   "outlet": "Global Banking & Finance Review",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -19592,6 +19603,17 @@
    "published": "2026-10-28T07:00:00Z",
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "d8a75b0dcb54fe56",
+   "company": "XellSmart",
+   "title": "The delete key: programmable apoptosis and tissue that edits itself - Longevity.Technology",
+   "summary": "The delete key: programmable apoptosis and tissue that edits itself Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlFLMzktWGRWLVNTNk1BaUpfLV9SRm00ekdHRDk4Uk01MG5RMWVmVHBKYkctNUlJM3RBTXJENnV0RE9fT05xeEFaMWktTzVSRVBtaVlSX3d2aThEa1ZnQmNHSkhWdWwzaVNLM1hHUTdaVGI0ekQ1aU9DYmdVaVZDc0R6RUV0UTFYOTVILUZ6eFg0UXNCMV9qWURWVmdRZFNydERB?oc=5",
+   "published": "2026-10-28T07:00:00Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -42489,7 +42511,7 @@
    "id": "accada9278ffd173",
    "company": "Remepy",
    "title": "Merck partners Remepy in PDURS-focused alliance - pharmaphorum",
-   "summary": "Merck partners Remepy in PDURS-focused alliance pharmaphorum",
+   "summary": "Merck partners Remepy in PDURS-focused alliance Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zbWZHQU1OTjBPbW93LWhvSmpmWU96aVBMUjhhZjlZNkJxR0JsM2lPT0lfaUJoQi05a3FuUklMLVRfQ0R2N1c2M0IzbjVGT0VqSlFtb25rTEpKSXRVdVZwVzA1d0M3Z1E0dGJybEFPLVB2N2QwNzdBcEt2SDduWjQ?oc=5",
    "published": "2026-04-28T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -52169,7 +52191,7 @@
    "id": "00d2bad0def6ef03",
    "company": "Dizlin Pharmaceuticals",
    "title": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements - pharmaphorum",
-   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements Pharmaphorum",
+   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjJBT2tLTnFxTEctUE5ZV19KaUhwa29vb3pOcllRbU1RMlYwVWpWYWJIVjB0elRjTUpHcHQzUjhscGxuRzBKRElIN09IRTlBOWlQMjB1STdkZzhQMldoS2ZuVWxHeWZobkpmU3hteXVLVVJEb09oTjNsQUlkRU02N05NaG1kQ2MwRU1uZ2pyNW81TVdObW43UUNPX0NSMHpvODhpSkd6WXlYeHFnUElzeG1JMzVKZGVWVXVv?oc=5",
    "published": "2026-01-02T08:00:00Z",
    "outlet": "pharmaphorum",
