@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:00:37Z",
+ "updated": "2026-12-21T20:15:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1725,7 +1725,7 @@
    "title": "AC Immune promotes Francesca Capotosti to post of CSO - The Pharma Letter",
    "summary": "AC Immune promotes Francesca Capotosti to post of CSO The Pharma Letter",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdndRMUVqaGNxQXNNWWs2STdYcEZ2ZG9kXzVoQVlZeklUSmtPdUJuczlwRkxWWXAtaHdkc3ZsMmM4N1ZNNFU4M1RUc2k1X1Zzam43dkQtdjBQenlqdnZfTFV2WXJVczBaOEY0QXAyVjNzbGRYWm5rZGN4bUhqYnZ3SWdkRjlEN3hMTTR5M2pGaFhzYXVtWm45OFkxUEF6OXM?oc=5",
-   "published": "2026-12-21T14:08:58Z",
+   "published": "2026-12-21T14:08:06Z",
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-21T14:15:21Z"
@@ -2026,17 +2026,6 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T03:43:46Z"
-  },
-  {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-19T03:01:21Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "86ea7829ddf25561",
@@ -2532,6 +2521,17 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T07:15:26Z"
+  },
+  {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-17T22:32:55Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "41d10665658cd5a2",
@@ -36351,7 +36351,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -52059,7 +52059,7 @@
    "id": "00d2bad0def6ef03",
    "company": "Dizlin Pharmaceuticals",
    "title": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements - pharmaphorum",
-   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements pharmaphorum",
+   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjJBT2tLTnFxTEctUE5ZV19KaUhwa29vb3pOcllRbU1RMlYwVWpWYWJIVjB0elRjTUpHcHQzUjhscGxuRzBKRElIN09IRTlBOWlQMjB1STdkZzhQMldoS2ZuVWxHeWZobkpmU3hteXVLVVJEb09oTjNsQUlkRU02N05NaG1kQ2MwRU1uZ2pyNW81TVdObW43UUNPX0NSMHpvODhpSkd6WXlYeHFnUElzeG1JMzVKZGVWVXVv?oc=5",
    "published": "2026-01-02T08:00:00Z",
    "outlet": "pharmaphorum",
