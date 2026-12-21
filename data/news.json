@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:30:30Z",
+ "updated": "2026-12-21T14:45:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -10806,17 +10806,6 @@
    "first_seen": "2026-11-27T19:44:14Z"
   },
   {
-   "id": "2fd0a182508127f7",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Secures European Patent for Evenamide Through 2044 - Voice of Healthcare",
-   "summary": "Newron Secures European Patent for Evenamide Through 2044 Voice of Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb085RzFCTVdOY1FwSjl4VUZnYXp0NFFZMWtUeUhqd3R5dU0ycjY2WFZIYVpoLUNveWFycVJOcUt0SEhvWDdtX2lnMVZ1Um5sOVZFWlFBZGNSUTJjSUxESklrYnpBaHpTZ3lkeElSbGYxSnJ0ejdoS0ZLbjNXaHdJV0RialktYmdLYVFr?oc=5",
-   "published": "2026-11-25T13:30:00Z",
-   "outlet": "Voice of Healthcare",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T14:18:57Z"
-  },
-  {
    "id": "b8ffd1837bafd8c0",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics to Participate in the 9th Annual Evercore Healthcare Conference - Business Wire",
@@ -10914,6 +10903,17 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
+  },
+  {
+   "id": "2fd0a182508127f7",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Secures European Patent for Evenamide Through 2044 - Voice of Healthcare",
+   "summary": "Newron Secures European Patent for Evenamide Through 2044 Voice of Healthcare",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb085RzFCTVdOY1FwSjl4VUZnYXp0NFFZMWtUeUhqd3R5dU0ycjY2WFZIYVpoLUNveWFycVJOcUt0SEhvWDdtX2lnMVZ1Um5sOVZFWlFBZGNSUTJjSUxESklrYnpBaHpTZ3lkeElSbGYxSnJ0ejdoS0ZLbjNXaHdJV0RialktYmdLYVFr?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "Voice of Healthcare",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T14:18:57Z"
   },
   {
    "id": "dfc39c80a27582f4",
@@ -27801,6 +27801,17 @@
    "first_seen": null
   },
   {
+   "id": "8bd06943f7d6b86e",
+   "company": "Novartis",
+   "title": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division - BigGo Finance",
+   "summary": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbndhNEo5bUQ3Wi1zWGF3bjBZUlp6TmNXNU1XV3pPZ3B3UDc1QzNGNzBKb1EzZE95VU9BRWdxRnRFMHotcHN4cWVCeXB5N3FjdFFMMGFXUnZReU15c1B6b3pQYm1RaXVEQ1dBLVIyX3hkMEhSUUE?oc=5",
+   "published": "2026-09-08T03:10:15Z",
+   "outlet": "BigGo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "d08ab66bdfae19bb",
    "company": "Newronika",
    "title": "AlphaDBS System - Newronika",
@@ -27809,17 +27820,6 @@
    "published": "2026-09-07T12:37:37Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "8bd06943f7d6b86e",
-   "company": "Novartis",
-   "title": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division - BigGo Finance",
-   "summary": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbndhNEo5bUQ3Wi1zWGF3bjBZUlp6TmNXNU1XV3pPZ3B3UDc1QzNGNzBKb1EzZE95VU9BRWdxRnRFMHotcHN4cWVCeXB5N3FjdFFMMGFXUnZReU15c1B6b3pQYm1RaXVEQ1dBLVIyX3hkMEhSUUE?oc=5",
-   "published": "2026-09-07T07:00:00Z",
-   "outlet": "BigGo Finance",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -33752,8 +33752,8 @@
    "first_seen": null
   },
   {
-   "id": "ff210f67bf52f562",
-   "company": "AtaiBeckley (Atai Beckley)",
+   "id": "c9432bac982c1e60",
+   "company": "Eli Lilly",
    "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
    "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
@@ -33785,8 +33785,8 @@
    "first_seen": null
   },
   {
-   "id": "c9432bac982c1e60",
-   "company": "Eli Lilly",
+   "id": "ff210f67bf52f562",
+   "company": "AtaiBeckley (Atai Beckley)",
    "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
    "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
