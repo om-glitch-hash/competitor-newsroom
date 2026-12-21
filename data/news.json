@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:15:21Z",
+ "updated": "2026-12-21T14:30:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1751,6 +1751,17 @@
    "outlet": "Minichart",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-21T10:00:36Z"
+  },
+  {
+   "id": "266c201d50c835cd",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NEUROONE MEDICAL TECHNOLOGIES Corp Amended Passive Investment Disclosure - StockTitan",
+   "summary": "NEUROONE MEDICAL TECHNOLOGIES Corp Amended Passive Investment Disclosure StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTnR5ZUpFWl9kRFNmTWFrbGk3ZlR6dXB0M0xPTllweDlLSFpXellPSS1MeGdua0tuN2llVG9UWk5PbWpMMVVvYTFsYl9aeGMybWU0X2E0ZUxMeS1FQ3RfVWFIMzZ0QWFqc1JmRzFEVHcyZG9JSVRncWlfUENGUWtBaTZwd2NSYml2WkJ6dVNWX2pLbElpYTBqWFBqVDBUVTF2dGl0a0lNSkpZWGtYSnZTc0RqVGdieHpuR0RGcmNOM2U5SmllSmpFZ0RtSQ?oc=5",
+   "published": "2026-12-21T07:48:26Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-21T14:30:30Z"
   },
   {
    "id": "e29c41bf9a69c8c7",
@@ -3566,6 +3577,17 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T13:30:22Z"
+  },
+  {
+   "id": "32be7a331d2e421e",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals Announces Expanded Program and Webcast Details for December 17 GeNeuro Science Day in Miami - Investing News Network",
+   "summary": "NRx Pharmaceuticals Announces Expanded Program and Webcast Details for December 17 GeNeuro Science Day in Miami Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYURiejNqb1pUV2l2V1h2REJKenRXVnNpbHotaFRBMDhlaVVSWGJSdlVhZGptYXVKa0dqN1J2cTc0UGFiWG9aOHpSaDlBb25IY0FSNGY4bl80N3V2LWlvcThaR0JsdGh2SGRjZmdCSUMxcG95LURDaG1yRDNKaW9FZkp2YlhHMUhLdmx2Y2RnUXBCRUxDMExPeWdUYTFzRVJRUGRROUtjV1l4czRSNW01SDd2X1E2cGZIeTZCNmxuM0dXRHlTLXEwUGIwSWdNVHlzaE1fXw?oc=5",
+   "published": "2026-12-16T12:50:34Z",
+   "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "0c2d59736c4c11ff",
@@ -24842,6 +24864,17 @@
    "first_seen": null
   },
   {
+   "id": "8411b24cbd62b9d7",
+   "company": "Usona Institute",
+   "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
+   "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
+   "published": "2026-09-24T14:42:15Z",
+   "outlet": "Paste Magazine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "e51c162b1684797c",
    "company": "Transcend Therapeutics",
    "title": "Blake Mandell - BioSpace",
@@ -24849,17 +24882,6 @@
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVN0ZoZEw4UGdHNThqdmNSMVE0X001QnJuSXNQMGZjNzVDWmdqNHl0aVcweUVvRi1hYTFDX2FOSUFRZTI2VDA3STVaNHZES00?oc=5",
    "published": "2026-09-24T07:56:58Z",
    "outlet": "BioSpace",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "8411b24cbd62b9d7",
-   "company": "Usona Institute",
-   "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
-   "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
-   "published": "2026-09-24T07:00:00Z",
-   "outlet": "Paste Magazine",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -29671,6 +29693,17 @@
    "first_seen": null
   },
   {
+   "id": "b0c6c8792f62380e",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals Reports Second Quarter 2026 Financial Results and Provides Corporate Update; Conference Call to be Held on Monday, August 17th at 4:30pm ET - Investing News Network",
+   "summary": "NRx Pharmaceuticals Reports Second Quarter 2026 Financial Results and Provides Corporate Update; Conference Call to be Held on Monday, August 17th at 4:30pm ET Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPM0JfUnZDNHdJV3hHRUZuM0hnejhYTFdkZVJ6TUl6ZEJnZmVfdlk2OTZoZTFBQ014N29sUWZtZ3poV3ZJV2U4N01WUU1iTGVITTVUQllxMlFlemFKVDBmaEtRaGFLQThsbjd4M202YWc1N0ZCd1dQUGxLRWt6LUY4VzF3cFNfY3E3SDdVOF9DYmxOTWVvazdWTGVRaF9IQU9DLXlOTnlSYzBIRF9Cb1JuZTA0bGJBUlJCX2hTZV9Bb29xTVZrUlRDSnVYMWlpZGRBZUIzWVRqSXQxQ01Pc1RKZkdra1Fxd2g0YXFGanJkcmswcDdzaGVBTGtXbEVKVDYwb1VuLW9IWGRsRVVFUF8ycUFR?oc=5",
+   "published": "2026-08-17T07:00:00Z",
+   "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "4c2ef62d1c70de95",
    "company": "Luye Pharma",
    "title": "Luye Pharma Announces Successful Completion of a U.S. Bridging Clinical Trial of Its Innovative Drug LY03015 (VMAT2 Inhibitor/Sigma-1R Agonist) - Press Releases - Luye Pharma Group - 绿叶制药集团",
@@ -33719,6 +33752,17 @@
    "first_seen": null
   },
   {
+   "id": "ff210f67bf52f562",
+   "company": "AtaiBeckley (Atai Beckley)",
+   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
+   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
+   "published": "2026-07-17T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "53df4fa4ea65cb6d",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics CEO Gene Mack Issues Letter to Shareholders and Provides Operational Update - Gain Therapeutics",
@@ -33743,17 +33787,6 @@
   {
    "id": "c9432bac982c1e60",
    "company": "Eli Lilly",
-   "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
-   "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
-   "published": "2026-07-16T07:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "ff210f67bf52f562",
-   "company": "AtaiBeckley (Atai Beckley)",
    "title": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion - WSJ",
    "summary": "Eli Lilly to Buy Psychedelic Firm AtaiBeckley for Initial $2.8 Billion WSJ",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONHFWcWFheDA5RFM1NWlLMUZEQVE4YUpWQm1BaGxNOHdUeHVnZy1GZE1zMzF0R1hNVU93UVRTczd5emNDUXBpZ3p4WlMxNXY5LXVuYXRwcGlGZzBCTklnWjNuRWExRjF2blJvSzBtMWNtV0JoTXVDTzZWTFVLcG9rQ2RUMHEzejFtcWdoNkY0cUVlSTdsQVVwRHVKWQ?oc=5",
