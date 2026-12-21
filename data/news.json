@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:45:26Z",
+ "updated": "2026-12-21T01:00:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1786,17 +1786,6 @@
    "first_seen": "2026-12-19T17:33:13Z"
   },
   {
-   "id": "89496cd1e6901928",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma appoints Mark Lawson as independent board chair - scanx.trade",
-   "summary": "Helus Pharma appoints Mark Lawson as independent board chair scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnFDMWFDRTAtd3g2dzRYdDRRZ1hoaTJqaWhWTkY3SzJWMkhqSExOM0NuVVpEczhlam43bzVlQ0taaUtBMFdwWU1qbF9hNHFLQ3VqdGRPOEhxSFB3cGM2S2tTc3FmTmloTGFTdUM1bm1KUWFOOTRRbHBqM1dXNWd6V1dNSFByV1JoSVliRHhjc1l3d3hnOWx5NWVHQUdiMUdKa19RUjNDY1N6blVWOGtORS02ZTQ?oc=5",
-   "published": "2026-12-19T05:11:30Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T20:30:22Z"
-  },
-  {
    "id": "10ad1185f9c5fee2",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma sets Dec 2 panel on APPROACH trial results - scanx.trade",
@@ -3357,6 +3346,17 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T14:30:23Z"
+  },
+  {
+   "id": "89496cd1e6901928",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma appoints Mark Lawson as independent board chair - scanx.trade",
+   "summary": "Helus Pharma appoints Mark Lawson as independent board chair scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMnFDMWFDRTAtd3g2dzRYdDRRZ1hoaTJqaWhWTkY3SzJWMkhqSExOM0NuVVpEczhlam43bzVlQ0taaUtBMFdwWU1qbF9hNHFLQ3VqdGRPOEhxSFB3cGM2S2tTc3FmTmloTGFTdUM1bm1KUWFOOTRRbHBqM1dXNWd6V1dNSFByV1JoSVliRHhjc1l3d3hnOWx5NWVHQUdiMUdKa19RUjNDY1N6blVWOGtORS02ZTQ?oc=5",
+   "published": "2026-12-16T13:32:31Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T20:30:22Z"
   },
   {
    "id": "4f5b4cb21b695fb1",
@@ -4921,17 +4921,6 @@
    "first_seen": null
   },
   {
-   "id": "f08565a858077bcf",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan - WSJ",
-   "summary": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
-   "published": "2026-12-11T08:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T17:15:19Z"
-  },
-  {
    "id": "247283e25cef17e3",
    "company": "Neuphoria Therapeutics",
    "title": "Neuphoria Therapeutics Inc. Common Stock (NEUP) Stock Price and Data - Business Insider",
@@ -5766,6 +5755,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "f08565a858077bcf",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan - WSJ",
+   "summary": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T17:15:19Z"
   },
   {
    "id": "22ab3587815f0e26",
