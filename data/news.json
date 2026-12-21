@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:30:28Z",
+ "updated": "2026-12-21T02:45:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -4921,6 +4921,17 @@
    "first_seen": null
   },
   {
+   "id": "f08565a858077bcf",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan - WSJ",
+   "summary": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T17:15:19Z"
+  },
+  {
    "id": "247283e25cef17e3",
    "company": "Neuphoria Therapeutics",
    "title": "Neuphoria Therapeutics Inc. Common Stock (NEUP) Stock Price and Data - Business Insider",
@@ -5755,17 +5766,6 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
-  },
-  {
-   "id": "f08565a858077bcf",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan - WSJ",
-   "summary": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
-   "published": "2026-12-10T08:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T17:15:19Z"
   },
   {
    "id": "22ab3587815f0e26",
@@ -6785,7 +6785,7 @@
    "title": "Annovis Bio, Inc. (ANVS) Stock Price and Data - Business Insider",
    "summary": "Annovis Bio, Inc. (ANVS) Stock Price and Data Business Insider",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ncjcwUzZVU3ZrUFc4eUJRNGFpMm14N3g4MUM2V01QTTZLSmZrVTc2cHNocjdVeUhUb2hjZV92WWNIc1FDcF9XbU1IRXc0SVhTZjhFRXRWSUxkZTRlUFN3MWE1bGxNRk1x?oc=5",
-   "published": "2026-12-08T09:32:19Z",
+   "published": "2026-12-08T09:30:53Z",
    "outlet": "Business Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T21:15:20Z"
@@ -27592,6 +27592,17 @@
    "first_seen": null
   },
   {
+   "id": "8bd06943f7d6b86e",
+   "company": "Novartis",
+   "title": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division - BigGo Finance",
+   "summary": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbndhNEo5bUQ3Wi1zWGF3bjBZUlp6TmNXNU1XV3pPZ3B3UDc1QzNGNzBKb1EzZE95VU9BRWdxRnRFMHotcHN4cWVCeXB5N3FjdFFMMGFXUnZReU15c1B6b3pQYm1RaXVEQ1dBLVIyX3hkMEhSUUE?oc=5",
+   "published": "2026-09-08T03:10:15Z",
+   "outlet": "BigGo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "d08ab66bdfae19bb",
    "company": "Newronika",
    "title": "AlphaDBS System - Newronika",
@@ -27610,17 +27621,6 @@
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVkd0UTBXT3cyOFFlUzRBZndBMDFEaFloLUZzN3ppSVdfOS1NeE52WW9IMk5ncjljbGRyaUdWRHBjNHQ3Sk5LZzVOcWlYcUhSUDdQTno3X2t1aFdyREttRVdqR2pnbWprd2N5S1BadWNVa3lZWXJhN3hCck4wSWFzODNrWnhEMFpkV2FVZXAzWUJWZ9IBlwFBVV95cUxNTFlxUl9sS0ZhUGxnZU9JNS1YcERRY1gyd2V1c3Y0NmkzYlpsdVJrZGdkaEZwRlZjeHctZkM0cUNONjladkotdEREb2ZvTExMVE8xNzF6TDgwZ2hWLXJrWWdNbU41T0hiaXg5RmhZYTREcGh1VGpPcGo3aW9EU3ZOZjMyZ0wyT2MzZVdPa2g2N1FmRGJaY2pF?oc=5",
    "published": "2026-09-07T07:00:00Z",
    "outlet": "Pulse 2.0",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "8bd06943f7d6b86e",
-   "company": "Novartis",
-   "title": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division - BigGo Finance",
-   "summary": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbndhNEo5bUQ3Wi1zWGF3bjBZUlp6TmNXNU1XV3pPZ3B3UDc1QzNGNzBKb1EzZE95VU9BRWdxRnRFMHotcHN4cWVCeXB5N3FjdFFMMGFXUnZReU15c1B6b3pQYm1RaXVEQ1dBLVIyX3hkMEhSUUE?oc=5",
-   "published": "2026-09-07T07:00:00Z",
-   "outlet": "BigGo Finance",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
