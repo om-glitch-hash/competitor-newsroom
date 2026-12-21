@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:45:44Z",
+ "updated": "2026-12-21T18:00:37Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2158,17 +2158,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T15:45:19Z"
-  },
-  {
-   "id": "9990d8e7f75a350f",
-   "company": "BioVie",
-   "title": "BioVie reports Phase 2 data on Long COVID treatment at ANA meeting - scanx.trade",
-   "summary": "BioVie reports Phase 2 data on Long COVID treatment at ANA meeting scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZkZ5UldJekhNMVBpUldZOHlQcEV4WGF4aXNYRGVWUURDbkNpUm05NzlqYzNveTBHM0swN2hEd3B4UTFGX19GWjNTYXFjMndaOWhfUi1GdXhxa3RkWlR6NlRzU1FwTU5tZEw0RE5WdmoxVDllQkZwTDRMRlNtVDZFZWRKbTliclZKeHdJb0loNTkxdEFWWDVFMEQxazhpSWs0WjhfdVRtNHJvSDRHbWp3SWhOVFBJUkxV?oc=5",
-   "published": "2026-12-18T17:53:45Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-15T04:30:23Z"
   },
   {
    "id": "e6ca306caaca1cbb",
@@ -4446,6 +4435,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T00:14:37Z"
+  },
+  {
+   "id": "9990d8e7f75a350f",
+   "company": "BioVie",
+   "title": "BioVie reports Phase 2 data on Long COVID treatment at ANA meeting - scanx.trade",
+   "summary": "BioVie reports Phase 2 data on Long COVID treatment at ANA meeting scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZkZ5UldJekhNMVBpUldZOHlQcEV4WGF4aXNYRGVWUURDbkNpUm05NzlqYzNveTBHM0swN2hEd3B4UTFGX19GWjNTYXFjMndaOWhfUi1GdXhxa3RkWlR6NlRzU1FwTU5tZEw0RE5WdmoxVDllQkZwTDRMRlNtVDZFZWRKbTliclZKeHdJb0loNTkxdEFWWDVFMEQxazhpSWs0WjhfdVRtNHJvSDRHbWp3SWhOVFBJUkxV?oc=5",
+   "published": "2026-12-14T20:03:03Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T04:30:23Z"
   },
   {
    "id": "5ac307628c491659",
@@ -10850,17 +10850,6 @@
    "first_seen": "2026-11-27T19:44:14Z"
   },
   {
-   "id": "2fd0a182508127f7",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Secures European Patent for Evenamide Through 2044 - Voice of Healthcare",
-   "summary": "Newron Secures European Patent for Evenamide Through 2044 Voice of Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb085RzFCTVdOY1FwSjl4VUZnYXp0NFFZMWtUeUhqd3R5dU0ycjY2WFZIYVpoLUNveWFycVJOcUt0SEhvWDdtX2lnMVZ1Um5sOVZFWlFBZGNSUTJjSUxESklrYnpBaHpTZ3lkeElSbGYxSnJ0ejdoS0ZLbjNXaHdJV0RialktYmdLYVFr?oc=5",
-   "published": "2026-11-25T13:30:00Z",
-   "outlet": "Voice of Healthcare",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T14:18:57Z"
-  },
-  {
    "id": "b8ffd1837bafd8c0",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics to Participate in the 9th Annual Evercore Healthcare Conference - Business Wire",
@@ -10958,6 +10947,17 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
+  },
+  {
+   "id": "2fd0a182508127f7",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Secures European Patent for Evenamide Through 2044 - Voice of Healthcare",
+   "summary": "Newron Secures European Patent for Evenamide Through 2044 Voice of Healthcare",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb085RzFCTVdOY1FwSjl4VUZnYXp0NFFZMWtUeUhqd3R5dU0ycjY2WFZIYVpoLUNveWFycVJOcUt0SEhvWDdtX2lnMVZ1Um5sOVZFWlFBZGNSUTJjSUxESklrYnpBaHpTZ3lkeElSbGYxSnJ0ejdoS0ZLbjNXaHdJV0RialktYmdLYVFr?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "Voice of Healthcare",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T14:18:57Z"
   },
   {
    "id": "dfc39c80a27582f4",
@@ -36285,7 +36285,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -42335,7 +42335,7 @@
    "id": "accada9278ffd173",
    "company": "Remepy",
    "title": "Merck partners Remepy in PDURS-focused alliance - pharmaphorum",
-   "summary": "Merck partners Remepy in PDURS-focused alliance Pharmaphorum",
+   "summary": "Merck partners Remepy in PDURS-focused alliance pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zbWZHQU1OTjBPbW93LWhvSmpmWU96aVBMUjhhZjlZNkJxR0JsM2lPT0lfaUJoQi05a3FuUklMLVRfQ0R2N1c2M0IzbjVGT0VqSlFtb25rTEpKSXRVdVZwVzA1d0M3Z1E0dGJybEFPLVB2N2QwNzdBcEt2SDduWjQ?oc=5",
    "published": "2026-04-28T07:00:00Z",
    "outlet": "pharmaphorum",
