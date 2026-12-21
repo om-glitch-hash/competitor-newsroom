@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:00:32Z",
+ "updated": "2026-12-21T04:15:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1687,6 +1687,17 @@
    "first_seen": "2026-12-20T18:30:27Z"
   },
   {
+   "id": "a14acf63860ddedb",
+   "company": "Axsome Therapeutics",
+   "title": "Axsome Therapeutics Drops 9% After Commercial Chief's Surprise Exit - BigGo Finance",
+   "summary": "Axsome Therapeutics Drops 9% After Commercial Chief's Surprise Exit BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GOUN6eG0yY042NmpRQjh3OWk0dTZFQW11djkwQnpMZ1BfMTREQWkwUFgySU8taGJEN2Q2RzV2YmZ2UWo2N1V3a3htajN1SzhPQlliWG9WRVFNRTJCbEVmVXFRWnNfOTliUndLVnhfTnNydTBhNkE?oc=5",
+   "published": "2026-12-20T10:38:03Z",
+   "outlet": "BigGo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T01:15:19Z"
+  },
+  {
    "id": "258db236e6697ebd",
    "company": "BioVie",
    "title": "BioVie Inc. (BIVI) Stock Price History & Data - Traders Union",
@@ -2807,17 +2818,6 @@
    "outlet": "Neurology® Journals",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
-  },
-  {
-   "id": "a14acf63860ddedb",
-   "company": "Axsome Therapeutics",
-   "title": "Axsome Therapeutics Drops 9% After Commercial Chief's Surprise Exit - BigGo Finance",
-   "summary": "Axsome Therapeutics Drops 9% After Commercial Chief's Surprise Exit BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GOUN6eG0yY042NmpRQjh3OWk0dTZFQW11djkwQnpMZ1BfMTREQWkwUFgySU8taGJEN2Q2RzV2YmZ2UWo2N1V3a3htajN1SzhPQlliWG9WRVFNRTJCbEVmVXFRWnNfOTliUndLVnhfTnNydTBhNkE?oc=5",
-   "published": "2026-12-17T00:55:00Z",
-   "outlet": "BigGo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-17T01:15:19Z"
   },
   {
    "id": "c97925701199f411",
@@ -4932,17 +4932,6 @@
    "first_seen": null
   },
   {
-   "id": "f08565a858077bcf",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan - WSJ",
-   "summary": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan WSJ",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
-   "published": "2026-12-11T08:00:00Z",
-   "outlet": "WSJ",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T17:15:19Z"
-  },
-  {
    "id": "247283e25cef17e3",
    "company": "Neuphoria Therapeutics",
    "title": "Neuphoria Therapeutics Inc. Common Stock (NEUP) Stock Price and Data - Business Insider",
@@ -5777,6 +5766,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "f08565a858077bcf",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan - WSJ",
+   "summary": "Vanda Rebuffs Bausch Health’s $454 Million Buyout Bid, Adopts Rights Plan WSJ",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTHRXQ1N5SzFHQ0ZXVDdyenZEamFLbmR6Y1dBajJvT2VDSGZmeGNfS1pXU3lmcHN2UmMydGtkV1A5c2stQXFHNVVSVVJLSmZxME5KZDBrU01nRFh1QXo1bmxtNGZEOTBrTkc2OGhjZ3RpMThaYldaWmV2bDlTT3p5V2J0M2xDN19yMTZVZnhUVU1Fbng2RHB3Um9tbS1XalJXMFV3?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T17:15:19Z"
   },
   {
    "id": "22ab3587815f0e26",
@@ -40293,6 +40293,17 @@
    "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNR2xicU5Md1R1al81aHdiaVhpazJ1Z1NpenBIbkVadE5SQVVDUTNFVUNhTlFWUGJOalN1TFZ3dm85dENqelJwakdLTVE4MUktQzVMbWZ5SDFlZjB5d0F4UzdPdlM5TUdnbHNESlhObks5TlRFdU51SGoxTC1Uck82MzhQR1lZejhCYXJkTGRRWm5QNWVYQXYwRUZ0M3dNcXlVdmNtTVhtcHhaYzQzMHlNNXAtVDFaZnJfRkFCclpiQ3VyTWROVjJ0TWI4OW9HZnZQeVdCN2pjTE40T0ZtYW9KM3l6UERSaUlTYVhsR0J5VVFuOUM1NjRPR0J3TTJnMTdjbUNaVEZNbVF3ZnBBSTlmSEpFeUZwMldXcXAzUWtyeUgyeThOeWhfWENHekZzZU9PWk1meXNJaG1La1E4TGxsTWFtdUl4b1FReFBJ?oc=5",
    "published": "2026-05-08T07:00:00Z",
    "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "583058f88f6d8c74",
+   "company": "Johnson & Johnson (incl. Intra-Cellular)",
+   "title": "J&J seeks to rewrite the script on depression treatment - pharmaphorum",
+   "summary": "J&J seeks to rewrite the script on depression treatment pharmaphorum",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMdGt0ei1QVWwyN3JUbkFObDktNl9MWEUyRE1BbTBScU52cTZTVW9ROW9yaUFRZkpVeTd3bjNPZUc4YUpuXy1WamxTbFRSdFBqR0Fyb2lSSktFczdJZTdTRzE2ZUZYNktlSng5c2hiU3p6SHMzLVpydl93QThqckk?oc=5",
+   "published": "2026-05-08T07:00:00Z",
+   "outlet": "pharmaphorum",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
