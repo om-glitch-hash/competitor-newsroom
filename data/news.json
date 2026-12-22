@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:00:30Z",
+ "updated": "2026-12-22T06:15:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5174,17 +5174,6 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
-   "id": "8b8a2023bfba5756",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic - BioWorld News",
-   "summary": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic BioWorld News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaXJvSVI4MFFIenlMNDJfajVRYVpJSHUyRU9XM2RqVXNXYkc2ME8taDhmSnBLeUhEcDdDMjIyNlphNEtiMWNHTE1wZmZkVXVVdS1zdWVKaUVqUGtGNkJIdmtKTTRVQWg5YkdiNWNfYlYtRUwxUzFZbXVEOUc1OWIzdkRGLVpVWFFZaGo4MXF1cjJUVnVUbmxyMHZR?oc=5",
-   "published": "2026-12-11T13:00:00Z",
-   "outlet": "BioWorld News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "0d1a93e142da788a",
    "company": "Eli Lilly",
    "title": "Leal Therapeutics CEO Asa Abeliovich bets brain metabolism can crack schizophrenia and ALS with $30 million from Eli Lilly - BigGo Finance",
@@ -5216,6 +5205,17 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
+   "id": "8b8a2023bfba5756",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic - BioWorld News",
+   "summary": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic BioWorld News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaXJvSVI4MFFIenlMNDJfajVRYVpJSHUyRU9XM2RqVXNXYkc2ME8taDhmSnBLeUhEcDdDMjIyNlphNEtiMWNHTE1wZmZkVXVVdS1zdWVKaUVqUGtGNkJIdmtKTTRVQWg5YkdiNWNfYlYtRUwxUzFZbXVEOUc1OWIzdkRGLVpVWFFZaGo4MXF1cjJUVnVUbmxyMHZR?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "BioWorld News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "ef52ebd80a0d02d6",
@@ -36084,6 +36084,17 @@
    "first_seen": null
   },
   {
+   "id": "b1fecf01610f7f14",
+   "company": "Otsuka",
+   "title": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial - BioWorld News",
+   "summary": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial BioWorld News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUW5DWVJDRThMUGRnWkQydjN6R0pNR1k5dnlZWEJGOXpDUE4yOU50YkpsZTU4U0ZmTTVyNTh6ZXFCU0JTZW1VOGMxRlBqMDJ3dTE4bUlWSHptejdEdzVIN2JTWjhCQ3Zrdk9xUDhWUUcyWnpQTzNGaTBMUkNjVzhUd2w2TUhLR0wtRmtoSUtzbk9ZMVpkaW9jdnNzWGw4bjR1Tmc?oc=5",
+   "published": "2026-06-30T07:00:00Z",
+   "outlet": "BioWorld News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "995263ea25dbcf15",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics Receives FDA Clearance of IND to Advance GT-02287 into Phase 2 Clinical Development for Parkinson’s Disease - Gain Therapeutics",
@@ -36403,17 +36414,6 @@
    "first_seen": null
   },
   {
-   "id": "b1fecf01610f7f14",
-   "company": "Otsuka",
-   "title": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial - BioWorld News",
-   "summary": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial BioWorld News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeWtaS25FR2x3Um1XR1N4Y2lSS1dNN1NCTWtTTzdNRkNvc2ZBdGZmRE95MF9QWW5yNG1FMUFaR1FhRmtab2hPOGxuLXBBVXYwLWhlS2xyU1JtTUVuYzVHMUdpV1VYUjUySjVLTE4wRDJzVUpHOFpfQlZaVXhrbEs5V25BTHhRQlFsenR0MEJaSGFHT2VKR0VvMlNWdmJCTTJZbEE?oc=5",
-   "published": "2026-06-26T07:00:00Z",
-   "outlet": "BioWorld News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "78727e571be9130b",
    "company": "Unixell",
    "title": "Unixell’s off-the-shelf stem cell therapy cleared for US clinical trials - Parkinson's News Today",
@@ -36659,7 +36659,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
