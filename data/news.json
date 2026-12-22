@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:30:34Z",
+ "updated": "2026-12-22T14:45:28Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -6010,17 +6010,6 @@
    "first_seen": "2026-12-11T12:00:26Z"
   },
   {
-   "id": "fac8c5981273dbbd",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
-   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
-   "published": "2026-12-10T14:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T14:15:31Z"
-  },
-  {
    "id": "380b6a79acbbd891",
    "company": "Otsuka",
    "title": "Otsuka Launches MyKarte mh Patient Support Application to Facilitate Measurement-Based Care in Psychiatry - www.otsuka.co.jp",
@@ -6305,6 +6294,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "fac8c5981273dbbd",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
+   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T14:15:31Z"
   },
   {
    "id": "4303f888bc11c16c",
@@ -36824,7 +36824,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -43325,7 +43325,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -44359,7 +44359,7 @@
    "id": "2d3c4690e7b2a433",
    "company": "Denali Therapeutics",
    "title": "Parkinson's charity partners Biognosys on biomarker project - pharmaphorum",
-   "summary": "Parkinson's charity partners Biognosys on biomarker project pharmaphorum",
+   "summary": "Parkinson's charity partners Biognosys on biomarker project Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTnprMUFvN0lXNkNPWWdqMEZGTFBzUkV5RzE0YndjNEtBYVVxSExQbi1MVFNVN1lqQTFyMDdIYUR3T01uamxqVS1IYVZpc1JlQ3Q5enpNT2t0Wnpka2FZMVJiOXhqLURmZWhfZ3JPcXlJdlV4ZHZvMWl6YlpuRGotSXNmMVVmLWgtTzFMSVZB?oc=5",
    "published": "2026-04-15T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -44370,7 +44370,7 @@
    "id": "7d551bb6bd01ff95",
    "company": "Neuron23",
    "title": "Parkinson's charity partners Biognosys on biomarker project - pharmaphorum",
-   "summary": "Parkinson's charity partners Biognosys on biomarker project pharmaphorum",
+   "summary": "Parkinson's charity partners Biognosys on biomarker project Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTnprMUFvN0lXNkNPWWdqMEZGTFBzUkV5RzE0YndjNEtBYVVxSExQbi1MVFNVN1lqQTFyMDdIYUR3T01uamxqVS1IYVZpc1JlQ3Q5enpNT2t0Wnpka2FZMVJiOXhqLURmZWhfZ3JPcXlJdlV4ZHZvMWl6YlpuRGotSXNmMVVmLWgtTzFMSVZB?oc=5",
    "published": "2026-04-15T07:00:00Z",
    "outlet": "pharmaphorum",
