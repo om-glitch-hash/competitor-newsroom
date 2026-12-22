@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:15:25Z",
+ "updated": "2026-12-22T20:30:32Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -4998,17 +4998,6 @@
    "first_seen": null
   },
   {
-   "id": "27fbb2484ffecc42",
-   "company": "Incannex Healthcare",
-   "title": "Primer: Incannex Healthcare (IHL AU) - Dec 2026 - Smartkarma",
-   "summary": "Primer: Incannex Healthcare (IHL AU) - Dec 2026 Smartkarma",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGRUekg1ZEJfbFZmZDVLSTNWWkI2RFZiWWZYRlVVT3kydENXUnRXYlVrdHZUcWNTaDMyQjJLdGpRTFRKWHVSWlU4Q0p5TEQ4eHJCRmQ4d21QaW1lRVBmd2t4SDlpS2hwWHVPZjd3Mzdhbi1GaTVDNFdpUjR3emh2ZUtqNXhzVVFVdW5taTRxMlZURlNtVXh5M2t5cU9PYzJDaVNET2o4TktrQ1NOSHc?oc=5",
-   "published": "2026-12-13T15:56:42Z",
-   "outlet": "Smartkarma",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T16:00:23Z"
-  },
-  {
    "id": "741fe16f8cec9d35",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda Adopts Short-Term Rights Plan - Briefs Finance",
@@ -5029,6 +5018,17 @@
    "outlet": "Business Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T15:30:27Z"
+  },
+  {
+   "id": "27fbb2484ffecc42",
+   "company": "Incannex Healthcare",
+   "title": "Primer: Incannex Healthcare (IHL AU) - Dec 2026 - Smartkarma",
+   "summary": "Primer: Incannex Healthcare (IHL AU) - Dec 2026 Smartkarma",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdWtsYnh6ZncwY1UzT2QzcnpGOEpWNUpiQkVzRTg3ejJsQ093NXpWREp1RmZkOEp4OXdlWlBEUWdsV19tQjh5eTBabVQ5eG4yZWNoUTYxdEFTcWgyMm9CM1BsejVfTFIzNmJDMmt6dVRjdnF3WHc5b2VtcEdCMkJGeTkwVHc?oc=5",
+   "published": "2026-12-13T08:00:00Z",
+   "outlet": "Smartkarma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T16:00:23Z"
   },
   {
    "id": "ad6bd6a4870851c4",
@@ -6054,17 +6054,6 @@
    "first_seen": "2026-12-11T12:00:26Z"
   },
   {
-   "id": "fac8c5981273dbbd",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
-   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
-   "published": "2026-12-10T14:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T14:15:31Z"
-  },
-  {
    "id": "380b6a79acbbd891",
    "company": "Otsuka",
    "title": "Otsuka Launches MyKarte mh Patient Support Application to Facilitate Measurement-Based Care in Psychiatry - www.otsuka.co.jp",
@@ -6349,6 +6338,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "fac8c5981273dbbd",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
+   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T14:15:31Z"
   },
   {
    "id": "4303f888bc11c16c",
@@ -45753,6 +45753,17 @@
    "first_seen": null
   },
   {
+   "id": "7ecc6d0cd63bfcca",
+   "company": "Minerva Neurosciences",
+   "title": "Minerva Neurosciences Announces First Patient Screened in - GlobeNewswire",
+   "summary": "Minerva Neurosciences Announces First Patient Screened in GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPN0hrN0JFQi11UEZMOUdmWjNUcjZfYmxBVEc5TUdIZEl5OG41TjBvb1JmT2lNamEwLTNzNHltb0ZCaDFZVjlTWDZjbnItNnEyQVp5NVdmZlk4c1oxYUZYSklJeG1PaHJVLW9QdlJoMEZsZUJJYmc0b29kbTNucXZ5c2JGVXIwaHItNkN3MnZfYm5GZU5KVTNIQ0JIUGMxQ05CU0VBNjJCb3BabE5aT3dhMzdsRm5QOEFZQkNybEE1NllZQWlpdXVfaTE4VHV4Sm9SRVdMN3BoN3lUMUZ5YkpyVlpHbGtlbDRfdmxJRWdOT2g2bXI5eUdYbmhCb1F3SVBqZ2xsZVJSb1NmekprQ185N3pQaU5CRS1oUG9tMk1vQTJkTEg1MGVlMzJTbmhtaXRxMG83YVZfWmhYMTN5Q3R1Rll0bE40THdMS0tycVp0a2pPSnJ1RXRTbjFfYw?oc=5",
+   "published": "2026-03-31T07:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "05232fc4f973325d",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Governance Documents - Helus Pharma",
@@ -50486,7 +50497,7 @@
    "id": "e13232033cc99bac",
    "company": "Otsuka",
    "title": "Otsuka preps for July decision on centanafadine for ADHD - pharmaphorum",
-   "summary": "Otsuka preps for July decision on centanafadine for ADHD Pharmaphorum",
+   "summary": "Otsuka preps for July decision on centanafadine for ADHD pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzBCZThNcmdoVW56cnpaYklNazM0dTFRQnZmazAzblR2UU1qSXIzSTVyaXp4S0FuUDdjUzYwMDdzaFRJNnhrZWFSX1hreGJ5Q19HeTc5UThMeTFwWlJreUdmeTlQZXpjVjRwN3lfZmhrcEptNjVsQlZpeWFqaHUydA?oc=5",
    "published": "2026-01-29T08:00:00Z",
    "outlet": "pharmaphorum",
