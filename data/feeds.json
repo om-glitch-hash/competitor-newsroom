@@ -108,10 +108,10 @@
   "checked": "2026-12-20T02:15:27Z"
  },
  "IRLAB Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=site%3Airlab.se&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://irlab.se/feed/",
+  "method": "newsroom rss",
   "sig": "[\"https://www.irlab.se/en/news/\", null, null, null]",
-  "checked": "2026-12-21T07:15:42Z"
+  "checked": "2026-12-22T04:00:32Z"
  },
  "Stada": {
   "feed": "https://news.google.com/rss/search?q=%22Stada%22+%28%22Parkinson%22+OR+%22Bain%22+OR+%22NeuroDerm%22+OR+%22ND0612%22+OR+%22Britannia%22+OR+%22apomorphine%22+OR+%22APO-go%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -301,10 +301,10 @@
   "checked": "2026-12-18T11:00:28Z"
  },
  "AskBio (Bayer)": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aaskbio.com+%28%22Parkinson%22+OR+%22AB-1005%22+OR+%22GDNF%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22AskBio%22+%28%22Parkinson%22+OR+%22AB-1005%22+OR+%22GDNF%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.askbio.com/news/\", null, null, [\"Parkinson\", \"AB-1005\", \"GDNF\"]]",
-  "checked": "2026-12-21T19:15:43Z"
+  "checked": "2026-12-22T04:00:32Z"
  },
  "Engrail Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22Engrail+Therapeutics%22+OR+%22ENX-102%22+OR+%22ENX-205%22&hl=en-US&gl=US&ceid=US:en",
