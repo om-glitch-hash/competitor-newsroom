@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:45:26Z",
+ "updated": "2026-12-22T23:00:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5350,6 +5350,17 @@
    "first_seen": "2026-12-11T15:47:25Z"
   },
   {
+   "id": "8f9f750321b78344",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora raises $30M and cuts 66% of staff to bet on one drug - Dealroom",
+   "summary": "Neumora raises $30M and cuts 66% of staff to bet on one drug Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWVBMEJtWHFqYnhKUXVLUzA3MG01R2loRHBxUTNQck5EZmpxZlFLV0Z5aHk5eXZKWlYzQ1dMQ3Bnb0dHOEpJcXRLMElDUmJSZjNmenFSenBocGNkYzhwYXBocTA4NXZ0Y19QNFl5ODVKd3VkUHI3N2Ita05KcVFGeDNxZjg5a3JXQUIwLWx5WElyeVJTUjFV?oc=5",
+   "published": "2026-12-11T13:56:55Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
    "id": "148c0f7f9f6274c1",
    "company": "Xenon Pharmaceuticals",
    "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
@@ -5997,17 +6008,6 @@
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T14:30:24Z"
-  },
-  {
-   "id": "8f9f750321b78344",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora raises $30M and cuts 66% of staff to bet on one drug - Dealroom",
-   "summary": "Neumora raises $30M and cuts 66% of staff to bet on one drug Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWVBMEJtWHFqYnhKUXVLUzA3MG01R2loRHBxUTNQck5EZmpxZlFLV0Z5aHk5eXZKWlYzQ1dMQ3Bnb0dHOEpJcXRLMElDUmJSZjNmenFSenBocGNkYzhwYXBocTA4NXZ0Y19QNFl5ODVKd3VkUHI3N2Ita05KcVFGeDNxZjg5a3JXQUIwLWx5WElyeVJTUjFV?oc=5",
-   "published": "2026-12-10T14:02:16Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "ec40d33b07bd71a6",
@@ -12390,17 +12390,6 @@
    "first_seen": null
   },
   {
-   "id": "6a5f40dd8e8fa887",
-   "company": "LB Pharmaceuticals",
-   "title": "LB Pharmaceuticals - 2026 Funding Rounds & List of Investors - Tracxn",
-   "summary": "LB Pharmaceuticals - 2026 Funding Rounds & List of Investors Tracxn",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSnljcnVYTHNKY3pTNjlUd1hiYmYxYVFWY2xpRWtwTXJyRXpCdGwwb2FXTWkzTGljZ0NKTVltZHpLd3IzalVmLVU3RjM1MHBEM2dSTGl1bU51Z05kWGpGbjZoN2o0WWRJTnR4QXRxaVJ2ZFNEMDBHSjZUb2VJaXhlWGo5QVl6REhYYktjcGVkOUhQODd2X2QzS0x1VVBSaHpfQXVDeHNPWkFlRUNkWlJjY2Z3NzZfdWF0?oc=5",
-   "published": "2026-11-23T08:00:00Z",
-   "outlet": "Tracxn",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "65c61c3867d518fd",
    "company": "Annovis Bio",
    "title": "Annovis Bio Gets FDA Agreement on Buntanetap Safety Plan - Voice of Healthcare",
@@ -12432,6 +12421,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-23T01:52:08Z"
+  },
+  {
+   "id": "6a5f40dd8e8fa887",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals - 2026 Funding Rounds & List of Investors - Tracxn",
+   "summary": "LB Pharmaceuticals - 2026 Funding Rounds & List of Investors Tracxn",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSnljcnVYTHNKY3pTNjlUd1hiYmYxYVFWY2xpRWtwTXJyRXpCdGwwb2FXTWkzTGljZ0NKTVltZHpLd3IzalVmLVU3RjM1MHBEM2dSTGl1bU51Z05kWGpGbjZoN2o0WWRJTnR4QXRxaVJ2ZFNEMDBHSjZUb2VJaXhlWGo5QVl6REhYYktjcGVkOUhQODd2X2QzS0x1VVBSaHpfQXVDeHNPWkFlRUNkWlJjY2Z3NzZfdWF0?oc=5",
+   "published": "2026-11-23T00:15:45Z",
+   "outlet": "Tracxn",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "9e76579c005e1aec",
@@ -43457,7 +43457,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -44491,7 +44491,7 @@
    "id": "2d3c4690e7b2a433",
    "company": "Denali Therapeutics",
    "title": "Parkinson's charity partners Biognosys on biomarker project - pharmaphorum",
-   "summary": "Parkinson's charity partners Biognosys on biomarker project pharmaphorum",
+   "summary": "Parkinson's charity partners Biognosys on biomarker project Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTnprMUFvN0lXNkNPWWdqMEZGTFBzUkV5RzE0YndjNEtBYVVxSExQbi1MVFNVN1lqQTFyMDdIYUR3T01uamxqVS1IYVZpc1JlQ3Q5enpNT2t0Wnpka2FZMVJiOXhqLURmZWhfZ3JPcXlJdlV4ZHZvMWl6YlpuRGotSXNmMVVmLWgtTzFMSVZB?oc=5",
    "published": "2026-04-15T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -44502,7 +44502,7 @@
    "id": "7d551bb6bd01ff95",
    "company": "Neuron23",
    "title": "Parkinson's charity partners Biognosys on biomarker project - pharmaphorum",
-   "summary": "Parkinson's charity partners Biognosys on biomarker project pharmaphorum",
+   "summary": "Parkinson's charity partners Biognosys on biomarker project Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTnprMUFvN0lXNkNPWWdqMEZGTFBzUkV5RzE0YndjNEtBYVVxSExQbi1MVFNVN1lqQTFyMDdIYUR3T01uamxqVS1IYVZpc1JlQ3Q5enpNT2t0Wnpka2FZMVJiOXhqLURmZWhfZ3JPcXlJdlV4ZHZvMWl6YlpuRGotSXNmMVVmLWgtTzFMSVZB?oc=5",
    "published": "2026-04-15T07:00:00Z",
    "outlet": "pharmaphorum",
