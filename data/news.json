@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:15:26Z",
+ "updated": "2026-12-22T17:30:28Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,28 @@
   }
  },
  "items": [
+  {
+   "id": "055554ad8b8de0f3",
+   "company": "Herantis Pharma",
+   "title": "Herantis submits an EU trial application for a Phase 2 study of HER-096 in Parkinson’s disease. - Pluang",
+   "summary": "Herantis submits an EU trial application for a Phase 2 study of HER-096 in Parkinson’s disease. Pluang",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vUGRCSUMzNnlRTi1WYXJTY1FPbjM0blpwczYzaVRDWTkyaG1XMnFKaFFIS00yeFZWUkhPQmdTcXpOSlJtUEw2WGtmVERfRUZ3bWtIUDVQMzFCQ1VxQk9GZnZ1QlBmT3JJZU01LVhsMTRGZml4ZGU2RExCVkgxQQ?oc=5",
+   "published": "2026-12-22T17:26:51Z",
+   "outlet": "Pluang",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-22T17:30:28Z"
+  },
+  {
+   "id": "7b2f9135de09d9df",
+   "company": "Herantis Pharma",
+   "title": "Herantis Pharma submits Clinical Trial Application to advance HER-096 into Phase 2 efficacy study in Parkinson’s disease - The Manila Times",
+   "summary": "Herantis Pharma submits Clinical Trial Application to advance HER-096 into Phase 2 efficacy study in Parkinson’s disease The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOODVXRTRYNmY3YVYySHdBNjNWcVhwbTF6MWU1SGNFWWhTMXphbmx2TFJpTGtjaXBHWkY2Z0daZjVHbl83X2NPbUJ0RTdTZ2dVXzY2aGtHdTcxUDV6SDF6ZWhaS3ZMSGtZSURBZjBkcjBmZll2Q0RRMVpPYi04WTNLM2VsNl9JMHhEQUozNjNsSWYtbXRadzU2anVza2ZJX3NkTVBYR2lVQnhnSHQ3LUJSOGUxcF9TV1ZwWW5SMWR0WHRmRGN6dkJvZ1NBV3dvWXVab0NZZTRQc3lkVEQyTVVVQTJROUVlaDRvaXJETFFVM1BaV200WDktREVKdlpzWF9xNlFidEVfclJsMk41RzdvcUJHUUw2b2VHWVowMzN30gGjAkFVX3lxTE9fYjR4RE1ET1E5OGZhTmZUTDNkMGRBSVFuMnBXbmNtbHgxZmZqUTdCbURaSHlYNS1wakJoNEtPU0tNelFNRGVDM1NmOTdSbVFWeWRFNXdWUU80N1dZWFc5VjNQRjRRR3FPOHJySkVrbk5CRGhmZWdFZnlneFlBOUVRSnc3LUxfTXlXVUoyaWJxbjAwSzZvS0pVRXlFQlBGLWlvb2otZjJzS1RLXzlXcmVidERHM2N0clU3WUlPT0doa2lqeXpOQlM0ZXJkY2ZINnlYbnRBQXZNSWU2Umt1TkpkU3BsN0I4UGRBYWtKdThYcE5ZamlTSm9ub3lnVF9mVUlWZkZtMTdQZGU5cTF0bG0yTkx3WGx6S0pyWjhxbjlFQ1kxRQ?oc=5",
+   "published": "2026-12-22T17:16:30Z",
+   "outlet": "The Manila Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-22T17:30:28Z"
+  },
   {
    "id": "e94e07667d48501b",
    "company": "Gain Therapeutics",
@@ -5339,6 +5361,17 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
+   "id": "8b8a2023bfba5756",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic - BioWorld News",
+   "summary": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic BioWorld News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaXJvSVI4MFFIenlMNDJfajVRYVpJSHUyRU9XM2RqVXNXYkc2ME8taDhmSnBLeUhEcDdDMjIyNlphNEtiMWNHTE1wZmZkVXVVdS1zdWVKaUVqUGtGNkJIdmtKTTRVQWg5YkdiNWNfYlYtRUwxUzFZbXVEOUc1OWIzdkRGLVpVWFFZaGo4MXF1cjJUVnVUbmxyMHZR?oc=5",
+   "published": "2026-12-11T13:00:00Z",
+   "outlet": "BioWorld News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
    "id": "0d1a93e142da788a",
    "company": "Eli Lilly",
    "title": "Leal Therapeutics CEO Asa Abeliovich bets brain metabolism can crack schizophrenia and ALS with $30 million from Eli Lilly - BigGo Finance",
@@ -5370,17 +5403,6 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
-  },
-  {
-   "id": "8b8a2023bfba5756",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic - BioWorld News",
-   "summary": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic BioWorld News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaXJvSVI4MFFIenlMNDJfajVRYVpJSHUyRU9XM2RqVXNXYkc2ME8taDhmSnBLeUhEcDdDMjIyNlphNEtiMWNHTE1wZmZkVXVVdS1zdWVKaUVqUGtGNkJIdmtKTTRVQWg5YkdiNWNfYlYtRUwxUzFZbXVEOUc1OWIzdkRGLVpVWFFZaGo4MXF1cjJUVnVUbmxyMHZR?oc=5",
-   "published": "2026-12-11T08:00:00Z",
-   "outlet": "BioWorld News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "ef52ebd80a0d02d6",
@@ -6032,17 +6054,6 @@
    "first_seen": "2026-12-11T12:00:26Z"
   },
   {
-   "id": "fac8c5981273dbbd",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
-   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
-   "published": "2026-12-10T14:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T14:15:31Z"
-  },
-  {
    "id": "380b6a79acbbd891",
    "company": "Otsuka",
    "title": "Otsuka Launches MyKarte mh Patient Support Application to Facilitate Measurement-Based Care in Psychiatry - www.otsuka.co.jp",
@@ -6327,6 +6338,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "fac8c5981273dbbd",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
+   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T14:15:31Z"
   },
   {
    "id": "4303f888bc11c16c",
@@ -21561,6 +21583,17 @@
    "published": "2026-10-20T07:00:00Z",
    "outlet": "Rapport Therapeutics",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "f0d0d1af5fb1d22f",
+   "company": "Rapport Therapeutics",
+   "title": "Positive data set Rapport's experimental drug up for Phase III in bipolar mania - FirstWord Pharma",
+   "summary": "Positive data set Rapport's experimental drug up for Phase III in bipolar mania FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5MYzV5RzhmSEVNYTVsOWo1cDdoZXBzQ08wNmFibVRkU1pHZnppQUlmMTRxbkY1YWhpbXBsdXpfbWJiSWhtYXFNcnFIeGgxbi16Nzdz?oc=5",
+   "published": "2026-10-20T07:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -43358,7 +43391,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
