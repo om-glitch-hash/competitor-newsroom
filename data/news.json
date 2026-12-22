@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:20:32Z",
+ "updated": "2026-12-22T01:30:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -7229,6 +7229,28 @@
    "outlet": "BioPharma APAC",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T03:00:26Z"
+  },
+  {
+   "id": "5a94ef19a78eb477",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "2026-2027 Lyndhurst/North Arlington Girls Swimming Power Points - New Jersey High School Sports",
+   "summary": "2026-2027 Lyndhurst/North Arlington Girls Swimming Power Points New Jersey High School Sports",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQkowVndzQWlMc1g1RjlXeG0tcUFJNzVNMkV2RERmVmhLaHlJRzF1emktdHBvNFpHSkY2bDhMdTRmN1dwU2xlZkNpRUV6eTJDUl9MWDBaLWJmYTFRYTVtTll5TGYySEdBTXRRbXlpZ2l1TkdrVVVUNWt6WXotN0FReDB0RmZ1X3MwNXhZdkVFdXVwbVVvVWl4SlZJU2VRd2QxQ2lB?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "outlet": "New Jersey High School Sports",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "76666c9e28600415",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "2026-2027 Pleasantville Boys Swimming Power Points - New Jersey High School Sports",
+   "summary": "2026-2027 Pleasantville Boys Swimming Power Points New Jersey High School Sports",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNanM3UEpZZ2VxMWZGcFRxNXRiLXY3ZHJ0bVhURm5sdzd0RVljUmQycURsc3N1WHJCYjlheEpyYi1uWmVPYklGeFJ2UGk3MUlRb01rUDNoeU02cjBNTVRTUGJ4WER5NUVxTGNwVVhUT0dCSzR3VGhxckFtZTdaaS1rQzRvZnZYM3JYeThQMm84aUZoQ1lLT0VpWUZlOHBRd05LdTVzTDhnWE5HNTFD?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "outlet": "New Jersey High School Sports",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "8644a3fc780f60e6",
@@ -23995,6 +24017,17 @@
    "first_seen": null
   },
   {
+   "id": "503bb7fa76be339a",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Jase Richardson (SG, PG) Stats, news, rumours, bios, videos - Orlando - Yahoo",
+   "summary": "Jase Richardson (SG, PG) Stats, news, rumours, bios, videos - Orlando Yahoo",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SbFhOakR0S0paQU81ajB2X3ppeUtJVHc5aHhaeFFKR2F0eUYyVXVZUmprcTlSdlJaa0trdTJQWU9yUmJJcGZ5ZFpwODd1SkhNVkc0MVkxR0J5UQ?oc=5",
+   "published": "2026-10-03T01:30:48Z",
+   "outlet": "Yahoo",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "81559094b02a61f4",
    "company": "Teva",
    "title": "Post Hoc SOLARIS Data Support Stabilization and Remission With Subcutaneous Olanzapine - Psychiatric Times",
@@ -35919,6 +35952,17 @@
    "first_seen": null
   },
   {
+   "id": "b1fecf01610f7f14",
+   "company": "Otsuka",
+   "title": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial - BioWorld News",
+   "summary": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial BioWorld News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUW5DWVJDRThMUGRnWkQydjN6R0pNR1k5dnlZWEJGOXpDUE4yOU50YkpsZTU4U0ZmTTVyNTh6ZXFCU0JTZW1VOGMxRlBqMDJ3dTE4bUlWSHptejdEdzVIN2JTWjhCQ3Zrdk9xUDhWUUcyWnpQTzNGaTBMUkNjVzhUd2w2TUhLR0wtRmtoSUtzbk9ZMVpkaW9jdnNzWGw4bjR1Tmc?oc=5",
+   "published": "2026-06-30T07:00:00Z",
+   "outlet": "BioWorld News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "995263ea25dbcf15",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics Receives FDA Clearance of IND to Advance GT-02287 into Phase 2 Clinical Development for Parkinson’s Disease - Gain Therapeutics",
@@ -36238,17 +36282,6 @@
    "first_seen": null
   },
   {
-   "id": "b1fecf01610f7f14",
-   "company": "Otsuka",
-   "title": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial - BioWorld News",
-   "summary": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial BioWorld News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeWtaS25FR2x3Um1XR1N4Y2lSS1dNN1NCTWtTTzdNRkNvc2ZBdGZmRE95MF9QWW5yNG1FMUFaR1FhRmtab2hPOGxuLXBBVXYwLWhlS2xyU1JtTUVuYzVHMUdpV1VYUjUySjVLTE4wRDJzVUpHOFpfQlZaVXhrbEs5V25BTHhRQlFsenR0MEJaSGFHT2VKR0VvMlNWdmJCTTJZbEE?oc=5",
-   "published": "2026-06-26T07:00:00Z",
-   "outlet": "BioWorld News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "78727e571be9130b",
    "company": "Unixell",
    "title": "Unixell’s off-the-shelf stem cell therapy cleared for US clinical trials - Parkinson's News Today",
@@ -36494,7 +36527,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -37147,6 +37180,17 @@
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX0Q2MXI5WmluZjBlTDFoa3RmVThYa1Y4Y2NkSjRxbnIxbUlVN0tqQTNSd1JTRDVZWDJ5bl9Rd3N3cXV6RGZ1NGFDaFdJcHFnTkpNT1FhSzVyT1Fhdk96T2M1aG1Fa3hyalJsSVR0YlRqVTM3dEJUcU82YWl2U1RMcVBKUFA0TEhvbW1xdDFKRWVjc0RjSjRHcWs2LWttaEVjdVR0SVhGRTVhdWFaQ2xwT0podzlRUHQ2T3pLbjdpZUFDZUFpd242MU80Z2J1US1jQk1DSXQtMllfSGs3TGItd1JuQWh2YTEyTU5kRGwxaE1rNnUtYUZVMmdULUtEUQ?oc=5",
    "published": "2026-06-17T07:00:00Z",
    "outlet": "PR Newswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "8db39e26a28bd725",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "New calf born to endangered southern resident orcas - Times Colonist",
+   "summary": "New calf born to endangered southern resident orcas Times Colonist",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRUJHSkRmZ0VmM1U0RFdnUkNnTHBvcHdBam9KUkxsUldSOURYMHZBekJfVWFSWGRSaC04T1VLNDNfSEVRaWtwVGRSdXVZNUM4eW0yc29xUXlwVWVHeDdtZk9BdkxIZW1SOTFWVG0tRXFUZVZBZGt0YURucUJqSkNFdGd0YU9RZXg2MGVCdFlQc21FS2psQklZUHNGM2tnWWw3SElV?oc=5",
+   "published": "2026-06-17T07:00:00Z",
+   "outlet": "Times Colonist",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -42544,7 +42588,7 @@
    "id": "accada9278ffd173",
    "company": "Remepy",
    "title": "Merck partners Remepy in PDURS-focused alliance - pharmaphorum",
-   "summary": "Merck partners Remepy in PDURS-focused alliance Pharmaphorum",
+   "summary": "Merck partners Remepy in PDURS-focused alliance pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zbWZHQU1OTjBPbW93LWhvSmpmWU96aVBMUjhhZjlZNkJxR0JsM2lPT0lfaUJoQi05a3FuUklMLVRfQ0R2N1c2M0IzbjVGT0VqSlFtb25rTEpKSXRVdVZwVzA1d0M3Z1E0dGJybEFPLVB2N2QwNzdBcEt2SDduWjQ?oc=5",
    "published": "2026-04-28T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -52224,7 +52268,7 @@
    "id": "00d2bad0def6ef03",
    "company": "Dizlin Pharmaceuticals",
    "title": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements - pharmaphorum",
-   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements Pharmaphorum",
+   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjJBT2tLTnFxTEctUE5ZV19KaUhwa29vb3pOcllRbU1RMlYwVWpWYWJIVjB0elRjTUpHcHQzUjhscGxuRzBKRElIN09IRTlBOWlQMjB1STdkZzhQMldoS2ZuVWxHeWZobkpmU3hteXVLVVJEb09oTjNsQUlkRU02N05NaG1kQ2MwRU1uZ2pyNW81TVdObW43UUNPX0NSMHpvODhpSkd6WXlYeHFnUElzeG1JMzVKZGVWVXVv?oc=5",
    "published": "2026-01-02T08:00:00Z",
    "outlet": "pharmaphorum",
