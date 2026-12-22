@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:45:27Z",
+ "updated": "2026-12-22T12:00:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5911,17 +5911,6 @@
    "first_seen": "2026-12-11T12:00:26Z"
   },
   {
-   "id": "fac8c5981273dbbd",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
-   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
-   "published": "2026-12-10T14:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T14:15:31Z"
-  },
-  {
    "id": "380b6a79acbbd891",
    "company": "Otsuka",
    "title": "Otsuka Launches MyKarte mh Patient Support Application to Facilitate Measurement-Based Care in Psychiatry - www.otsuka.co.jp",
@@ -6206,6 +6195,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "fac8c5981273dbbd",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
+   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T14:15:31Z"
   },
   {
    "id": "4303f888bc11c16c",
@@ -25337,17 +25337,6 @@
    "first_seen": null
   },
   {
-   "id": "8411b24cbd62b9d7",
-   "company": "Usona Institute",
-   "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
-   "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
-   "published": "2026-09-24T14:42:15Z",
-   "outlet": "Paste Magazine",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "e51c162b1684797c",
    "company": "Transcend Therapeutics",
    "title": "Blake Mandell - BioSpace",
@@ -25355,6 +25344,17 @@
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVN0ZoZEw4UGdHNThqdmNSMVE0X001QnJuSXNQMGZjNzVDWmdqNHl0aVcweUVvRi1hYTFDX2FOSUFRZTI2VDA3STVaNHZES00?oc=5",
    "published": "2026-09-24T07:56:58Z",
    "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "8411b24cbd62b9d7",
+   "company": "Usona Institute",
+   "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
+   "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "outlet": "Paste Magazine",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -28362,17 +28362,6 @@
    "first_seen": null
   },
   {
-   "id": "e1dcf458c56465a9",
-   "company": "Resilient Pharmaceuticals (ex-Lykos)",
-   "title": "Elon Musk’s Inner Circle Is Pouring Cash Into Making Psychedelics Mainstream - WSJ",
-   "summary": "Elon Musk’s Inner Circle Is Pouring Cash Into Making Psychedelics Mainstream WSJ",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU2lmWXZTQkIxbTdmQXRTTEJXNUcyRVhrcGd3TkxnWXRlbFZ2VXE2b1VNV3RTQVRGS003UkE1WXZVdnJiWVBIdlFIOXBOcUNZaGt3eDU0STFBLWphQkFWWHZrdXB0UnZNemRJZ1FNYTZQRlZNU25uQnJRczhXY0ZMeWM3LUIzeXh1aXNQdHp1Tm0xOHVsTXdEVHZiRG0yM181SkN4MGJNdFhvR3NlVUZoczhRTVg1cG03dlNjTU1iSQ?oc=5",
-   "published": "2026-09-05T16:01:27Z",
-   "outlet": "WSJ",
-   "method": "news search (no newsroom found)",
-   "first_seen": null
-  },
-  {
    "id": "56a50c7412b9f554",
    "company": "Insightec",
    "title": "Job opportunity: Field Service Specialist - North California - Insightec",
@@ -28381,6 +28370,17 @@
    "published": "2026-09-05T14:59:11Z",
    "outlet": "Insightec",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "e1dcf458c56465a9",
+   "company": "Resilient Pharmaceuticals (ex-Lykos)",
+   "title": "Elon Musk’s Inner Circle Is Pouring Cash Into Making Psychedelics Mainstream - WSJ",
+   "summary": "Elon Musk’s Inner Circle Is Pouring Cash Into Making Psychedelics Mainstream WSJ",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU2lmWXZTQkIxbTdmQXRTTEJXNUcyRVhrcGd3TkxnWXRlbFZ2VXE2b1VNV3RTQVRGS003UkE1WXZVdnJiWVBIdlFIOXBOcUNZaGt3eDU0STFBLWphQkFWWHZrdXB0UnZNemRJZ1FNYTZQRlZNU25uQnJRczhXY0ZMeWM3LUIzeXh1aXNQdHp1Tm0xOHVsTXdEVHZiRG0yM181SkN4MGJNdFhvR3NlVUZoczhRTVg1cG03dlNjTU1iSQ?oc=5",
+   "published": "2026-09-05T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (no newsroom found)",
    "first_seen": null
   },
   {
@@ -36725,7 +36725,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -42786,7 +42786,7 @@
    "id": "accada9278ffd173",
    "company": "Remepy",
    "title": "Merck partners Remepy in PDURS-focused alliance - pharmaphorum",
-   "summary": "Merck partners Remepy in PDURS-focused alliance Pharmaphorum",
+   "summary": "Merck partners Remepy in PDURS-focused alliance pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zbWZHQU1OTjBPbW93LWhvSmpmWU96aVBMUjhhZjlZNkJxR0JsM2lPT0lfaUJoQi05a3FuUklMLVRfQ0R2N1c2M0IzbjVGT0VqSlFtb25rTEpKSXRVdVZwVzA1d0M3Z1E0dGJybEFPLVB2N2QwNzdBcEt2SDduWjQ?oc=5",
    "published": "2026-04-28T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -43226,7 +43226,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -44249,7 +44249,7 @@
    "id": "2d3c4690e7b2a433",
    "company": "Denali Therapeutics",
    "title": "Parkinson's charity partners Biognosys on biomarker project - pharmaphorum",
-   "summary": "Parkinson's charity partners Biognosys on biomarker project pharmaphorum",
+   "summary": "Parkinson's charity partners Biognosys on biomarker project Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTnprMUFvN0lXNkNPWWdqMEZGTFBzUkV5RzE0YndjNEtBYVVxSExQbi1MVFNVN1lqQTFyMDdIYUR3T01uamxqVS1IYVZpc1JlQ3Q5enpNT2t0Wnpka2FZMVJiOXhqLURmZWhfZ3JPcXlJdlV4ZHZvMWl6YlpuRGotSXNmMVVmLWgtTzFMSVZB?oc=5",
    "published": "2026-04-15T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -50277,7 +50277,7 @@
    "id": "e13232033cc99bac",
    "company": "Otsuka",
    "title": "Otsuka preps for July decision on centanafadine for ADHD - pharmaphorum",
-   "summary": "Otsuka preps for July decision on centanafadine for ADHD pharmaphorum",
+   "summary": "Otsuka preps for July decision on centanafadine for ADHD Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzBCZThNcmdoVW56cnpaYklNazM0dTFRQnZmazAzblR2UU1qSXIzSTVyaXp4S0FuUDdjUzYwMDdzaFRJNnhrZWFSX1hreGJ5Q19HeTc5UThMeTFwWlJreUdmeTlQZXpjVjRwN3lfZmhrcEptNjVsQlZpeWFqaHUydA?oc=5",
    "published": "2026-01-29T08:00:00Z",
    "outlet": "pharmaphorum",
