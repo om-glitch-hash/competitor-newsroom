@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:15:25Z",
+ "updated": "2026-12-22T03:30:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1753,6 +1753,17 @@
    "first_seen": "2026-12-21T23:30:30Z"
   },
   {
+   "id": "bf4fe57f2f4cac10",
+   "company": "Alkermes",
+   "title": "Alkermes Announces Appointment of Ludwig Hantson, Ph.D. to Board of Directors - Bluefield Daily Telegraph",
+   "summary": "Alkermes Announces Appointment of Ludwig Hantson, Ph.D. to Board of Directors Bluefield Daily Telegraph",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOX2lNUy1sNVpNaEo2cVpXVVZpOGJXTFh5VVp1b3l6SkVwNWh3YUdTdkZIcmV5WEhoODR2RXZ1ajFVbXFGeGdKOXluQ19NNVJPb3RWa3c3Umo1V1lyNTF4cmN6ekJuREVpRlJIZkxlSjRUS3VxYlFhT0JudjhGS0IzVlVVemVRbm5CYXR0YndvNEVWT0ZZMUhpem0xNVhwZXB6N2hNQUM4RGFCXzdPMVczLWx5X0twWmowcHM5RWt4bzBheUs5UzZwN3djU1U4QnExR3ZvMndvUlJvTWZwRC1xWFBYUVVRcUFJOUlfc0JiVQ?oc=5",
+   "published": "2026-12-21T21:00:27Z",
+   "outlet": "Bluefield Daily Telegraph",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-22T03:30:30Z"
+  },
+  {
    "id": "19a96ceb1aabe852",
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "FDA approves Hikma's generic of J&J's nasal spray for depression - Yahoo",
@@ -2138,6 +2149,17 @@
    "first_seen": "2026-12-19T03:43:46Z"
   },
   {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-19T03:01:21Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
+  },
+  {
    "id": "86ea7829ddf25561",
    "company": "BioVie",
    "title": "BioVie reports positive Phase 2 results for bezisterim in early Parkinson’s disease - scanx.trade",
@@ -2301,17 +2323,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T15:45:19Z"
-  },
-  {
-   "id": "9990d8e7f75a350f",
-   "company": "BioVie",
-   "title": "BioVie reports Phase 2 data on Long COVID treatment at ANA meeting - scanx.trade",
-   "summary": "BioVie reports Phase 2 data on Long COVID treatment at ANA meeting scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZkZ5UldJekhNMVBpUldZOHlQcEV4WGF4aXNYRGVWUURDbkNpUm05NzlqYzNveTBHM0swN2hEd3B4UTFGX19GWjNTYXFjMndaOWhfUi1GdXhxa3RkWlR6NlRzU1FwTU5tZEw0RE5WdmoxVDllQkZwTDRMRlNtVDZFZWRKbTliclZKeHdJb0loNTkxdEFWWDVFMEQxazhpSWs0WjhfdVRtNHJvSDRHbWp3SWhOVFBJUkxV?oc=5",
-   "published": "2026-12-18T17:53:45Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-15T04:30:23Z"
   },
   {
    "id": "e6ca306caaca1cbb",
@@ -2653,17 +2664,6 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T07:15:26Z"
-  },
-  {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-17T22:32:55Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "41d10665658cd5a2",
@@ -4633,6 +4633,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T00:14:37Z"
+  },
+  {
+   "id": "9990d8e7f75a350f",
+   "company": "BioVie",
+   "title": "BioVie reports Phase 2 data on Long COVID treatment at ANA meeting - scanx.trade",
+   "summary": "BioVie reports Phase 2 data on Long COVID treatment at ANA meeting scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZkZ5UldJekhNMVBpUldZOHlQcEV4WGF4aXNYRGVWUURDbkNpUm05NzlqYzNveTBHM0swN2hEd3B4UTFGX19GWjNTYXFjMndaOWhfUi1GdXhxa3RkWlR6NlRzU1FwTU5tZEw0RE5WdmoxVDllQkZwTDRMRlNtVDZFZWRKbTliclZKeHdJb0loNTkxdEFWWDVFMEQxazhpSWs0WjhfdVRtNHJvSDRHbWp3SWhOVFBJUkxV?oc=5",
+   "published": "2026-12-14T20:03:03Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T04:30:23Z"
   },
   {
    "id": "5ac307628c491659",
@@ -10058,6 +10069,17 @@
    "first_seen": null
   },
   {
+   "id": "fdfefb3cd63b8b37",
+   "company": "BioVie",
+   "title": "Join BioVie's Live Investor Webinar: Advancing a First-in-Class Therapeutic Across Parkinson's Disease, Long COVID, and Alzheimer's Disease - Worcester Telegram",
+   "summary": "Join BioVie's Live Investor Webinar: Advancing a First-in-Class Therapeutic Across Parkinson's Disease, Long COVID, and Alzheimer's Disease Worcester Telegram",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOWHFKVjVnZTFJT3N3QTlVRlFJb2ZuUW5GbUc4b1ZxeHdSSWE5bUFmWk1BWDdHMEtncDhxc0U3Yk4zbkNJdHFDWDhwSHF3My15SVFNTnRzV1g2TGYxRE9LMWpOcWFONXJLZkNwLXVhNzRVMXhmSXJ4NnpqRUZ1X2IxWWdEdlB3c2dWbVJJdWp0YW4wSnowMmNVRFlhSGJFbWpCeFNaWmR0OXZXS0l2ODJ2b0VxYU5QbFNzZk1RcEpKb3RMNmpvc0ZpUmZ0c3VUVzduZTBIQm5kaVBYbUhobVk3czJfQ3NlRlNNTXUyM2h3MmhucHVNVDRwX0hqV0xpbk0zYnFSR01PYUJhbFRUeUphUVphU3I?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "Worcester Telegram",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "10ca61f211fd2fd4",
    "company": "Novartis",
    "title": "Medical Science Liaison - Neuroscience - Novartis",
@@ -13395,7 +13417,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -36571,7 +36593,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -42632,7 +42654,7 @@
    "id": "accada9278ffd173",
    "company": "Remepy",
    "title": "Merck partners Remepy in PDURS-focused alliance - pharmaphorum",
-   "summary": "Merck partners Remepy in PDURS-focused alliance pharmaphorum",
+   "summary": "Merck partners Remepy in PDURS-focused alliance Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zbWZHQU1OTjBPbW93LWhvSmpmWU96aVBMUjhhZjlZNkJxR0JsM2lPT0lfaUJoQi05a3FuUklMLVRfQ0R2N1c2M0IzbjVGT0VqSlFtb25rTEpKSXRVdVZwVzA1d0M3Z1E0dGJybEFPLVB2N2QwNzdBcEt2SDduWjQ?oc=5",
    "published": "2026-04-28T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -50079,7 +50101,7 @@
    "id": "e13232033cc99bac",
    "company": "Otsuka",
    "title": "Otsuka preps for July decision on centanafadine for ADHD - pharmaphorum",
-   "summary": "Otsuka preps for July decision on centanafadine for ADHD Pharmaphorum",
+   "summary": "Otsuka preps for July decision on centanafadine for ADHD pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzBCZThNcmdoVW56cnpaYklNazM0dTFRQnZmazAzblR2UU1qSXIzSTVyaXp4S0FuUDdjUzYwMDdzaFRJNnhrZWFSX1hreGJ5Q19HeTc5UThMeTFwWlJreUdmeTlQZXpjVjRwN3lfZmhrcEptNjVsQlZpeWFqaHUydA?oc=5",
    "published": "2026-01-29T08:00:00Z",
    "outlet": "pharmaphorum",
@@ -52312,7 +52334,7 @@
    "id": "00d2bad0def6ef03",
    "company": "Dizlin Pharmaceuticals",
    "title": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements - pharmaphorum",
-   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements Pharmaphorum",
+   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjJBT2tLTnFxTEctUE5ZV19KaUhwa29vb3pOcllRbU1RMlYwVWpWYWJIVjB0elRjTUpHcHQzUjhscGxuRzBKRElIN09IRTlBOWlQMjB1STdkZzhQMldoS2ZuVWxHeWZobkpmU3hteXVLVVJEb09oTjNsQUlkRU02N05NaG1kQ2MwRU1uZ2pyNW81TVdObW43UUNPX0NSMHpvODhpSkd6WXlYeHFnUElzeG1JMzVKZGVWVXVv?oc=5",
    "published": "2026-01-02T08:00:00Z",
    "outlet": "pharmaphorum",
