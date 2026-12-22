@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:00:30Z",
+ "updated": "2026-12-22T22:15:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5757,17 +5757,6 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
-   "id": "be290174c1425040",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals rejects Bausch Health's US$7‑a‑share proposal and adopts rights plan - Mugglehead Investment Magazine",
-   "summary": "Vanda Pharmaceuticals rejects Bausch Health's US$7‑a‑share proposal and adopts rights plan Mugglehead Investment Magazine",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkxjRE1USWV4eXJEc0dPY3NYQTR4NUdaZzJXb1pZdEtFNTZOVnd1eHFUSVA3azMybGl3dmlfczlIUzFsRGxqbXZWLWQ5cG14dXk0bDVRX0x2ZXVlWDRJTTVacWl1eHEyOWdQVUNQZXRDazA0LUh1bWJvR01VcVBjbEJKam9XR0FJdnNMcHBwZWtIdw?oc=5",
-   "published": "2026-12-10T17:04:45Z",
-   "outlet": "Mugglehead Investment Magazine",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-11T11:30:23Z"
-  },
-  {
    "id": "4c5bb7e5514fe8b1",
    "company": "Vanda Pharmaceuticals",
    "title": "VNDA: Vanda Pharmaceuticals Inc. filed SEC Form 8-K: Entry into a... - Quantisnow",
@@ -6065,6 +6054,17 @@
    "first_seen": "2026-12-11T12:00:26Z"
   },
   {
+   "id": "fac8c5981273dbbd",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
+   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
+   "published": "2026-12-10T14:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T14:15:31Z"
+  },
+  {
    "id": "380b6a79acbbd891",
    "company": "Otsuka",
    "title": "Otsuka Launches MyKarte mh Patient Support Application to Facilitate Measurement-Based Care in Psychiatry - www.otsuka.co.jp",
@@ -6351,15 +6351,15 @@
    "first_seen": "2026-12-10T12:15:21Z"
   },
   {
-   "id": "fac8c5981273dbbd",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
-   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
+   "id": "be290174c1425040",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals rejects Bausch Health's US$7‑a‑share proposal and adopts rights plan - Mugglehead Investment Magazine",
+   "summary": "Vanda Pharmaceuticals rejects Bausch Health's US$7‑a‑share proposal and adopts rights plan Mugglehead Investment Magazine",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkxjRE1USWV4eXJEc0dPY3NYQTR4NUdaZzJXb1pZdEtFNTZOVnd1eHFUSVA3azMybGl3dmlfczlIUzFsRGxqbXZWLWQ5cG14dXk0bDVRX0x2ZXVlWDRJTTVacWl1eHEyOWdQVUNQZXRDazA0LUh1bWJvR01VcVBjbEJKam9XR0FJdnNMcHBwZWtIdw?oc=5",
    "published": "2026-12-10T08:00:00Z",
-   "outlet": "GlobeNewswire",
+   "outlet": "Mugglehead Investment Magazine",
    "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T14:15:31Z"
+   "first_seen": "2026-12-11T11:30:23Z"
   },
   {
    "id": "4303f888bc11c16c",
@@ -11367,6 +11367,17 @@
    "first_seen": "2026-11-27T19:44:14Z"
   },
   {
+   "id": "2fd0a182508127f7",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Secures European Patent for Evenamide Through 2044 - Voice of Healthcare",
+   "summary": "Newron Secures European Patent for Evenamide Through 2044 Voice of Healthcare",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb085RzFCTVdOY1FwSjl4VUZnYXp0NFFZMWtUeUhqd3R5dU0ycjY2WFZIYVpoLUNveWFycVJOcUt0SEhvWDdtX2lnMVZ1Um5sOVZFWlFBZGNSUTJjSUxESklrYnpBaHpTZ3lkeElSbGYxSnJ0ejdoS0ZLbjNXaHdJV0RialktYmdLYVFr?oc=5",
+   "published": "2026-11-25T13:30:00Z",
+   "outlet": "Voice of Healthcare",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T14:18:57Z"
+  },
+  {
    "id": "b8ffd1837bafd8c0",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics to Participate in the 9th Annual Evercore Healthcare Conference - Business Wire",
@@ -11464,17 +11475,6 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
-  },
-  {
-   "id": "2fd0a182508127f7",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Secures European Patent for Evenamide Through 2044 - Voice of Healthcare",
-   "summary": "Newron Secures European Patent for Evenamide Through 2044 Voice of Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb085RzFCTVdOY1FwSjl4VUZnYXp0NFFZMWtUeUhqd3R5dU0ycjY2WFZIYVpoLUNveWFycVJOcUt0SEhvWDdtX2lnMVZ1Um5sOVZFWlFBZGNSUTJjSUxESklrYnpBaHpTZ3lkeElSbGYxSnJ0ejdoS0ZLbjNXaHdJV0RialktYmdLYVFr?oc=5",
-   "published": "2026-11-25T08:00:00Z",
-   "outlet": "Voice of Healthcare",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T14:18:57Z"
   },
   {
    "id": "dfc39c80a27582f4",
@@ -13681,7 +13681,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -14304,6 +14304,17 @@
    "first_seen": null
   },
   {
+   "id": "e09a7a5f515b6a89",
+   "company": "Teva",
+   "title": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder - Dealroom",
+   "summary": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSktaZjIyWVFOQ1NVQV9GeTc0UUJnX19QRTFxNmR5S05ka08yR2g0eGo0QkVaYy1ERG9iRFlvckk4SVY5YlJGVGJ1cTRwdmtGZFd1b25iYTh6ZloxbkNxNHhIYVJOZEFkT2ZpQl9rWEdlOFhUYWFSQWRqQ3hRSDRLZE5OV2hlWjNyaWcwLXp0UTMxWmdVUTl1N3JQYmNaeEpMNXNRR1RIeWRVZVk4SW1DVWFLMzA2THkwNVROZEp0dUdXR1JiLUtka0R2NW5qZw?oc=5",
+   "published": "2026-11-16T16:11:30Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "ef3a0a9f52dfef91",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma says psychedelic drug improved depression symptoms in late-stage trial - Mezha.net",
@@ -14521,17 +14532,6 @@
    "published": "2026-11-16T10:13:28Z",
    "outlet": "Insightec",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "e09a7a5f515b6a89",
-   "company": "Teva",
-   "title": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder - Dealroom",
-   "summary": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSktaZjIyWVFOQ1NVQV9GeTc0UUJnX19QRTFxNmR5S05ka08yR2g0eGo0QkVaYy1ERG9iRFlvckk4SVY5YlJGVGJ1cTRwdmtGZFd1b25iYTh6ZloxbkNxNHhIYVJOZEFkT2ZpQl9rWEdlOFhUYWFSQWRqQ3hRSDRLZE5OV2hlWjNyaWcwLXp0UTMxWmdVUTl1N3JQYmNaeEpMNXNRR1RIeWRVZVk4SW1DVWFLMzA2THkwNVROZEp0dUdXR1JiLUtka0R2NW5qZw?oc=5",
-   "published": "2026-11-16T08:00:00Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -50530,7 +50530,7 @@
    "id": "e13232033cc99bac",
    "company": "Otsuka",
    "title": "Otsuka preps for July decision on centanafadine for ADHD - pharmaphorum",
-   "summary": "Otsuka preps for July decision on centanafadine for ADHD Pharmaphorum",
+   "summary": "Otsuka preps for July decision on centanafadine for ADHD pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzBCZThNcmdoVW56cnpaYklNazM0dTFRQnZmazAzblR2UU1qSXIzSTVyaXp4S0FuUDdjUzYwMDdzaFRJNnhrZWFSX1hreGJ5Q19HeTc5UThMeTFwWlJreUdmeTlQZXpjVjRwN3lfZmhrcEptNjVsQlZpeWFqaHUydA?oc=5",
    "published": "2026-01-29T08:00:00Z",
    "outlet": "pharmaphorum",
