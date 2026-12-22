@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:30:28Z",
+ "updated": "2026-12-22T17:45:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5361,17 +5361,6 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
-   "id": "8b8a2023bfba5756",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic - BioWorld News",
-   "summary": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic BioWorld News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaXJvSVI4MFFIenlMNDJfajVRYVpJSHUyRU9XM2RqVXNXYkc2ME8taDhmSnBLeUhEcDdDMjIyNlphNEtiMWNHTE1wZmZkVXVVdS1zdWVKaUVqUGtGNkJIdmtKTTRVQWg5YkdiNWNfYlYtRUwxUzFZbXVEOUc1OWIzdkRGLVpVWFFZaGo4MXF1cjJUVnVUbmxyMHZR?oc=5",
-   "published": "2026-12-11T13:00:00Z",
-   "outlet": "BioWorld News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "0d1a93e142da788a",
    "company": "Eli Lilly",
    "title": "Leal Therapeutics CEO Asa Abeliovich bets brain metabolism can crack schizophrenia and ALS with $30 million from Eli Lilly - BigGo Finance",
@@ -5403,6 +5392,17 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
+   "id": "8b8a2023bfba5756",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic - BioWorld News",
+   "summary": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic BioWorld News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaXJvSVI4MFFIenlMNDJfajVRYVpJSHUyRU9XM2RqVXNXYkc2ME8taDhmSnBLeUhEcDdDMjIyNlphNEtiMWNHTE1wZmZkVXVVdS1zdWVKaUVqUGtGNkJIdmtKTTRVQWg5YkdiNWNfYlYtRUwxUzFZbXVEOUc1OWIzdkRGLVpVWFFZaGo4MXF1cjJUVnVUbmxyMHZR?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "BioWorld News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "ef52ebd80a0d02d6",
@@ -6054,6 +6054,17 @@
    "first_seen": "2026-12-11T12:00:26Z"
   },
   {
+   "id": "fac8c5981273dbbd",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
+   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
+   "published": "2026-12-10T14:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T14:15:31Z"
+  },
+  {
    "id": "380b6a79acbbd891",
    "company": "Otsuka",
    "title": "Otsuka Launches MyKarte mh Patient Support Application to Facilitate Measurement-Based Care in Psychiatry - www.otsuka.co.jp",
@@ -6338,17 +6349,6 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
-  },
-  {
-   "id": "fac8c5981273dbbd",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
-   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
-   "published": "2026-12-10T08:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T14:15:31Z"
   },
   {
    "id": "4303f888bc11c16c",
@@ -10307,6 +10307,17 @@
    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOWHFKVjVnZTFJT3N3QTlVRlFJb2ZuUW5GbUc4b1ZxeHdSSWE5bUFmWk1BWDdHMEtncDhxc0U3Yk4zbkNJdHFDWDhwSHF3My15SVFNTnRzV1g2TGYxRE9LMWpOcWFONXJLZkNwLXVhNzRVMXhmSXJ4NnpqRUZ1X2IxWWdEdlB3c2dWbVJJdWp0YW4wSnowMmNVRFlhSGJFbWpCeFNaWmR0OXZXS0l2ODJ2b0VxYU5QbFNzZk1RcEpKb3RMNmpvc0ZpUmZ0c3VUVzduZTBIQm5kaVBYbUhobVk3czJfQ3NlRlNNTXUyM2h3MmhucHVNVDRwX0hqV0xpbk0zYnFSR01PYUJhbFRUeUphUVphU3I?oc=5",
    "published": "2026-12-01T08:00:00Z",
    "outlet": "Worcester Telegram",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "c15b5a60253ee1f0",
+   "company": "BioVie",
+   "title": "Join BioVie's Live Investor Webinar: Advancing a First-in-Class Therapeutic Across Parkinson's Disease, Long COVID, and Alzheimer's Disease - Burlington County Times",
+   "summary": "Join BioVie's Live Investor Webinar: Advancing a First-in-Class Therapeutic Across Parkinson's Disease, Long COVID, and Alzheimer's Disease Burlington County Times",
+   "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOOFA4b3FPV1FPUHFjWEFkZkNRRlEzRmJKLUVCYUM5VzN4ZXR6dzRqbGNVczAzMzhmaTY5VjFqbUprN0RUZF9oM1g3cExYUDVGZU84SFUtYXNJTjNVMjFOb0x4RFJpMWVueVA4cXVGNWNRaF9qaFV6TVhDVFhZc1Q2Q1dON044QUtOSGZOTExDODU2dXdqXy10S0lmeG9HNUdhcjNaMVFDOG9MekgzUklUM0MxM21RWnlIZ0E5RUJmM0hzdGh6VVBsYTNxeWJDcGFrcDVrbVppX3RiSWJFQW1qYmktOW9GeUZhUDFzUWhhVE15UURaUlVSWDNUTXU0cmV5M3k1eWVZa2l5U1FSZjdvbTR3OG9XYmxCbGx2QUJKaTVYWVJHQmc?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "Burlington County Times",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -44425,7 +44436,7 @@
    "id": "2d3c4690e7b2a433",
    "company": "Denali Therapeutics",
    "title": "Parkinson's charity partners Biognosys on biomarker project - pharmaphorum",
-   "summary": "Parkinson's charity partners Biognosys on biomarker project Pharmaphorum",
+   "summary": "Parkinson's charity partners Biognosys on biomarker project pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTnprMUFvN0lXNkNPWWdqMEZGTFBzUkV5RzE0YndjNEtBYVVxSExQbi1MVFNVN1lqQTFyMDdIYUR3T01uamxqVS1IYVZpc1JlQ3Q5enpNT2t0Wnpka2FZMVJiOXhqLURmZWhfZ3JPcXlJdlV4ZHZvMWl6YlpuRGotSXNmMVVmLWgtTzFMSVZB?oc=5",
    "published": "2026-04-15T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -50453,7 +50464,7 @@
    "id": "e13232033cc99bac",
    "company": "Otsuka",
    "title": "Otsuka preps for July decision on centanafadine for ADHD - pharmaphorum",
-   "summary": "Otsuka preps for July decision on centanafadine for ADHD Pharmaphorum",
+   "summary": "Otsuka preps for July decision on centanafadine for ADHD pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNXzBCZThNcmdoVW56cnpaYklNazM0dTFRQnZmazAzblR2UU1qSXIzSTVyaXp4S0FuUDdjUzYwMDdzaFRJNnhrZWFSX1hreGJ5Q19HeTc5UThMeTFwWlJreUdmeTlQZXpjVjRwN3lfZmhrcEptNjVsQlZpeWFqaHUydA?oc=5",
    "published": "2026-01-29T08:00:00Z",
    "outlet": "pharmaphorum",
