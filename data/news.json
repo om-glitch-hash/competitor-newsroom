@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:15:23Z",
+ "updated": "2026-12-22T04:30:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2149,6 +2149,17 @@
    "first_seen": "2026-12-19T03:43:46Z"
   },
   {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-19T03:01:21Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
+  },
+  {
    "id": "86ea7829ddf25561",
    "company": "BioVie",
    "title": "BioVie reports positive Phase 2 results for bezisterim in early Parkinson’s disease - scanx.trade",
@@ -2653,17 +2664,6 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T07:15:26Z"
-  },
-  {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-17T22:32:55Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "41d10665658cd5a2",
@@ -6373,6 +6373,17 @@
    "first_seen": null
   },
   {
+   "id": "a3e872bd7643accf",
+   "company": "Neumora Therapeutics",
+   "title": "Massachusetts biotech company cuts two-thirds of its staff - NBC Boston",
+   "summary": "Massachusetts biotech company cuts two-thirds of its staff NBC Boston",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZUlwTUtxVXUwUjVOUElfaGxoSE9QNUtiOEpCWmgwMlN5czFIYTZRbEVWZGtBMUlVRHJvdkR3dHFlT3dqemMxY3VCanQ5WTU3bEt2U3hueVp0ZHZBT3llT2pueWNtdklPS05SUHN5T25yaFJKOW9jbGdWYkd4aUp6UTBHUW1KUkJMSF8xSEhHUkItUm9aWEI5azc2U0FxNWJBVjdSOWxqVHJjUkZNZ001Y0tHbWdDR1Bq0gHAAUFVX3lxTE9hWGVlMlV6a0pZeFp1TmNVdlY4WWpGbXkwWUM3RUJLbHgwZjB1Rnp1bFB4WnhZeDkyRUhBYi1FZHNJMmpLVndaUHRneXUyMGdjM1BGeUlQUGNnQXJ5MDFOeWxGb0NKOEVpdmRWMGN3S3dEeFlZajN6ZS1uejVHbzFsa3ViRllvWkZUbDNUejNabnB1dGl5Mlp3cFJkMnJDTjh2NXE1Vk5HQkNLc3RGZUV6aW5IRVczdndBVktTYlFvTg?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "NBC Boston",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "16634fa4248cb830",
    "company": "Otsuka",
    "title": "Otsuka Launches MyKarte mh Patient Support Application to Facilitate Measurement-Based Care in Psychiatry",
@@ -7374,17 +7385,6 @@
    "first_seen": null
   },
   {
-   "id": "a7e84cbaf1b84d44",
-   "company": "Eli Lilly",
-   "title": "Eli Lilly to advance monthly obesity drug to late-stage trials - STAT",
-   "summary": "Eli Lilly to advance monthly obesity drug to late-stage trials STAT",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQzZjcUVVaVJpR2NqTklWbkxYeDFyWEJXZUJBWHVCNzJMQ3N5MWZneVZfcUIycFc5cHdtSFREVnh4ODJUOG9ILVFWU0hLRWVKb0dBT2o3VlZLUEh5Y3p1YzdUSUc1UkZFTXhoNTd2QW44VmlEVFNvTVRibzNYRFlOLUhfYzRCU2tUWFZjTkdjMlphcnI2bzVkWmhnTFRZckhqYmpkVFdmWGtYdWc?oc=5",
-   "published": "2026-12-07T19:48:59Z",
-   "outlet": "STAT",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
    "id": "0ac6f14e61d3a5a4",
    "company": "Eli Lilly",
    "title": "Pharmaceutical company Eli Lilly presents data on monthly obesity drug — CNBC - UA.NEWS",
@@ -7504,6 +7504,17 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-07T14:46:37Z"
+  },
+  {
+   "id": "a7e84cbaf1b84d44",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly to advance monthly obesity drug to late-stage trials - STAT",
+   "summary": "Eli Lilly to advance monthly obesity drug to late-stage trials STAT",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQzZjcUVVaVJpR2NqTklWbkxYeDFyWEJXZUJBWHVCNzJMQ3N5MWZneVZfcUIycFc5cHdtSFREVnh4ODJUOG9ILVFWU0hLRWVKb0dBT2o3VlZLUEh5Y3p1YzdUSUc1UkZFTXhoNTd2QW44VmlEVFNvTVRibzNYRFlOLUhfYzRCU2tUWFZjTkdjMlphcnI2bzVkWmhnTFRZckhqYmpkVFdmWGtYdWc?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "outlet": "STAT",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "1d1b9acb06e5cf33",
@@ -36040,6 +36051,17 @@
    "first_seen": null
   },
   {
+   "id": "b1fecf01610f7f14",
+   "company": "Otsuka",
+   "title": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial - BioWorld News",
+   "summary": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial BioWorld News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUW5DWVJDRThMUGRnWkQydjN6R0pNR1k5dnlZWEJGOXpDUE4yOU50YkpsZTU4U0ZmTTVyNTh6ZXFCU0JTZW1VOGMxRlBqMDJ3dTE4bUlWSHptejdEdzVIN2JTWjhCQ3Zrdk9xUDhWUUcyWnpQTzNGaTBMUkNjVzhUd2w2TUhLR0wtRmtoSUtzbk9ZMVpkaW9jdnNzWGw4bjR1Tmc?oc=5",
+   "published": "2026-06-30T07:00:00Z",
+   "outlet": "BioWorld News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "995263ea25dbcf15",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics Receives FDA Clearance of IND to Advance GT-02287 into Phase 2 Clinical Development for Parkinson’s Disease - Gain Therapeutics",
@@ -36356,17 +36378,6 @@
    "published": "2026-06-26T15:22:25Z",
    "outlet": "Protagenic Therapeutics",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "b1fecf01610f7f14",
-   "company": "Otsuka",
-   "title": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial - BioWorld News",
-   "summary": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial BioWorld News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeWtaS25FR2x3Um1XR1N4Y2lSS1dNN1NCTWtTTzdNRkNvc2ZBdGZmRE95MF9QWW5yNG1FMUFaR1FhRmtab2hPOGxuLXBBVXYwLWhlS2xyU1JtTUVuYzVHMUdpV1VYUjUySjVLTE4wRDJzVUpHOFpfQlZaVXhrbEs5V25BTHhRQlFsenR0MEJaSGFHT2VKR0VvMlNWdmJCTTJZbEE?oc=5",
-   "published": "2026-06-26T07:00:00Z",
-   "outlet": "BioWorld News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -52389,7 +52400,7 @@
    "id": "00d2bad0def6ef03",
    "company": "Dizlin Pharmaceuticals",
    "title": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements - pharmaphorum",
-   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements pharmaphorum",
+   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjJBT2tLTnFxTEctUE5ZV19KaUhwa29vb3pOcllRbU1RMlYwVWpWYWJIVjB0elRjTUpHcHQzUjhscGxuRzBKRElIN09IRTlBOWlQMjB1STdkZzhQMldoS2ZuVWxHeWZobkpmU3hteXVLVVJEb09oTjNsQUlkRU02N05NaG1kQ2MwRU1uZ2pyNW81TVdObW43UUNPX0NSMHpvODhpSkd6WXlYeHFnUElzeG1JMzVKZGVWVXVv?oc=5",
    "published": "2026-01-02T08:00:00Z",
    "outlet": "pharmaphorum",
