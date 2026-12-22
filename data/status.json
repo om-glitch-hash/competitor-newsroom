@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:45:23Z",
+ "updated": "2026-12-22T03:00:32Z",
  "sources": [
   {
    "company": "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)",
@@ -10,7 +10,7 @@
    "items": 2,
    "latest": "2026-11-19T12:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "NeuroDerm",
@@ -21,7 +21,7 @@
    "items": 3,
    "latest": "2026-11-20T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Supernus",
@@ -32,7 +32,7 @@
    "items": 28,
    "latest": "2026-12-16T19:03:27Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Dizlin Pharmaceuticals",
@@ -43,7 +43,7 @@
    "items": 2,
    "latest": "2026-09-28T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Amneal",
@@ -54,7 +54,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Zambon",
@@ -65,18 +65,19 @@
    "items": 16,
    "latest": "2026-12-12T00:28:03Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Serina Therapeutics",
    "site": "https://serinatherapeutics.com/",
    "feed": "https://news.google.com/rss/search?q=%22Serina+Therapeutics%22+OR+%22SER-252%22+OR+%22SER-290%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
-   "ok": true,
-   "items": 21,
-   "latest": "2026-12-19T11:17:29Z",
+   "ok": false,
+   "items": 0,
+   "latest": null,
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z",
+   "error": "feed unreachable or empty"
   },
   {
    "company": "Stada",
@@ -87,7 +88,7 @@
    "items": 4,
    "latest": "2026-04-10T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Medtronic",
@@ -98,7 +99,7 @@
    "items": 14,
    "latest": "2026-12-09T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Boston Scientific",
@@ -109,7 +110,7 @@
    "items": 25,
    "latest": "2026-12-17T01:28:59Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Abbott",
@@ -120,7 +121,7 @@
    "items": 10,
    "latest": "2026-11-26T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Newronika",
@@ -131,7 +132,7 @@
    "items": 5,
    "latest": "2026-10-07T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Insightec",
@@ -139,10 +140,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Insightec%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 11,
+   "items": 12,
    "latest": "2026-12-03T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "NeuroOne Medical Technologies",
@@ -153,7 +154,7 @@
    "items": 13,
    "latest": "2026-12-21T09:46:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Sumitomo Pharma",
@@ -164,7 +165,7 @@
    "items": 2,
    "latest": "2026-07-15T05:30:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "BlueRock Therapeutics",
@@ -175,7 +176,7 @@
    "items": 2,
    "latest": "2026-09-30T10:00:01Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Britannia Pharmaceuticals (Stada)",
@@ -183,10 +184,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Britannia+Pharmaceuticals%22+OR+%22APO-go%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 1,
-   "latest": "2026-04-22T07:00:00Z",
+   "items": 2,
+   "latest": "2026-12-08T11:43:05Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "UCB",
@@ -197,7 +198,7 @@
    "items": 5,
    "latest": "2026-04-17T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Merz Therapeutics (Inbrija, ex-Acorda)",
@@ -208,7 +209,7 @@
    "items": 3,
    "latest": "2026-11-20T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "IRLAB Therapeutics",
@@ -219,7 +220,7 @@
    "items": 14,
    "latest": "2026-12-08T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
@@ -230,7 +231,7 @@
    "items": 47,
    "latest": "2026-12-21T20:12:47Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Cerevance",
@@ -241,7 +242,7 @@
    "items": 18,
    "latest": "2026-11-01T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Kyowa Kirin",
@@ -252,7 +253,7 @@
    "items": 4,
    "latest": "2026-10-06T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Pharma Two B",
@@ -263,7 +264,7 @@
    "items": 1,
    "latest": "2026-01-26T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Annovis Bio",
@@ -271,10 +272,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Annovis+Bio%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 26,
+   "items": 25,
    "latest": "2026-12-18T21:06:49Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Biogen",
@@ -285,7 +286,7 @@
    "items": 18,
    "latest": "2026-11-23T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Denali Therapeutics",
@@ -296,7 +297,7 @@
    "items": 21,
    "latest": "2026-11-16T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Lundbeck",
@@ -304,10 +305,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Lundbeck%22+%28%22Lu+AF28996%22+OR+%22Parkinson%22+OR+%22Rexulti%22+OR+%22brexpiprazole%22+OR+%22schizophrenia%22+OR+%22depression%22+OR+%22PTSD%22+OR+%22anxiety%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 27,
+   "items": 26,
    "latest": "2026-12-02T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Gain Therapeutics",
@@ -315,10 +316,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Gain+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 16,
-   "latest": "2026-12-18T07:39:35Z",
+   "items": 15,
+   "latest": "2026-12-20T07:11:46Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "AC Immune",
@@ -329,7 +330,7 @@
    "items": 23,
    "latest": "2026-12-21T14:08:06Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "BioVie",
@@ -340,7 +341,7 @@
    "items": 36,
    "latest": "2026-12-19T01:51:45Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Vertero",
@@ -351,7 +352,7 @@
    "items": 2,
    "latest": "2026-10-30T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Neuron23",
@@ -359,10 +360,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Neuron23%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 8,
+   "items": 7,
    "latest": "2026-12-11T02:05:13Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Arvinas",
@@ -373,7 +374,7 @@
    "items": 14,
    "latest": "2026-12-03T12:10:47Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Brenig Therapeutics",
@@ -384,7 +385,7 @@
    "items": 5,
    "latest": "2026-11-01T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Abli Therapeutics",
@@ -395,7 +396,7 @@
    "items": 10,
    "latest": "2026-12-10T05:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "NRG Therapeutics",
@@ -406,7 +407,7 @@
    "items": 10,
    "latest": "2026-12-11T23:59:13Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
@@ -417,7 +418,7 @@
    "items": 26,
    "latest": "2026-12-19T07:36:20Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Remepy",
@@ -428,7 +429,7 @@
    "items": 26,
    "latest": "2026-12-02T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "IO Therapeutics",
@@ -439,7 +440,7 @@
    "items": 1,
    "latest": "2026-03-17T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Alterity Therapeutics",
@@ -447,10 +448,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Alterity+Therapeutics%22+OR+%22ATH434%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 22,
+   "items": 23,
    "latest": "2026-12-21T11:04:46Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Roche",
@@ -461,7 +462,7 @@
    "items": 10,
    "latest": "2026-11-23T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "S.Biomedics",
@@ -469,10 +470,10 @@
    "feed": "https://news.google.com/rss/search?q=S.Biomedics+Parkinson&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 3,
-   "latest": "2026-07-27T07:00:00Z",
+   "items": 2,
+   "latest": "2026-04-26T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Aspen Neuroscience",
@@ -483,7 +484,7 @@
    "items": 10,
    "latest": "2026-09-23T20:46:30Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Unixell",
@@ -494,7 +495,7 @@
    "items": 4,
    "latest": "2026-07-03T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "XellSmart",
@@ -502,10 +503,10 @@
    "feed": "https://news.google.com/rss/search?q=XellSmart+Parkinson&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 27,
+   "items": 26,
    "latest": "2026-12-16T21:22:58Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "iRegene Therapeutics",
@@ -516,7 +517,7 @@
    "items": 8,
    "latest": "2026-10-12T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "International Stem Cell Corp (ISCO)",
@@ -527,7 +528,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Kenai Therapeutics",
@@ -538,7 +539,7 @@
    "items": 6,
    "latest": "2026-11-18T13:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "iCamuno",
@@ -549,7 +550,7 @@
    "items": 2,
    "latest": "2026-07-02T07:00:00Z",
    "verify": true,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Shanghai Xinzhi",
@@ -560,7 +561,7 @@
    "items": 0,
    "latest": null,
    "verify": true,
-   "checked": "2026-12-22T02:45:23Z",
+   "checked": "2026-12-22T03:00:32Z",
    "error": "feed unreachable or empty"
   },
   {
@@ -572,7 +573,7 @@
    "items": 11,
    "latest": "2026-06-06T20:20:21Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "AskBio (Bayer)",
@@ -583,7 +584,7 @@
    "items": 6,
    "latest": "2026-10-22T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Prevail Therapeutics (Lilly)",
@@ -594,7 +595,7 @@
    "items": 14,
    "latest": "2026-12-06T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Regeneron",
@@ -605,7 +606,7 @@
    "items": 5,
    "latest": "2026-12-10T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Herantis Pharma",
@@ -616,7 +617,7 @@
    "items": 6,
    "latest": "2026-11-25T19:28:10Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Definium Therapeutics (formerly MindMed)",
@@ -627,7 +628,7 @@
    "items": 10,
    "latest": "2026-12-15T12:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Otsuka",
@@ -635,10 +636,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Otsuka%22+%28%22ulotaront%22+OR+%22Rexulti%22+OR+%22brexpiprazole%22+OR+%22centanafadine%22+OR+%22anxiety%22+OR+%22PTSD%22+OR+%22schizophrenia%22+OR+%22depression%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 53,
+   "items": 54,
    "latest": "2026-12-12T17:02:53Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Helus Pharma (ex-Cybin)",
@@ -649,7 +650,7 @@
    "items": 28,
    "latest": "2026-12-21T13:45:01Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Reunion Neuroscience",
@@ -660,7 +661,7 @@
    "items": 6,
    "latest": "2026-06-18T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Luye Pharma",
@@ -671,7 +672,7 @@
    "items": 5,
    "latest": "2026-12-16T20:10:54Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Aprix",
@@ -682,7 +683,7 @@
    "items": 0,
    "latest": null,
    "verify": true,
-   "checked": "2026-12-22T02:45:23Z",
+   "checked": "2026-12-22T03:00:32Z",
    "error": "feed unreachable or empty"
   },
   {
@@ -694,7 +695,7 @@
    "items": 1,
    "latest": "2026-07-31T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "GABA Therapeutics",
@@ -705,7 +706,7 @@
    "items": 0,
    "latest": null,
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "AtaiBeckley (Atai Beckley)",
@@ -713,10 +714,10 @@
    "feed": "https://news.google.com/rss/search?q=%22AtaiBeckley%22+OR+%22Atai+Beckley%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 34,
+   "items": 35,
    "latest": "2026-12-18T05:49:33Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Incannex Healthcare",
@@ -727,7 +728,7 @@
    "items": 16,
    "latest": "2026-12-18T03:58:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Protagenic Therapeutics",
@@ -738,7 +739,7 @@
    "items": 5,
    "latest": "2026-11-12T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Lobe Sciences (acquired Cynaptec, 2025)",
@@ -749,7 +750,7 @@
    "items": 13,
    "latest": "2026-11-21T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Sensorium Therapeutics",
@@ -760,7 +761,7 @@
    "items": 6,
    "latest": "2026-10-08T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Arcadia Medicine",
@@ -771,7 +772,7 @@
    "items": 1,
    "latest": "2026-03-06T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Usona Institute",
@@ -779,10 +780,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Usona+Institute%22+OR+%22Usona%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 57,
-   "latest": "2026-12-04T08:00:00Z",
+   "items": 58,
+   "latest": "2026-12-07T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Transcend Therapeutics",
@@ -790,10 +791,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Transcend+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 31,
+   "items": 30,
    "latest": "2026-09-24T07:56:58Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Compass Pathways",
@@ -804,7 +805,7 @@
    "items": 10,
    "latest": "2026-12-17T11:30:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Alzamend Neuro",
@@ -815,7 +816,7 @@
    "items": 9,
    "latest": "2026-12-21T13:26:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Resilient Pharmaceuticals (ex-Lykos)",
@@ -826,7 +827,7 @@
    "items": 19,
    "latest": "2026-11-30T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Neuphoria Therapeutics",
@@ -834,10 +835,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Neuphoria+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 18,
+   "items": 17,
    "latest": "2026-12-21T13:44:33Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Palisades Therapeutics",
@@ -848,7 +849,7 @@
    "items": 1,
    "latest": "2026-11-19T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Idorsia",
@@ -859,7 +860,7 @@
    "items": 22,
    "latest": "2026-11-16T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Honeybrains Biotech",
@@ -870,7 +871,7 @@
    "items": 2,
    "latest": "2026-02-02T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Boehringer Ingelheim",
@@ -881,7 +882,7 @@
    "items": 11,
    "latest": "2026-12-02T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Ananda Scientific",
@@ -892,7 +893,7 @@
    "items": 1,
    "latest": "2026-06-24T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Corcept Therapeutics",
@@ -903,7 +904,7 @@
    "items": 2,
    "latest": "2026-10-14T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Neurala Biosciences",
@@ -914,7 +915,7 @@
    "items": 1,
    "latest": "2026-05-26T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Filament Health",
@@ -922,10 +923,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Filament+Health%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 11,
+   "items": 10,
    "latest": "2026-12-16T04:27:16Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Axsome Therapeutics",
@@ -936,7 +937,7 @@
    "items": 7,
    "latest": "2026-12-17T14:51:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Bristol Myers Squibb (Karuna)",
@@ -947,7 +948,7 @@
    "items": 2,
    "latest": "2026-11-18T14:10:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Eli Lilly",
@@ -958,7 +959,7 @@
    "items": 45,
    "latest": "2026-12-09T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "NRx Pharmaceuticals (Hope Therapeutics)",
@@ -969,7 +970,7 @@
    "items": 18,
    "latest": "2026-12-21T14:58:39Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Alto Neuroscience",
@@ -980,7 +981,7 @@
    "items": 10,
    "latest": "2026-12-16T13:03:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Neumora Therapeutics",
@@ -988,10 +989,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Neumora+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 26,
-   "latest": "2026-12-11T13:00:00Z",
+   "items": 28,
+   "latest": "2026-12-18T12:45:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Alkermes",
@@ -999,10 +1000,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Alkermes%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 22,
+   "items": 23,
    "latest": "2026-12-21T23:09:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Neurocrine Biosciences",
@@ -1013,7 +1014,7 @@
    "items": 18,
    "latest": "2026-12-16T13:30:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Xenon Pharmaceuticals",
@@ -1024,7 +1025,7 @@
    "items": 8,
    "latest": "2026-12-17T15:59:12Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Reviva Pharmaceuticals",
@@ -1035,7 +1036,7 @@
    "items": 10,
    "latest": "2026-12-18T21:30:11Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Vanda Pharmaceuticals",
@@ -1043,10 +1044,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Vanda+Pharmaceuticals%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 24,
+   "items": 25,
    "latest": "2026-12-18T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Autobahn Therapeutics",
@@ -1057,7 +1058,7 @@
    "items": 9,
    "latest": "2026-09-21T12:05:59Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Rapport Therapeutics",
@@ -1065,10 +1066,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Rapport+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 18,
+   "items": 17,
    "latest": "2026-12-19T07:36:01Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "MapLight Therapeutics",
@@ -1079,7 +1080,7 @@
    "items": 24,
    "latest": "2026-11-16T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "LB Pharmaceuticals",
@@ -1090,7 +1091,7 @@
    "items": 22,
    "latest": "2026-11-24T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Newron Pharmaceuticals",
@@ -1098,10 +1099,10 @@
    "feed": "https://news.google.com/rss/search?q=%22Newron%22+OR+%22evenamide%22&hl=en-US&gl=US&ceid=US:en",
    "method": "news search (newsroom not indexed)",
    "ok": true,
-   "items": 35,
+   "items": 36,
    "latest": "2026-12-10T14:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Teva",
@@ -1112,7 +1113,7 @@
    "items": 49,
    "latest": "2026-11-17T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Tortugas Neuroscience",
@@ -1123,7 +1124,7 @@
    "items": 8,
    "latest": "2026-12-02T13:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Tonix Pharmaceuticals",
@@ -1134,7 +1135,7 @@
    "items": 10,
    "latest": "2026-12-14T12:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "TG Therapeutics",
@@ -1145,7 +1146,7 @@
    "items": 28,
    "latest": "2026-12-10T11:55:36Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Minerva Neurosciences",
@@ -1156,7 +1157,7 @@
    "items": 7,
    "latest": "2026-11-20T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Spinogenix",
@@ -1167,7 +1168,7 @@
    "items": 13,
    "latest": "2026-12-13T03:30:11Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Suven Pharmaceuticals",
@@ -1178,7 +1179,7 @@
    "items": 5,
    "latest": "2026-08-12T07:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Novartis",
@@ -1189,7 +1190,7 @@
    "items": 21,
    "latest": "2026-11-03T08:00:00Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   },
   {
    "company": "Seaport Therapeutics",
@@ -1200,7 +1201,7 @@
    "items": 29,
    "latest": "2026-12-18T12:01:54Z",
    "verify": false,
-   "checked": "2026-12-22T02:45:23Z"
+   "checked": "2026-12-22T03:00:32Z"
   }
  ]
 }

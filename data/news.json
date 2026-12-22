@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:45:23Z",
+ "updated": "2026-12-22T03:00:32Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1806,6 +1806,17 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-21T17:00:31Z"
+  },
+  {
+   "id": "bab0a6e5767a6c05",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals May Offer Up to $150M in Securities - StockTitan",
+   "summary": "NRx Pharmaceuticals May Offer Up to $150M in Securities StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR1VpZm85QzJDa3p0V0hjb2haWGVJd2dUUTdmVEgzY2RGVkNENTJRTmlUTDN4ZTZiSjRkVlNXYkVkUXpsVUFvQnEwNVY3S3VyQlgwSmJ1Z2xCSWR0N0pzZnZwUklERkFWNG1YMHZJNk5hd0ZfM19VZERtLUZQQnNXdUdFVTBoTFpMX0tGc0NrNTJTN1M2M05aczUxcHVzYTJ5eDZQSHBPZHp6ajQ5M3ZyMlJCY3VCZTlGUmoxWUtqV0hHTWI0OUdXNnRxTQ?oc=5",
+   "published": "2026-12-21T14:58:39Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-22T03:00:32Z"
   },
   {
    "id": "6c6643ab6abc5234",
@@ -7671,6 +7682,17 @@
    "first_seen": "2026-12-08T04:30:21Z"
   },
   {
+   "id": "fe1dffeef386e526",
+   "company": "Usona Institute",
+   "title": "Psychedelic medicine experts reflect on 2026 - Healthcare Brew",
+   "summary": "Psychedelic medicine experts reflect on 2026 Healthcare Brew",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYXBiV1l6SU1fT0lrNnlaZWZoamlrWmd3bHUtdzAycm9VWVlMdXZWSVVhbWxrVzFCaHN2Yzl2aU5ScTZPcHpLTGMwZjlmbkNLSW40R3pCamZWczdZdUQwc3BxY2FDbk90NWtqZm81UU5udlp5LTBUSWR6VjVJNDZMWGtJUVRjM21H?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "outlet": "Healthcare Brew",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "13355a41349f2562",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics (GANX) Stock Chart - Stock Titan",
@@ -11048,6 +11070,17 @@
    "first_seen": "2026-11-27T19:44:14Z"
   },
   {
+   "id": "2fd0a182508127f7",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Secures European Patent for Evenamide Through 2044 - Voice of Healthcare",
+   "summary": "Newron Secures European Patent for Evenamide Through 2044 Voice of Healthcare",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb085RzFCTVdOY1FwSjl4VUZnYXp0NFFZMWtUeUhqd3R5dU0ycjY2WFZIYVpoLUNveWFycVJOcUt0SEhvWDdtX2lnMVZ1Um5sOVZFWlFBZGNSUTJjSUxESklrYnpBaHpTZ3lkeElSbGYxSnJ0ejdoS0ZLbjNXaHdJV0RialktYmdLYVFr?oc=5",
+   "published": "2026-11-25T13:30:00Z",
+   "outlet": "Voice of Healthcare",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T14:18:57Z"
+  },
+  {
    "id": "b8ffd1837bafd8c0",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics to Participate in the 9th Annual Evercore Healthcare Conference - Business Wire",
@@ -11145,17 +11178,6 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
-  },
-  {
-   "id": "2fd0a182508127f7",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Secures European Patent for Evenamide Through 2044 - Voice of Healthcare",
-   "summary": "Newron Secures European Patent for Evenamide Through 2044 Voice of Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb085RzFCTVdOY1FwSjl4VUZnYXp0NFFZMWtUeUhqd3R5dU0ycjY2WFZIYVpoLUNveWFycVJOcUt0SEhvWDdtX2lnMVZ1Um5sOVZFWlFBZGNSUTJjSUxESklrYnpBaHpTZ3lkeElSbGYxSnJ0ejdoS0ZLbjNXaHdJV0RialktYmdLYVFr?oc=5",
-   "published": "2026-11-25T08:00:00Z",
-   "outlet": "Voice of Healthcare",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T14:18:57Z"
   },
   {
    "id": "dfc39c80a27582f4",
@@ -36538,7 +36560,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -42599,7 +42621,7 @@
    "id": "accada9278ffd173",
    "company": "Remepy",
    "title": "Merck partners Remepy in PDURS-focused alliance - pharmaphorum",
-   "summary": "Merck partners Remepy in PDURS-focused alliance Pharmaphorum",
+   "summary": "Merck partners Remepy in PDURS-focused alliance pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zbWZHQU1OTjBPbW93LWhvSmpmWU96aVBMUjhhZjlZNkJxR0JsM2lPT0lfaUJoQi05a3FuUklMLVRfQ0R2N1c2M0IzbjVGT0VqSlFtb25rTEpKSXRVdVZwVzA1d0M3Z1E0dGJybEFPLVB2N2QwNzdBcEt2SDduWjQ?oc=5",
    "published": "2026-04-28T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -52279,7 +52301,7 @@
    "id": "00d2bad0def6ef03",
    "company": "Dizlin Pharmaceuticals",
    "title": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements - pharmaphorum",
-   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements Pharmaphorum",
+   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjJBT2tLTnFxTEctUE5ZV19KaUhwa29vb3pOcllRbU1RMlYwVWpWYWJIVjB0elRjTUpHcHQzUjhscGxuRzBKRElIN09IRTlBOWlQMjB1STdkZzhQMldoS2ZuVWxHeWZobkpmU3hteXVLVVJEb09oTjNsQUlkRU02N05NaG1kQ2MwRU1uZ2pyNW81TVdObW43UUNPX0NSMHpvODhpSkd6WXlYeHFnUElzeG1JMzVKZGVWVXVv?oc=5",
    "published": "2026-01-02T08:00:00Z",
    "outlet": "pharmaphorum",
