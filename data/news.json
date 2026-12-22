@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:00:34Z",
+ "updated": "2026-12-22T05:15:28Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1762,6 +1762,17 @@
    "outlet": "Bluefield Daily Telegraph",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-22T03:30:30Z"
+  },
+  {
+   "id": "c2232d441c1d0852",
+   "company": "Johnson & Johnson (incl. Intra-Cellular)",
+   "title": "FDA approves Hikma's generic of J&J's nasal spray for depression - Reuters",
+   "summary": "FDA approves Hikma's generic of J&J's nasal spray for depression Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY1k4X1BFbE5zMS1hRFpSNzBzTkVyM0xqWXpVdmtDOFJSal8taEdTdm5uTzZSMTJZTU5RdXd0a0Qya21OaWFGMm13SXZ3QzdGTTFkcnFDMWZtMXlMSXNNYzRrbXdpX0JZMmxoV0NreTVZTjd6dDJMZHNGZDVxeXdxZVJ2QXNoRDJBYUl6VDdodGpCVlBkTE92Nnd0aWxrYkVtcDJPN093dktFSjQ?oc=5",
+   "published": "2026-12-21T20:13:00Z",
+   "outlet": "Reuters",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-22T05:15:28Z"
   },
   {
    "id": "19a96ceb1aabe852",
@@ -13439,7 +13450,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -36062,6 +36073,17 @@
    "first_seen": null
   },
   {
+   "id": "b1fecf01610f7f14",
+   "company": "Otsuka",
+   "title": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial - BioWorld News",
+   "summary": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial BioWorld News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUW5DWVJDRThMUGRnWkQydjN6R0pNR1k5dnlZWEJGOXpDUE4yOU50YkpsZTU4U0ZmTTVyNTh6ZXFCU0JTZW1VOGMxRlBqMDJ3dTE4bUlWSHptejdEdzVIN2JTWjhCQ3Zrdk9xUDhWUUcyWnpQTzNGaTBMUkNjVzhUd2w2TUhLR0wtRmtoSUtzbk9ZMVpkaW9jdnNzWGw4bjR1Tmc?oc=5",
+   "published": "2026-06-30T07:00:00Z",
+   "outlet": "BioWorld News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "995263ea25dbcf15",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics Receives FDA Clearance of IND to Advance GT-02287 into Phase 2 Clinical Development for Parkinson’s Disease - Gain Therapeutics",
@@ -36378,17 +36400,6 @@
    "published": "2026-06-26T15:22:25Z",
    "outlet": "Protagenic Therapeutics",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "b1fecf01610f7f14",
-   "company": "Otsuka",
-   "title": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial - BioWorld News",
-   "summary": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial BioWorld News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeWtaS25FR2x3Um1XR1N4Y2lSS1dNN1NCTWtTTzdNRkNvc2ZBdGZmRE95MF9QWW5yNG1FMUFaR1FhRmtab2hPOGxuLXBBVXYwLWhlS2xyU1JtTUVuYzVHMUdpV1VYUjUySjVLTE4wRDJzVUpHOFpfQlZaVXhrbEs5V25BTHhRQlFsenR0MEJaSGFHT2VKR0VvMlNWdmJCTTJZbEE?oc=5",
-   "published": "2026-06-26T07:00:00Z",
-   "outlet": "BioWorld News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -42698,7 +42709,7 @@
    "id": "accada9278ffd173",
    "company": "Remepy",
    "title": "Merck partners Remepy in PDURS-focused alliance - pharmaphorum",
-   "summary": "Merck partners Remepy in PDURS-focused alliance pharmaphorum",
+   "summary": "Merck partners Remepy in PDURS-focused alliance Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zbWZHQU1OTjBPbW93LWhvSmpmWU96aVBMUjhhZjlZNkJxR0JsM2lPT0lfaUJoQi05a3FuUklMLVRfQ0R2N1c2M0IzbjVGT0VqSlFtb25rTEpKSXRVdVZwVzA1d0M3Z1E0dGJybEFPLVB2N2QwNzdBcEt2SDduWjQ?oc=5",
    "published": "2026-04-28T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -52411,7 +52422,7 @@
    "id": "00d2bad0def6ef03",
    "company": "Dizlin Pharmaceuticals",
    "title": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements - pharmaphorum",
-   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements Pharmaphorum",
+   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjJBT2tLTnFxTEctUE5ZV19KaUhwa29vb3pOcllRbU1RMlYwVWpWYWJIVjB0elRjTUpHcHQzUjhscGxuRzBKRElIN09IRTlBOWlQMjB1STdkZzhQMldoS2ZuVWxHeWZobkpmU3hteXVLVVJEb09oTjNsQUlkRU02N05NaG1kQ2MwRU1uZ2pyNW81TVdObW43UUNPX0NSMHpvODhpSkd6WXlYeHFnUElzeG1JMzVKZGVWVXVv?oc=5",
    "published": "2026-01-02T08:00:00Z",
    "outlet": "pharmaphorum",
