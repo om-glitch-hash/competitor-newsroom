@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:00:32Z",
+ "updated": "2026-12-22T04:15:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2149,17 +2149,6 @@
    "first_seen": "2026-12-19T03:43:46Z"
   },
   {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-19T03:01:21Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
-  },
-  {
    "id": "86ea7829ddf25561",
    "company": "BioVie",
    "title": "BioVie reports positive Phase 2 results for bezisterim in early Parkinson’s disease - scanx.trade",
@@ -2664,6 +2653,17 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T07:15:26Z"
+  },
+  {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-17T22:32:55Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "41d10665658cd5a2",
@@ -5130,17 +5130,6 @@
    "first_seen": "2026-12-11T15:47:25Z"
   },
   {
-   "id": "ef52ebd80a0d02d6",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda raises guards against Bausch’s unsolicited $423M bid - BioSpace",
-   "summary": "Vanda raises guards against Bausch’s unsolicited $423M bid BioSpace",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMFdOSkRTMVp6SGdaV2lYaEM5cGVIWGZJcy1Ja1lkc2VPRnZlTjExLWg1dV9VMnBIeEwzQ0lzU3k2Z1BJU1ZDNFp6YXpMeno0Y0YwcWtRYXVYRDF4eXpvTEVNVi1WYWF2QWlPYjZKWWRkX29kdDJxRHVZSXNLOXdQSF9RTVNqaGpqYkdrbXZsQ2M0LXhC?oc=5",
-   "published": "2026-12-11T13:52:22Z",
-   "outlet": "BioSpace",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-11T14:00:33Z"
-  },
-  {
    "id": "148c0f7f9f6274c1",
    "company": "Xenon Pharmaceuticals",
    "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
@@ -5205,6 +5194,17 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
+   "id": "ef52ebd80a0d02d6",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda raises guards against Bausch’s unsolicited $423M bid - BioSpace",
+   "summary": "Vanda raises guards against Bausch’s unsolicited $423M bid BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMFdOSkRTMVp6SGdaV2lYaEM5cGVIWGZJcy1Ja1lkc2VPRnZlTjExLWg1dV9VMnBIeEwzQ0lzU3k2Z1BJU1ZDNFp6YXpMeno0Y0YwcWtRYXVYRDF4eXpvTEVNVi1WYWF2QWlPYjZKWWRkX29kdDJxRHVZSXNLOXdQSF9RTVNqaGpqYkdrbXZsQ2M0LXhC?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T14:00:33Z"
   },
   {
    "id": "064b6023b3755a7b",
@@ -13417,7 +13417,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -24288,6 +24288,28 @@
    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNNjZkUEtDTGNjb3FEQlg5VVNoRTNmbktXdGtVaXloMU5VV3o0b3JkNG9jMnNZMXpYOHhZWEhUZlJQUjlRQVF4cVdETzZUMS1MVm5MRGp3UDJRRnlXLUNSQnFLWWh2YUVyZTNISVBGTXFOa1JPTVU1c2F3S2VOdDZDenRtUl9Ec3RaOWtFekZfWlJISDdKUFVILW1pTU5XMUl2VlBtLVpUTzdiOTFiSDJoejFvVHpkbnozOS1uUVNHZFUwV2UzcHB6eVl1eFViS1ZQLTcyaEhrMEdFSnRYajFRNTNFWW1DZVpsZkIxcjBVQkR2d2dCY3ZvQk9pQ1A1TnluYVNxNnUxa1FDTGZid3N4LUw0YnROdw?oc=5",
    "published": "2026-10-01T07:00:00Z",
    "outlet": "Mount Sinai",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "75cd4d00439992b1",
+   "company": "AskBio (Bayer)",
+   "title": "AskBio’s bold ambition to help people with Parkinson’s disease look forward — and maybe even tango - The Business Journals",
+   "summary": "AskBio’s bold ambition to help people with Parkinson’s disease look forward — and maybe even tango The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ1R5WjlMTTJ1MTREbTdocHZCalBvdC1sTDN6THlJOXhCd0NCdGhuLWhsb3VLWWFmdUZ0MjRZWmJabHpWNFZSM2F4SEJwLU9FX3RGUTAxSzVfcDZHejFWd18yN282WkUyLUlWdFprY3VQOFB3MDVjTk5WRmxRN2tLNjdJT0FjQS1QY0VBWFRlUHZMaENvUjlNRnpUeUptZlZMeDFyVw?oc=5",
+   "published": "2026-10-01T07:00:00Z",
+   "outlet": "The Business Journals",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "177e90d32c0a240d",
+   "company": "AskBio (Bayer)",
+   "title": "Parkinson's is becoming more common - The Business Journals",
+   "summary": "Parkinson's is becoming more common The Business Journals",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdVhtbHJUcDQyRVlOcEozRFlxZkN2MzZnNENvQ3N4ZjlNWVJMRnBXMy1JVVFId1V3SlVaLUtfWUJ2ZGxCWGNtUWJZS0RqQjhaQkJqZ2hYcTlGMXJCVUNJYkhWTzdRb1VJaGR5SjNQUW1MTnFpVTBFaDNoRGo2LTltOWI3VEFVVnFUNDQxZXVuTU1Bdm8?oc=5",
+   "published": "2026-10-01T07:00:00Z",
+   "outlet": "The Business Journals",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -42970,6 +42992,17 @@
    "first_seen": null
   },
   {
+   "id": "1c6b60c93c8a3a70",
+   "company": "AskBio (Bayer)",
+   "title": "Parkinson’s Awareness Month may end, but the research imperative continues - pharmaphorum",
+   "summary": "Parkinson’s Awareness Month may end, but the research imperative continues pharmaphorum",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN2VvNzlzbm8wTEVZWk9uU002YTJRa2tkX3hqdHYxMmxPcEwxV0V2SUZXaUw1U2xmSzNremlKVnA1akgzWC1qQVd2dTJySEotY2VkaVMxOXJZUHhCZ0NKZjdfdFZ4MlBWaFlMaldlMkxGM3k1Tlc0VUJCWTdnbW9QVTR5dGh6NkRyWncxaWs0ZC1vOGlsU3Mw?oc=5",
+   "published": "2026-04-27T07:00:00Z",
+   "outlet": "pharmaphorum",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "4ac3732fb2a0cdad",
    "company": "S.Biomedics",
    "title": "S.Biomedics Partners with Parexel for Simultaneous U.S.-Japan Clinical Trials of Parkinson's Cell Therapy - finance.biggo.com",
@@ -43674,6 +43707,17 @@
    "first_seen": null
   },
   {
+   "id": "f911d57df4f9c158",
+   "company": "AskBio (Bayer)",
+   "title": "AskBio’s Viralgen to Supply Commercial-Scale Drug Product for Parkinson’s Trial - Contract Pharma",
+   "summary": "AskBio’s Viralgen to Supply Commercial-Scale Drug Product for Parkinson’s Trial Contract Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQnZLM3dmYVRTeW50clAwLVRudHRWU2xMMVNPWGktXzVPTFRZbUd6ZVBSZG9DdXVQOTl4Nm9jS2VwdHRDeUt0SGpzb3NEQVRWd1JLSi1uR1BablBWeTFEZV9IenZKbmxVUjh6UWwteVBJUjgybmtkeDdFZ1Zqb1d2V19HY0UwbjBTbzRnLUpLREJSQ3U0Rnd0ejJwSEphS2pLNlh6VFZwczZiNDE3NFFSVmpUNk1lVnYwbFdGUHFSc3U?oc=5",
+   "published": "2026-04-21T07:00:00Z",
+   "outlet": "Contract Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "26e786ba25aacbdf",
    "company": "AskBio (Bayer)",
    "title": "AskBio’s Viralgen to Supply Commercial-Scale Drug Product for REGENERATE-PD Investigational Gene Therapy Phase II Trial for Parkinson’s Disease",
@@ -43802,6 +43846,17 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ3E2QmNSRmVGUDhnZnU3OGRIRnYyX21WTVJFWGRzTnJaS3FlUU0taEg2Z2tYZ2dKcFhlRzhCUEdIbnJGV29Ud3ZfeG1oRjlYMWdYaU1zdTJlczdJWW82RklEYTlCdXUzSkIwOXlYckRSbmFXRF9rMTJSVkJlTmxzdmFSbkZ4YmxXbzhLOGFielJXaEpaZE91VkR5NHd4S2ZQbUE3SmZuMlRNSUNWOWhVVWZwWURZdlFH?oc=5",
    "published": "2026-04-20T07:00:00Z",
    "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "257ff34d8b213a0f",
+   "company": "AskBio (Bayer)",
+   "title": "AskBio's Viralgen to Supply Commercial-Scale Drug Product for REGENERATE-PD Investigational Gene Therapy Phase II Trial for Parkinson’s Disease - Bayer",
+   "summary": "AskBio's Viralgen to Supply Commercial-Scale Drug Product for REGENERATE-PD Investigational Gene Therapy Phase II Trial for Parkinson’s Disease Bayer",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPRDBRbHA1TXBqMlVRSG0xRnlucDF5aFFSanFJZzNXNUYtSDVLZ2U0V00ta1REMGs2anJocE5sUFl0b0tkekJhUWZhSmxZYm1hNDV0bW80QlhBTU1UZDl5VTI2MFBHeWZMTmZ1MWtvZG50S1M4X09yNmhTa1J6UUNXM3RFanVCOTFXSk1OUEdiMnBNMHRfWDBnX21fRUxySmw4VmVqQ3Q4S0ZWX2JpV3J5RVVfZmRGLWljZ3FnbXlMYjJ4Y0FfS0l4eDhYVi14ZXdsR20xbGJGajh2QTlrRE5DSkhsdlhDbk1Vc3p5bzZ4Uk9RaEo0ZlM2T3lDQzBCSzdhWGhKUFB3WQ?oc=5",
+   "published": "2026-04-20T07:00:00Z",
+   "outlet": "Bayer",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -52349,6 +52404,17 @@
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOVNSVF85LURySFJORFdTdHFZTlQzU0k1TjBDQm5JeHQ0UkJZUlozSDctXzFsaUpqUzZ0T2NrNDNyZUVEMnNZalZlRjJKRlU3MG55aXZsbmVBck1MUktJbE9WTVBESDhXUUFuRHg3NEdwenVPOG5UR3NHYUY5RFBaTm1uVExYZW5ueXIyM1ROUzVodmd1?oc=5",
    "published": "2026-01-02T08:00:00Z",
    "outlet": "Endpoints News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "a95e0c0338e4936c",
+   "company": "AskBio (Bayer)",
+   "title": "Previewing Parkinson Disease Pipeline: Emerging Trials to Watch in 2026 - NeurologyLive",
+   "summary": "Previewing Parkinson Disease Pipeline: Emerging Trials to Watch in 2026 NeurologyLive",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUhsX1J5UmVTTzFHdkg4RWlGLW05QnZFVlVRRUVaY0ZFMGNxMVZWNWw0SFlkVmJEUFliU0M2QkNNNEp0M0c0eHlBUENuRkFyY212a3A2SlMyRmhpRFVwUXE2LXNZM00xbmZwUWt2VEdwQzUzeGw1MW5HTmY1ZjZTVzJ4V2l3d0VqaVlad2d1UDlSckl3NXBUbXp6U2d3QThBM3JKMEVvRFg?oc=5",
+   "published": "2026-01-02T08:00:00Z",
+   "outlet": "NeurologyLive",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
