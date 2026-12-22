@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:30:27Z",
+ "updated": "2026-12-22T12:45:37Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "ede7c5feb6c15ac1",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences Latest Results: Net loss widens to $6,678,967 in fiscal 2026 - scanx.trade",
+   "summary": "Lobe Sciences Latest Results: Net loss widens to $6,678,967 in fiscal 2026 scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOOFZRSXQ5VFlpakx5M3BmSlF1SGJVTzRyTURpbkVxeFYtbE5TSlF3OG5UTHQtTzFEQ3h1NGx0ay1sUVFzNjg0cU5jNDRnZmluR1lKa1UzWGlyVVhCNTVkc2pUOFBCZGZiR184Unk0Y0cyN3VmdkRGakVVUWhJS2hGTy13V2l0Wng3VFYycV94R2oxQ29teTBfQm5NTG8xcnkwX0ZDbXdubEJzU2lOMGRBdWdHTV9uaWI4VlFGck9zMzE?oc=5",
+   "published": "2026-12-22T12:43:56Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-22T12:45:37Z"
+  },
+  {
    "id": "ae5b690384116860",
    "company": "Lobe Sciences (acquired Cynaptec, 2025)",
    "title": "Lobe Sciences Reports Fiscal 2026 Results With Two U.S. IND Filings Targeted for the First Half of 2027 - www.newswire.com",
@@ -1685,6 +1696,17 @@
    "outlet": "PR Newswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-22T12:30:27Z"
+  },
+  {
+   "id": "f9d2c734eb4d6f91",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences Reports Fiscal 2026 Results With Two U.S. IND Filings Targeted for the First Half of 2027 - Newswire",
+   "summary": "Lobe Sciences Reports Fiscal 2026 Results With Two U.S. IND Filings Targeted for the First Half of 2027 Newswire",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNemlvRjNWYzN2Mk13OHZRdU9lbFBvcE1nR2ZCZjdObW5xYU5DNjY1eHJDYWNsREI3Zld6YkVyUm5LN1lFZDUtWlJOSFZERnZpRFdnSVdzQmFlUFc3YloycEdMbGVxNjFMRFhTeEYxeWhlbm9YSmZ6QnlIS1NXYks3Q2lGU05jbTFVdnJma0pMV0hpUDlEOWh5anFYTWIyT1pvUXI5WVNYRHo0NDFmTm5zSS1jYVRibmw1bTVNQ1ZaWU5nSFA5TU4yYWJObXc2TmdCS1pOb0tRN1doOFZ5RWttZ3FQcw?oc=5",
+   "published": "2026-12-22T12:00:00Z",
+   "outlet": "Newswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-22T12:45:37Z"
   },
   {
    "id": "d121e2c4b8832e78",
@@ -5240,17 +5262,6 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
-   "id": "8b8a2023bfba5756",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic - BioWorld News",
-   "summary": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic BioWorld News",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaXJvSVI4MFFIenlMNDJfajVRYVpJSHUyRU9XM2RqVXNXYkc2ME8taDhmSnBLeUhEcDdDMjIyNlphNEtiMWNHTE1wZmZkVXVVdS1zdWVKaUVqUGtGNkJIdmtKTTRVQWg5YkdiNWNfYlYtRUwxUzFZbXVEOUc1OWIzdkRGLVpVWFFZaGo4MXF1cjJUVnVUbmxyMHZR?oc=5",
-   "published": "2026-12-11T13:00:00Z",
-   "outlet": "BioWorld News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "0d1a93e142da788a",
    "company": "Eli Lilly",
    "title": "Leal Therapeutics CEO Asa Abeliovich bets brain metabolism can crack schizophrenia and ALS with $30 million from Eli Lilly - BigGo Finance",
@@ -5282,6 +5293,17 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
+   "id": "8b8a2023bfba5756",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic - BioWorld News",
+   "summary": "Neumora advances NLRP3 inhibitor NMRA-215 into clinic BioWorld News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaXJvSVI4MFFIenlMNDJfajVRYVpJSHUyRU9XM2RqVXNXYkc2ME8taDhmSnBLeUhEcDdDMjIyNlphNEtiMWNHTE1wZmZkVXVVdS1zdWVKaUVqUGtGNkJIdmtKTTRVQWg5YkdiNWNfYlYtRUwxUzFZbXVEOUc1OWIzdkRGLVpVWFFZaGo4MXF1cjJUVnVUbmxyMHZR?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "BioWorld News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "ef52ebd80a0d02d6",
@@ -5933,6 +5955,17 @@
    "first_seen": "2026-12-11T12:00:26Z"
   },
   {
+   "id": "fac8c5981273dbbd",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
+   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
+   "published": "2026-12-10T14:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T14:15:31Z"
+  },
+  {
    "id": "380b6a79acbbd891",
    "company": "Otsuka",
    "title": "Otsuka Launches MyKarte mh Patient Support Application to Facilitate Measurement-Based Care in Psychiatry - www.otsuka.co.jp",
@@ -6217,17 +6250,6 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
-  },
-  {
-   "id": "fac8c5981273dbbd",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
-   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
-   "published": "2026-12-10T08:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T14:15:31Z"
   },
   {
    "id": "4303f888bc11c16c",
@@ -13527,7 +13549,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -28384,17 +28406,6 @@
    "first_seen": null
   },
   {
-   "id": "e1dcf458c56465a9",
-   "company": "Resilient Pharmaceuticals (ex-Lykos)",
-   "title": "Elon Musk’s Inner Circle Is Pouring Cash Into Making Psychedelics Mainstream - WSJ",
-   "summary": "Elon Musk’s Inner Circle Is Pouring Cash Into Making Psychedelics Mainstream WSJ",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU2lmWXZTQkIxbTdmQXRTTEJXNUcyRVhrcGd3TkxnWXRlbFZ2VXE2b1VNV3RTQVRGS003UkE1WXZVdnJiWVBIdlFIOXBOcUNZaGt3eDU0STFBLWphQkFWWHZrdXB0UnZNemRJZ1FNYTZQRlZNU25uQnJRczhXY0ZMeWM3LUIzeXh1aXNQdHp1Tm0xOHVsTXdEVHZiRG0yM181SkN4MGJNdFhvR3NlVUZoczhRTVg1cG03dlNjTU1iSQ?oc=5",
-   "published": "2026-09-05T16:01:27Z",
-   "outlet": "WSJ",
-   "method": "news search (no newsroom found)",
-   "first_seen": null
-  },
-  {
    "id": "56a50c7412b9f554",
    "company": "Insightec",
    "title": "Job opportunity: Field Service Specialist - North California - Insightec",
@@ -28403,6 +28414,17 @@
    "published": "2026-09-05T14:59:11Z",
    "outlet": "Insightec",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "e1dcf458c56465a9",
+   "company": "Resilient Pharmaceuticals (ex-Lykos)",
+   "title": "Elon Musk’s Inner Circle Is Pouring Cash Into Making Psychedelics Mainstream - WSJ",
+   "summary": "Elon Musk’s Inner Circle Is Pouring Cash Into Making Psychedelics Mainstream WSJ",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU2lmWXZTQkIxbTdmQXRTTEJXNUcyRVhrcGd3TkxnWXRlbFZ2VXE2b1VNV3RTQVRGS003UkE1WXZVdnJiWVBIdlFIOXBOcUNZaGt3eDU0STFBLWphQkFWWHZrdXB0UnZNemRJZ1FNYTZQRlZNU25uQnJRczhXY0ZMeWM3LUIzeXh1aXNQdHp1Tm0xOHVsTXdEVHZiRG0yM181SkN4MGJNdFhvR3NlVUZoczhRTVg1cG03dlNjTU1iSQ?oc=5",
+   "published": "2026-09-05T07:00:00Z",
+   "outlet": "WSJ",
+   "method": "news search (no newsroom found)",
    "first_seen": null
   },
   {
@@ -42808,7 +42830,7 @@
    "id": "accada9278ffd173",
    "company": "Remepy",
    "title": "Merck partners Remepy in PDURS-focused alliance - pharmaphorum",
-   "summary": "Merck partners Remepy in PDURS-focused alliance Pharmaphorum",
+   "summary": "Merck partners Remepy in PDURS-focused alliance pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zbWZHQU1OTjBPbW93LWhvSmpmWU96aVBMUjhhZjlZNkJxR0JsM2lPT0lfaUJoQi05a3FuUklMLVRfQ0R2N1c2M0IzbjVGT0VqSlFtb25rTEpKSXRVdVZwVzA1d0M3Z1E0dGJybEFPLVB2N2QwNzdBcEt2SDduWjQ?oc=5",
    "published": "2026-04-28T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -43993,6 +44015,17 @@
    "first_seen": null
   },
   {
+   "id": "6b59126ed4c2e5df",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "SWIM | Monobe Completes Swim Staff with Addition of Paige Tattersall - smcgaels.com",
+   "summary": "SWIM | Monobe Completes Swim Staff with Addition of Paige Tattersall smcgaels.com",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUGg5SEVKOFNyN2VaZkhDT09XQkNiYlExdVVUNEVIdm9JZ0UybTRKOFdhNWYydlpJdDhxallqOWlUWDZ6UC0ySU5PSHR5cHBoUkZmUk9HV09tY1VWSy1PRDVHYndWWUZMelR6MXB5bFRTNUhmZjFrODlTVjg0TmM1cmNvd0s4Y3cwZnhKMklVOXl2NlhHZWZyM2lxbWpCSGFVUTZRNE1HTERNVXhDYkhKZA?oc=5",
+   "published": "2026-04-20T07:00:00Z",
+   "outlet": "smcgaels.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "7f3bdc519b262117",
    "company": "Unixell",
    "title": "Chinese drug makers take on Western dominance in US$16 billion Parkinson’s race - South China Morning Post",
@@ -44271,7 +44304,7 @@
    "id": "2d3c4690e7b2a433",
    "company": "Denali Therapeutics",
    "title": "Parkinson's charity partners Biognosys on biomarker project - pharmaphorum",
-   "summary": "Parkinson's charity partners Biognosys on biomarker project Pharmaphorum",
+   "summary": "Parkinson's charity partners Biognosys on biomarker project pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTnprMUFvN0lXNkNPWWdqMEZGTFBzUkV5RzE0YndjNEtBYVVxSExQbi1MVFNVN1lqQTFyMDdIYUR3T01uamxqVS1IYVZpc1JlQ3Q5enpNT2t0Wnpka2FZMVJiOXhqLURmZWhfZ3JPcXlJdlV4ZHZvMWl6YlpuRGotSXNmMVVmLWgtTzFMSVZB?oc=5",
    "published": "2026-04-15T07:00:00Z",
    "outlet": "pharmaphorum",
