@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:50:36Z",
+ "updated": "2026-12-23T10:00:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2435,17 +2435,6 @@
    "first_seen": "2026-12-19T03:43:46Z"
   },
   {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-19T03:01:21Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
-  },
-  {
    "id": "86ea7829ddf25561",
    "company": "BioVie",
    "title": "BioVie reports positive Phase 2 results for bezisterim in early Parkinson’s disease - scanx.trade",
@@ -2609,6 +2598,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T15:45:19Z"
+  },
+  {
+   "id": "9990d8e7f75a350f",
+   "company": "BioVie",
+   "title": "BioVie reports Phase 2 data on Long COVID treatment at ANA meeting - scanx.trade",
+   "summary": "BioVie reports Phase 2 data on Long COVID treatment at ANA meeting scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZkZ5UldJekhNMVBpUldZOHlQcEV4WGF4aXNYRGVWUURDbkNpUm05NzlqYzNveTBHM0swN2hEd3B4UTFGX19GWjNTYXFjMndaOWhfUi1GdXhxa3RkWlR6NlRzU1FwTU5tZEw0RE5WdmoxVDllQkZwTDRMRlNtVDZFZWRKbTliclZKeHdJb0loNTkxdEFWWDVFMEQxazhpSWs0WjhfdVRtNHJvSDRHbWp3SWhOVFBJUkxV?oc=5",
+   "published": "2026-12-18T17:53:45Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T04:30:23Z"
   },
   {
    "id": "e6ca306caaca1cbb",
@@ -2939,6 +2939,17 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T07:15:26Z"
+  },
+  {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-17T22:32:55Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "41d10665658cd5a2",
@@ -4517,7 +4528,7 @@
    "id": "f786c8febf628cff",
    "company": "Alterity Therapeutics",
    "title": "PRNAF SEC Filings, Sep 2025-Mar 2026 - ALTERITY THERAPEUTICS LTD Filing Archive - StockTitan",
-   "summary": "PRNAF SEC Filings, Sep 2025-Mar 2026 - ALTERITY THERAPEUTICS LTD Filing Archive StockTitan",
+   "summary": "PRNAF SEC Filings, Sep 2025-Mar 2026 - Alterity Therapeutics Ltd Filing Archive StockTitan",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YLWRaVlVkZmhsVk9ORk03dGFZVmw0eE5jY3hyeWtWZHJMT2lhWlRfQ2NvYzRmaXF4U1p5YVQyTlBtaExQdHo3RmE2dW1sdXpmbmh1cC1HZWJtT0puWEx4YmxoazZHWU9y?oc=5",
    "published": "2026-12-15T18:15:58Z",
    "outlet": "StockTitan",
@@ -4897,17 +4908,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T00:14:37Z"
-  },
-  {
-   "id": "9990d8e7f75a350f",
-   "company": "BioVie",
-   "title": "BioVie reports Phase 2 data on Long COVID treatment at ANA meeting - scanx.trade",
-   "summary": "BioVie reports Phase 2 data on Long COVID treatment at ANA meeting scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZkZ5UldJekhNMVBpUldZOHlQcEV4WGF4aXNYRGVWUURDbkNpUm05NzlqYzNveTBHM0swN2hEd3B4UTFGX19GWjNTYXFjMndaOWhfUi1GdXhxa3RkWlR6NlRzU1FwTU5tZEw0RE5WdmoxVDllQkZwTDRMRlNtVDZFZWRKbTliclZKeHdJb0loNTkxdEFWWDVFMEQxazhpSWs0WjhfdVRtNHJvSDRHbWp3SWhOVFBJUkxV?oc=5",
-   "published": "2026-12-14T20:03:03Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-15T04:30:23Z"
   },
   {
    "id": "5ac307628c491659",
@@ -7649,6 +7649,17 @@
    "first_seen": "2026-12-08T04:30:21Z"
   },
   {
+   "id": "d374f7a48c811108",
+   "company": "BioVie",
+   "title": "Small cap wrap: ReconAfrica, Midnight Sun Mining, BioVie, Arizona Gold & Silver... - Proactive financial news",
+   "summary": "Small cap wrap: ReconAfrica, Midnight Sun Mining, BioVie, Arizona Gold & Silver... Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVE1YVGpubHBqQ3ZNUW5UNG5kbDczaklTcFg4bUc0eElMQWVIMy1Iem85SlkzM0NnU1RzZ09ndW5zamd3U2hLQVI0ZDlZYUVYQmRrR3pndHpwd2hSXzR0cGI2QjRFVHREVEJXRDZ6WjRxdjBuT0ZVdm5heTV2cEFaX1pmWWdtV2VWdTNQUkFkNkpqRGJCNkI5TUljSDJDLTNfM1hCYURfX0hiN0RNTVhJSnJOenFJYjhNbTBmRDJjVFlZaWtQSGV1MEdNdHRES04zQVZpYWtLS0E5SFFH?oc=5",
+   "published": "2026-12-07T20:25:00Z",
+   "outlet": "Proactive financial news",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-07T20:30:25Z"
+  },
+  {
    "id": "a8ea8335d02123e7",
    "company": "Eli Lilly",
    "title": "Eli Lilly Expands Pipeline Beyond Obesity With $30 Billion Buyback - www.tokenpost.com",
@@ -7768,17 +7779,6 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-07T14:46:37Z"
-  },
-  {
-   "id": "d374f7a48c811108",
-   "company": "BioVie",
-   "title": "Small cap wrap: ReconAfrica, Midnight Sun Mining, BioVie, Arizona Gold & Silver... - Proactive financial news",
-   "summary": "Small cap wrap: ReconAfrica, Midnight Sun Mining, BioVie, Arizona Gold & Silver... Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVE1YVGpubHBqQ3ZNUW5UNG5kbDczaklTcFg4bUc0eElMQWVIMy1Iem85SlkzM0NnU1RzZ09ndW5zamd3U2hLQVI0ZDlZYUVYQmRrR3pndHpwd2hSXzR0cGI2QjRFVHREVEJXRDZ6WjRxdjBuT0ZVdm5heTV2cEFaX1pmWWdtV2VWdTNQUkFkNkpqRGJCNkI5TUljSDJDLTNfM1hCYURfX0hiN0RNTVhJSnJOenFJYjhNbTBmRDJjVFlZaWtQSGV1MEdNdHRES04zQVZpYWtLS0E5SFFH?oc=5",
-   "published": "2026-12-07T08:00:00Z",
-   "outlet": "Proactive financial news",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-07T20:30:25Z"
   },
   {
    "id": "3f0257651e5f1224",
@@ -14370,6 +14370,17 @@
    "first_seen": null
   },
   {
+   "id": "e09a7a5f515b6a89",
+   "company": "Teva",
+   "title": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder - Dealroom",
+   "summary": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSktaZjIyWVFOQ1NVQV9GeTc0UUJnX19QRTFxNmR5S05ka08yR2g0eGo0QkVaYy1ERG9iRFlvckk4SVY5YlJGVGJ1cTRwdmtGZFd1b25iYTh6ZloxbkNxNHhIYVJOZEFkT2ZpQl9rWEdlOFhUYWFSQWRqQ3hRSDRLZE5OV2hlWjNyaWcwLXp0UTMxWmdVUTl1N3JQYmNaeEpMNXNRR1RIeWRVZVk4SW1DVWFLMzA2THkwNVROZEp0dUdXR1JiLUtka0R2NW5qZw?oc=5",
+   "published": "2026-11-16T16:11:30Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "ef3a0a9f52dfef91",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma says psychedelic drug improved depression symptoms in late-stage trial - Mezha.net",
@@ -14587,17 +14598,6 @@
    "published": "2026-11-16T10:13:28Z",
    "outlet": "Insightec",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "e09a7a5f515b6a89",
-   "company": "Teva",
-   "title": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder - Dealroom",
-   "summary": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSktaZjIyWVFOQ1NVQV9GeTc0UUJnX19QRTFxNmR5S05ka08yR2g0eGo0QkVaYy1ERG9iRFlvckk4SVY5YlJGVGJ1cTRwdmtGZFd1b25iYTh6ZloxbkNxNHhIYVJOZEFkT2ZpQl9rWEdlOFhUYWFSQWRqQ3hRSDRLZE5OV2hlWjNyaWcwLXp0UTMxWmdVUTl1N3JQYmNaeEpMNXNRR1RIeWRVZVk4SW1DVWFLMzA2THkwNVROZEp0dUdXR1JiLUtka0R2NW5qZw?oc=5",
-   "published": "2026-11-16T08:00:00Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -43567,7 +43567,7 @@
    "id": "f329700a879783ff",
    "company": "Transcend Therapeutics",
    "title": "FDA grants three priority vouchers to psychedelics - pharmaphorum",
-   "summary": "FDA grants three priority vouchers to psychedelics Pharmaphorum",
+   "summary": "FDA grants three priority vouchers to psychedelics pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ2JHdkJldHVOWjdublhWT0hDRmVvUlg1ZGYyTXhaQXRaYnBBZ3Zlck9fOXMtT0JuWWN3UnRuS0ZKUDByU0oyVlRqMUxrdlpEbjMyZFd5YVR1RFBWcktZWk44Y1BEVTV3M01pTnd5czdzbzd3XzhQMXdOSUpfaWF3THFUQQ?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -45085,7 +45085,7 @@
    "id": "7485e889aa60d118",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer transfers schizophrenia DTx selling rights to Click - pharmaphorum",
-   "summary": "Boehringer transfers schizophrenia DTx selling rights to Click pharmaphorum",
+   "summary": "Boehringer transfers schizophrenia DTx selling rights to Click Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRG1CWU90eVdSUjBxRXJRV081WnZueUEwN3UwazNsN0JIakxnZTRQVVlYQ3NtVDd0WDlMTUpySzhaV01tcmlwdFNrOWMtX2t3ZURrZ3M4ajNLOXBrQlN4VkIzUC00VklqVmFjY1IzYU1sZzhwUWJFbjdLZ0JrNU5VdGdDcFhqbzBLUU9NMDN1ZVlFRmc?oc=5",
    "published": "2026-04-10T07:00:00Z",
    "outlet": "pharmaphorum",
