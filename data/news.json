@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:15:26Z",
+ "updated": "2026-12-23T19:30:32Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2114,6 +2114,17 @@
    "outlet": "Bluefield Daily Telegraph",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-22T03:30:30Z"
+  },
+  {
+   "id": "3b69b89bdfd75dca",
+   "company": "Alkermes",
+   "title": "Alkermes Announces Appointment of Ludwig Hantson, Ph.D. to Board of Directors - Business Wire",
+   "summary": "Alkermes Announces Appointment of Ludwig Hantson, Ph.D. to Board of Directors Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORDE2enhhVE9DX2tFUlpHWHZjRWN3NWNxdzJIZlFwMlVTM3doeHlkUzRBQXdudWlVSGxyQ2dySnR5azB0eGdjOEpQNXNWTjFzWTh1Q3dVai1GXzNjV0pzWW90eWlxMTE2UmliaUFDSl9MSU1CdzZnRV95bVRQTUZVSV9NMWFnY0VIbTJYTENEbVc5Y2szZWdaVGRlZ3lDaUthQk9sUE5wZGJidGV5U1NfWUlaY3BDcmRDdUN4Z2pMM0NWTWFRTUJUM0dTMEhtQQ?oc=5",
+   "published": "2026-12-21T21:00:00Z",
+   "outlet": "Business Wire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-23T19:30:32Z"
   },
   {
    "id": "5eaec202c203b607",
@@ -5944,6 +5955,17 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
+   "id": "be290174c1425040",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals rejects Bausch Health's US$7‑a‑share proposal and adopts rights plan - Mugglehead Investment Magazine",
+   "summary": "Vanda Pharmaceuticals rejects Bausch Health's US$7‑a‑share proposal and adopts rights plan Mugglehead Investment Magazine",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkxjRE1USWV4eXJEc0dPY3NYQTR4NUdaZzJXb1pZdEtFNTZOVnd1eHFUSVA3azMybGl3dmlfczlIUzFsRGxqbXZWLWQ5cG14dXk0bDVRX0x2ZXVlWDRJTTVacWl1eHEyOWdQVUNQZXRDazA0LUh1bWJvR01VcVBjbEJKam9XR0FJdnNMcHBwZWtIdw?oc=5",
+   "published": "2026-12-10T17:04:45Z",
+   "outlet": "Mugglehead Investment Magazine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
    "id": "4c5bb7e5514fe8b1",
    "company": "Vanda Pharmaceuticals",
    "title": "VNDA: Vanda Pharmaceuticals Inc. filed SEC Form 8-K: Entry into a... - Quantisnow",
@@ -6516,17 +6538,6 @@
    "first_seen": "2026-12-10T12:15:21Z"
   },
   {
-   "id": "be290174c1425040",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals rejects Bausch Health's US$7‑a‑share proposal and adopts rights plan - Mugglehead Investment Magazine",
-   "summary": "Vanda Pharmaceuticals rejects Bausch Health's US$7‑a‑share proposal and adopts rights plan Mugglehead Investment Magazine",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkxjRE1USWV4eXJEc0dPY3NYQTR4NUdaZzJXb1pZdEtFNTZOVnd1eHFUSVA3azMybGl3dmlfczlIUzFsRGxqbXZWLWQ5cG14dXk0bDVRX0x2ZXVlWDRJTTVacWl1eHEyOWdQVUNQZXRDazA0LUh1bWJvR01VcVBjbEJKam9XR0FJdnNMcHBwZWtIdw?oc=5",
-   "published": "2026-12-10T08:00:00Z",
-   "outlet": "Mugglehead Investment Magazine",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-11T11:30:23Z"
-  },
-  {
    "id": "fac8c5981273dbbd",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
@@ -7022,6 +7033,17 @@
    "first_seen": null
   },
   {
+   "id": "9b241b24ad9aa75b",
+   "company": "Alkermes",
+   "title": "Biopharmaceutical Company Names New Chief Development Officer - Sleep Review",
+   "summary": "Biopharmaceutical Company Names New Chief Development Officer Sleep Review",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQjhXeDJ3UG5SYXN0Sm1rRWNiWDREUF9rclhjZ3VNX09YUTh0RjF2M1I1WGY4bW96Rk9IZmlaMlJNOXBvVF9CejdUUVB5SzA5LUlZeG5xVFVtX19QZnVWX2tPb19iTjlpc0hqZFV6dWVJTXBKRFo5WkZxV0N6ODhDUjNVMGFMZVNuZFpNRWk4VHZFLXdycDVXbFc4QnVUZUF1UC1rLWpsdzhZMV9lcXBWVXE3eEh4a3dodWo1TmNxVGFYVk8yMjI4?oc=5",
+   "published": "2026-12-10T06:42:55Z",
+   "outlet": "Sleep Review",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
    "id": "9b1cab7760b63e86",
    "company": "Xenon Pharmaceuticals",
    "title": "Rare epilepsy space ramps up as Jazz, Xenon, more present data at AES - BioSpace",
@@ -7229,17 +7251,6 @@
    "outlet": "Stocktwits",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T22:00:34Z"
-  },
-  {
-   "id": "9b241b24ad9aa75b",
-   "company": "Alkermes",
-   "title": "Biopharmaceutical Company Names New Chief Development Officer - Sleep Review",
-   "summary": "Biopharmaceutical Company Names New Chief Development Officer Sleep Review",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQjhXeDJ3UG5SYXN0Sm1rRWNiWDREUF9rclhjZ3VNX09YUTh0RjF2M1I1WGY4bW96Rk9IZmlaMlJNOXBvVF9CejdUUVB5SzA5LUlZeG5xVFVtX19QZnVWX2tPb19iTjlpc0hqZFV6dWVJTXBKRFo5WkZxV0N6ODhDUjNVMGFMZVNuZFpNRWk4VHZFLXdycDVXbFc4QnVUZUF1UC1rLWpsdzhZMV9lcXBWVXE3eEh4a3dodWo1TmNxVGFYVk8yMjI4?oc=5",
-   "published": "2026-12-09T08:00:00Z",
-   "outlet": "Sleep Review",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "922caf6f1adf3834",
@@ -7572,17 +7583,6 @@
    "first_seen": "2026-12-08T13:30:26Z"
   },
   {
-   "id": "4969c914445768d5",
-   "company": "Britannia Pharmaceuticals (Stada)",
-   "title": "Go Green Africa Launches to Accelerate Practical Action for Africa’s Green Economy - Africa.com",
-   "summary": "Go Green Africa Launches to Accelerate Practical Action for Africa’s Green Economy Africa.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV01kaklablotSTEtZ0NadExneEJDMlEwbHFkTXdIWTBhU0lnTktGdjJ4RVZnSGhIZVl0R1J1UW1pSUJjbTljS3dtMzJvbnJUVnVvbi10WHpSSWpGNkJvS3NtNnNSTmZaTERsV0xWRlkyYkl1RlkxdkdpQ2EyRVJob3BrZGpoOUNnR1hSYWpSTWVIbjFKMWw5LUZ5TWtiTlpzT3JIM2xlTQ?oc=5",
-   "published": "2026-12-08T11:43:05Z",
-   "outlet": "Africa.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T11:45:19Z"
-  },
-  {
    "id": "3b8826c832660feb",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics, Inc (AXSM) Stock Price and Data - Business Insider",
@@ -7614,6 +7614,17 @@
    "outlet": "Business Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T21:15:20Z"
+  },
+  {
+   "id": "4969c914445768d5",
+   "company": "Britannia Pharmaceuticals (Stada)",
+   "title": "Go Green Africa Launches to Accelerate Practical Action for Africa’s Green Economy - Africa.com",
+   "summary": "Go Green Africa Launches to Accelerate Practical Action for Africa’s Green Economy Africa.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV01kaklablotSTEtZ0NadExneEJDMlEwbHFkTXdIWTBhU0lnTktGdjJ4RVZnSGhIZVl0R1J1UW1pSUJjbTljS3dtMzJvbnJUVnVvbi10WHpSSWpGNkJvS3NtNnNSTmZaTERsV0xWRlkyYkl1RlkxdkdpQ2EyRVJob3BrZGpoOUNnR1hSYWpSTWVIbjFKMWw5LUZ5TWtiTlpzT3JIM2xlTQ?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "outlet": "Africa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T11:45:19Z"
   },
   {
    "id": "a24b87c766688062",
@@ -9475,17 +9486,6 @@
    "first_seen": null
   },
   {
-   "id": "90ea06f57d5acf1d",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma raises $125M to fund depression, anxiety drug trials - Dealroom",
-   "summary": "Helus Pharma raises $125M to fund depression, anxiety drug trials Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWRzdjh0cGZ6UFpLdmxGVm0wNGhTWVJqUWdpV05iZFVFdS0wWkFUQkM1dHhqSFN4WFdjSnNvYVU3LW9KV0xMWjR1NXJrS2FNb29hWEJydkpJTEFNTnNKTnhxZ0RRVUtzbmkyVXd0OXY2YzlkVmZ5blY1YzRDazNvZzdfdVA4Z3hiYzBrVkJjUmttYzUwRThMcWZWNEVCQQ?oc=5",
-   "published": "2026-12-02T16:13:54Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "b0cf2f62bce4fd4a",
    "company": "Rapport Therapeutics",
    "title": "Rapport Shares Fall After Early Epilepsy Trial Data - Wisevoter",
@@ -9945,6 +9945,17 @@
    "published": "2026-12-02T03:05:14Z",
    "outlet": "Insightec",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "90ea06f57d5acf1d",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma raises $125M to fund depression, anxiety drug trials - Dealroom",
+   "summary": "Helus Pharma raises $125M to fund depression, anxiety drug trials Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWRzdjh0cGZ6UFpLdmxGVm0wNGhTWVJqUWdpV05iZFVFdS0wWkFUQkM1dHhqSFN4WFdjSnNvYVU3LW9KV0xMWjR1NXJrS2FNb29hWEJydkpJTEFNTnNKTnhxZ0RRVUtzbmkyVXd0OXY2YzlkVmZ5blY1YzRDazNvZzdfdVA4Z3hiYzBrVkJjUmttYzUwRThMcWZWNEVCQQ?oc=5",
+   "published": "2026-12-02T01:45:29Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
