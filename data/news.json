@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:00:34Z",
+ "updated": "2026-12-23T13:15:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1676,6 +1676,17 @@
    "first_seen": "2026-12-23T12:00:35Z"
   },
   {
+   "id": "0ef2bf880f32e92a",
+   "company": "Alkermes",
+   "title": "Wells Fargo names 3 biotech picks for 2027 - JournalArta",
+   "summary": "Wells Fargo names 3 biotech picks for 2027 JournalArta",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObzI0amd2OHV2Vy12cVB1TDZaaUYzck1WM2tvSnhKRE4xcXVRbnVxVUdHMTBITW1jdmI4eDBoRUNTMWVzVWJSQ3lHRkxHbG1xbFZMam93aEJFSnBBMG4yZ2pPVG94RzlPMUlnd1pBOF9zeTd2NlJhTHFkUk9BeEg0Q05sR1VzX1FoLWZiTGpFQnhqbURjOXNBemVfbW5iRGJJS1VJS28zdWQweUJfbzRCSVdUVXBBZ2dvR0ZLbUd2OHc?oc=5",
+   "published": "2026-12-23T11:51:00Z",
+   "outlet": "JournalArta",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-23T13:15:22Z"
+  },
+  {
    "id": "8019f1101d5ea4cd",
    "company": "Compass Pathways",
    "title": "Compass Pathways Announces FDA Acceptance of COMP360 New Drug Application for Treatment-Resistant Depression",
@@ -2644,6 +2655,17 @@
    "first_seen": "2026-12-15T15:45:19Z"
   },
   {
+   "id": "19f47a9658252c02",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals Outlines 2027 Trial Plan for Experimental ALS Antibody - NewsBreak: Local News & Alerts",
+   "summary": "NRx Pharmaceuticals Outlines 2027 Trial Plan for Experimental ALS Antibody NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdjRTQWViQnBVU08wY1JTVHJxRzlnNXVDNWlqVUp1QkdTSUxhakFMSExLeExmUmdydXZwS01PbDNJdUx5TGFndFhEYkhlQ1FtRHNCM1FicG1TRWlSQ0JRbE13SUUzekJCU2hWbGppNGc5TUFIUnBzYlRiSG5iY2ttQ2VGLTE5YXRjd1pmNDcxY2ZJX1A2LUlJbkNoVWZ2andTcEZkR3JMVHlDemVQN2dtQlJLcDJvUUhuRXF6dThnTEQ5YkJjRFR5ODhRbTh2NVhT?oc=5",
+   "published": "2026-12-18T18:29:35Z",
+   "outlet": "NewsBreak: Local News & Alerts",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-19T19:30:43Z"
+  },
+  {
    "id": "e6ca306caaca1cbb",
    "company": "Alkermes",
    "title": "March 2027 Options Now Available For Alkermes (ALKS) - Nasdaq",
@@ -2840,17 +2862,6 @@
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-18T07:45:26Z"
-  },
-  {
-   "id": "19f47a9658252c02",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals Outlines 2027 Trial Plan for Experimental ALS Antibody - NewsBreak: Local News & Alerts",
-   "summary": "NRx Pharmaceuticals Outlines 2027 Trial Plan for Experimental ALS Antibody NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdjRTQWViQnBVU08wY1JTVHJxRzlnNXVDNWlqVUp1QkdTSUxhakFMSExLeExmUmdydXZwS01PbDNJdUx5TGFndFhEYkhlQ1FtRHNCM1FicG1TRWlSQ0JRbE13SUUzekJCU2hWbGppNGc5TUFIUnBzYlRiSG5iY2ttQ2VGLTE5YXRjd1pmNDcxY2ZJX1A2LUlJbkNoVWZ2andTcEZkR3JMVHlDemVQN2dtQlJLcDJvUUhuRXF6dThnTEQ5YkJjRFR5ODhRbTh2NVhT?oc=5",
-   "published": "2026-12-18T07:10:54Z",
-   "outlet": "NewsBreak: Local News & Alerts",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-19T19:30:43Z"
   },
   {
    "id": "d946a57153e76f58",
@@ -4550,7 +4561,7 @@
    "id": "f786c8febf628cff",
    "company": "Alterity Therapeutics",
    "title": "PRNAF SEC Filings, Sep 2025-Mar 2026 - ALTERITY THERAPEUTICS LTD Filing Archive - StockTitan",
-   "summary": "PRNAF SEC Filings, Sep 2025-Mar 2026 - Alterity Therapeutics Ltd Filing Archive StockTitan",
+   "summary": "PRNAF SEC Filings, Sep 2025-Mar 2026 - ALTERITY THERAPEUTICS LTD Filing Archive StockTitan",
    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1YLWRaVlVkZmhsVk9ORk03dGFZVmw0eE5jY3hyeWtWZHJMT2lhWlRfQ2NvYzRmaXF4U1p5YVQyTlBtaExQdHo3RmE2dW1sdXpmbmh1cC1HZWJtT0puWEx4YmxoazZHWU9y?oc=5",
    "published": "2026-12-15T18:15:58Z",
    "outlet": "StockTitan",
@@ -5438,17 +5449,6 @@
    "first_seen": "2026-12-11T15:47:25Z"
   },
   {
-   "id": "8f9f750321b78344",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora raises $30M and cuts 66% of staff to bet on one drug - Dealroom",
-   "summary": "Neumora raises $30M and cuts 66% of staff to bet on one drug Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWVBMEJtWHFqYnhKUXVLUzA3MG01R2loRHBxUTNQck5EZmpxZlFLV0Z5aHk5eXZKWlYzQ1dMQ3Bnb0dHOEpJcXRLMElDUmJSZjNmenFSenBocGNkYzhwYXBocTA4NXZ0Y19QNFl5ODVKd3VkUHI3N2Ita05KcVFGeDNxZjg5a3JXQUIwLWx5WElyeVJTUjFV?oc=5",
-   "published": "2026-12-11T13:56:55Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "148c0f7f9f6274c1",
    "company": "Xenon Pharmaceuticals",
    "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
@@ -5856,6 +5856,17 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
+   "id": "be290174c1425040",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals rejects Bausch Health's US$7‑a‑share proposal and adopts rights plan - Mugglehead Investment Magazine",
+   "summary": "Vanda Pharmaceuticals rejects Bausch Health's US$7‑a‑share proposal and adopts rights plan Mugglehead Investment Magazine",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkxjRE1USWV4eXJEc0dPY3NYQTR4NUdaZzJXb1pZdEtFNTZOVnd1eHFUSVA3azMybGl3dmlfczlIUzFsRGxqbXZWLWQ5cG14dXk0bDVRX0x2ZXVlWDRJTTVacWl1eHEyOWdQVUNQZXRDazA0LUh1bWJvR01VcVBjbEJKam9XR0FJdnNMcHBwZWtIdw?oc=5",
+   "published": "2026-12-10T17:04:45Z",
+   "outlet": "Mugglehead Investment Magazine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
    "id": "4c5bb7e5514fe8b1",
    "company": "Vanda Pharmaceuticals",
    "title": "VNDA: Vanda Pharmaceuticals Inc. filed SEC Form 8-K: Entry into a... - Quantisnow",
@@ -6096,6 +6107,17 @@
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T14:30:24Z"
+  },
+  {
+   "id": "8f9f750321b78344",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora raises $30M and cuts 66% of staff to bet on one drug - Dealroom",
+   "summary": "Neumora raises $30M and cuts 66% of staff to bet on one drug Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWVBMEJtWHFqYnhKUXVLUzA3MG01R2loRHBxUTNQck5EZmpxZlFLV0Z5aHk5eXZKWlYzQ1dMQ3Bnb0dHOEpJcXRLMElDUmJSZjNmenFSenBocGNkYzhwYXBocTA4NXZ0Y19QNFl5ODVKd3VkUHI3N2Ita05KcVFGeDNxZjg5a3JXQUIwLWx5WElyeVJTUjFV?oc=5",
+   "published": "2026-12-10T14:02:16Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "ec40d33b07bd71a6",
@@ -6426,17 +6448,6 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
-  },
-  {
-   "id": "be290174c1425040",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals rejects Bausch Health's US$7‑a‑share proposal and adopts rights plan - Mugglehead Investment Magazine",
-   "summary": "Vanda Pharmaceuticals rejects Bausch Health's US$7‑a‑share proposal and adopts rights plan Mugglehead Investment Magazine",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTkxjRE1USWV4eXJEc0dPY3NYQTR4NUdaZzJXb1pZdEtFNTZOVnd1eHFUSVA3azMybGl3dmlfczlIUzFsRGxqbXZWLWQ5cG14dXk0bDVRX0x2ZXVlWDRJTTVacWl1eHEyOWdQVUNQZXRDazA0LUh1bWJvR01VcVBjbEJKam9XR0FJdnNMcHBwZWtIdw?oc=5",
-   "published": "2026-12-10T08:00:00Z",
-   "outlet": "Mugglehead Investment Magazine",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-11T11:30:23Z"
   },
   {
    "id": "fac8c5981273dbbd",
@@ -9387,6 +9398,17 @@
    "first_seen": null
   },
   {
+   "id": "90ea06f57d5acf1d",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma raises $125M to fund depression, anxiety drug trials - Dealroom",
+   "summary": "Helus Pharma raises $125M to fund depression, anxiety drug trials Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWRzdjh0cGZ6UFpLdmxGVm0wNGhTWVJqUWdpV05iZFVFdS0wWkFUQkM1dHhqSFN4WFdjSnNvYVU3LW9KV0xMWjR1NXJrS2FNb29hWEJydkpJTEFNTnNKTnhxZ0RRVUtzbmkyVXd0OXY2YzlkVmZ5blY1YzRDazNvZzdfdVA4Z3hiYzBrVkJjUmttYzUwRThMcWZWNEVCQQ?oc=5",
+   "published": "2026-12-02T16:13:54Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "b0cf2f62bce4fd4a",
    "company": "Rapport Therapeutics",
    "title": "Rapport Shares Fall After Early Epilepsy Trial Data - Wisevoter",
@@ -9835,17 +9857,6 @@
    "published": "2026-12-02T03:05:14Z",
    "outlet": "Insightec",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "90ea06f57d5acf1d",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma raises $125M to fund depression, anxiety drug trials - Dealroom",
-   "summary": "Helus Pharma raises $125M to fund depression, anxiety drug trials Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWRzdjh0cGZ6UFpLdmxGVm0wNGhTWVJqUWdpV05iZFVFdS0wWkFUQkM1dHhqSFN4WFdjSnNvYVU3LW9KV0xMWjR1NXJrS2FNb29hWEJydkpJTEFNTnNKTnhxZ0RRVUtzbmkyVXd0OXY2YzlkVmZ5blY1YzRDazNvZzdfdVA4Z3hiYzBrVkJjUmttYzUwRThMcWZWNEVCQQ?oc=5",
-   "published": "2026-12-02T01:45:29Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -14403,6 +14414,17 @@
    "first_seen": null
   },
   {
+   "id": "e09a7a5f515b6a89",
+   "company": "Teva",
+   "title": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder - Dealroom",
+   "summary": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSktaZjIyWVFOQ1NVQV9GeTc0UUJnX19QRTFxNmR5S05ka08yR2g0eGo0QkVaYy1ERG9iRFlvckk4SVY5YlJGVGJ1cTRwdmtGZFd1b25iYTh6ZloxbkNxNHhIYVJOZEFkT2ZpQl9rWEdlOFhUYWFSQWRqQ3hRSDRLZE5OV2hlWjNyaWcwLXp0UTMxWmdVUTl1N3JQYmNaeEpMNXNRR1RIeWRVZVk4SW1DVWFLMzA2THkwNVROZEp0dUdXR1JiLUtka0R2NW5qZw?oc=5",
+   "published": "2026-11-16T16:11:30Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "ef3a0a9f52dfef91",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma says psychedelic drug improved depression symptoms in late-stage trial - Mezha.net",
@@ -14620,17 +14642,6 @@
    "published": "2026-11-16T10:13:28Z",
    "outlet": "Insightec",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "e09a7a5f515b6a89",
-   "company": "Teva",
-   "title": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder - Dealroom",
-   "summary": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSktaZjIyWVFOQ1NVQV9GeTc0UUJnX19QRTFxNmR5S05ka08yR2g0eGo0QkVaYy1ERG9iRFlvckk4SVY5YlJGVGJ1cTRwdmtGZFd1b25iYTh6ZloxbkNxNHhIYVJOZEFkT2ZpQl9rWEdlOFhUYWFSQWRqQ3hRSDRLZE5OV2hlWjNyaWcwLXp0UTMxWmdVUTl1N3JQYmNaeEpMNXNRR1RIeWRVZVk4SW1DVWFLMzA2THkwNVROZEp0dUdXR1JiLUtka0R2NW5qZw?oc=5",
-   "published": "2026-11-16T08:00:00Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -45129,7 +45140,7 @@
    "id": "7485e889aa60d118",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer transfers schizophrenia DTx selling rights to Click - pharmaphorum",
-   "summary": "Boehringer transfers schizophrenia DTx selling rights to Click pharmaphorum",
+   "summary": "Boehringer transfers schizophrenia DTx selling rights to Click Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRG1CWU90eVdSUjBxRXJRV081WnZueUEwN3UwazNsN0JIakxnZTRQVVlYQ3NtVDd0WDlMTUpySzhaV01tcmlwdFNrOWMtX2t3ZURrZ3M4ajNLOXBrQlN4VkIzUC00VklqVmFjY1IzYU1sZzhwUWJFbjdLZ0JrNU5VdGdDcFhqbzBLUU9NMDN1ZVlFRmc?oc=5",
    "published": "2026-04-10T07:00:00Z",
    "outlet": "pharmaphorum",
