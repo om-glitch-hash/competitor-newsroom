@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:15:22Z",
+ "updated": "2026-12-23T06:30:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5372,6 +5372,17 @@
    "first_seen": "2026-12-11T15:47:25Z"
   },
   {
+   "id": "8f9f750321b78344",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora raises $30M and cuts 66% of staff to bet on one drug - Dealroom",
+   "summary": "Neumora raises $30M and cuts 66% of staff to bet on one drug Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWVBMEJtWHFqYnhKUXVLUzA3MG01R2loRHBxUTNQck5EZmpxZlFLV0Z5aHk5eXZKWlYzQ1dMQ3Bnb0dHOEpJcXRLMElDUmJSZjNmenFSenBocGNkYzhwYXBocTA4NXZ0Y19QNFl5ODVKd3VkUHI3N2Ita05KcVFGeDNxZjg5a3JXQUIwLWx5WElyeVJTUjFV?oc=5",
+   "published": "2026-12-11T13:56:55Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
    "id": "148c0f7f9f6274c1",
    "company": "Xenon Pharmaceuticals",
    "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
@@ -6030,17 +6041,6 @@
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T14:30:24Z"
-  },
-  {
-   "id": "8f9f750321b78344",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora raises $30M and cuts 66% of staff to bet on one drug - Dealroom",
-   "summary": "Neumora raises $30M and cuts 66% of staff to bet on one drug Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWVBMEJtWHFqYnhKUXVLUzA3MG01R2loRHBxUTNQck5EZmpxZlFLV0Z5aHk5eXZKWlYzQ1dMQ3Bnb0dHOEpJcXRLMElDUmJSZjNmenFSenBocGNkYzhwYXBocTA4NXZ0Y19QNFl5ODVKd3VkUHI3N2Ita05KcVFGeDNxZjg5a3JXQUIwLWx5WElyeVJTUjFV?oc=5",
-   "published": "2026-12-10T14:02:16Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "ec40d33b07bd71a6",
@@ -10102,17 +10102,6 @@
    "first_seen": "2026-12-01T14:21:29Z"
   },
   {
-   "id": "b0c5ac4313992959",
-   "company": "Annovis Bio",
-   "title": "Annovis Announces Peer-Reviewed Publication Showing - GlobeNewswire",
-   "summary": "Annovis Announces Peer-Reviewed Publication Showing GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOVzVlR2NWVHNyMlNuZ2JtUmxsNzQtUGNNWndvM2ktVFVZdXNQVGdQTzJ6OHIxWjhzNGVnQlVrUDRaOVp0YjNsMFFlRkt5QjNKazJ5MDhOb2p3R2hSX3VTOWxUUEhsLUhhSExWeXd3NWthMVhUYWpDYURLR1JZRnNSX3Z6aDlvbk1iSWxMUzNteGppMS1PT3ZxTG1BQUw1WWtIemFSZVpFNHNia2JVZ0xpYnlTY2xqT3RLZEJpTVFjNVIyVmtDTkFRb0hyaUJtY3BmYTZKdGlDU0V4VTBIVDBfZ01tLXRkRWlRWDZzZEdWVnZMVXl2MHRoZ01kZUczV24zb1Y5VlFrN19POWdYQ1c3QXphQ2ZFNjgwR1RMNE5RNm9Dbk42QW1aOG1aYnJBQzNvdWtoR2NaSlQ3WEJSX0xLMnI3OEJlT3JWSFFLclRhZms3Zw?oc=5",
-   "published": "2026-12-01T13:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-01T14:21:29Z"
-  },
-  {
    "id": "47aa8fe84b34b0d5",
    "company": "Annovis Bio",
    "title": "Annovis Announces Peer-Reviewed Publication Showing Combination of Buntanetap and Dulaglutide Restores Memory and Synaptic Function in Alzheimer’s Disease Model - WBOC TV",
@@ -10210,6 +10199,17 @@
    "outlet": "Boehringer Ingelheim",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "b0c5ac4313992959",
+   "company": "Annovis Bio",
+   "title": "Annovis Announces Peer-Reviewed Publication Showing - GlobeNewswire",
+   "summary": "Annovis Announces Peer-Reviewed Publication Showing GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxOVzVlR2NWVHNyMlNuZ2JtUmxsNzQtUGNNWndvM2ktVFVZdXNQVGdQTzJ6OHIxWjhzNGVnQlVrUDRaOVp0YjNsMFFlRkt5QjNKazJ5MDhOb2p3R2hSX3VTOWxUUEhsLUhhSExWeXd3NWthMVhUYWpDYURLR1JZRnNSX3Z6aDlvbk1iSWxMUzNteGppMS1PT3ZxTG1BQUw1WWtIemFSZVpFNHNia2JVZ0xpYnlTY2xqT3RLZEJpTVFjNVIyVmtDTkFRb0hyaUJtY3BmYTZKdGlDU0V4VTBIVDBfZ01tLXRkRWlRWDZzZEdWVnZMVXl2MHRoZ01kZUczV24zb1Y5VlFrN19POWdYQ1c3QXphQ2ZFNjgwR1RMNE5RNm9Dbk42QW1aOG1aYnJBQzNvdWtoR2NaSlQ3WEJSX0xLMnI3OEJlT3JWSFFLclRhZms3Zw?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-01T14:21:29Z"
   },
   {
    "id": "29b8424196498bef",
