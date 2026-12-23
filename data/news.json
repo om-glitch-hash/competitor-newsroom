@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T04:30:30Z",
+ "updated": "2026-12-23T04:45:45Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1819,17 +1819,6 @@
    "first_seen": "2026-12-22T14:00:38Z"
   },
   {
-   "id": "c2232d441c1d0852",
-   "company": "Johnson & Johnson (incl. Intra-Cellular)",
-   "title": "FDA approves Hikma's generic of J&J's nasal spray for depression - Reuters",
-   "summary": "FDA approves Hikma's generic of J&J's nasal spray for depression Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY1k4X1BFbE5zMS1hRFpSNzBzTkVyM0xqWXpVdmtDOFJSal8taEdTdm5uTzZSMTJZTU5RdXd0a0Qya21OaWFGMm13SXZ3QzdGTTFkcnFDMWZtMXlMSXNNYzRrbXdpX0JZMmxoV0NreTVZTjd6dDJMZHNGZDVxeXdxZVJ2QXNoRDJBYUl6VDdodGpCVlBkTE92Nnd0aWxrYkVtcDJPN093dktFSjQ?oc=5",
-   "published": "2026-12-22T11:00:09Z",
-   "outlet": "Reuters",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-22T05:15:28Z"
-  },
-  {
    "id": "d121e2c4b8832e78",
    "company": "NeuroOne Medical Technologies",
    "title": "NeuroOne (NMTC) Fiscal 2026 Results: Product Revenue Rises, Guidance Issued, Zimmer Biomet Deal Extended - Minichart",
@@ -1993,6 +1982,17 @@
    "outlet": "Yahoo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-21T20:30:26Z"
+  },
+  {
+   "id": "c2232d441c1d0852",
+   "company": "Johnson & Johnson (incl. Intra-Cellular)",
+   "title": "FDA approves Hikma's generic of J&J's nasal spray for depression - Reuters",
+   "summary": "FDA approves Hikma's generic of J&J's nasal spray for depression Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY1k4X1BFbE5zMS1hRFpSNzBzTkVyM0xqWXpVdmtDOFJSal8taEdTdm5uTzZSMTJZTU5RdXd0a0Qya21OaWFGMm13SXZ3QzdGTTFkcnFDMWZtMXlMSXNNYzRrbXdpX0JZMmxoV0NreTVZTjd6dDJMZHNGZDVxeXdxZVJ2QXNoRDJBYUl6VDdodGpCVlBkTE92Nnd0aWxrYkVtcDJPN093dktFSjQ?oc=5",
+   "published": "2026-12-21T20:09:00Z",
+   "outlet": "Reuters",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-22T05:15:28Z"
   },
   {
    "id": "4f71c3370de29122",
@@ -5361,6 +5361,17 @@
    "first_seen": "2026-12-11T15:47:25Z"
   },
   {
+   "id": "8f9f750321b78344",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora raises $30M and cuts 66% of staff to bet on one drug - Dealroom",
+   "summary": "Neumora raises $30M and cuts 66% of staff to bet on one drug Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWVBMEJtWHFqYnhKUXVLUzA3MG01R2loRHBxUTNQck5EZmpxZlFLV0Z5aHk5eXZKWlYzQ1dMQ3Bnb0dHOEpJcXRLMElDUmJSZjNmenFSenBocGNkYzhwYXBocTA4NXZ0Y19QNFl5ODVKd3VkUHI3N2Ita05KcVFGeDNxZjg5a3JXQUIwLWx5WElyeVJTUjFV?oc=5",
+   "published": "2026-12-11T13:56:55Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
    "id": "148c0f7f9f6274c1",
    "company": "Xenon Pharmaceuticals",
    "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
@@ -6019,17 +6030,6 @@
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T14:30:24Z"
-  },
-  {
-   "id": "8f9f750321b78344",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora raises $30M and cuts 66% of staff to bet on one drug - Dealroom",
-   "summary": "Neumora raises $30M and cuts 66% of staff to bet on one drug Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWVBMEJtWHFqYnhKUXVLUzA3MG01R2loRHBxUTNQck5EZmpxZlFLV0Z5aHk5eXZKWlYzQ1dMQ3Bnb0dHOEpJcXRLMElDUmJSZjNmenFSenBocGNkYzhwYXBocTA4NXZ0Y19QNFl5ODVKd3VkUHI3N2Ita05KcVFGeDNxZjg5a3JXQUIwLWx5WElyeVJTUjFV?oc=5",
-   "published": "2026-12-10T14:02:16Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "ec40d33b07bd71a6",
@@ -6945,6 +6945,17 @@
    "first_seen": null
   },
   {
+   "id": "922caf6f1adf3834",
+   "company": "Annovis Bio",
+   "title": "FDA agrees to combine Annovis’ Alzheimer’s and Parkinson’s data - Longevity.Technology",
+   "summary": "FDA agrees to combine Annovis’ Alzheimer’s and Parkinson’s data Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM0VRVUdlckV0Q21fUnFSS0prdmZrTlBkSmFmaUdyb0Fnbm1MVmszeWxtTXBlSDlOOW5GY2RuV19mblVXaWhaRktHWEVZTmstdTBSWkw5REtYTldDcWppanZQN0pIT1hxd0RKUXJ5NVVNXzBnT3hmUV9nV19EUmJsb0lueWdNU3RmRG95V0tYMHIwTXctendBU2Q3QQ?oc=5",
+   "published": "2026-12-09T18:51:58Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T21:15:20Z"
+  },
+  {
    "id": "6e9ac1f8749b5a14",
    "company": "Axsome Therapeutics",
    "title": "Discipline and Rules-Based Execution in AXSM Response - Stock Traders Daily",
@@ -7075,17 +7086,6 @@
    "outlet": "Stocktwits",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T22:00:34Z"
-  },
-  {
-   "id": "922caf6f1adf3834",
-   "company": "Annovis Bio",
-   "title": "FDA agrees to combine Annovis’ Alzheimer’s and Parkinson’s data - Longevity.Technology",
-   "summary": "FDA agrees to combine Annovis’ Alzheimer’s and Parkinson’s data Longevity.Technology",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM0VRVUdlckV0Q21fUnFSS0prdmZrTlBkSmFmaUdyb0Fnbm1MVmszeWxtTXBlSDlOOW5GY2RuV19mblVXaWhaRktHWEVZTmstdTBSWkw5REtYTldDcWppanZQN0pIT1hxd0RKUXJ5NVVNXzBnT3hmUV9nV19EUmJsb0lueWdNU3RmRG95V0tYMHIwTXctendBU2Q3QQ?oc=5",
-   "published": "2026-12-09T08:00:00Z",
-   "outlet": "Longevity.Technology",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T21:15:20Z"
   },
   {
    "id": "e25cd1a2325fda2d",
