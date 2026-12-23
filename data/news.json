@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:30:28Z",
+ "updated": "2026-12-23T13:45:37Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5449,6 +5449,17 @@
    "first_seen": "2026-12-11T15:47:25Z"
   },
   {
+   "id": "8f9f750321b78344",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora raises $30M and cuts 66% of staff to bet on one drug - Dealroom",
+   "summary": "Neumora raises $30M and cuts 66% of staff to bet on one drug Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWVBMEJtWHFqYnhKUXVLUzA3MG01R2loRHBxUTNQck5EZmpxZlFLV0Z5aHk5eXZKWlYzQ1dMQ3Bnb0dHOEpJcXRLMElDUmJSZjNmenFSenBocGNkYzhwYXBocTA4NXZ0Y19QNFl5ODVKd3VkUHI3N2Ita05KcVFGeDNxZjg5a3JXQUIwLWx5WElyeVJTUjFV?oc=5",
+   "published": "2026-12-11T13:56:55Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
    "id": "148c0f7f9f6274c1",
    "company": "Xenon Pharmaceuticals",
    "title": "XENE - Xenon Pharmaceuticals Inc Dilution - Finviz",
@@ -6096,17 +6107,6 @@
    "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T14:30:24Z"
-  },
-  {
-   "id": "8f9f750321b78344",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora raises $30M and cuts 66% of staff to bet on one drug - Dealroom",
-   "summary": "Neumora raises $30M and cuts 66% of staff to bet on one drug Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOYWVBMEJtWHFqYnhKUXVLUzA3MG01R2loRHBxUTNQck5EZmpxZlFLV0Z5aHk5eXZKWlYzQ1dMQ3Bnb0dHOEpJcXRLMElDUmJSZjNmenFSenBocGNkYzhwYXBocTA4NXZ0Y19QNFl5ODVKd3VkUHI3N2Ita05KcVFGeDNxZjg5a3JXQUIwLWx5WElyeVJTUjFV?oc=5",
-   "published": "2026-12-10T14:02:16Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "ec40d33b07bd71a6",
@@ -9398,17 +9398,6 @@
    "first_seen": null
   },
   {
-   "id": "90ea06f57d5acf1d",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma raises $125M to fund depression, anxiety drug trials - Dealroom",
-   "summary": "Helus Pharma raises $125M to fund depression, anxiety drug trials Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWRzdjh0cGZ6UFpLdmxGVm0wNGhTWVJqUWdpV05iZFVFdS0wWkFUQkM1dHhqSFN4WFdjSnNvYVU3LW9KV0xMWjR1NXJrS2FNb29hWEJydkpJTEFNTnNKTnhxZ0RRVUtzbmkyVXd0OXY2YzlkVmZ5blY1YzRDazNvZzdfdVA4Z3hiYzBrVkJjUmttYzUwRThMcWZWNEVCQQ?oc=5",
-   "published": "2026-12-02T16:13:54Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "b0cf2f62bce4fd4a",
    "company": "Rapport Therapeutics",
    "title": "Rapport Shares Fall After Early Epilepsy Trial Data - Wisevoter",
@@ -9857,6 +9846,17 @@
    "published": "2026-12-02T03:05:14Z",
    "outlet": "Insightec",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "90ea06f57d5acf1d",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma raises $125M to fund depression, anxiety drug trials - Dealroom",
+   "summary": "Helus Pharma raises $125M to fund depression, anxiety drug trials Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWRzdjh0cGZ6UFpLdmxGVm0wNGhTWVJqUWdpV05iZFVFdS0wWkFUQkM1dHhqSFN4WFdjSnNvYVU3LW9KV0xMWjR1NXJrS2FNb29hWEJydkpJTEFNTnNKTnhxZ0RRVUtzbmkyVXd0OXY2YzlkVmZ5blY1YzRDazNvZzdfdVA4Z3hiYzBrVkJjUmttYzUwRThMcWZWNEVCQQ?oc=5",
+   "published": "2026-12-02T01:45:29Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -14414,17 +14414,6 @@
    "first_seen": null
   },
   {
-   "id": "e09a7a5f515b6a89",
-   "company": "Teva",
-   "title": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder - Dealroom",
-   "summary": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSktaZjIyWVFOQ1NVQV9GeTc0UUJnX19QRTFxNmR5S05ka08yR2g0eGo0QkVaYy1ERG9iRFlvckk4SVY5YlJGVGJ1cTRwdmtGZFd1b25iYTh6ZloxbkNxNHhIYVJOZEFkT2ZpQl9rWEdlOFhUYWFSQWRqQ3hRSDRLZE5OV2hlWjNyaWcwLXp0UTMxWmdVUTl1N3JQYmNaeEpMNXNRR1RIeWRVZVk4SW1DVWFLMzA2THkwNVROZEp0dUdXR1JiLUtka0R2NW5qZw?oc=5",
-   "published": "2026-11-16T16:11:30Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "ef3a0a9f52dfef91",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma says psychedelic drug improved depression symptoms in late-stage trial - Mezha.net",
@@ -14642,6 +14631,17 @@
    "published": "2026-11-16T10:13:28Z",
    "outlet": "Insightec",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "e09a7a5f515b6a89",
+   "company": "Teva",
+   "title": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder - Dealroom",
+   "summary": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSktaZjIyWVFOQ1NVQV9GeTc0UUJnX19QRTFxNmR5S05ka08yR2g0eGo0QkVaYy1ERG9iRFlvckk4SVY5YlJGVGJ1cTRwdmtGZFd1b25iYTh6ZloxbkNxNHhIYVJOZEFkT2ZpQl9rWEdlOFhUYWFSQWRqQ3hRSDRLZE5OV2hlWjNyaWcwLXp0UTMxWmdVUTl1N3JQYmNaeEpMNXNRR1RIeWRVZVk4SW1DVWFLMzA2THkwNVROZEp0dUdXR1JiLUtka0R2NW5qZw?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -39483,6 +39483,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -39491,17 +39502,6 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -45140,7 +45140,7 @@
    "id": "7485e889aa60d118",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer transfers schizophrenia DTx selling rights to Click - pharmaphorum",
-   "summary": "Boehringer transfers schizophrenia DTx selling rights to Click Pharmaphorum",
+   "summary": "Boehringer transfers schizophrenia DTx selling rights to Click pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRG1CWU90eVdSUjBxRXJRV081WnZueUEwN3UwazNsN0JIakxnZTRQVVlYQ3NtVDd0WDlMTUpySzhaV01tcmlwdFNrOWMtX2t3ZURrZ3M4ajNLOXBrQlN4VkIzUC00VklqVmFjY1IzYU1sZzhwUWJFbjdLZ0JrNU5VdGdDcFhqbzBLUU9NMDN1ZVlFRmc?oc=5",
    "published": "2026-04-10T07:00:00Z",
    "outlet": "pharmaphorum",
