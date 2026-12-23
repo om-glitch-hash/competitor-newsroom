@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:45:25Z",
+ "updated": "2026-12-23T11:00:36Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -6109,17 +6109,6 @@
    "first_seen": "2026-12-11T12:00:26Z"
   },
   {
-   "id": "fac8c5981273dbbd",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
-   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
-   "published": "2026-12-10T14:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T14:15:31Z"
-  },
-  {
    "id": "380b6a79acbbd891",
    "company": "Otsuka",
    "title": "Otsuka Launches MyKarte mh Patient Support Application to Facilitate Measurement-Based Care in Psychiatry - www.otsuka.co.jp",
@@ -6404,6 +6393,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "fac8c5981273dbbd",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 - GlobeNewswire",
+   "summary": "Newron Pharmaceuticals Anticipates Three Pivotal Phase 3 GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQc2JVUDJhWXc5WG9yenpBVXZMejhTaFRXYTgwMGxBRkVaaUt3N3NRb2pxOFN3VlI1TEdSNUpyMDdPX1BZM0Q1amQwNUVIYXhXeWItdUVKWnFORE4zZi1XTHJpTmFtblYya3NBN3R6dUlSdjdXaXl0RnI4b3NwZmlrNEZnUlZZWkNUM19tRzh6WmcwOW1FZ181WThGMy1TYm5lR0UteGp0ZzZxTHlNRjFSX3BmeUN0a0UtNUsxblo3cjROWnRqbmNrb0lxak4yMnZEdTNhNnlPRHR3MHpaSGc1YVhtcHp6aEtwU1lSaVFISzkxYVBpaDRHaVFsZXlwclVpeU5BT3FtNHJMQjA1WkpRYlRJUzZoeGhGSGpxeG42MDhrZnk1U1F5aQ?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T14:15:31Z"
   },
   {
    "id": "be290174c1425040",
@@ -11422,17 +11422,6 @@
    "first_seen": "2026-11-27T19:44:14Z"
   },
   {
-   "id": "2fd0a182508127f7",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Secures European Patent for Evenamide Through 2044 - Voice of Healthcare",
-   "summary": "Newron Secures European Patent for Evenamide Through 2044 Voice of Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb085RzFCTVdOY1FwSjl4VUZnYXp0NFFZMWtUeUhqd3R5dU0ycjY2WFZIYVpoLUNveWFycVJOcUt0SEhvWDdtX2lnMVZ1Um5sOVZFWlFBZGNSUTJjSUxESklrYnpBaHpTZ3lkeElSbGYxSnJ0ejdoS0ZLbjNXaHdJV0RialktYmdLYVFr?oc=5",
-   "published": "2026-11-25T13:30:00Z",
-   "outlet": "Voice of Healthcare",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-11-25T14:18:57Z"
-  },
-  {
    "id": "b8ffd1837bafd8c0",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics to Participate in the 9th Annual Evercore Healthcare Conference - Business Wire",
@@ -11530,6 +11519,17 @@
    "outlet": "Supernus Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T23:22:00Z"
+  },
+  {
+   "id": "2fd0a182508127f7",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Secures European Patent for Evenamide Through 2044 - Voice of Healthcare",
+   "summary": "Newron Secures European Patent for Evenamide Through 2044 Voice of Healthcare",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb085RzFCTVdOY1FwSjl4VUZnYXp0NFFZMWtUeUhqd3R5dU0ycjY2WFZIYVpoLUNveWFycVJOcUt0SEhvWDdtX2lnMVZ1Um5sOVZFWlFBZGNSUTJjSUxESklrYnpBaHpTZ3lkeElSbGYxSnJ0ejdoS0ZLbjNXaHdJV0RialktYmdLYVFr?oc=5",
+   "published": "2026-11-25T08:00:00Z",
+   "outlet": "Voice of Healthcare",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-11-25T14:18:57Z"
   },
   {
    "id": "dfc39c80a27582f4",
@@ -43127,7 +43127,7 @@
    "id": "accada9278ffd173",
    "company": "Remepy",
    "title": "Merck partners Remepy in PDURS-focused alliance - pharmaphorum",
-   "summary": "Merck partners Remepy in PDURS-focused alliance pharmaphorum",
+   "summary": "Merck partners Remepy in PDURS-focused alliance Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zbWZHQU1OTjBPbW93LWhvSmpmWU96aVBMUjhhZjlZNkJxR0JsM2lPT0lfaUJoQi05a3FuUklMLVRfQ0R2N1c2M0IzbjVGT0VqSlFtb25rTEpKSXRVdVZwVzA1d0M3Z1E0dGJybEFPLVB2N2QwNzdBcEt2SDduWjQ?oc=5",
    "published": "2026-04-28T07:00:00Z",
    "outlet": "pharmaphorum",
