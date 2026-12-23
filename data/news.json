@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:45:48Z",
+ "updated": "2026-12-23T22:50:58Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5328,17 +5328,6 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
-   "id": "54bea227c12b8545",
-   "company": "BioVie",
-   "title": "BioVie targets two Phase 3 clinical trial launches in 2027 – ICYMI - Proactive financial news",
-   "summary": "BioVie targets two Phase 3 clinical trial launches in 2027 – ICYMI Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOVY1RVlTa3Q2WmVIdEdndmV6NFBwTVBObnQ2NUdYX3JZcHdhY1JTa2pCdFdFMWxzQ205V1BzZmRucFAyM1NWTGZMOXNLTVJaUzZCdmpGMEg3aHZtbmhUTXRlVUF0MHU0TThOQ2laWUlNN1gtZjJpZkNOOFhZam1EX2tTY0pKOThVaWh1ekdMeHNueUtCUkp1YXQtb3dzdGd2R2Y3dGRTYWJiVUVTTjRET0VYc3IwOGJSQ3NJU3lLSjhjSFUxeWJhaGhTTHRkUHRB?oc=5",
-   "published": "2026-12-12T14:28:00Z",
-   "outlet": "Proactive financial news",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-12T14:45:19Z"
-  },
-  {
    "id": "87a381031690b756",
    "company": "Neurocrine Biosciences",
    "title": "How Neurocrine Biosciences Inc. (NBIX) Affects Rotational Strategy Timing - Stock Traders Daily",
@@ -5348,6 +5337,17 @@
    "outlet": "Stock Traders Daily",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
+   "id": "54bea227c12b8545",
+   "company": "BioVie",
+   "title": "BioVie targets two Phase 3 clinical trial launches in 2027 – ICYMI - Proactive financial news",
+   "summary": "BioVie targets two Phase 3 clinical trial launches in 2027 – ICYMI Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOVY1RVlTa3Q2WmVIdEdndmV6NFBwTVBObnQ2NUdYX3JZcHdhY1JTa2pCdFdFMWxzQ205V1BzZmRucFAyM1NWTGZMOXNLTVJaUzZCdmpGMEg3aHZtbmhUTXRlVUF0MHU0TThOQ2laWUlNN1gtZjJpZkNOOFhZam1EX2tTY0pKOThVaWh1ekdMeHNueUtCUkp1YXQtb3dzdGd2R2Y3dGRTYWJiVUVTTjRET0VYc3IwOGJSQ3NJU3lLSjhjSFUxeWJhaGhTTHRkUHRB?oc=5",
+   "published": "2026-12-12T08:00:00Z",
+   "outlet": "Proactive financial news",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-12T14:45:19Z"
   },
   {
    "id": "4cce967b6eaedb00",
@@ -10560,6 +10560,17 @@
    "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOOFA4b3FPV1FPUHFjWEFkZkNRRlEzRmJKLUVCYUM5VzN4ZXR6dzRqbGNVczAzMzhmaTY5VjFqbUprN0RUZF9oM1g3cExYUDVGZU84SFUtYXNJTjNVMjFOb0x4RFJpMWVueVA4cXVGNWNRaF9qaFV6TVhDVFhZc1Q2Q1dON044QUtOSGZOTExDODU2dXdqXy10S0lmeG9HNUdhcjNaMVFDOG9MekgzUklUM0MxM21RWnlIZ0E5RUJmM0hzdGh6VVBsYTNxeWJDcGFrcDVrbVppX3RiSWJFQW1qYmktOW9GeUZhUDFzUWhhVE15UURaUlVSWDNUTXU0cmV5M3k1eWVZa2l5U1FSZjdvbTR3OG9XYmxCbGx2QUJKaTVYWVJHQmc?oc=5",
    "published": "2026-12-01T08:00:00Z",
    "outlet": "Burlington County Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "1bb2076adc4ae16a",
+   "company": "BioVie",
+   "title": "Join BioVie's Live Investor Webinar: Advancing a First-in-Class Therapeutic Across Parkinson's Disease, Long COVID, and Alzheimer's Disease - Wicked Local",
+   "summary": "Join BioVie's Live Investor Webinar: Advancing a First-in-Class Therapeutic Across Parkinson's Disease, Long COVID, and Alzheimer's Disease Wicked Local",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQeGxWbTR0SDEwUmliV3FweGRqYURYdWtTbDVmX25jbS1GemxUWjNyeTFzeUstaDFTMnZURXB2NnZ5am1JRml6blRPZ3ZlMUNxVmpsZ1RZUG5YanNXZnFYalBfMkYxc1VHajlXSWZ5Y3FNTHg5YWVZdmZJM0tqcjZrSTFzTkR6WVRpcVd4bGlVdFE3WkRodENPREpSUDBDcmlGaW01bktRRXVOR2dpeGRhdW9zejdHR3FiVlhMVE96Ykg3bDZXVmk3S3FQUTN1ZHZJTFJ4aUl3S1NhaVpiTU42blBkOWNoZGswX216RTg5QUNxOUh0c2paMU5DZ1Y0aklEUHhnUEVvQmoxRks1MGdON3Z2d1VTdm9y?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "Wicked Local",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
