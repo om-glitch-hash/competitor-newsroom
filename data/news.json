@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:45:26Z",
+ "updated": "2026-12-23T21:00:34Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,17 @@
   }
  },
  "items": [
+  {
+   "id": "caf3564d44696acf",
+   "company": "Resilient Pharmaceuticals (ex-Lykos)",
+   "title": "FDA may soon approve psilocybin for depression treatment - upi",
+   "summary": "FDA may soon approve psilocybin for depression treatment upi",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaF9FTl9XMUF4Yi1wZXJVVDRyYUZfY25TWXE4X0FBUkR3LUt1UldSYUVwcEtDRVFxWmZSSDhueUJ4dHRFOGdpUDNjaUl5ZWtNb3otaW1IbG10U3VsZWJ2dnhXcDdpeUVsdWt5QzFFeVFROWFTRkVDQVYxOGJyYTJ2WERUd3hFTl9waEVfSHFGWGMtS0FEMFRZbdIBngFBVV95cUxQa0QwbDZZQUdGdmd5Sl9NN3djMzB6QjdLTTFEVU9uTlRRdFZuejJMUlpUamFUMGNJMUd3eHBaTXlDcDh6aXFGd1lLTTNic1ZEdFdOeTBoZEJVenF5bGhCWHkyZXh0eThlWVlpVUIyeW4tWUFQQW0tSXBvVktIU2traVY4T2xycmZqNXd1Wkl2eFZCZEFEOTdJX0Nfd0l3dw?oc=5",
+   "published": "2026-12-23T20:51:59Z",
+   "outlet": "upi",
+   "method": "news search (no newsroom found)",
+   "first_seen": "2026-12-23T21:00:34Z"
+  },
   {
    "id": "f514ff116e79c033",
    "company": "Resilient Pharmaceuticals (ex-Lykos)",
@@ -7044,17 +7055,6 @@
    "first_seen": null
   },
   {
-   "id": "9b241b24ad9aa75b",
-   "company": "Alkermes",
-   "title": "Biopharmaceutical Company Names New Chief Development Officer - Sleep Review",
-   "summary": "Biopharmaceutical Company Names New Chief Development Officer Sleep Review",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQjhXeDJ3UG5SYXN0Sm1rRWNiWDREUF9rclhjZ3VNX09YUTh0RjF2M1I1WGY4bW96Rk9IZmlaMlJNOXBvVF9CejdUUVB5SzA5LUlZeG5xVFVtX19QZnVWX2tPb19iTjlpc0hqZFV6dWVJTXBKRFo5WkZxV0N6ODhDUjNVMGFMZVNuZFpNRWk4VHZFLXdycDVXbFc4QnVUZUF1UC1rLWpsdzhZMV9lcXBWVXE3eEh4a3dodWo1TmNxVGFYVk8yMjI4?oc=5",
-   "published": "2026-12-10T06:42:55Z",
-   "outlet": "Sleep Review",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "9b1cab7760b63e86",
    "company": "Xenon Pharmaceuticals",
    "title": "Rare epilepsy space ramps up as Jazz, Xenon, more present data at AES - BioSpace",
@@ -7262,6 +7262,17 @@
    "outlet": "Stocktwits",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T22:00:34Z"
+  },
+  {
+   "id": "9b241b24ad9aa75b",
+   "company": "Alkermes",
+   "title": "Biopharmaceutical Company Names New Chief Development Officer - Sleep Review",
+   "summary": "Biopharmaceutical Company Names New Chief Development Officer Sleep Review",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQjhXeDJ3UG5SYXN0Sm1rRWNiWDREUF9rclhjZ3VNX09YUTh0RjF2M1I1WGY4bW96Rk9IZmlaMlJNOXBvVF9CejdUUVB5SzA5LUlZeG5xVFVtX19QZnVWX2tPb19iTjlpc0hqZFV6dWVJTXBKRFo5WkZxV0N6ODhDUjNVMGFMZVNuZFpNRWk4VHZFLXdycDVXbFc4QnVUZUF1UC1rLWpsdzhZMV9lcXBWVXE3eEh4a3dodWo1TmNxVGFYVk8yMjI4?oc=5",
+   "published": "2026-12-09T08:00:00Z",
+   "outlet": "Sleep Review",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "922caf6f1adf3834",
@@ -7594,17 +7605,6 @@
    "first_seen": "2026-12-08T13:30:26Z"
   },
   {
-   "id": "4969c914445768d5",
-   "company": "Britannia Pharmaceuticals (Stada)",
-   "title": "Go Green Africa Launches to Accelerate Practical Action for Africa’s Green Economy - Africa.com",
-   "summary": "Go Green Africa Launches to Accelerate Practical Action for Africa’s Green Economy Africa.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV01kaklablotSTEtZ0NadExneEJDMlEwbHFkTXdIWTBhU0lnTktGdjJ4RVZnSGhIZVl0R1J1UW1pSUJjbTljS3dtMzJvbnJUVnVvbi10WHpSSWpGNkJvS3NtNnNSTmZaTERsV0xWRlkyYkl1RlkxdkdpQ2EyRVJob3BrZGpoOUNnR1hSYWpSTWVIbjFKMWw5LUZ5TWtiTlpzT3JIM2xlTQ?oc=5",
-   "published": "2026-12-08T11:43:05Z",
-   "outlet": "Africa.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T11:45:19Z"
-  },
-  {
    "id": "3b8826c832660feb",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics, Inc (AXSM) Stock Price and Data - Business Insider",
@@ -7636,6 +7636,17 @@
    "outlet": "Business Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T21:15:20Z"
+  },
+  {
+   "id": "4969c914445768d5",
+   "company": "Britannia Pharmaceuticals (Stada)",
+   "title": "Go Green Africa Launches to Accelerate Practical Action for Africa’s Green Economy - Africa.com",
+   "summary": "Go Green Africa Launches to Accelerate Practical Action for Africa’s Green Economy Africa.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV01kaklablotSTEtZ0NadExneEJDMlEwbHFkTXdIWTBhU0lnTktGdjJ4RVZnSGhIZVl0R1J1UW1pSUJjbTljS3dtMzJvbnJUVnVvbi10WHpSSWpGNkJvS3NtNnNSTmZaTERsV0xWRlkyYkl1RlkxdkdpQ2EyRVJob3BrZGpoOUNnR1hSYWpSTWVIbjFKMWw5LUZ5TWtiTlpzT3JIM2xlTQ?oc=5",
+   "published": "2026-12-08T08:00:00Z",
+   "outlet": "Africa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T11:45:19Z"
   },
   {
    "id": "a24b87c766688062",
@@ -9508,6 +9519,17 @@
    "first_seen": null
   },
   {
+   "id": "90ea06f57d5acf1d",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma raises $125M to fund depression, anxiety drug trials - Dealroom",
+   "summary": "Helus Pharma raises $125M to fund depression, anxiety drug trials Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWRzdjh0cGZ6UFpLdmxGVm0wNGhTWVJqUWdpV05iZFVFdS0wWkFUQkM1dHhqSFN4WFdjSnNvYVU3LW9KV0xMWjR1NXJrS2FNb29hWEJydkpJTEFNTnNKTnhxZ0RRVUtzbmkyVXd0OXY2YzlkVmZ5blY1YzRDazNvZzdfdVA4Z3hiYzBrVkJjUmttYzUwRThMcWZWNEVCQQ?oc=5",
+   "published": "2026-12-02T16:13:54Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "b0cf2f62bce4fd4a",
    "company": "Rapport Therapeutics",
    "title": "Rapport Shares Fall After Early Epilepsy Trial Data - Wisevoter",
@@ -9967,17 +9989,6 @@
    "published": "2026-12-02T03:05:14Z",
    "outlet": "Insightec",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "90ea06f57d5acf1d",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma raises $125M to fund depression, anxiety drug trials - Dealroom",
-   "summary": "Helus Pharma raises $125M to fund depression, anxiety drug trials Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWRzdjh0cGZ6UFpLdmxGVm0wNGhTWVJqUWdpV05iZFVFdS0wWkFUQkM1dHhqSFN4WFdjSnNvYVU3LW9KV0xMWjR1NXJrS2FNb29hWEJydkpJTEFNTnNKTnhxZ0RRVUtzbmkyVXd0OXY2YzlkVmZ5blY1YzRDazNvZzdfdVA4Z3hiYzBrVkJjUmttYzUwRThMcWZWNEVCQQ?oc=5",
-   "published": "2026-12-02T01:45:29Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -28758,6 +28769,17 @@
    "first_seen": null
   },
   {
+   "id": "8bd06943f7d6b86e",
+   "company": "Novartis",
+   "title": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division - BigGo Finance",
+   "summary": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbndhNEo5bUQ3Wi1zWGF3bjBZUlp6TmNXNU1XV3pPZ3B3UDc1QzNGNzBKb1EzZE95VU9BRWdxRnRFMHotcHN4cWVCeXB5N3FjdFFMMGFXUnZReU15c1B6b3pQYm1RaXVEQ1dBLVIyX3hkMEhSUUE?oc=5",
+   "published": "2026-09-08T03:10:15Z",
+   "outlet": "BigGo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "d08ab66bdfae19bb",
    "company": "Newronika",
    "title": "AlphaDBS System - Newronika",
@@ -28766,17 +28788,6 @@
    "published": "2026-09-07T12:37:37Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "8bd06943f7d6b86e",
-   "company": "Novartis",
-   "title": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division - BigGo Finance",
-   "summary": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbndhNEo5bUQ3Wi1zWGF3bjBZUlp6TmNXNU1XV3pPZ3B3UDc1QzNGNzBKb1EzZE95VU9BRWdxRnRFMHotcHN4cWVCeXB5N3FjdFFMMGFXUnZReU15c1B6b3pQYm1RaXVEQ1dBLVIyX3hkMEhSUUE?oc=5",
-   "published": "2026-09-07T07:00:00Z",
-   "outlet": "BigGo Finance",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -36711,17 +36722,6 @@
    "first_seen": null
   },
   {
-   "id": "b1fecf01610f7f14",
-   "company": "Otsuka",
-   "title": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial - BioWorld News",
-   "summary": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial BioWorld News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUW5DWVJDRThMUGRnWkQydjN6R0pNR1k5dnlZWEJGOXpDUE4yOU50YkpsZTU4U0ZmTTVyNTh6ZXFCU0JTZW1VOGMxRlBqMDJ3dTE4bUlWSHptejdEdzVIN2JTWjhCQ3Zrdk9xUDhWUUcyWnpQTzNGaTBMUkNjVzhUd2w2TUhLR0wtRmtoSUtzbk9ZMVpkaW9jdnNzWGw4bjR1Tmc?oc=5",
-   "published": "2026-06-30T07:00:00Z",
-   "outlet": "BioWorld News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "995263ea25dbcf15",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics Receives FDA Clearance of IND to Advance GT-02287 into Phase 2 Clinical Development for Parkinson’s Disease - Gain Therapeutics",
@@ -37038,6 +37038,17 @@
    "published": "2026-06-26T15:22:25Z",
    "outlet": "Protagenic Therapeutics",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "b1fecf01610f7f14",
+   "company": "Otsuka",
+   "title": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial - BioWorld News",
+   "summary": "Otsuka’s centanafadine scores in ADHD, comorbid anxiety trial BioWorld News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeWtaS25FR2x3Um1XR1N4Y2lSS1dNN1NCTWtTTzdNRkNvc2ZBdGZmRE95MF9QWW5yNG1FMUFaR1FhRmtab2hPOGxuLXBBVXYwLWhlS2xyU1JtTUVuYzVHMUdpV1VYUjUySjVLTE4wRDJzVUpHOFpfQlZaVXhrbEs5V25BTHhRQlFsenR0MEJaSGFHT2VKR0VvMlNWdmJCTTJZbEE?oc=5",
+   "published": "2026-06-26T07:00:00Z",
+   "outlet": "BioWorld News",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -45316,7 +45327,7 @@
    "id": "7485e889aa60d118",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer transfers schizophrenia DTx selling rights to Click - pharmaphorum",
-   "summary": "Boehringer transfers schizophrenia DTx selling rights to Click pharmaphorum",
+   "summary": "Boehringer transfers schizophrenia DTx selling rights to Click Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRG1CWU90eVdSUjBxRXJRV081WnZueUEwN3UwazNsN0JIakxnZTRQVVlYQ3NtVDd0WDlMTUpySzhaV01tcmlwdFNrOWMtX2t3ZURrZ3M4ajNLOXBrQlN4VkIzUC00VklqVmFjY1IzYU1sZzhwUWJFbjdLZ0JrNU5VdGdDcFhqbzBLUU9NMDN1ZVlFRmc?oc=5",
    "published": "2026-04-10T07:00:00Z",
    "outlet": "pharmaphorum",
