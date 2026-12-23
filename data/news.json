@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:00:42Z",
+ "updated": "2026-12-23T16:15:24Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1709,6 +1709,17 @@
    "first_seen": "2026-12-23T11:30:32Z"
   },
   {
+   "id": "d959b6389b37bb22",
+   "company": "Resilient Pharmaceuticals (ex-Lykos)",
+   "title": "Psychedelics are nearing FDA approval, but strict limits could remain - NPR",
+   "summary": "Psychedelics are nearing FDA approval, but strict limits could remain NPR",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GbWRNRTNrTnRUc0dPTTFtNHh3UmJwZm5aN0xtczY5aW1tOWZuRGdkS3FibDFoT0lfRHE2Z0I4REZ5UTdzWkhDWVA5OHBYSjVjVXlWbDNZUndNdEZhcVI3RlpxUE5XYlhGd21WcmVJRHNxbFVoYWNxM2VlYUZMZw?oc=5",
+   "published": "2026-12-23T10:00:00Z",
+   "outlet": "NPR",
+   "method": "news search (no newsroom found)",
+   "first_seen": "2026-12-23T16:15:24Z"
+  },
+  {
    "id": "c28f2e8225202195",
    "company": "Neurocrine Biosciences",
    "title": "Nxera Pharma’s Partner Neurocrine Biosciences Doses First Patient in Phase 2 Trial of NBI-1117567 for Cognitive Impairment in Alzheimer’s Disease - The Manila Times",
@@ -2125,6 +2136,17 @@
    "outlet": "",
    "method": "ClinicalTrials.gov",
    "first_seen": "2026-12-21T20:00:37Z"
+  },
+  {
+   "id": "bc528679d962e1e9",
+   "company": "Otsuka",
+   "title": "Otsuka, Lundbeck Submit sNDA for Rexulti in Adolescents with Schizophrenia - Managed Healthcare Executive",
+   "summary": "Otsuka, Lundbeck Submit sNDA for Rexulti in Adolescents with Schizophrenia Managed Healthcare Executive",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUGRPbkoxa3pzZTZwb0gxUGJIZlNCbUE4bU1oMl9kR0hUamtnOUxZWWVPVl9WSmVudU8tYUtaQmY0eXRIWDJUZUJxUEp1YWpmNGxyU29tX2hkbVNCcmFxVU44WThnc0puNTNaUnVQdWFka1FXYjF2UV9RVC1oZGxEVmN6dWVjVGptNzV3ZHg2N3FDUzE3bEhodllIb1cxMWRFR0Zwd0stT0s3UU1xUDAtVUl6X1l3Q1Y2Q0p5N19B?oc=5",
+   "published": "2026-12-21T18:50:00Z",
+   "outlet": "Managed Healthcare Executive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-23T16:15:24Z"
   },
   {
    "id": "88a081b5e6f1db18",
@@ -3766,17 +3788,6 @@
    "first_seen": "2026-12-16T12:15:23Z"
   },
   {
-   "id": "acce22fad47ed232",
-   "company": "Xenon Pharmaceuticals",
-   "title": "Xenon Pharmaceuticals Soars 25% on Positive Phase 3 Depression Data: CEO Eyes Push “Into Psychiatry” - TIKR.com",
-   "summary": "Xenon Pharmaceuticals Soars 25% on Positive Phase 3 Depression Data: CEO Eyes Push “Into Psychiatry” TIKR.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRHhWZTZsQXVkMTk1RGJuTlFZMWZEMU04TmlIVXotWm5MMkdOTzVEYkFzTkdYckQwRWdwak0xRFhuSkN3dGhld0JwVTJqMnlYX1NvTDcyWlVJdnhpRUZwVmNPTDI4RTUxMmo4RDQxbDNEWVB6Z3psQ2t6Y0x2dUMyZTlYUVlrMDdjaGNuV29xUkI0bXVHNEt3cHlLT0lkTi1PMWpyNVpCeVV6c3pzcUZPa2UzUDZOVkZHYWx1NDh5bw?oc=5",
-   "published": "2026-12-16T16:39:36Z",
-   "outlet": "TIKR.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T18:00:25Z"
-  },
-  {
    "id": "1d20d6721fd3abbd",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder - Nasdaq",
@@ -3896,6 +3907,17 @@
    "outlet": "International Business Times Australia",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T15:30:25Z"
+  },
+  {
+   "id": "acce22fad47ed232",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals Soars 25% on Positive Phase 3 Depression Data: CEO Eyes Push “Into Psychiatry” - TIKR.com",
+   "summary": "Xenon Pharmaceuticals Soars 25% on Positive Phase 3 Depression Data: CEO Eyes Push “Into Psychiatry” TIKR.com",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQX1dTRWtIejB5T2NxNFpzSHVvSUFOTk9henFTVWtYelA2X21jVkxydl96QXFvV0JwYkpCUDZ4WWloZ21BeldUNVRvSWFOUkIzT0gxb3I4RVpraUV5QlljM1AwUWRDc2lUUGM4ZFhTZ3Q1dk53MWxRUG9TMWxuUENMUHZjanpfX1UwTVhxX1ktUGNreVRGb1FzekVSbF9rRHBzbkZSWVkyTkl1S0RBVmpzOU9yelgxSHdVOHdLb3d3VVY?oc=5",
+   "published": "2026-12-16T14:52:43Z",
+   "outlet": "TIKR.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T18:00:25Z"
   },
   {
    "id": "8c8e20dc9c3d493b",
@@ -9409,6 +9431,17 @@
    "first_seen": null
   },
   {
+   "id": "90ea06f57d5acf1d",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma raises $125M to fund depression, anxiety drug trials - Dealroom",
+   "summary": "Helus Pharma raises $125M to fund depression, anxiety drug trials Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWRzdjh0cGZ6UFpLdmxGVm0wNGhTWVJqUWdpV05iZFVFdS0wWkFUQkM1dHhqSFN4WFdjSnNvYVU3LW9KV0xMWjR1NXJrS2FNb29hWEJydkpJTEFNTnNKTnhxZ0RRVUtzbmkyVXd0OXY2YzlkVmZ5blY1YzRDazNvZzdfdVA4Z3hiYzBrVkJjUmttYzUwRThMcWZWNEVCQQ?oc=5",
+   "published": "2026-12-02T16:13:54Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "b0cf2f62bce4fd4a",
    "company": "Rapport Therapeutics",
    "title": "Rapport Shares Fall After Early Epilepsy Trial Data - Wisevoter",
@@ -9868,17 +9901,6 @@
    "published": "2026-12-02T03:05:14Z",
    "outlet": "Insightec",
    "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "90ea06f57d5acf1d",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma raises $125M to fund depression, anxiety drug trials - Dealroom",
-   "summary": "Helus Pharma raises $125M to fund depression, anxiety drug trials Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSWRzdjh0cGZ6UFpLdmxGVm0wNGhTWVJqUWdpV05iZFVFdS0wWkFUQkM1dHhqSFN4WFdjSnNvYVU3LW9KV0xMWjR1NXJrS2FNb29hWEJydkpJTEFNTnNKTnhxZ0RRVUtzbmkyVXd0OXY2YzlkVmZ5blY1YzRDazNvZzdfdVA4Z3hiYzBrVkJjUmttYzUwRThMcWZWNEVCQQ?oc=5",
-   "published": "2026-12-02T01:45:29Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -14436,17 +14458,6 @@
    "first_seen": null
   },
   {
-   "id": "e09a7a5f515b6a89",
-   "company": "Teva",
-   "title": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder - Dealroom",
-   "summary": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder Dealroom",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSktaZjIyWVFOQ1NVQV9GeTc0UUJnX19QRTFxNmR5S05ka08yR2g0eGo0QkVaYy1ERG9iRFlvckk4SVY5YlJGVGJ1cTRwdmtGZFd1b25iYTh6ZloxbkNxNHhIYVJOZEFkT2ZpQl9rWEdlOFhUYWFSQWRqQ3hRSDRLZE5OV2hlWjNyaWcwLXp0UTMxWmdVUTl1N3JQYmNaeEpMNXNRR1RIeWRVZVk4SW1DVWFLMzA2THkwNVROZEp0dUdXR1JiLUtka0R2NW5qZw?oc=5",
-   "published": "2026-11-16T16:11:30Z",
-   "outlet": "Dealroom",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "ef3a0a9f52dfef91",
    "company": "Helus Pharma (ex-Cybin)",
    "title": "Helus Pharma says psychedelic drug improved depression symptoms in late-stage trial - Mezha.net",
@@ -14664,6 +14675,17 @@
    "published": "2026-11-16T10:13:28Z",
    "outlet": "Insightec",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "e09a7a5f515b6a89",
+   "company": "Teva",
+   "title": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder - Dealroom",
+   "summary": "FDA clears Teva's IGALMI as first at-home agitation treatment in schizophrenia and bipolar disorder Dealroom",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSktaZjIyWVFOQ1NVQV9GeTc0UUJnX19QRTFxNmR5S05ka08yR2g0eGo0QkVaYy1ERG9iRFlvckk4SVY5YlJGVGJ1cTRwdmtGZFd1b25iYTh6ZloxbkNxNHhIYVJOZEFkT2ZpQl9rWEdlOFhUYWFSQWRqQ3hRSDRLZE5OV2hlWjNyaWcwLXp0UTMxWmdVUTl1N3JQYmNaeEpMNXNRR1RIeWRVZVk4SW1DVWFLMzA2THkwNVROZEp0dUdXR1JiLUtka0R2NW5qZw?oc=5",
+   "published": "2026-11-16T08:00:00Z",
+   "outlet": "Dealroom",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
