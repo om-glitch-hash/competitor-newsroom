@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:30:33Z",
+ "updated": "2026-12-24T16:45:28Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2488,6 +2488,17 @@
    "outlet": "Traders Union",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-20T23:15:23Z"
+  },
+  {
+   "id": "d2bce38f2f2551e4",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Suns vs. Capitanes (29 Dec, 2026) Live Score - ESPN",
+   "summary": "Suns vs. Capitanes (29 Dec, 2026) Live Score ESPN",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1tUGNPdUlLREthdHRnWF9FcWxZaDVfeklJdVFIRkpEQUNnU2t0ekIzRENQdWtkTmJmNm1qeEQ4SHdSOFNCb2NMRGpsVHU5VnJJc1dKLWtGNi1LZ2FRWTFXRHAzVXJSWERqMG5FSzd5RkN2eHBwWXZZNnRQRGpFZFk?oc=5",
+   "published": "2026-12-20T21:38:41Z",
+   "outlet": "ESPN",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "b637d8c42ecc947d",
@@ -21740,6 +21751,17 @@
    "first_seen": null
   },
   {
+   "id": "08c58108efc4571f",
+   "company": "NRG Therapeutics",
+   "title": "NRG Therapeutics Announces a PET Biodistribution Trial of Lead Clinical Asset NRG5051 - NRG Therapeutics",
+   "summary": "NRG Therapeutics Announces a PET Biodistribution Trial of Lead Clinical Asset NRG5051 NRG Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbnc4Z2xVQ2tGSnRoQkJ2T1ZDS013UTgxM19XRm01bHo0MVg0N2lTdFhSMHBkLXQ2WGxoQW5QRnROWnVrMTZTbXNHT3N0THNubkZ3aFNPT3dxQnYxaWRybHdyQ1c4MUp1ZzlTTHo3cmZFbldrUGRXSXNMYVZ1WW15czFhR3ByZGg4U05MczE2SFZJY2tScDd0d1dZVFo3aVFJellvYkZFOEpEcm84a3h5dGR3X08tNjEzT0E?oc=5",
+   "published": "2026-10-21T07:00:00Z",
+   "outlet": "NRG Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "364f496dbc647527",
    "company": "Rapport Therapeutics",
    "title": "0001193125-26-346995 » 4 » Rapport Therapeutics, Inc. - Rapport Therapeutics",
@@ -21781,6 +21803,17 @@
    "published": "2026-10-20T19:13:36Z",
    "outlet": "TG Therapeutics",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "561d1d699923febf",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "San Antonio Spurs 2025-26 Regular Season NBA Fixtures - ESPN Philippines",
+   "summary": "San Antonio Spurs 2025-26 Regular Season NBA Fixtures ESPN Philippines",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzajUxdHJwMExRTlFtT1JZbk5TUE9HcUdrNXVPU2dXY2JOZXp2WGtzT2Z3YXB2elJLM2lwUFI4S2FPUGVLZkEzT2d2c05yRW15cWdENkZLQWxwSVhENVYycnQtZS0xME9qV2c?oc=5",
+   "published": "2026-10-20T18:27:56Z",
+   "outlet": "ESPN Philippines",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -28153,6 +28186,116 @@
    "first_seen": null
   },
   {
+   "id": "3ecb6f66ceaf307e",
+   "company": "NRG Therapeutics",
+   "title": "Parkinson’s - NRG Therapeutics",
+   "summary": "Parkinson’s NRG Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85RzM1aU8tcG02Nk9EYTJtQks2bWpuTHdwcm42azBrZnlfQU52dlVVODlKajdRN2g5WmhMRHpaRnR2czd0MHBQV0d4dEtGSmJXcEp6N2c1OEZQZzJjR3VydA?oc=5",
+   "published": "2026-09-13T03:08:11Z",
+   "outlet": "NRG Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "b2f4c9a4ea3f6225",
+   "company": "NRG Therapeutics",
+   "title": "Science - NRG Therapeutics",
+   "summary": "Science NRG Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9HQWRySmdudWtya2JXQUptWEJVT0FZdE5DWXNmMjJ5UjR6N0hEdUw0YllJM0FGamNBNXdoTFRVVFVqeXFYNnIwcHlNX3M2cVFfSlE?oc=5",
+   "published": "2026-09-13T01:52:46Z",
+   "outlet": "NRG Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "1b835a576bccc118",
+   "company": "NRG Therapeutics",
+   "title": "Pipeline - NRG Therapeutics",
+   "summary": "Pipeline NRG Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIRW90ZjJDLWx2dmhSX3dzY3lwdURndzhzNFVmYmswZXRJYk9HaGthbUxEZmFBN2tVTkhiV0lqUU9BZllmWVVWeTlkSzdSNEhzMFlN?oc=5",
+   "published": "2026-09-13T00:55:42Z",
+   "outlet": "NRG Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "8b0af45702a58cbe",
+   "company": "NRG Therapeutics",
+   "title": "News & Events - NRG Therapeutics",
+   "summary": "News & Events NRG Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBtVnZQNGVrdlp1bzBrR2lTR1VtRlpIbEk3enAzYlYtdFhzdkRReEV2RnVXLTJYS2pKZ0xzZ0F3R1lLb2IwYTUxQVhIOW5iNmlHcmgzcWZxRQ?oc=5",
+   "published": "2026-09-12T19:16:39Z",
+   "outlet": "NRG Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "cd8be192d3cb517b",
+   "company": "NRG Therapeutics",
+   "title": "Team - NRG Therapeutics",
+   "summary": "Team NRG Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lU3hYZFN0Y1Z1UGhKUVFUbXhJNkxQX0RCVjhpbEdHNVpoNXBhcGZBYlFMc0tXWkhjaDNFcnBsNUpabTJWNmp6bUJobm11Q0FMZk5zYWJ3?oc=5",
+   "published": "2026-09-12T18:24:57Z",
+   "outlet": "NRG Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "9a86777bc429c242",
+   "company": "NRG Therapeutics",
+   "title": "Terms & Conditions - NRG Therapeutics",
+   "summary": "Terms & Conditions NRG Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YNXpXdUxHTDMxcko1QnBZRk41YVVjUDhJRFZmTWowck9wYXc3Yi1CZWVLeW5vWi0tcHpqaU81Vzl1WndiRTQ1SGhlUDluekVfVm1ma2lEcmhobGhRZGc?oc=5",
+   "published": "2026-09-12T18:17:29Z",
+   "outlet": "NRG Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "00c1d92424236351",
+   "company": "NRG Therapeutics",
+   "title": "Events - NRG Therapeutics",
+   "summary": "Events NRG Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWN3RKeHZSLTVqZjdrTEJqbUJYeE9FUEtuY2luWEwwN29JVTlFQTR3WlA5ZmFaOXlQdWZnYVBEMlVONHZfX3J4bjZqVnkwV0RtMWQxdUxlTDhlazlLNDc1Zw?oc=5",
+   "published": "2026-09-12T17:58:43Z",
+   "outlet": "NRG Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "f0102286260e23b4",
+   "company": "NRG Therapeutics",
+   "title": "About - NRG Therapeutics",
+   "summary": "About NRG Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAyT0ZNRC1GZEI3QWExVzZaVzBFZkxWZENsR1A5bEVyQUVFUWV6b1VQNGRyVWwtclNSTGFQN0JWWGgybnFncFA5TXpOZ0FQVEk?oc=5",
+   "published": "2026-09-12T17:54:56Z",
+   "outlet": "NRG Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "c2a5c0d69836c04e",
+   "company": "NRG Therapeutics",
+   "title": "Privacy Policy - NRG Therapeutics",
+   "summary": "Privacy Policy NRG Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ERUJTVUgtNHFBWHY2d0dYVDdReFYtdlFoeVpOWkJqOXY3YWV0dURFc0NqQ3NvaVVjTUwwY1U4WTJReXh2WWgwMEVDYUZTV21oQXlhWi1KNmMxMDQ?oc=5",
+   "published": "2026-09-12T17:39:56Z",
+   "outlet": "NRG Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "c3981636af3d6c71",
+   "company": "NRG Therapeutics",
+   "title": "In The News - NRG Therapeutics",
+   "summary": "In The News NRG Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95SmduNUZaYkhVRUZ2ZTRMeER2UFF4QXJFS0ZBWHJPT2FCVjVHeXZ0NVVSTDhRdG9DS05ZdE12dTlpRTc0c2hLeEg3Q3BENnVRMmJhZ0F1TnhzVUJ1Q01LUTRsbGhsU3M?oc=5",
+   "published": "2026-09-12T16:46:41Z",
+   "outlet": "NRG Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "7846254fad3a15c7",
    "company": "NRG Therapeutics",
    "title": "Queen Square MND Centre 7th Annual ALS/MND International Symposium",
@@ -30185,6 +30328,17 @@
    "published": "2026-08-24T07:00:00Z",
    "outlet": "Ortho Spine News",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "898aceb60c6f4c50",
+   "company": "NRG Therapeutics",
+   "title": "NRG Therapeutics - NRG Therapeutics",
+   "summary": "NRG Therapeutics NRG Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNd2h0UkgxYlo0NlNjeDktWlp4WUZuOG9wZXZDeXdSeWxza3JlbU5Ub29rMi04WGtmN2hQWVZCRWtyU21NRFNsdHR4Yzg0SUVORnJ1X2c2NzhhTHJ0UkFxeTdhem9ZTTdHMGxvRkVtUHlwOWJpWEtaRWZHSjZYSGNDSEEzNTgzbHNpa3J1cnhYWHF6RVJfTS1ubjE4alJCVHUxYURlVzc1Z0xUc0J6bkZIT1h6bllQR0MzdWE3SFlSdWtUY1RHbEd5c2I5UzRYMzJFbTF5NmhpUDF3OEVpeGc?oc=5",
+   "published": "2026-08-24T07:00:00Z",
+   "outlet": "NRG Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -33133,6 +33287,17 @@
    "published": "2026-08-03T07:00:00Z",
    "outlet": "Pharmacy Times",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "c153d8216803e7dc",
+   "company": "NRG Therapeutics",
+   "title": "NRG Therapeutics Announces the Appointment of Claus Sundgreen M.D. as Chief Medical Officer - NRG Therapeutics",
+   "summary": "NRG Therapeutics Announces the Appointment of Claus Sundgreen M.D. as Chief Medical Officer NRG Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZk1rOXVpREd1bFpJaDYyV21RSll4V0JqYk9nay1qcGJvYV9YeXNUYl8wbFJnQTBrVE4yWERVYzFBSDBOVFBabFQ1Zy1CUzI2eWdoQkU1d3p5dnBBV2pJV2l2NkpxSzdsam0yRWg4WFJEcmk0LWEtOGlldlo0TkJ5WHkteXVIaURPbnpjUlhKUHNpYWg0YUFLaUQzNTVMdTV2RTNwU3l4QlN3NWlUNjFRUWp1RlNDdkh1ZjRSUGRTNnU?oc=5",
+   "published": "2026-08-03T07:00:00Z",
+   "outlet": "NRG Therapeutics",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {

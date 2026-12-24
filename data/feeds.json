@@ -150,10 +150,10 @@
   "checked": "2026-12-18T09:45:24Z"
  },
  "NRG Therapeutics": {
-  "feed": "https://www.nrgtherapeutics.com/feed/",
-  "method": "newsroom rss",
+  "feed": "https://news.google.com/rss/search?q=site%3Anrgtherapeutics.com&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.nrgtherapeutics.com/news-events/\", null, null, null]",
-  "checked": "2026-12-24T01:45:28Z"
+  "checked": "2026-12-24T16:45:28Z"
  },
  "IO Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=IO+Therapeutics+IRX4204&hl=en-US&gl=US&ceid=US:en",
