@@ -120,10 +120,10 @@
   "checked": "2026-12-18T01:15:39Z"
  },
  "Arvinas": {
-  "feed": "https://news.google.com/rss/search?q=%22Arvinas%22+%28%22ARV-102%22+OR+%22LRRK2%22+OR+%22Parkinson%22+OR+%22neuroscience%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aarvinas.com+%28%22ARV-102%22+OR+%22LRRK2%22+OR+%22Parkinson%22+OR+%22neuroscience%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://ir.arvinas.com/news-releases\", null, null, [\"ARV-102\", \"LRRK2\", \"Parkinson\", \"neuroscience\"]]",
-  "checked": "2026-12-17T12:00:25Z"
+  "checked": "2026-12-24T12:00:32Z"
  },
  "Brenig Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22Brenig+Therapeutics%22+OR+%22BT-267%22&hl=en-US&gl=US&ceid=US:en",
