@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:00:34Z",
+ "updated": "2026-12-24T06:15:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5372,17 +5372,6 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
-   "id": "54bea227c12b8545",
-   "company": "BioVie",
-   "title": "BioVie targets two Phase 3 clinical trial launches in 2027 – ICYMI - Proactive financial news",
-   "summary": "BioVie targets two Phase 3 clinical trial launches in 2027 – ICYMI Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOVY1RVlTa3Q2WmVIdEdndmV6NFBwTVBObnQ2NUdYX3JZcHdhY1JTa2pCdFdFMWxzQ205V1BzZmRucFAyM1NWTGZMOXNLTVJaUzZCdmpGMEg3aHZtbmhUTXRlVUF0MHU0TThOQ2laWUlNN1gtZjJpZkNOOFhZam1EX2tTY0pKOThVaWh1ekdMeHNueUtCUkp1YXQtb3dzdGd2R2Y3dGRTYWJiVUVTTjRET0VYc3IwOGJSQ3NJU3lLSjhjSFUxeWJhaGhTTHRkUHRB?oc=5",
-   "published": "2026-12-12T14:28:00Z",
-   "outlet": "Proactive financial news",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-12T14:45:19Z"
-  },
-  {
    "id": "87a381031690b756",
    "company": "Neurocrine Biosciences",
    "title": "How Neurocrine Biosciences Inc. (NBIX) Affects Rotational Strategy Timing - Stock Traders Daily",
@@ -5392,6 +5381,17 @@
    "outlet": "Stock Traders Daily",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
+   "id": "54bea227c12b8545",
+   "company": "BioVie",
+   "title": "BioVie targets two Phase 3 clinical trial launches in 2027 – ICYMI - Proactive financial news",
+   "summary": "BioVie targets two Phase 3 clinical trial launches in 2027 – ICYMI Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOVY1RVlTa3Q2WmVIdEdndmV6NFBwTVBObnQ2NUdYX3JZcHdhY1JTa2pCdFdFMWxzQ205V1BzZmRucFAyM1NWTGZMOXNLTVJaUzZCdmpGMEg3aHZtbmhUTXRlVUF0MHU0TThOQ2laWUlNN1gtZjJpZkNOOFhZam1EX2tTY0pKOThVaWh1ekdMeHNueUtCUkp1YXQtb3dzdGd2R2Y3dGRTYWJiVUVTTjRET0VYc3IwOGJSQ3NJU3lLSjhjSFUxeWJhaGhTTHRkUHRB?oc=5",
+   "published": "2026-12-12T08:00:00Z",
+   "outlet": "Proactive financial news",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-12T14:45:19Z"
   },
   {
    "id": "d47cf9b1bd63501d",
@@ -9178,17 +9178,6 @@
    "first_seen": null
   },
   {
-   "id": "b62a28d52def44bb",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Announces Closing of US$143.8 Million Public Offering of Common Shares - Thu, 12/03/2026 - 10:51 - Helus Pharma",
-   "summary": "Helus Pharma Announces Closing of US$143.8 Million Public Offering of Common Shares - Thu, 12/03/2026 - 10:51 Helus Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNXZqTlA4akJGNHVEYkp2b1NFcXluSWxkdzlqWFM3YVJkdkZJamRrZGxYR1Y4MllNNmJTdG8xLU1UWHFfem9obENOQ1RNMnBTWDhnZE95S1N4VGw4ODlLZGYwQm5GcHpvYjV4MG5ROEFIOXlTUVhwbFZzQzdNZHFhRWNYeko3ZmQwUGRUemJQY3I3MlNZUDJFa1J0Mm5HbTdrb0hKNk9tbmdaU3ZwUUFlY2F5TVd6UU5O?oc=5",
-   "published": "2026-12-03T15:51:22Z",
-   "outlet": "Helus Pharma",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-03T17:15:53Z"
-  },
-  {
    "id": "7f8f5edf8cb6d97b",
    "company": "Alkermes",
    "title": "Alkermes (ALKS) Up 13.2% Since Last Earnings Report: Can It Continue? - Nasdaq",
@@ -9308,6 +9297,17 @@
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
+   "id": "b62a28d52def44bb",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Announces Closing of US$143.8 Million Public Offering of Common Shares - Thu, 12/03/2026 - 10:51 - Helus Pharma",
+   "summary": "Helus Pharma Announces Closing of US$143.8 Million Public Offering of Common Shares - Thu, 12/03/2026 - 10:51 Helus Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNXZqTlA4akJGNHVEYkp2b1NFcXluSWxkdzlqWFM3YVJkdkZJamRrZGxYR1Y4MllNNmJTdG8xLU1UWHFfem9obENOQ1RNMnBTWDhnZE95S1N4VGw4ODlLZGYwQm5GcHpvYjV4MG5ROEFIOXlTUVhwbFZzQzdNZHFhRWNYeko3ZmQwUGRUemJQY3I3MlNZUDJFa1J0Mm5HbTdrb0hKNk9tbmdaU3ZwUUFlY2F5TVd6UU5O?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "outlet": "Helus Pharma",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T17:15:53Z"
   },
   {
    "id": "d105e969fb46b746",
@@ -22349,8 +22349,8 @@
    "company": "Filament Health",
    "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health to Supply Belgium's First Psilocybin Compassionate Use Program, to Help Open the Door to Patient Access for Treatment-Resistant Depression - TMX Newsfile",
    "summary": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health to Supply Belgium's First Psilocybin Compassionate Use Program, to Help Open the Door to Patient Access for Treatment-Resistant Depression TMX Newsfile",
-   "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNNEVEdkNYak4yWWo5ZGpfdXdtLUpBMXZLT2VpS1hhc2liNGJLWjByX0YteF9wRVE1dUI2UkRxNXUxZjhJNTUwbnp4d1htaHFaTFFxcmtCSFpVbkw4TDl3dXloWWN6QnNQOHNoS1YyV0JkRWFhSnBSdlhyaFRhZW00SU9DWnVZN3ZBcFl0T0FyYjdJaUdfT3VGMWxPZEJpUXhGeDJ0c3JXSVFUOXJ3cTJRQzlscTJRdnlvYk5mNnpNcGVLNnlLN0Y1aTFHM2J3aHF6T1RwbG00anZJRktEdk9GbTVDbV9jWTkySTZfS3hjT0g1MzQxdXNuNV9jMm9iTzVhejNMV2tWM3gxWHBtTV81LVZLWTU1eFhtLXZ2MFhZYW9jTzU5emo0d3VIR3VYa0NGTjBrNnM5a1hKaTYxX215NzFtZXBVR0tKbVkyWmFGWWFyTDJPUnl6NGFudm8yREdnT08wSTVxbGU?oc=5",
-   "published": "2026-10-16T15:34:45Z",
+   "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPYkJMV1pfNUxHdUZsLXlncHRtazIzaWhRUFpxQUZhaTJDLTBOdHNjTnYwS0E2bFBZQUI3c0lEc0cyck1ibXBuWU5pZVpjWFdmeGJTMkV5QmpFcUNhYkZEaDlicU1nVW4ycGNYS0c1a3NkQTdTeHEzaWEyaHdhN2I5UmkwTF9OZmFUeThQRUF4b0pUWjVrQ1VKWC1KZDRKWEVMbDhCenFIRGFMVlpFa1dBcW45TGQzcm95Tnp6WHkyaG5EVXczNnEtYS1USnJHMnpNNUE5a3pYOTlGMjlRSkEwS0c3UGQ4eVpPSWpSYXQ2NFN1c1p6YVNQUktteDJqNnRERzZxNVNqbWIwcVIxdnNYbHFMS1FXQ0RDNW5ZclBORFdsUzdYRktEWDVNdTFTRG8wcV9VQmU4Vlh6SlRXTDhFZFhDcGZPaURIRV9OdktySlotSzZGU1VJYmtaYUVPUQ?oc=5",
+   "published": "2026-10-16T13:42:43Z",
    "outlet": "TMX Newsfile",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
@@ -40773,7 +40773,7 @@
    "id": "5cf24a8375a4e2ea",
    "company": "Remepy",
    "title": "Remepy's hybrid Parkinson's therapy poised for phase 3 - pharmaphorum",
-   "summary": "Remepy's hybrid Parkinson's therapy poised for phase 3 pharmaphorum",
+   "summary": "Remepy's hybrid Parkinson's therapy poised for phase 3 Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcUdXcWdMNW1QVVpkZ1hTRFlTYWdBYWxuU0dLSThiV2YxcUxkN0lnMms5N2J0a3h6YUx3ZEpCNEhnQlBvemxFMU1meXBJV000RW5JVTZfSnNqb2dLRXhHYWpLdXFzWTJqS0c3ZG90S3pONWVRVDZrQXR0Yy1qRG9KMlN0Qmc?oc=5",
    "published": "2026-05-20T07:00:00Z",
    "outlet": "pharmaphorum",
