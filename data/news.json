@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:45:25Z",
+ "updated": "2026-12-25T01:00:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "b782b1543c058eaf",
+   "company": "Xenon Pharmaceuticals",
+   "title": "XENE Between $48.48 Support and $61.27 Resistance - Stock Traders Daily",
+   "summary": "XENE Between $48.48 Support and $61.27 Resistance Stock Traders Daily",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTElFRE00a0tHMnB4d19fYTVma0pMS1F3RS1wb0Z1dlV3SWhOdDRtcFFfZmxoWU96Wm5ETmNOZ09wdndRempVNXNUbVFIdHFXNk5PNjZDR1pOSFFBdlZlTjVOTE5DRkptMmtoOHNtUG9YR3E5LU50OXdMalcwUzlSazkzbVlYd21zSkdFNVRoRFR5QXFWeWJiczBnRERpQ3RWc1dMLW44cGZXQXZycG0yemlmY1pNRnB6ODZockRid0hVUHRNRGNIcw?oc=5",
+   "published": "2026-12-25T00:50:02Z",
+   "outlet": "Stock Traders Daily",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-25T01:00:33Z"
+  },
+  {
    "id": "516999694ff084c2",
    "company": "Vanda Pharmaceuticals",
    "title": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Vanda Pharmaceuticals Inc. - VNDA - PR Newswire",
@@ -1696,17 +1707,6 @@
    "outlet": "Dataconomy",
    "method": "news search (no newsroom found)",
    "first_seen": "2026-12-24T11:45:26Z"
-  },
-  {
-   "id": "39b4ad04b8310f48",
-   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
-   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
-   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
-   "published": "2026-12-23T23:38:16Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "0ccb669d1d40b976",
@@ -2686,6 +2686,17 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T03:43:46Z"
+  },
+  {
+   "id": "39b4ad04b8310f48",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply - scanx.trade",
+   "summary": "NRx Pharmaceuticals completes ketamine process validation, stockpiles supply scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaW5ReHdTZllZRE5fWEoxRE5yTWhaSGZIVHlHVFBMTG9IbHZTQWRDYUQ4ZE42UjJhZ3lGR3RBX2xnLVpQdWJZa0dPeS02WnpwYy1UTnhzVjZPRVQtbWxGTUtQeVRDNTd6Nm9HelBHbGtMcllpSkJsY25SRnRnbGE3OHJ6THFjcTV6TGxPNUgyZS1qME5jY2VhRktfcWQxei1mZTBZYXpZOGQxaWJOZDlJMXhSRWs?oc=5",
+   "published": "2026-12-19T03:01:21Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T16:30:27Z"
   },
   {
    "id": "86ea7829ddf25561",
