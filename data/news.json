@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:45:32Z",
+ "updated": "2026-12-25T03:00:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2301,6 +2301,17 @@
    "outlet": "Managed Healthcare Executive",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-23T20:15:23Z"
+  },
+  {
+   "id": "f35a981facb4d514",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Raluca Georgiana Serban vs Margaux Rouvroy • Head to head 1–0 - TennisTemple",
+   "summary": "Raluca Georgiana Serban vs Margaux Rouvroy • Head to head 1–0 TennisTemple",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSlV5MWRldmQ1X3QxVUZSaC1zOXJxRkpUbmxFS1IyRUFPSXEwZURMVExsYWJadkdpNmJZb1drV1hTQkFjSk50UG1ySXFaU2g2NkpkazZzU3FKQWZIT1M4SWtNYXJhQmt2b0RMdDV6ZnN2THhSN2J5bzFtS1k0TGJBRExMU1FBaVBYNTVZTA?oc=5",
+   "published": "2026-12-21T18:03:30Z",
+   "outlet": "TennisTemple",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "88a081b5e6f1db18",
@@ -21872,17 +21883,6 @@
    "first_seen": null
   },
   {
-   "id": "561d1d699923febf",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "San Antonio Spurs 2025-26 Regular Season NBA Fixtures - ESPN Philippines",
-   "summary": "San Antonio Spurs 2025-26 Regular Season NBA Fixtures ESPN Philippines",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzajUxdHJwMExRTlFtT1JZbk5TUE9HcUdrNXVPU2dXY2JOZXp2WGtzT2Z3YXB2elJLM2lwUFI4S2FPUGVLZkEzT2d2c05yRW15cWdENkZLQWxwSVhENVYycnQtZS0xME9qV2c?oc=5",
-   "published": "2026-10-20T18:27:56Z",
-   "outlet": "ESPN Philippines",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "22a4ad515ec83f8f",
    "company": "Rapport Therapeutics",
    "title": "Rapport Therapeutics Stock Jumps Over 50% After Bipolar Mania Drug Hits Key Trial Goals - finance.biggo.com",
@@ -35647,7 +35647,7 @@
    "id": "e238fb9f1df717ca",
    "company": "Eli Lilly",
    "title": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal - pharmaphorum",
-   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal pharmaphorum",
+   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjVsMXFWOU91YVNhWG0yR2xCcUJSZ09JUnI0S0hnc2pVNGd5aVVMU3R4RVBrSGZYcVFBNXhOQlU3YjI0M1lKSlFvQnVVT0wyWVE5N2RDZVh5eVlqOEl3S01PQkdxcVZFbS1ubTRWSTk5QjIyeEVBTzBDN0g0TG42eA?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -47873,6 +47873,17 @@
    "published": "2026-03-19T21:51:05Z",
    "outlet": "Gain Therapeutics",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "561d1d699923febf",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "San Antonio Spurs 2025-26 Regular Season NBA Fixtures - ESPN Philippines",
+   "summary": "San Antonio Spurs 2025-26 Regular Season NBA Fixtures ESPN Philippines",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLMmktRmhfVXJ2cVhtdnFueVR3NFdjMkFZajFWeEx0ZGMxS19vQTJSdmxYcl9kN2k4bDNjN2RoNmZ5VGh1UzFUcFhxeGpqLW1VU09BZHRzeHloWDVDMGNuaHUyclJVVzkyOGc?oc=5",
+   "published": "2026-03-19T15:03:20Z",
+   "outlet": "ESPN Philippines",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
