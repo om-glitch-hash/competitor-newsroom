@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T14:15:32Z",
+ "updated": "2026-12-25T14:30:48Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -4272,28 +4272,6 @@
    "first_seen": "2026-12-16T14:15:21Z"
   },
   {
-   "id": "67e033ad6a2c22df",
-   "company": "Alkermes",
-   "title": "Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 Study of Alixorexton in Patients With Idiopathic Hypersomnia - Nasdaq",
-   "summary": "Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 Study of Alixorexton in Patients With Idiopathic Hypersomnia Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQWIzQzZSZEdJeHROMW5Ba292QVVnd2NzcWpUbjN4V3k5WEZoWS1xTXI2RUJqbGJoc0dqV1AzYzdPLWtjV0h6VHZyc0gtT280T18teU50NUwtd195dXdUSU40NDVzMUVpOUp0MDBVcVRfYlF5OWNlWXBaU2pmNG9UcjY1cGp4bUZfN0F2ZVdsTlpQNVcyZnpMY3lzM2xKcXpxNGQ3ajIzbjdiUlRVTUdSakJjSklsTDZDNEltdS13?oc=5",
-   "published": "2026-12-16T13:40:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T14:30:23Z"
-  },
-  {
-   "id": "4f5b4cb21b695fb1",
-   "company": "Alkermes",
-   "title": "Alkermes Reports Positive Phase 2 Results For Alixorexton In Idiopathic Hypersomnia; Stock Up - Nasdaq",
-   "summary": "Alkermes Reports Positive Phase 2 Results For Alixorexton In Idiopathic Hypersomnia; Stock Up Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNWV6ck9NVEdtTzBjWVVRdmRGSVdPQUFFaDNiUndFcG5EdG1EOGdzb2pYbTNtME4xNUVvVDItQjJuYUlHTlQ1M2JIdDBtZ2RhMHBRRng5NmZLZzhJTERxcm5lcEZPMFZNeHRiU1Ryd1hud09VcUgxWFVIWHYtaEhMa2tNbXpGaTJPY3NMMWN6TGo2SGI0NWlCNWk3MEt6RDhxbkg1YWI2U3pIM2p0VVVGbU91TWU?oc=5",
-   "published": "2026-12-16T13:32:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-18T01:55:33Z"
-  },
-  {
    "id": "edab888f07031f95",
    "company": "Neurocrine Biosciences",
    "title": "Neurocrine Biosciences Announces Expert-Led Video Publication on Assessment and Management of Edema and Fluid Retention in People with Prader-Willi Syndrome Prior to and During Treatment with VYKAT® XR (diazoxide choline) for Hyperphagia - PR Newswire",
@@ -4622,6 +4600,28 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "67e033ad6a2c22df",
+   "company": "Alkermes",
+   "title": "Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 Study of Alixorexton in Patients With Idiopathic Hypersomnia - Nasdaq",
+   "summary": "Alkermes Announces Positive Topline Results From Vibrance-3 Phase 2 Study of Alixorexton in Patients With Idiopathic Hypersomnia Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQWIzQzZSZEdJeHROMW5Ba292QVVnd2NzcWpUbjN4V3k5WEZoWS1xTXI2RUJqbGJoc0dqV1AzYzdPLWtjV0h6VHZyc0gtT280T18teU50NUwtd195dXdUSU40NDVzMUVpOUp0MDBVcVRfYlF5OWNlWXBaU2pmNG9UcjY1cGp4bUZfN0F2ZVdsTlpQNVcyZnpMY3lzM2xKcXpxNGQ3ajIzbjdiUlRVTUdSakJjSklsTDZDNEltdS13?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T14:30:23Z"
+  },
+  {
+   "id": "4f5b4cb21b695fb1",
+   "company": "Alkermes",
+   "title": "Alkermes Reports Positive Phase 2 Results For Alixorexton In Idiopathic Hypersomnia; Stock Up - Nasdaq",
+   "summary": "Alkermes Reports Positive Phase 2 Results For Alixorexton In Idiopathic Hypersomnia; Stock Up Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNWV6ck9NVEdtTzBjWVVRdmRGSVdPQUFFaDNiUndFcG5EdG1EOGdzb2pYbTNtME4xNUVvVDItQjJuYUlHTlQ1M2JIdDBtZ2RhMHBRRng5NmZLZzhJTERxcm5lcEZPMFZNeHRiU1Ryd1hud09VcUgxWFVIWHYtaEhMa2tNbXpGaTJPY3NMMWN6TGo2SGI0NWlCNWk3MEt6RDhxbkg1YWI2U3pIM2p0VVVGbU91TWU?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-18T01:55:33Z"
   },
   {
    "id": "7379b3462d41d1d3",
