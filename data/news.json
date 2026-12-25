@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:45:22Z",
+ "updated": "2026-12-25T21:00:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -3370,17 +3370,6 @@
    "first_seen": "2026-12-17T17:30:26Z"
   },
   {
-   "id": "79d25eb7802fe73e",
-   "company": "Xenon Pharmaceuticals",
-   "title": "Xenon Pharmaceuticals stock up 25% on Phase III MDD victory - Clinical Trials Arena",
-   "summary": "Xenon Pharmaceuticals stock up 25% on Phase III MDD victory Clinical Trials Arena",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTmJWb3hyOGFFQTJMZDB5MGhZRmxZaXF3X2FmMnFpVVkzeDNtNVAyeWQxS1FYQXE5Xzh5bGtGN3ZSRGU5cG5SSDVCSWs2T3haMHBmbHg3QktaUDAycHZpQXkyOGdETFV2Rk1LRDZvcWFybVZuSlhwYndkZzRLMFFPOS1EczJqbzdPYVF3MW1QbE1qbEd4clRCcE1KMHlnRXNId1E?oc=5",
-   "published": "2026-12-17T15:59:12Z",
-   "outlet": "Clinical Trials Arena",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-17T19:00:33Z"
-  },
-  {
    "id": "959bc6d30d864c4f",
    "company": "NeuroOne Medical Technologies",
    "title": "NeuroOne Posts Record Q4 Sales And Guides Higher, But Shrinking Margins, Thin Cash And A Nasdaq Hearing Overshadow The Growth - Finviz",
@@ -3643,6 +3632,17 @@
    "outlet": "ESPN",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "79d25eb7802fe73e",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals stock up 25% on Phase III MDD victory - Clinical Trials Arena",
+   "summary": "Xenon Pharmaceuticals stock up 25% on Phase III MDD victory Clinical Trials Arena",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTmJWb3hyOGFFQTJMZDB5MGhZRmxZaXF3X2FmMnFpVVkzeDNtNVAyeWQxS1FYQXE5Xzh5bGtGN3ZSRGU5cG5SSDVCSWs2T3haMHBmbHg3QktaUDAycHZpQXkyOGdETFV2Rk1LRDZvcWFybVZuSlhwYndkZzRLMFFPOS1EczJqbzdPYVF3MW1QbE1qbEd4clRCcE1KMHlnRXNId1E?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "outlet": "Clinical Trials Arena",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T19:00:33Z"
   },
   {
    "id": "214195f0817c7827",
