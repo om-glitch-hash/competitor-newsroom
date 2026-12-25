@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:15:42Z",
+ "updated": "2026-12-25T05:30:31Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -3766,17 +3766,6 @@
    "first_seen": "2026-12-17T22:38:52Z"
   },
   {
-   "id": "1ac9877fd252cde5",
-   "company": "Axsome Therapeutics",
-   "title": "Why Axsome Therapeutics Slumped by 9% Today - Nasdaq",
-   "summary": "Why Axsome Therapeutics Slumped by 9% Today Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSRzhuRWR3UjU0OEljM283TGh4azhWeGRGVVdjdVZIOFhXSzUwZWdUUUgzM2lCcVhURUxTMVhNLXNDYTFHcmU4NWVDaEZMNmdzZDlaU3pkMG9MY1lIXzUyY18tZGdXYV95QzRxaVR3LUl0bFFSLWpWaEFJUQ?oc=5",
-   "published": "2026-12-16T23:52:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-17T00:15:20Z"
-  },
-  {
    "id": "946ad81211bec223",
    "company": "Alkermes",
    "title": "Alkermes soars as orexin drug scores Phase II win in third sleep disorder - FirstWord Pharma",
@@ -4622,6 +4611,17 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "1ac9877fd252cde5",
+   "company": "Axsome Therapeutics",
+   "title": "Why Axsome Therapeutics Slumped by 9% Today - Nasdaq",
+   "summary": "Why Axsome Therapeutics Slumped by 9% Today Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSRzhuRWR3UjU0OEljM283TGh4azhWeGRGVVdjdVZIOFhXSzUwZWdUUUgzM2lCcVhURUxTMVhNLXNDYTFHcmU4NWVDaEZMNmdzZDlaU3pkMG9MY1lIXzUyY18tZGdXYV95QzRxaVR3LUl0bFFSLWpWaEFJUQ?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T00:15:20Z"
   },
   {
    "id": "a14acf63860ddedb",
