@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T13:30:33Z",
+ "updated": "2026-12-25T13:34:31Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -4283,6 +4283,17 @@
    "first_seen": "2026-12-16T14:30:23Z"
   },
   {
+   "id": "4f5b4cb21b695fb1",
+   "company": "Alkermes",
+   "title": "Alkermes Reports Positive Phase 2 Results For Alixorexton In Idiopathic Hypersomnia; Stock Up - Nasdaq",
+   "summary": "Alkermes Reports Positive Phase 2 Results For Alixorexton In Idiopathic Hypersomnia; Stock Up Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNWV6ck9NVEdtTzBjWVVRdmRGSVdPQUFFaDNiUndFcG5EdG1EOGdzb2pYbTNtME4xNUVvVDItQjJuYUlHTlQ1M2JIdDBtZ2RhMHBRRng5NmZLZzhJTERxcm5lcEZPMFZNeHRiU1Ryd1hud09VcUgxWFVIWHYtaEhMa2tNbXpGaTJPY3NMMWN6TGo2SGI0NWlCNWk3MEt6RDhxbkg1YWI2U3pIM2p0VVVGbU91TWU?oc=5",
+   "published": "2026-12-16T13:32:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-18T01:55:33Z"
+  },
+  {
    "id": "edab888f07031f95",
    "company": "Neurocrine Biosciences",
    "title": "Neurocrine Biosciences Announces Expert-Led Video Publication on Assessment and Management of Edema and Fluid Retention in People with Prader-Willi Syndrome Prior to and During Treatment with VYKAT® XR (diazoxide choline) for Hyperphagia - PR Newswire",
@@ -4611,17 +4622,6 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
-  },
-  {
-   "id": "4f5b4cb21b695fb1",
-   "company": "Alkermes",
-   "title": "Alkermes Reports Positive Phase 2 Results For Alixorexton In Idiopathic Hypersomnia; Stock Up - Nasdaq",
-   "summary": "Alkermes Reports Positive Phase 2 Results For Alixorexton In Idiopathic Hypersomnia; Stock Up Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNWV6ck9NVEdtTzBjWVVRdmRGSVdPQUFFaDNiUndFcG5EdG1EOGdzb2pYbTNtME4xNUVvVDItQjJuYUlHTlQ1M2JIdDBtZ2RhMHBRRng5NmZLZzhJTERxcm5lcEZPMFZNeHRiU1Ryd1hud09VcUgxWFVIWHYtaEhMa2tNbXpGaTJPY3NMMWN6TGo2SGI0NWlCNWk3MEt6RDhxbkg1YWI2U3pIM2p0VVVGbU91TWU?oc=5",
-   "published": "2026-12-16T08:00:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-18T01:55:33Z"
   },
   {
    "id": "7379b3462d41d1d3",
@@ -14425,17 +14425,6 @@
    "first_seen": null
   },
   {
-   "id": "7cee92f00ede2986",
-   "company": "Filament Health",
-   "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Ships PEX010 to UCSF for Phase 1 Trial of Psilocybin in Healthy Older Adults with Low Well-Being - TMX Newsfile",
-   "summary": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Ships PEX010 to UCSF for Phase 1 Trial of Psilocybin in Healthy Older Adults with Low Well-Being TMX Newsfile",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNUEFGTkZZcEFweko0UDF6QUFMcDBteFZHLTVTbFNpc29EeVkzR3dNUHdWbnlsYXNKTk1JV0U1U2VOSjdTMzMyaXF4eElnVGlPVGQteWlwTkVaRkMzUElkOFZHQmZOUmRJMkd2N2VzT2lUN2Z5LWQwT2R5RzVoa3pabVR2X0xyYXpvdWpRdi0wY1VndDlDdG1ydmhfcW5XcXpCQlROZFhUQkxPN3ZiVjIwcTA0ZUdMdzNlWXBVLXhjd3pLc0Y3Nl92RmdwUE02UnM5NjBWbjJMUXNJcWdRVGNIenRCRFZtaWdpS3BEUGQyQ3BMVXFJeEpDN0xXYTNfZ1dvUnoxaHJfVnRBeVZOQTJaWlFiTmFjUVFNX2ZDZG9rb25SS190TS1OWQ?oc=5",
-   "published": "2026-11-17T13:20:00Z",
-   "outlet": "TMX Newsfile",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "bb8d8da462639fe8",
    "company": "Annovis Bio",
    "title": "Annovis Receives Second Positive DSMB Recommendation for its Phase 3 DUET-AD Study - The Manila Times",
@@ -14520,6 +14509,17 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdUo5VDhYLXFndjhNZzdmTmJOeDRqdnlQWVNCNDg5YXljREdUOUw5Z1RfXzJ6eFBpbGM1WnZ0TTFQM0w0VV9jY3g4LUlVbW5DeFZDR2kweGtGQnc1R2lXVjJoY2k2RC1XZlFIcVZDdG9BTnFHNEVUcGtXOG5fLVJYRUR6SjRGT09OVzZSLThIZi1lWVZxUDVsazBSRkFHNTlHOC1XeDREZERZY24wNHIzS19GUWlFV0F3cG95ZlNDRmtwZDQtNnNB?oc=5",
    "published": "2026-11-17T09:46:44Z",
    "outlet": "ad-hoc-news.de",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "7cee92f00ede2986",
+   "company": "Filament Health",
+   "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Ships PEX010 to UCSF for Phase 1 Trial of Psilocybin in Healthy Older Adults with Low Well-Being - TMX Newsfile",
+   "summary": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Ships PEX010 to UCSF for Phase 1 Trial of Psilocybin in Healthy Older Adults with Low Well-Being TMX Newsfile",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNUEFGTkZZcEFweko0UDF6QUFMcDBteFZHLTVTbFNpc29EeVkzR3dNUHdWbnlsYXNKTk1JV0U1U2VOSjdTMzMyaXF4eElnVGlPVGQteWlwTkVaRkMzUElkOFZHQmZOUmRJMkd2N2VzT2lUN2Z5LWQwT2R5RzVoa3pabVR2X0xyYXpvdWpRdi0wY1VndDlDdG1ydmhfcW5XcXpCQlROZFhUQkxPN3ZiVjIwcTA0ZUdMdzNlWXBVLXhjd3pLc0Y3Nl92RmdwUE02UnM5NjBWbjJMUXNJcWdRVGNIenRCRFZtaWdpS3BEUGQyQ3BMVXFJeEpDN0xXYTNfZ1dvUnoxaHJfVnRBeVZOQTJaWlFiTmFjUVFNX2ZDZG9rb25SS190TS1OWQ?oc=5",
+   "published": "2026-11-17T08:00:00Z",
+   "outlet": "TMX Newsfile",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -22529,6 +22529,17 @@
    "published": "2026-10-17T08:28:09Z",
    "outlet": "UCB",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "0b936e6b612943c6",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Tyler Burton (SF) Stats, News, Rumors, Bio, Video - Yahoo Sports",
+   "summary": "Tyler Burton (SF) Stats, News, Rumors, Bio, Video Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE16cEJ3S3VuT2ZJYTAyT0xHTkJ5OG1uVGpBLUVpN19SWVdOUHhTQ1lnYjNqZ095R19kUzg4a2lLRWQwUVRFbUJBYkd4NUZNcUFQYUM2ME1n?oc=5",
+   "published": "2026-10-17T07:00:00Z",
+   "outlet": "Yahoo Sports",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -35702,7 +35713,7 @@
    "id": "e238fb9f1df717ca",
    "company": "Eli Lilly",
    "title": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal - pharmaphorum",
-   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal pharmaphorum",
+   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjVsMXFWOU91YVNhWG0yR2xCcUJSZ09JUnI0S0hnc2pVNGd5aVVMU3R4RVBrSGZYcVFBNXhOQlU3YjI0M1lKSlFvQnVVT0wyWVE5N2RDZVh5eVlqOEl3S01PQkdxcVZFbS1ubTRWSTk5QjIyeEVBTzBDN0g0TG42eA?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -35856,7 +35867,7 @@
    "id": "8dcdcdcbf6712249",
    "company": "AtaiBeckley (Atai Beckley)",
    "title": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal - pharmaphorum",
-   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal pharmaphorum",
+   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjVsMXFWOU91YVNhWG0yR2xCcUJSZ09JUnI0S0hnc2pVNGd5aVVMU3R4RVBrSGZYcVFBNXhOQlU3YjI0M1lKSlFvQnVVT0wyWVE5N2RDZVh5eVlqOEl3S01PQkdxcVZFbS1ubTRWSTk5QjIyeEVBTzBDN0g0TG42eA?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -40795,7 +40806,7 @@
    "id": "fcfe88e2cca4b407",
    "company": "Biogen",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -52928,7 +52939,7 @@
    "id": "2d47fcc7b4a0fbb2",
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion - pharmaphorum",
-   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion Pharmaphorum",
+   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWNaMkJBUHRnRFpCUDQydkJaQk1jeFpjdWRSazNJNUlsbFVkczhnRlhseGREel9JRF93Tm5TWUVENkpwOXNkVno1cnpxZmhFazI5eWdYcXo3LTJtWFBweVVZVWFqcjRPVGNqci0xUmE0elI2WER5TGs1dnc2bXlRWA?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "pharmaphorum",
