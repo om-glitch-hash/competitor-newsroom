@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:15:24Z",
+ "updated": "2026-12-25T22:30:46Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -3194,17 +3194,6 @@
    "first_seen": "2026-12-19T23:30:30Z"
   },
   {
-   "id": "27467aa4ab98da65",
-   "company": "Incannex Healthcare",
-   "title": "Incannex Healthcare Inc. Reports Voting Results from its 2026 Annual Meeting - Nasdaq",
-   "summary": "Incannex Healthcare Inc. Reports Voting Results from its 2026 Annual Meeting Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTU1mZXQ3QWZ2Yl9Sa0hxamtOUTZOUGpZZTRJd1FVd3VZcU1JMURhMW9hRGtEajJ5TG4yZ2haNndUZWFRWlpOdFNhRTB0eFB2QnpCMXhjZ2tfOHJ3X1hQRDAxbi1sWWVoOGp3WXExTllXQkp5MmRvQW9HeHFnamxZVFlJZ0pYXzQwZ0FqWVVESVlhdklyWTB5eUFQTXNKV0hjWGdYOQ?oc=5",
-   "published": "2026-12-18T03:58:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-18T04:30:28Z"
-  },
-  {
    "id": "1e0cbdb76604dc9d",
    "company": "Alkermes",
    "title": "Alkermes appoints Anne Whitaker as independent director - scanx.trade",
@@ -3643,6 +3632,17 @@
    "outlet": "ESPN",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "27467aa4ab98da65",
+   "company": "Incannex Healthcare",
+   "title": "Incannex Healthcare Inc. Reports Voting Results from its 2026 Annual Meeting - Nasdaq",
+   "summary": "Incannex Healthcare Inc. Reports Voting Results from its 2026 Annual Meeting Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTU1mZXQ3QWZ2Yl9Sa0hxamtOUTZOUGpZZTRJd1FVd3VZcU1JMURhMW9hRGtEajJ5TG4yZ2haNndUZWFRWlpOdFNhRTB0eFB2QnpCMXhjZ2tfOHJ3X1hQRDAxbi1sWWVoOGp3WXExTllXQkp5MmRvQW9HeHFnamxZVFlJZ0pYXzQwZ0FqWVVESVlhdklyWTB5eUFQTXNKV0hjWGdYOQ?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-18T04:30:28Z"
   },
   {
    "id": "79d25eb7802fe73e",
@@ -14480,6 +14480,17 @@
    "first_seen": null
   },
   {
+   "id": "7cee92f00ede2986",
+   "company": "Filament Health",
+   "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Ships PEX010 to UCSF for Phase 1 Trial of Psilocybin in Healthy Older Adults with Low Well-Being - TMX Newsfile",
+   "summary": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Ships PEX010 to UCSF for Phase 1 Trial of Psilocybin in Healthy Older Adults with Low Well-Being TMX Newsfile",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNUEFGTkZZcEFweko0UDF6QUFMcDBteFZHLTVTbFNpc29EeVkzR3dNUHdWbnlsYXNKTk1JV0U1U2VOSjdTMzMyaXF4eElnVGlPVGQteWlwTkVaRkMzUElkOFZHQmZOUmRJMkd2N2VzT2lUN2Z5LWQwT2R5RzVoa3pabVR2X0xyYXpvdWpRdi0wY1VndDlDdG1ydmhfcW5XcXpCQlROZFhUQkxPN3ZiVjIwcTA0ZUdMdzNlWXBVLXhjd3pLc0Y3Nl92RmdwUE02UnM5NjBWbjJMUXNJcWdRVGNIenRCRFZtaWdpS3BEUGQyQ3BMVXFJeEpDN0xXYTNfZ1dvUnoxaHJfVnRBeVZOQTJaWlFiTmFjUVFNX2ZDZG9rb25SS190TS1OWQ?oc=5",
+   "published": "2026-11-17T13:20:00Z",
+   "outlet": "TMX Newsfile",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "bb8d8da462639fe8",
    "company": "Annovis Bio",
    "title": "Annovis Receives Second Positive DSMB Recommendation for its Phase 3 DUET-AD Study - The Manila Times",
@@ -14564,17 +14575,6 @@
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdUo5VDhYLXFndjhNZzdmTmJOeDRqdnlQWVNCNDg5YXljREdUOUw5Z1RfXzJ6eFBpbGM1WnZ0TTFQM0w0VV9jY3g4LUlVbW5DeFZDR2kweGtGQnc1R2lXVjJoY2k2RC1XZlFIcVZDdG9BTnFHNEVUcGtXOG5fLVJYRUR6SjRGT09OVzZSLThIZi1lWVZxUDVsazBSRkFHNTlHOC1XeDREZERZY24wNHIzS19GUWlFV0F3cG95ZlNDRmtwZDQtNnNB?oc=5",
    "published": "2026-11-17T09:46:44Z",
    "outlet": "ad-hoc-news.de",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "7cee92f00ede2986",
-   "company": "Filament Health",
-   "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Ships PEX010 to UCSF for Phase 1 Trial of Psilocybin in Healthy Older Adults with Low Well-Being - TMX Newsfile",
-   "summary": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Ships PEX010 to UCSF for Phase 1 Trial of Psilocybin in Healthy Older Adults with Low Well-Being TMX Newsfile",
-   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNUEFGTkZZcEFweko0UDF6QUFMcDBteFZHLTVTbFNpc29EeVkzR3dNUHdWbnlsYXNKTk1JV0U1U2VOSjdTMzMyaXF4eElnVGlPVGQteWlwTkVaRkMzUElkOFZHQmZOUmRJMkd2N2VzT2lUN2Z5LWQwT2R5RzVoa3pabVR2X0xyYXpvdWpRdi0wY1VndDlDdG1ydmhfcW5XcXpCQlROZFhUQkxPN3ZiVjIwcTA0ZUdMdzNlWXBVLXhjd3pLc0Y3Nl92RmdwUE02UnM5NjBWbjJMUXNJcWdRVGNIenRCRFZtaWdpS3BEUGQyQ3BMVXFJeEpDN0xXYTNfZ1dvUnoxaHJfVnRBeVZOQTJaWlFiTmFjUVFNX2ZDZG9rb25SS190TS1OWQ?oc=5",
-   "published": "2026-11-17T08:00:00Z",
-   "outlet": "TMX Newsfile",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -40861,7 +40861,7 @@
    "id": "fcfe88e2cca4b407",
    "company": "Biogen",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -40949,7 +40949,7 @@
    "id": "36b7e9860454741f",
    "company": "Denali Therapeutics",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
