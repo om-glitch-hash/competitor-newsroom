@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:30:29Z",
+ "updated": "2026-12-26T12:45:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2952,17 +2952,6 @@
    "first_seen": null
   },
   {
-   "id": "e6ca306caaca1cbb",
-   "company": "Alkermes",
-   "title": "March 2027 Options Now Available For Alkermes (ALKS) - Nasdaq",
-   "summary": "March 2027 Options Now Available For Alkermes (ALKS) Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYUdsalZLSk1ZRVhEZGZ2a0dvX0l2RjR6bE9ld1h5bi1kcFd2eERsLXFZQVpVS1U5YmxRUkptdk1qMWFqLVRmQVhZNXRCY19CVTBTVkNsU3VfblFHN1puQUlTbXROcDA5TlJyMTJFdm00Yl92Y3p0WUJfS0R3cUp6WHlFRjA?oc=5",
-   "published": "2026-12-18T16:13:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-19T06:15:24Z"
-  },
-  {
    "id": "89a1ddb9dc86d7f6",
    "company": "Serina Therapeutics",
    "title": "Serina Therapeutics Shares Surge 19% on Early Parkinson's Trial Findings - 재경일보",
@@ -3126,6 +3115,17 @@
    "outlet": "Boston Scientific",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-19T23:30:30Z"
+  },
+  {
+   "id": "e6ca306caaca1cbb",
+   "company": "Alkermes",
+   "title": "March 2027 Options Now Available For Alkermes (ALKS) - Nasdaq",
+   "summary": "March 2027 Options Now Available For Alkermes (ALKS) Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYUdsalZLSk1ZRVhEZGZ2a0dvX0l2RjR6bE9ld1h5bi1kcFd2eERsLXFZQVpVS1U5YmxRUkptdk1qMWFqLVRmQVhZNXRCY19CVTBTVkNsU3VfblFHN1puQUlTbXROcDA5TlJyMTJFdm00Yl92Y3p0WUJfS0R3cUp6WHlFRjA?oc=5",
+   "published": "2026-12-18T08:00:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-19T06:15:24Z"
   },
   {
    "id": "645f98226ca635d3",
@@ -5702,6 +5702,17 @@
    "first_seen": "2026-12-11T23:45:19Z"
   },
   {
+   "id": "6db172ffae473297",
+   "company": "Annovis Bio",
+   "title": "Two weak doses restore memory in Alzheimer’s mice, Annovis says - Longevity.Technology",
+   "summary": "Two weak doses restore memory in Alzheimer’s mice, Annovis says Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3U3M0dQMVl5LVJGSE5FazdhU0xZcUwxRkNucC1yS2RPLWE2bFBFMjBjWFpTSGsxMjd5ZkpSVFpwS18weXhIVG1WWGM2ZUVRSXBBeEZtNzNsNm9jTk1TVlhMQ2N3OTB5eW93cWhuY180Q2ppUFJoekUxZUxrZTh1MDhnY1dfUDE0dkFvMy1qNXN6bTNsUHo3ampUb1E?oc=5",
+   "published": "2026-12-11T20:47:35Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
    "id": "169838b6259bb56b",
    "company": "Vanda Pharmaceuticals",
    "title": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer - Howl.Link",
@@ -5843,17 +5854,6 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
-  },
-  {
-   "id": "6db172ffae473297",
-   "company": "Annovis Bio",
-   "title": "Two weak doses restore memory in Alzheimer’s mice, Annovis says - Longevity.Technology",
-   "summary": "Two weak doses restore memory in Alzheimer’s mice, Annovis says Longevity.Technology",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3U3M0dQMVl5LVJGSE5FazdhU0xZcUwxRkNucC1yS2RPLWE2bFBFMjBjWFpTSGsxMjd5ZkpSVFpwS18weXhIVG1WWGM2ZUVRSXBBeEZtNzNsNm9jTk1TVlhMQ2N3OTB5eW93cWhuY180Q2ppUFJoekUxZUxrZTh1MDhnY1dfUDE0dkFvMy1qNXN6bTNsUHo3ampUb1E?oc=5",
-   "published": "2026-12-11T08:00:00Z",
-   "outlet": "Longevity.Technology",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "8b8a2023bfba5756",
@@ -20031,6 +20031,17 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzTGxEZXVrQ01IYWJleHFWcGJvOVVINlhoMXExRS1tUkJEOVgxZDV4cG5Md2s5d1pYYUJpTFBCWk5fc1NSR1kwbzIzaFlVS0VHWXNYTHBWbjhXMjQ5ancxdg?oc=5",
    "published": "2026-10-30T07:00:00Z",
    "outlet": "finance.biggo.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "12aa674fea6c435c",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "FDA Approves NRx’s Preservative-Free Generic Ketamine, but Its Bid to Ban Rivals’ Products Remains Pending - Psychedelic Alpha",
+   "summary": "FDA Approves NRx’s Preservative-Free Generic Ketamine, but Its Bid to Ban Rivals’ Products Remains Pending Psychedelic Alpha",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUE9EOVRJX0xwUTNLUGtuYnlvSjZvUjhrdWFFa2FJNmR0N09NRnFkMnQ5QzJBM2xHbmdzRkQ0RXY3VERFQ09JVnA2YjRSYUg1X0JydnBNbDJJMEQ4VDNJUHhINllkcWh4YWdPblFqTVpaRzJhWHRtcTZGb25jNTJBYlVEeV80R3ZaOUVLUDJGU1ZUcHRfNU9KTi1xY0UxYVU2bDQ2WkdfUm52UVZKN1BWNk5NNGg3Um9LbU1yX2tScklIS2dBeW1tQlJPVHA3SFVWRXZQSA?oc=5",
+   "published": "2026-10-30T07:00:00Z",
+   "outlet": "Psychedelic Alpha",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -41323,7 +41334,7 @@
    "id": "5cf24a8375a4e2ea",
    "company": "Remepy",
    "title": "Remepy's hybrid Parkinson's therapy poised for phase 3 - pharmaphorum",
-   "summary": "Remepy's hybrid Parkinson's therapy poised for phase 3 Pharmaphorum",
+   "summary": "Remepy's hybrid Parkinson's therapy poised for phase 3 pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcUdXcWdMNW1QVVpkZ1hTRFlTYWdBYWxuU0dLSThiV2YxcUxkN0lnMms5N2J0a3h6YUx3ZEpCNEhnQlBvemxFMU1meXBJV000RW5JVTZfSnNqb2dLRXhHYWpLdXFzWTJqS0c3ZG90S3pONWVRVDZrQXR0Yy1qRG9KMlN0Qmc?oc=5",
    "published": "2026-05-20T07:00:00Z",
    "outlet": "pharmaphorum",
