@@ -431,7 +431,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Aaxsometherapeuticsinc.gcs-web.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://axsometherapeuticsinc.gcs-web.com/news-releases\", null, null, null]",
-  "checked": "2026-12-26T18:01:57Z"
+  "checked": "2026-12-26T22:00:53Z"
  },
  "Compass Pathways": {
   "feed": "https://ir.compasspathways.com/rss/pressrelease.aspx",
@@ -530,10 +530,10 @@
   "checked": "2026-12-24T09:15:26Z"
  },
  "Tonix Pharmaceuticals": {
-  "feed": "https://ir.tonixpharma.com/news-events/press-releases/rss",
-  "method": "newsroom rss",
+  "feed": "https://news.google.com/rss/search?q=site%3Atonixpharma.com&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://ir.tonixpharma.com/news-events/press-releases\", null, null, null]",
-  "checked": "2026-12-24T19:30:26Z"
+  "checked": "2026-12-26T22:00:53Z"
  },
  "Rapport Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22Rapport+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
