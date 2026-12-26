@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:45:22Z",
+ "updated": "2026-12-26T14:00:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2996,17 +2996,6 @@
    "first_seen": "2026-12-18T13:45:46Z"
   },
   {
-   "id": "865d1e83d1e7f898",
-   "company": "Serina Therapeutics",
-   "title": "Serina Therapeutics (SER) Reports Positive First Two Cohorts, Delays Topline Data To 2027 - Nasdaq",
-   "summary": "Serina Therapeutics (SER) Reports Positive First Two Cohorts, Delays Topline Data To 2027 Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNXzZOQjhNcWRWUHdPaVlMNTk3eXV4ZTJyYXdTWjJ3dlBneDhGTUpqU0JKUGZGWGRlekw5TUlnN0E0UlQwSi1RRHdjVlB2YlRTa2tGcWRaLWF5M1I2YU5YRDliRkZyYlZqMk1UMk5EdTB3NTB3cjM3MnFFWFFsbHpTMjA3U0ZqSUhyTEhWN0hMM1RhU3MzZjZHY1B2WHYzVm5rekNLVWRWY3JUTlpjdVNBWmhDYnBIUQ?oc=5",
-   "published": "2026-12-18T13:43:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-18T14:00:42Z"
-  },
-  {
    "id": "b9559aa8e13e6344",
    "company": "Alkermes",
    "title": "A Quick Look at Today's Ratings for Alkermes(ALKS.US), With a Forecast Between $72 to $87 - 富途牛牛",
@@ -3126,6 +3115,17 @@
    "outlet": "Boston Scientific",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-19T23:30:30Z"
+  },
+  {
+   "id": "865d1e83d1e7f898",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics (SER) Reports Positive First Two Cohorts, Delays Topline Data To 2027 - Nasdaq",
+   "summary": "Serina Therapeutics (SER) Reports Positive First Two Cohorts, Delays Topline Data To 2027 Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNXzZOQjhNcWRWUHdPaVlMNTk3eXV4ZTJyYXdTWjJ3dlBneDhGTUpqU0JKUGZGWGRlekw5TUlnN0E0UlQwSi1RRHdjVlB2YlRTa2tGcWRaLWF5M1I2YU5YRDliRkZyYlZqMk1UMk5EdTB3NTB3cjM3MnFFWFFsbHpTMjA3U0ZqSUhyTEhWN0hMM1RhU3MzZjZHY1B2WHYzVm5rekNLVWRWY3JUTlpjdVNBWmhDYnBIUQ?oc=5",
+   "published": "2026-12-18T08:00:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-18T14:00:42Z"
   },
   {
    "id": "645f98226ca635d3",
@@ -5702,6 +5702,17 @@
    "first_seen": "2026-12-11T23:45:19Z"
   },
   {
+   "id": "6db172ffae473297",
+   "company": "Annovis Bio",
+   "title": "Two weak doses restore memory in Alzheimer’s mice, Annovis says - Longevity.Technology",
+   "summary": "Two weak doses restore memory in Alzheimer’s mice, Annovis says Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3U3M0dQMVl5LVJGSE5FazdhU0xZcUwxRkNucC1yS2RPLWE2bFBFMjBjWFpTSGsxMjd5ZkpSVFpwS18weXhIVG1WWGM2ZUVRSXBBeEZtNzNsNm9jTk1TVlhMQ2N3OTB5eW93cWhuY180Q2ppUFJoekUxZUxrZTh1MDhnY1dfUDE0dkFvMy1qNXN6bTNsUHo3ampUb1E?oc=5",
+   "published": "2026-12-11T20:47:35Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
    "id": "169838b6259bb56b",
    "company": "Vanda Pharmaceuticals",
    "title": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer - Howl.Link",
@@ -5843,17 +5854,6 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
-  },
-  {
-   "id": "6db172ffae473297",
-   "company": "Annovis Bio",
-   "title": "Two weak doses restore memory in Alzheimer’s mice, Annovis says - Longevity.Technology",
-   "summary": "Two weak doses restore memory in Alzheimer’s mice, Annovis says Longevity.Technology",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3U3M0dQMVl5LVJGSE5FazdhU0xZcUwxRkNucC1yS2RPLWE2bFBFMjBjWFpTSGsxMjd5ZkpSVFpwS18weXhIVG1WWGM2ZUVRSXBBeEZtNzNsNm9jTk1TVlhMQ2N3OTB5eW93cWhuY180Q2ppUFJoekUxZUxrZTh1MDhnY1dfUDE0dkFvMy1qNXN6bTNsUHo3ampUb1E?oc=5",
-   "published": "2026-12-11T08:00:00Z",
-   "outlet": "Longevity.Technology",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "8b8a2023bfba5756",
@@ -37990,7 +37990,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -47142,7 +47142,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -53874,7 +53874,7 @@
    "id": "00d2bad0def6ef03",
    "company": "Dizlin Pharmaceuticals",
    "title": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements - pharmaphorum",
-   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements pharmaphorum",
+   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjJBT2tLTnFxTEctUE5ZV19KaUhwa29vb3pOcllRbU1RMlYwVWpWYWJIVjB0elRjTUpHcHQzUjhscGxuRzBKRElIN09IRTlBOWlQMjB1STdkZzhQMldoS2ZuVWxHeWZobkpmU3hteXVLVVJEb09oTjNsQUlkRU02N05NaG1kQ2MwRU1uZ2pyNW81TVdObW43UUNPX0NSMHpvODhpSkd6WXlYeHFnUElzeG1JMzVKZGVWVXVv?oc=5",
    "published": "2026-01-02T08:00:00Z",
    "outlet": "pharmaphorum",
