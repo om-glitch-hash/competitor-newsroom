@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:15:24Z",
+ "updated": "2026-12-26T14:30:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5702,17 +5702,6 @@
    "first_seen": "2026-12-11T23:45:19Z"
   },
   {
-   "id": "6db172ffae473297",
-   "company": "Annovis Bio",
-   "title": "Two weak doses restore memory in Alzheimer’s mice, Annovis says - Longevity.Technology",
-   "summary": "Two weak doses restore memory in Alzheimer’s mice, Annovis says Longevity.Technology",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3U3M0dQMVl5LVJGSE5FazdhU0xZcUwxRkNucC1yS2RPLWE2bFBFMjBjWFpTSGsxMjd5ZkpSVFpwS18weXhIVG1WWGM2ZUVRSXBBeEZtNzNsNm9jTk1TVlhMQ2N3OTB5eW93cWhuY180Q2ppUFJoekUxZUxrZTh1MDhnY1dfUDE0dkFvMy1qNXN6bTNsUHo3ampUb1E?oc=5",
-   "published": "2026-12-11T20:47:35Z",
-   "outlet": "Longevity.Technology",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "169838b6259bb56b",
    "company": "Vanda Pharmaceuticals",
    "title": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer - Howl.Link",
@@ -5854,6 +5843,17 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
+   "id": "6db172ffae473297",
+   "company": "Annovis Bio",
+   "title": "Two weak doses restore memory in Alzheimer’s mice, Annovis says - Longevity.Technology",
+   "summary": "Two weak doses restore memory in Alzheimer’s mice, Annovis says Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3U3M0dQMVl5LVJGSE5FazdhU0xZcUwxRkNucC1yS2RPLWE2bFBFMjBjWFpTSGsxMjd5ZkpSVFpwS18weXhIVG1WWGM2ZUVRSXBBeEZtNzNsNm9jTk1TVlhMQ2N3OTB5eW93cWhuY180Q2ppUFJoekUxZUxrZTh1MDhnY1dfUDE0dkFvMy1qNXN6bTNsUHo3ampUb1E?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "8b8a2023bfba5756",
@@ -25392,6 +25392,17 @@
    "first_seen": null
   },
   {
+   "id": "16755304c1e70c27",
+   "company": "Gain Therapeutics",
+   "title": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration - BioSpace",
+   "summary": "Gain Therapeutics Presents Positive Phase 1b Open-Label Extension Data For Rexaceract Demonstrating Further Evidence of Disease-Modifying Activity Through 12 Months Administration BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPTGpBZ2hlZTFYWFJLU1h5Z1VIREpheldmdk9XbjFHdkh0OVJQeGRWUjBIckxQWTY2bVBIbTEwY0kxRzNYZDB0R3NZNXlSMkhzdjVPVHBNczdTdWZfX1hMY3k3WlZQN2tDa3FVSmcxMVNtcllaVGZ2bm9xa25wc0I5STlza3l3NF9ZcUE2b1U4TE1rRGctUkR2b1lyREN2SjNiZ05HSlNrM3E1ZnZjOFVHVWlfOHVYMTJvazdQLVZQSk8yR2hIbFRaMzZteG15Mm9hQWhpakRpdkt1dGZmT1NOM3lHRTh3RGJwbkRYcUIwSkhOMlhZYXc4MEhxSE81akFiVWY2ODFKNEZlSmZUdXpxNndPQWQ3R0k2ZHVEYWZocld5N1A4TnJPX1EyLS1YYTNkN01hMGNBdVdPM3FLSURpZA?oc=5",
+   "published": "2026-10-01T07:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "37b65d593eee1b77",
    "company": "Eli Lilly",
    "title": "Obesity: Causes, Health Risks & Diagnosis | Lilly India - Eli Lilly",
@@ -29407,17 +29418,6 @@
    "first_seen": null
   },
   {
-   "id": "8bd06943f7d6b86e",
-   "company": "Novartis",
-   "title": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division - BigGo Finance",
-   "summary": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbndhNEo5bUQ3Wi1zWGF3bjBZUlp6TmNXNU1XV3pPZ3B3UDc1QzNGNzBKb1EzZE95VU9BRWdxRnRFMHotcHN4cWVCeXB5N3FjdFFMMGFXUnZReU15c1B6b3pQYm1RaXVEQ1dBLVIyX3hkMEhSUUE?oc=5",
-   "published": "2026-09-08T03:10:15Z",
-   "outlet": "BigGo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "d08ab66bdfae19bb",
    "company": "Newronika",
    "title": "AlphaDBS System - Newronika",
@@ -29426,6 +29426,17 @@
    "published": "2026-09-07T12:37:37Z",
    "outlet": "Newronika",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "8bd06943f7d6b86e",
+   "company": "Novartis",
+   "title": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division - BigGo Finance",
+   "summary": "SK Biopharmaceuticals Recruits Novartis Veteran Kim Tae-ho to Lead New Neuroscience R&D Division BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xbndhNEo5bUQ3Wi1zWGF3bjBZUlp6TmNXNU1XV3pPZ3B3UDc1QzNGNzBKb1EzZE95VU9BRWdxRnRFMHotcHN4cWVCeXB5N3FjdFFMMGFXUnZReU15c1B6b3pQYm1RaXVEQ1dBLVIyX3hkMEhSUUE?oc=5",
+   "published": "2026-09-07T07:00:00Z",
+   "outlet": "BigGo Finance",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -37990,7 +38001,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -47142,7 +47153,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -53874,7 +53885,7 @@
    "id": "00d2bad0def6ef03",
    "company": "Dizlin Pharmaceuticals",
    "title": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements - pharmaphorum",
-   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements Pharmaphorum",
+   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjJBT2tLTnFxTEctUE5ZV19KaUhwa29vb3pOcllRbU1RMlYwVWpWYWJIVjB0elRjTUpHcHQzUjhscGxuRzBKRElIN09IRTlBOWlQMjB1STdkZzhQMldoS2ZuVWxHeWZobkpmU3hteXVLVVJEb09oTjNsQUlkRU02N05NaG1kQ2MwRU1uZ2pyNW81TVdObW43UUNPX0NSMHpvODhpSkd6WXlYeHFnUElzeG1JMzVKZGVWVXVv?oc=5",
    "published": "2026-01-02T08:00:00Z",
    "outlet": "pharmaphorum",
