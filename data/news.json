@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T07:00:34Z",
+ "updated": "2026-12-26T07:15:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -5680,17 +5680,6 @@
    "first_seen": "2026-12-11T23:45:19Z"
   },
   {
-   "id": "6db172ffae473297",
-   "company": "Annovis Bio",
-   "title": "Two weak doses restore memory in Alzheimer’s mice, Annovis says - Longevity.Technology",
-   "summary": "Two weak doses restore memory in Alzheimer’s mice, Annovis says Longevity.Technology",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3U3M0dQMVl5LVJGSE5FazdhU0xZcUwxRkNucC1yS2RPLWE2bFBFMjBjWFpTSGsxMjd5ZkpSVFpwS18weXhIVG1WWGM2ZUVRSXBBeEZtNzNsNm9jTk1TVlhMQ2N3OTB5eW93cWhuY180Q2ppUFJoekUxZUxrZTh1MDhnY1dfUDE0dkFvMy1qNXN6bTNsUHo3ampUb1E?oc=5",
-   "published": "2026-12-11T20:47:35Z",
-   "outlet": "Longevity.Technology",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "169838b6259bb56b",
    "company": "Vanda Pharmaceuticals",
    "title": "D.C.'s Vanda Pharmaceuticals adopts poison pill after $424M offer - Howl.Link",
@@ -5832,6 +5821,17 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
+   "id": "6db172ffae473297",
+   "company": "Annovis Bio",
+   "title": "Two weak doses restore memory in Alzheimer’s mice, Annovis says - Longevity.Technology",
+   "summary": "Two weak doses restore memory in Alzheimer’s mice, Annovis says Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa3U3M0dQMVl5LVJGSE5FazdhU0xZcUwxRkNucC1yS2RPLWE2bFBFMjBjWFpTSGsxMjd5ZkpSVFpwS18weXhIVG1WWGM2ZUVRSXBBeEZtNzNsNm9jTk1TVlhMQ2N3OTB5eW93cWhuY180Q2ppUFJoekUxZUxrZTh1MDhnY1dfUDE0dkFvMy1qNXN6bTNsUHo3ampUb1E?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "8b8a2023bfba5756",
@@ -12978,7 +12978,7 @@
    "title": "Annovis Bio Gets FDA Agreement on Buntanetap Safety Plan - Voice of Healthcare",
    "summary": "Annovis Bio Gets FDA Agreement on Buntanetap Safety Plan Voice of Healthcare",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObEQxRW9Ib1RtY1dwYVFaY1dBbElsclNVblRsMDNBdXlZMk11dkZQcGNJMzBJU2U2OFFETVpWaXRiU2hVTFdfeHlrOTdBcVBRTGdoUFlZOV9SSFZiYUFHaWxraHI2cjhUU3BZZjZFT0hkQXU3QWJDa2x5ZktwdmstQmJGYXdwYUllWk11TktwREs4WWtwYVE?oc=5",
-   "published": "2026-11-23T06:10:00Z",
+   "published": "2026-11-23T08:00:00Z",
    "outlet": "Voice of Healthcare",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T14:08:24Z"
@@ -37957,7 +37957,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -40319,6 +40319,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -40327,17 +40338,6 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -47109,7 +47109,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
