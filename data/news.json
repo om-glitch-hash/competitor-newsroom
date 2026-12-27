@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T16:30:30Z",
+ "updated": "2026-12-27T16:45:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2669,7 +2669,7 @@
    "id": "550f0672cd557bdf",
    "company": "Alterity Therapeutics",
    "title": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) - StockTitan",
-   "summary": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) StockTitan",
+   "summary": "Alterity Therapeutics Ltd Current Report (Foreign Issuer) StockTitan",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRGZuRjJ3MUc5cnNQaWc5ZGFNaUltTDFKdFcybFB5QXJqVDBLTHpBcXlGbWRJa0hHR1hFVTBKVlFNbnZ2QlVIWmdMbHBnT25uYmtpM0tIamxzQjdOUkZrVUFrUlUyM0tzSnR1RmYwWm8weFR1VDNTQTFoR01odTJVNm1LN0NBcjA3MklwVXZyeXBoc1Y0RUd4aXpkRFc1UVQyZkwxRUtOVnM2aUpDbk1NNDRyZWhJSjlneS1HOXNR?oc=5",
    "published": "2026-12-21T11:04:46Z",
    "outlet": "StockTitan",
@@ -10410,6 +10410,17 @@
    "first_seen": "2026-12-02T22:10:57Z"
   },
   {
+   "id": "72ed1540e92b58a2",
+   "company": "Tortugas Neuroscience",
+   "title": "Tortugas Neuroscience Appoints Insmed COO Roger Adsett to Board of Directors - Business Wire",
+   "summary": "Tortugas Neuroscience Appoints Insmed COO Roger Adsett to Board of Directors Business Wire",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQczJ6cE9nbnY4WFZPMzhVR0lGUTZqZUVfMURWWl81emJ6TVNDS0Yydm50UHdXbnM0Wm5EV2tHSDNKaGdGUkpfRXQ2RDZ5WkNJZEpwNDNSYkVYOXBndnUzRlNfMnJTSzFUd1E4YWlSNWpZdVJBN0h3QlNOcjkwLU5mN0JGcTdkSDF4dTV1cDFROUJaQXFzWmR2YWM5bjlyOGQzQnNvZ1F2SHk1RXgyb19CTFlSY01IOWxhYXdSemJmendFdV8zNkRab2N5NDlmdw?oc=5",
+   "published": "2026-12-02T13:00:00Z",
+   "outlet": "Business Wire",
+   "method": "news search (no newsroom found)",
+   "first_seen": "2026-12-02T20:13:40Z"
+  },
+  {
    "id": "a68d29431c92a3a5",
    "company": "Supernus",
    "title": "0001104659-26-113882 - DEFA14A | Supernus, Inc. - Supernus Pharmaceuticals",
@@ -10529,17 +10540,6 @@
    "outlet": "Helus Pharma",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
-  },
-  {
-   "id": "72ed1540e92b58a2",
-   "company": "Tortugas Neuroscience",
-   "title": "Tortugas Neuroscience Appoints Insmed COO Roger Adsett to Board of Directors - Business Wire",
-   "summary": "Tortugas Neuroscience Appoints Insmed COO Roger Adsett to Board of Directors Business Wire",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQczJ6cE9nbnY4WFZPMzhVR0lGUTZqZUVfMURWWl81emJ6TVNDS0Yydm50UHdXbnM0Wm5EV2tHSDNKaGdGUkpfRXQ2RDZ5WkNJZEpwNDNSYkVYOXBndnUzRlNfMnJTSzFUd1E4YWlSNWpZdVJBN0h3QlNOcjkwLU5mN0JGcTdkSDF4dTV1cDFROUJaQXFzWmR2YWM5bjlyOGQzQnNvZ1F2SHk1RXgyb19CTFlSY01IOWxhYXdSemJmendFdV8zNkRab2N5NDlmdw?oc=5",
-   "published": "2026-12-02T08:00:00Z",
-   "outlet": "Business Wire",
-   "method": "news search (no newsroom found)",
-   "first_seen": "2026-12-02T20:13:40Z"
   },
   {
    "id": "7a558d9928f11c35",
@@ -12674,6 +12674,17 @@
    "outlet": "Lilly Careers",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-25T04:23:02Z"
+  },
+  {
+   "id": "19235e92d121ec52",
+   "company": "Eli Lilly",
+   "title": "Associate VP – Medical Development – Interventional Psychiatry in Indianapolis, Indiana, United States of America | Medical at Lilly - Lilly Careers",
+   "summary": "Associate VP – Medical Development – Interventional Psychiatry in Indianapolis, Indiana, United States of America | Medical at Lilly Lilly Careers",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObDlrajY5aklicFZGbzJxMUVTLVk3NlpsYWhpZEMxQmkyMHZ2U01wdkdSdC1GMU82R29kVERRRlJUeTVJWXhKbVNrZVBRSjM3UzRkZC00WklOVDhLemx6dTA0eXQ3S2Z2YUdsLTJFTXBFbXM4R1JJRkhJSmF5bjdSVk1EZlg2UUdHU0dFYWZhNDBQX3Q3U1NuN0RDUGdxWWY4LXkwT3h3?oc=5",
+   "published": "2026-11-25T00:55:58Z",
+   "outlet": "Lilly Careers",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "464acda1039e54cc",
