@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:30:29Z",
+ "updated": "2026-12-27T23:45:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -4349,17 +4349,6 @@
    "first_seen": null
   },
   {
-   "id": "9ad79f1dd4a176d3",
-   "company": "Alkermes",
-   "title": "Alkermes scores mid-stage sleep disorder win for OX2R agonist - Fierce Biotech",
-   "summary": "Alkermes scores mid-stage sleep disorder win for OX2R agonist Fierce Biotech",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM1YVFDckVpWjVwNDZHSDVYM21Ocmw0UkU1amtjYzhVbVhpUDRWTkp6SmhmZlhESENydGptUDJZcFJkVUE2b3FlNzRsZmFrd3owdFNnY25VYXlEcENtUG5FT3ZZcTQxbGtXOEtNTTEzcTYxb25icDltTUZnNV9lVFFvSUE3TTVvWXZZWjN5Zk1CT05OY0JVM2c1ZGxINzh6dTExSGdNWDU?oc=5",
-   "published": "2026-12-16T15:00:00Z",
-   "outlet": "Fierce Biotech",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T15:15:21Z"
-  },
-  {
    "id": "b6373ba8bc26d685",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Pharmaceuticals Stock Soars 27% As Azetukalner Wins Phase 3 Depression Trial With Striking Results - International Business Times Australia",
@@ -4831,6 +4820,17 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "9ad79f1dd4a176d3",
+   "company": "Alkermes",
+   "title": "Alkermes scores mid-stage sleep disorder win for OX2R agonist - Fierce Biotech",
+   "summary": "Alkermes scores mid-stage sleep disorder win for OX2R agonist Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM1YVFDckVpWjVwNDZHSDVYM21Ocmw0UkU1amtjYzhVbVhpUDRWTkp6SmhmZlhESENydGptUDJZcFJkVUE2b3FlNzRsZmFrd3owdFNnY25VYXlEcENtUG5FT3ZZcTQxbGtXOEtNTTEzcTYxb25icDltTUZnNV9lVFFvSUE3TTVvWXZZWjN5Zk1CT05OY0JVM2c1ZGxINzh6dTExSGdNWDU?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T15:15:21Z"
   },
   {
    "id": "974921a41b6fee62",
@@ -47106,17 +47106,6 @@
    "first_seen": null
   },
   {
-   "id": "8c7ca35f05526080",
-   "company": "Seaport Therapeutics",
-   "title": "Seaport Therapeutics Presents New Meta-Analysis Examining the Impact of Clinical Trial Design Factors on Placebo Response in Generalized Anxiety Disorder Trials – Seaport Therapeutics - Seaport Therapeutics",
-   "summary": "Seaport Therapeutics Presents New Meta-Analysis Examining the Impact of Clinical Trial Design Factors on Placebo Response in Generalized Anxiety Disorder Trials – Seaport Therapeutics Seaport Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNOEVMbkJfT3pock5Fd25ubkFKQVJiRDByQWNJWDh4UlBGWmJlV3p1UmhSSUY0cENRX0U5RVdkNGhfMFJrWkxGSjNXdXpRTzVlWkYyUUNZWUFnRXhmUzdGSFF2dzJtZ1JVT3FWRjRlTVh5ZzRkYy1HSEZqdklfTmlTTmMzRmlZTndlQ3UtUUhjaVZia29Pd3FKUmp3WnFOQXQ5Y1NEeVJHZkRlQTMwT3ZZRjRjNHc4UXJnUndDNXVJWmJuaXdiYklHRk02dzY5UUk2Y2U2OW5zSklQNnppRXp5VFRuZnBXYXljQkNFekRYTHVSeHU4bWluUkh4SnFjMjlGdVU2S0V1aGd0eUZNckJnOHI0dkFSaE9mLXVJeTN4aXd3Rkk?oc=5",
-   "published": "2026-04-09T04:33:57Z",
-   "outlet": "Seaport Therapeutics",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "13cde40d5f481b34",
    "company": "Autobahn Therapeutics",
    "title": "Autobahn Therapeutics to Present at the 25th Annual Needham Virtual Healthcare Conference",
@@ -49002,7 +48991,7 @@
    "company": "Newron Pharmaceuticals",
    "title": "Newron to present at the 2026 Annual Congress of the Schizophrenia International Research Society (SIRS) - Newron Pharmaceuticals SPA",
    "summary": "Newron to present at the 2026 Annual Congress of the Schizophrenia International Research Society (SIRS) Newron Pharmaceuticals SPA",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNEpNSkFmVnB1WS1udEJQZ182dDlKbDlyemdnVEh6ZkNSX2pOTllqalRaUmNXdkF4TTBpQndkaWJzQ3ljLUI4WU1xZTBYQ01LTTdIUVNSTGpJX3Q0VjZzS0JmbWQ1aDdfazFlNkY5S2tNOExJRG9aa0pmNk1UYTZIYmpUWVJReFR2OUZpWjVDbVZKdXZzaklGeWtTTEFBUWNMeDJLVmV6R2dpLXFjOEFMa1hDQmxQcm5FclF4YzJMM3lzcU9URWluckpvRmUwOFh6UnZ5cHN1a3BqOVViZUFUSlZiMGZjNFF1MjVsbzBiUmQ2X2xHc3lHeW81NGdwT05JTzJTNA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZVpnYXdLVzI1a1V4eHNqRGxYMTdVVDZvZFBoeGllQ20tX1ZMR3Y0SWxRNDJLRHNHRHk1YW1KanE5ZUZQRzRHVjZ1WTNmR2tZRThOQWltS29oYVB2ZmFoNUxwSzF2Vm1yV0E5S3RneDlzNkZTM3ROUWItMllibzljb096bUV1RUk5WFhOd2ZYc2x3RHJadG1QMTVFbGQ0bVR6R0I2VzJQTnp5SGkwci1kdzZDbzZzT05m?oc=5",
    "published": "2026-03-20T07:00:00Z",
    "outlet": "Newron Pharmaceuticals SPA",
    "method": "newsroom via Google News (site:)",
@@ -51095,6 +51084,17 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUkNuRHlHTlhJZWFWX0E3SWxwdnE2UmFxX1NfZjlFZTFEeDZaRnA3YkZVd1pfRG1WNno0d2lYZVpBcUJHa19LVG5zZGh6SVBkZUI4cHdHXzF6VkpsU1kxSmdVZGJ6aXJaT0xhNmZsblRKWFFYb1ZpNDFhSjJPZHVTZUtJY2M?oc=5",
    "published": "2026-02-21T08:49:11Z",
    "outlet": "Prevail Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "8c7ca35f05526080",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Presents New Meta-Analysis Examining the Impact of Clinical Trial Design Factors on Placebo Response in Generalized Anxiety Disorder Trials – Seaport Therapeutics - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Presents New Meta-Analysis Examining the Impact of Clinical Trial Design Factors on Placebo Response in Generalized Anxiety Disorder Trials – Seaport Therapeutics Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNOEVMbkJfT3pock5Fd25ubkFKQVJiRDByQWNJWDh4UlBGWmJlV3p1UmhSSUY0cENRX0U5RVdkNGhfMFJrWkxGSjNXdXpRTzVlWkYyUUNZWUFnRXhmUzdGSFF2dzJtZ1JVT3FWRjRlTVh5ZzRkYy1HSEZqdklfTmlTTmMzRmlZTndlQ3UtUUhjaVZia29Pd3FKUmp3WnFOQXQ5Y1NEeVJHZkRlQTMwT3ZZRjRjNHc4UXJnUndDNXVJWmJuaXdiYklHRk02dzY5UUk2Y2U2OW5zSklQNnppRXp5VFRuZnBXYXljQkNFekRYTHVSeHU4bWluUkh4SnFjMjlGdVU2S0V1aGd0eUZNckJnOHI0dkFSaE9mLXVJeTN4aXd3Rkk?oc=5",
+   "published": "2026-02-20T08:00:00Z",
+   "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
