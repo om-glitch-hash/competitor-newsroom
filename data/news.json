@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T08:15:25Z",
+ "updated": "2026-12-27T08:30:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2193,17 +2193,6 @@
    "first_seen": "2026-12-22T14:00:38Z"
   },
   {
-   "id": "e9c434a9416f394e",
-   "company": "Novartis",
-   "title": "Medical Science Liaison – Neuroscience, Northern CA Northern NV Territory - Novartis",
-   "summary": "Medical Science Liaison – Neuroscience, Northern CA Northern NV Territory Novartis",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR3JYamZ4RHFkSXZIcmktQ0RwRy0tOVZfRU4ydk1SdC1raE4xYTItZnA5dnl0bHRXeWEzN2hTRnhhTUdKTUthT2pkTnRsSG1QMXZmZ3hBUmx0TW5EZU5NZ09vZXRiTlZfakRwdTMwamhNMjhvYWt2M2o1QU51YlVHdE5NWGtmVlVYWlhvUGZELWZxbWliMC10MVBTZXRnV2UxUG5OcEdjbXpzYnIyaHRnUExBM3l4ZU5DOTBKMXBqZjQtbm9Ra2RlOTNpOUlzZE5jZmE3UlRzaHE3NlFMWmViWEV3?oc=5",
-   "published": "2026-12-22T10:57:26Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "d121e2c4b8832e78",
    "company": "NeuroOne Medical Technologies",
    "title": "NeuroOne (NMTC) Fiscal 2026 Results: Product Revenue Rises, Guidance Issued, Zimmer Biomet Deal Extended - Minichart",
@@ -2257,6 +2246,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T09:04:37Z"
+  },
+  {
+   "id": "e9c434a9416f394e",
+   "company": "Novartis",
+   "title": "Medical Science Liaison – Neuroscience, Northern CA Northern NV Territory - Novartis",
+   "summary": "Medical Science Liaison – Neuroscience, Northern CA Northern NV Territory Novartis",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPR25VTzloSVZld3JZaUlfcGlScVRGTFJsMkVsaWJqT1N5eC13Z1NIRkt6dzhjdTBkaV9sMGttSFBPeGtQODZPNXVBRnREQkRLalZNV0U2Z2FXd3dHQ3hvUElsaENlU1dxMF9qSl9mcTQxZVo5d2tXaUUyQUNvek5FZ05DMzZxdEFHemZTampJVUg2LXJ6SnM2TWwyekZGbm5sb0ZNZWNhd3RPTVdzcVJTemVBRE9WSGR1ckpjcTVvdHhMRW5TVEJ5YmNCR1drWFdNaklDb2hJamJTeVBiNVJYSW9n?oc=5",
+   "published": "2026-12-22T04:31:47Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "c2232d441c1d0852",
@@ -11884,6 +11884,17 @@
    "first_seen": null
   },
   {
+   "id": "7480e82e2c8dde4e",
+   "company": "Novartis",
+   "title": "Account Manager, Neuroscience - Novartis",
+   "summary": "Account Manager, Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZ3lTN29MUDRmcEVjVFQzM2o2eVAtd3RLVXBERWRZdWhoZTFlaEotUWJ4dGJLUHF3WGw5cnFqN1N2N0ZKS0hEMGlnNGUtVXRDVFJLYXRGblltcHF0UUIyT21Nc1UtM0pmSjZBME45a1BCM3VqXzNDeVFJSmFlNUV0cHhyUzVmcEVJX2l2ODBJVUpqWkhhaFVZd0JRTzRoYlhqZ1h2dTBMb2VEUQ?oc=5",
+   "published": "2026-11-29T08:00:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "51eb29d99975dd64",
    "company": "Annovis Bio",
    "title": "Annovis Bio Trial Advances After Safety Review - Wisevoter",
@@ -14115,17 +14126,6 @@
    "outlet": "Johnson & Johnson Careers",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-11-20T09:02:35Z"
-  },
-  {
-   "id": "7480e82e2c8dde4e",
-   "company": "Novartis",
-   "title": "Account Manager, Neuroscience - Novartis",
-   "summary": "Account Manager, Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZlFKcXYxWWJHbDMwbzZNaEhSVi00dTk5Qnc1TlBBZy14dVppUW9ZLUJRZ3ZWeF83bnJSLVlZMWczMFBNT0FhSWZrU21VZjZocks5X3ZLd19hOTg4dXExU2VzZVpiZk1sdUQ2dDRIWjYzV0s4LWJONkpzMmw4VjRUYUN2VUtJMmludFZhSUZqXzd5cnJ4Z1NyVGt1UzVZODRBeEtmcmZzZUs4QQ?oc=5",
-   "published": "2026-11-19T17:19:45Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "f2e1afca3b448005",
@@ -48859,7 +48859,7 @@
    "company": "Newron Pharmaceuticals",
    "title": "Newron to present at the 2026 Annual Congress of the Schizophrenia International Research Society (SIRS) - Newron Pharmaceuticals SPA",
    "summary": "Newron to present at the 2026 Annual Congress of the Schizophrenia International Research Society (SIRS) Newron Pharmaceuticals SPA",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZVpnYXdLVzI1a1V4eHNqRGxYMTdVVDZvZFBoeGllQ20tX1ZMR3Y0SWxRNDJLRHNHRHk1YW1KanE5ZUZQRzRHVjZ1WTNmR2tZRThOQWltS29oYVB2ZmFoNUxwSzF2Vm1yV0E5S3RneDlzNkZTM3ROUWItMllibzljb096bUV1RUk5WFhOd2ZYc2x3RHJadG1QMTVFbGQ0bVR6R0I2VzJQTnp5SGkwci1kdzZDbzZzT05m?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNEpNSkFmVnB1WS1udEJQZ182dDlKbDlyemdnVEh6ZkNSX2pOTllqalRaUmNXdkF4TTBpQndkaWJzQ3ljLUI4WU1xZTBYQ01LTTdIUVNSTGpJX3Q0VjZzS0JmbWQ1aDdfazFlNkY5S2tNOExJRG9aa0pmNk1UYTZIYmpUWVJReFR2OUZpWjVDbVZKdXZzaklGeWtTTEFBUWNMeDJLVmV6R2dpLXFjOEFMa1hDQmxQcm5FclF4YzJMM3lzcU9URWluckpvRmUwOFh6UnZ5cHN1a3BqOVViZUFUSlZiMGZjNFF1MjVsbzBiUmQ2X2xHc3lHeW81NGdwT05JTzJTNA?oc=5",
    "published": "2026-03-20T07:00:00Z",
    "outlet": "Newron Pharmaceuticals SPA",
    "method": "newsroom via Google News (site:)",
@@ -53952,7 +53952,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases - Eli Lilly",
    "summary": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MHZlRnFhQUVIclZpX19KdS00Rk1kX2R5SERTa3ZqT3FhMDNWc083ckYtRnZsaWt4eTM1ZDlHZWdjUi1GazVwTlJnZHdEdjNKMUk0?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjdwYWFSNE1WN3JMRkFzUnk5NGk4cWo3N05TMGhrdHphaFJDajVYeUZDRnR3TG43Q0ZXUm1lZXN6QXM4LURmWldsX1NkaWgyY3R5VWpjd2Z4RmZOY1ZuZWZ3NjNYLUVYUm5NdHg0dFVURlpMbnY1dU5mUVJtV0lOLUVlNEk2U0RDMklxSXNrcEVIUW8yUWNYeE05TUZQOWhVMXhvaFZfaWdwbXJYUlVOUGZ4Z2h3UXA5?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
