@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:00:45Z",
+ "updated": "2026-12-27T15:15:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2941,17 +2941,6 @@
    "first_seen": "2026-12-19T23:30:30Z"
   },
   {
-   "id": "ec9ce8fd35d77f7f",
-   "company": "Novartis",
-   "title": "Executive Director, International Integrated Insights, Neuroscience - Novartis",
-   "summary": "Executive Director, International Integrated Insights, Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcHRQaUhqM1d6MHNUM2drdmtnQTBRSzBWaDhNNDZFWThDRzdHemluVXZrLVdUQ25xLW4wcjJCOXBfdEFSMm9uS3Bwamo0UFhvVklxWV9NTDZtR1pZcUlBazVOd0g3bFZJUFJyN1JhV3dZTkdwcWluZjRhUXZPdUY3MnRpSlV4ZDUyUWtJdTdHaENxNDJiODc4UjFQME9wZjIwNGZKb1Q3OFJ3MXpRQ0tTcWxYQ3dGQ0dWV3JKTHFxcnJ6a3VlRmdHX19SN0trQVRPbHVZZGRDR1JQa0U?oc=5",
-   "published": "2026-12-19T01:59:11Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-19T23:30:30Z"
-  },
-  {
    "id": "86ea7829ddf25561",
    "company": "BioVie",
    "title": "BioVie reports positive Phase 2 results for bezisterim in early Parkinson’s disease - scanx.trade",
@@ -3115,6 +3104,17 @@
    "outlet": "NewsBreak: Local News & Alerts",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T19:30:43Z"
+  },
+  {
+   "id": "ec9ce8fd35d77f7f",
+   "company": "Novartis",
+   "title": "Executive Director, International Integrated Insights, Neuroscience - Novartis",
+   "summary": "Executive Director, International Integrated Insights, Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbW1sbkZ3UTdJcFNCSzV3d1RHTUZ2TDQ0Yng3OGZhRTNKYjhUc3Q0V0dWRlk0eHpUMjlvVC0wbk1zb1VDaDh3SThHM25HNnpONll6eENLN0l1XzZwVGhsU05SNFR4dS1aMjFXSnZDRXJwQktQNFdIanBEYm1zUEc2Z2ZkN0JhaUhHWl9PTERnVlZpRzZ1UThmMGFzMmFFa0pPMjZYQm5QMS1tTlNMNjZ5SjZBb0NyaHNqd1RUM0RYMlVVY0NXRzJBVHVRbjQyNFZKRjIzWnprbl9HQVk?oc=5",
+   "published": "2026-12-18T18:11:39Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-19T23:30:30Z"
   },
   {
    "id": "a9e94da9b66307a8",
@@ -11420,6 +11420,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "34c7926c50f9b9d0",
+   "company": "Novartis",
+   "title": "Medical Neuroscience Head - Novartis",
+   "summary": "Medical Neuroscience Head Novartis",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQjAtRXlCRi1VTThSdWpmNTdtUnZWaS1jT1pJcENOUlhvdGdqT3RYV2JDRzB5NURNdFlIU19ieUJmT0ItWG5rZHhsN001d0U0N2lYYXBBUFVXZTRYUXo4VHpoZThzb3pqc2tUenJXWTFYMjVMdFhlUVFJY3Uzei11WG5aRUNGbUZHQWt5RXB2aHM3VXFmOVMtb1N6TW9tNGlrckpJYWVB?oc=5",
+   "published": "2026-12-01T04:50:07Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-01T07:11:59Z"
   },
   {
    "id": "6c7ed346b95fa0f6",
@@ -23135,17 +23146,6 @@
    "outlet": "LB Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
-  },
-  {
-   "id": "34c7926c50f9b9d0",
-   "company": "Novartis",
-   "title": "Medical Neuroscience Head - Novartis",
-   "summary": "Medical Neuroscience Head Novartis",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZVNJcXR5Q3RERGl4ejg5SDFxcEVVU1FaZHcyb2JoSDhVWDRhbm9MZlpHMXlYQXRtVlQzN1RWcnE2cVlwQ3EzcmlLT2dxQlNMSElnTy1ETEdHOUc4Qnk2TUpYLWU2SzFQekd6OFNndk4xTTdnamlBcTR5WmFxY3BqZ1BjcUFQcXJRVjN4RHVOTTNWaFRQMS1QRHlBcWl0LTZlQXhQaWVB?oc=5",
-   "published": "2026-10-18T02:07:38Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-01T07:11:59Z"
   },
   {
    "id": "be564c25bb03f35b",
@@ -54040,7 +54040,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases - Eli Lilly",
    "summary": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjdwYWFSNE1WN3JMRkFzUnk5NGk4cWo3N05TMGhrdHphaFJDajVYeUZDRnR3TG43Q0ZXUm1lZXN6QXM4LURmWldsX1NkaWgyY3R5VWpjd2Z4RmZOY1ZuZWZ3NjNYLUVYUm5NdHg0dFVURlpMbnY1dU5mUVJtV0lOLUVlNEk2U0RDMklxSXNrcEVIUW8yUWNYeE05TUZQOWhVMXhvaFZfaWdwbXJYUlVOUGZ4Z2h3UXA5?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MHZlRnFhQUVIclZpX19KdS00Rk1kX2R5SERTa3ZqT3FhMDNWc083ckYtRnZsaWt4eTM1ZDlHZWdjUi1GazVwTlJnZHdEdjNKMUk0?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
