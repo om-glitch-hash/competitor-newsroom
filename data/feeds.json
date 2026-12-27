@@ -1,9 +1,9 @@
 {
  "Medtronic": {
-  "feed": "https://news.google.com/rss/search?q=site%3Amedtronic.com+%28%22Parkinson%22+OR+%22DBS%22+OR+%22deep+brain%22+OR+%22BrainSense%22+OR+%22Percept%22+OR+%22adaptive%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Medtronic%22+%28%22Parkinson%22+OR+%22DBS%22+OR+%22deep+brain%22+OR+%22BrainSense%22+OR+%22Percept%22+OR+%22adaptive%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://news.medtronic.com/\", null, null, [\"Parkinson\", \"DBS\", \"deep brain\", \"BrainSense\", \"Percept\", \"adaptive\"]]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-27T11:00:35Z"
  },
  "Boston Scientific": {
   "feed": "https://news.google.com/rss/search?q=site%3Abostonscientific.com+%28%22Parkinson%22+OR+%22DBS%22+OR+%22deep+brain%22+OR+%22Vercise%22+OR+%22neuromodulation%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -229,10 +229,10 @@
   "checked": "2026-12-25T15:45:26Z"
  },
  "Zambon": {
-  "feed": "https://news.google.com/rss/search?q=site%3Azambon.com+%28%22Hopledo%22+OR+%22Crexont%22+OR+%22Parkinson%22+OR+%22levodopa%22+OR+%22Xadago%22+OR+%22safinamide%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Zambon%22+%28%22Hopledo%22+OR+%22Crexont%22+OR+%22Parkinson%22+OR+%22levodopa%22+OR+%22Xadago%22+OR+%22safinamide%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.zambon.com/en/media\", null, null, [\"Hopledo\", \"Crexont\", \"Parkinson\", \"levodopa\", \"Xadago\", \"safinamide\"]]",
-  "checked": "2026-12-27T09:45:25Z"
+  "checked": "2026-12-27T11:00:35Z"
  },
  "Oryon Cell Therapies": {
   "feed": "https://news.google.com/rss/search?q=%22Oryon+Cell%22+OR+%22Oryon+Cell+Therapies%22&hl=en-US&gl=US&ceid=US:en",
