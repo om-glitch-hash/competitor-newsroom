@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:00:27Z",
+ "updated": "2026-12-27T07:15:36Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2941,17 +2941,6 @@
    "first_seen": "2026-12-19T23:30:30Z"
   },
   {
-   "id": "ec9ce8fd35d77f7f",
-   "company": "Novartis",
-   "title": "Executive Director, International Integrated Insights, Neuroscience - Novartis",
-   "summary": "Executive Director, International Integrated Insights, Neuroscience Novartis",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcHRQaUhqM1d6MHNUM2drdmtnQTBRSzBWaDhNNDZFWThDRzdHemluVXZrLVdUQ25xLW4wcjJCOXBfdEFSMm9uS3Bwamo0UFhvVklxWV9NTDZtR1pZcUlBazVOd0g3bFZJUFJyN1JhV3dZTkdwcWluZjRhUXZPdUY3MnRpSlV4ZDUyUWtJdTdHaENxNDJiODc4UjFQME9wZjIwNGZKb1Q3OFJ3MXpRQ0tTcWxYQ3dGQ0dWV3JKTHFxcnJ6a3VlRmdHX19SN0trQVRPbHVZZGRDR1JQa0U?oc=5",
-   "published": "2026-12-19T01:59:11Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-19T23:30:30Z"
-  },
-  {
    "id": "86ea7829ddf25561",
    "company": "BioVie",
    "title": "BioVie reports positive Phase 2 results for bezisterim in early Parkinson’s disease - scanx.trade",
@@ -3115,6 +3104,17 @@
    "outlet": "NewsBreak: Local News & Alerts",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T19:30:43Z"
+  },
+  {
+   "id": "ec9ce8fd35d77f7f",
+   "company": "Novartis",
+   "title": "Executive Director, International Integrated Insights, Neuroscience - Novartis",
+   "summary": "Executive Director, International Integrated Insights, Neuroscience Novartis",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbW1sbkZ3UTdJcFNCSzV3d1RHTUZ2TDQ0Yng3OGZhRTNKYjhUc3Q0V0dWRlk0eHpUMjlvVC0wbk1zb1VDaDh3SThHM25HNnpONll6eENLN0l1XzZwVGhsU05SNFR4dS1aMjFXSnZDRXJwQktQNFdIanBEYm1zUEc2Z2ZkN0JhaUhHWl9PTERnVlZpRzZ1UThmMGFzMmFFa0pPMjZYQm5QMS1tTlNMNjZ5SjZBb0NyaHNqd1RUM0RYMlVVY0NXRzJBVHVRbjQyNFZKRjIzWnprbl9HQVk?oc=5",
+   "published": "2026-12-18T18:11:39Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-19T23:30:30Z"
   },
   {
    "id": "a9e94da9b66307a8",
@@ -9662,17 +9662,6 @@
    "first_seen": null
   },
   {
-   "id": "e83a12a1079e9d2e",
-   "company": "Novartis",
-   "title": "Therapeutic Area Representative (Neuroscience) - Novartis",
-   "summary": "Therapeutic Area Representative (Neuroscience) Novartis",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZ3QteVV4Vk55YlhLZThKWHBEQXNXcmw3aEU3UE9CQjFUcGlvc011cXRlR3hhRW16dmtadUpSTWZ3YXUtZDRseFEzQjdBWmZUSTdmbXVOOGwtZ1hQSmdWZjEtX3RDYnNKaG5zNDN3bDlBMThSNjFmWk5oZkpWUTJnWUxISWY3bFNuaGtKYk9SamtpUzRyaVZkWlU3TVBDaFFubk9XOG1tc2thVUJnMzdfT2k5eEZXcmF4UVdIdmtBZw?oc=5",
-   "published": "2026-12-04T03:50:57Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-03T19:15:33Z"
-  },
-  {
    "id": "52ee2fd360b36172",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon’s Kenney sells 5,295 shares for tax withholding - Stock Titan",
@@ -9968,6 +9957,17 @@
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
+   "id": "e83a12a1079e9d2e",
+   "company": "Novartis",
+   "title": "Therapeutic Area Representative (Neuroscience) - Novartis",
+   "summary": "Therapeutic Area Representative (Neuroscience) Novartis",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQalRoTWJ1OUN5SDd3dGNrck5yamllbzFvcXFnWVZnTXlWeWRMZ19FaUk3c25RRmhRMmVwdzdoN2RPaHF2bC1Obzd4VVAyMkR6dThQeUJacjhXTm03RXVHTi04anlRN3ZFbFJMaGZndnJqN2l2NFBwU1JuaTlEd21ZS3RvUGRfUUpCSmU3WEY3T0lPQXNKblJ6MTh3QXROMXFJMWZZeWpMaHFzWVpDSHNZUG42U3JBWDJGaG5KRVhWMA?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-03T19:15:33Z"
   },
   {
    "id": "7ffc9a59b0cb76aa",
@@ -53952,7 +53952,7 @@
    "company": "Eli Lilly",
    "title": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases - Eli Lilly",
    "summary": "Lilly to acquire Ventyx Biosciences to advance oral therapies targeting inflammatory-mediated diseases Eli Lilly",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYjdwYWFSNE1WN3JMRkFzUnk5NGk4cWo3N05TMGhrdHphaFJDajVYeUZDRnR3TG43Q0ZXUm1lZXN6QXM4LURmWldsX1NkaWgyY3R5VWpjd2Z4RmZOY1ZuZWZ3NjNYLUVYUm5NdHg0dFVURlpMbnY1dU5mUVJtV0lOLUVlNEk2U0RDMklxSXNrcEVIUW8yUWNYeE05TUZQOWhVMXhvaFZfaWdwbXJYUlVOUGZ4Z2h3UXA5?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0MHZlRnFhQUVIclZpX19KdS00Rk1kX2R5SERTa3ZqT3FhMDNWc083ckYtRnZsaWt4eTM1ZDlHZWdjUi1GazVwTlJnZHdEdjNKMUk0?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "Eli Lilly",
    "method": "newsroom via Google News (site:)",
