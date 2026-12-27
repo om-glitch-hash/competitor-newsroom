@@ -99,7 +99,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Anewronika.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://newronika.com/news\", null, null, null]",
-  "checked": "2026-12-27T03:45:23Z"
+  "checked": "2026-12-27T20:36:03Z"
  },
  "Vertero": {
   "feed": "https://news.google.com/rss/search?q=site%3Avertero.com&hl=en-US&gl=US&ceid=US:en",
@@ -557,7 +557,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Atgtherapeutics.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://ir.tgtherapeutics.com/news-releases\", null, null, null]",
-  "checked": "2026-12-27T11:15:25Z"
+  "checked": "2026-12-27T20:36:03Z"
  },
  "Spinogenix": {
   "feed": "https://news.google.com/rss/search?q=site%3Aspinogenix.com&hl=en-US&gl=US&ceid=US:en",
@@ -653,7 +653,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Amerztherapeutics.com+%28%22Inbrija%22+OR+%22Parkinson%22+OR+%22levodopa%22%29&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://merztherapeutics.com/news-media/\", null, null, [\"Inbrija\", \"Parkinson\", \"levodopa\"]]",
-  "checked": "2026-12-27T12:00:54Z"
+  "checked": "2026-12-27T20:36:03Z"
  },
  "Ventyx Biosciences (acquired by Lilly, Mar 2026)": {
   "feed": "https://news.google.com/rss/search?q=%22VTX3232%22+OR+%22VTX-3232%22+OR+%22Ventyx%22&hl=en-US&gl=US&ceid=US:en",
