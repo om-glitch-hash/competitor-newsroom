@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:45:25Z",
+ "updated": "2026-12-27T12:00:54Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -3689,17 +3689,6 @@
    "first_seen": "2026-12-17T18:00:29Z"
   },
   {
-   "id": "94aeedc72fc0e8b7",
-   "company": "Alkermes",
-   "title": "What Sent Alkermes Stock Higher? - Trefis",
-   "summary": "What Sent Alkermes Stock Higher? Trefis",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbEVtOWxUbEZjY2JON29vRThLdDNjWXAyc3Z2Q3VKYnBVOVhQbUtUcy1lXzlSbWY5SjRRSWJRdlAxZWZrdktfWnRoWktkdFIzQTF5X3BGWmdUMEhQblljTFRTbnJ2cXFwTXNCeHBaRFBSMXE2cXRvUnNNTy1KaHRhRmd1dHp6M2dMQTdsSDFleUhnUVJQX2FV?oc=5",
-   "published": "2026-12-17T12:14:43Z",
-   "outlet": "Trefis",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-17T14:52:23Z"
-  },
-  {
    "id": "56103be7abf5f550",
    "company": "Annovis Bio",
    "title": "Annovis’ Buntanetap Slows Decline by 44% Over 2-3 Years Off Treatment in Parkinson's Patients with Alpha-Synuclein Pathology - StreetInsider",
@@ -3819,6 +3808,17 @@
    "outlet": "ESPN",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "94aeedc72fc0e8b7",
+   "company": "Alkermes",
+   "title": "What Sent Alkermes Stock Higher? - Trefis",
+   "summary": "What Sent Alkermes Stock Higher? Trefis",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbEVtOWxUbEZjY2JON29vRThLdDNjWXAyc3Z2Q3VKYnBVOVhQbUtUcy1lXzlSbWY5SjRRSWJRdlAxZWZrdktfWnRoWktkdFIzQTF5X3BGWmdUMEhQblljTFRTbnJ2cXFwTXNCeHBaRFBSMXE2cXRvUnNNTy1KaHRhRmd1dHp6M2dMQTdsSDFleUhnUVJQX2FV?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "outlet": "Trefis",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T14:52:23Z"
   },
   {
    "id": "9da17b2c88d2678c",
@@ -4193,17 +4193,6 @@
    "outlet": "TIKR.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T17:15:21Z"
-  },
-  {
-   "id": "974921a41b6fee62",
-   "company": "Alkermes",
-   "title": "Alkermes pops on new data for sleep drug - BioPharma Dive",
-   "summary": "Alkermes pops on new data for sleep drug BioPharma Dive",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTXBQNXhsTnBsdUtvT1JTVjgtVGRQTTdDTF9MdGNhZ1RlUks5dEVTdmo5QzczclBWeWlnZ0R1OGVPMVE3NXJBY0hFVXZNdmQxMS1HZDJ4TkcyZUJucGFsNWF3bXNWTXRRYk1oOGYzODdlRU94N0VmNEgzY1pETmRRVG10WkxBNm11VkxBRnpuMzVkNDlLTUFOWFo4TjV0ZUoxWDcwVUstTnhHVUcwWS1DQ2xLQQ?oc=5",
-   "published": "2026-12-16T17:27:39Z",
-   "outlet": "BioPharma Dive",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T17:30:26Z"
   },
   {
    "id": "a39158ff65e85970",
@@ -4820,6 +4809,17 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "974921a41b6fee62",
+   "company": "Alkermes",
+   "title": "Alkermes pops on new data for sleep drug - BioPharma Dive",
+   "summary": "Alkermes pops on new data for sleep drug BioPharma Dive",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTXBQNXhsTnBsdUtvT1JTVjgtVGRQTTdDTF9MdGNhZ1RlUks5dEVTdmo5QzczclBWeWlnZ0R1OGVPMVE3NXJBY0hFVXZNdmQxMS1HZDJ4TkcyZUJucGFsNWF3bXNWTXRRYk1oOGYzODdlRU94N0VmNEgzY1pETmRRVG10WkxBNm11VkxBRnpuMzVkNDlLTUFOWFo4TjV0ZUoxWDcwVUstTnhHVUcwWS1DQ2xLQQ?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "outlet": "BioPharma Dive",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T17:30:26Z"
   },
   {
    "id": "47e2717e1de8d70e",
@@ -14825,7 +14825,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -20593,17 +20593,6 @@
    "published": "2026-10-30T07:00:00Z",
    "outlet": "Psychedelic Alpha",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "54ec92c4ab0cec79",
-   "company": "Xenon Pharmaceuticals",
-   "title": "Xenon Pharmaceuticals Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) - Xenon Pharmaceuticals Inc.",
-   "summary": "Xenon Pharmaceuticals Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) Xenon Pharmaceuticals Inc.",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83WV9hSE1mdnNEbWNJYi1uUGdFeVljQUo1RUFvd3JDRVp5bW9BQnhaYXc0WUtHTU1wbkkyRUN6TkJiTHQ2SWdUcGI0MDFyZ2RweHlxcVBzTmU1REx1?oc=5",
-   "published": "2026-10-30T07:00:00Z",
-   "outlet": "Xenon Pharmaceuticals Inc.",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -30757,6 +30746,17 @@
    "published": "2026-08-30T19:02:51Z",
    "outlet": "Value Research",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "54ec92c4ab0cec79",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Xenon Pharmaceuticals Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) - Xenon Pharmaceuticals Inc.",
+   "summary": "Xenon Pharmaceuticals Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) Xenon Pharmaceuticals Inc.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaXd2NFhVWEVubHpNWkxObWhpOFdya0FRS0ZNWkkzX2NzT1l4T0xZQ05NSlF5eHdNNkJuVVdWOFgyOWRWcjJhM3dsM0JPanhYb3hDSVNBUmU0NjZPdUhrT21zajFxMF94UTE0dkxYai1idUNhbkpIb1F4MDAzY3Z6UGJhTjZ1aG1MVl9MRkhOS3YzaFhWdFphN2ZOcTlyeXpQeHdQRmdxTG1oS2ZDUDNxS1ZmQWc4RHVfTFE2UEhLeG1tTGphbmFBTGFnaDY?oc=5",
+   "published": "2026-08-28T07:00:00Z",
+   "outlet": "Xenon Pharmaceuticals Inc.",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
