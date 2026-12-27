@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:30:26Z",
+ "updated": "2026-12-27T19:45:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -10814,6 +10814,17 @@
    "published": "2026-12-02T01:45:29Z",
    "outlet": "Dealroom",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "0289da27ae3ac4f4",
+   "company": "Remepy",
+   "title": "Parkinson's Program FAQs - Remepy",
+   "summary": "Parkinson's Program FAQs Remepy",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ncEozaUE5djlCbDY1dllERjNIQmd4S2VNMHA1S2xMTDEyY3F4OHd2TGVKZ1daakwtLURBNmJaYXdEOFBISFlqZlVYMHd4UQ?oc=5",
+   "published": "2026-12-02T01:14:33Z",
+   "outlet": "Remepy",
+   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
@@ -22958,17 +22969,6 @@
    "published": "2026-10-20T07:00:00Z",
    "outlet": "FirstWord Pharma",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "0289da27ae3ac4f4",
-   "company": "Remepy",
-   "title": "Parkinson's Program FAQs - Remepy",
-   "summary": "Parkinson's Program FAQs Remepy",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ncEozaUE5djlCbDY1dllERjNIQmd4S2VNMHA1S2xMTDEyY3F4OHd2TGVKZ1daakwtLURBNmJaYXdEOFBISFlqZlVYMHd4UQ?oc=5",
-   "published": "2026-10-19T23:44:50Z",
-   "outlet": "Remepy",
-   "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
   {
