@@ -9,7 +9,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Abostonscientific.com+%28%22Parkinson%22+OR+%22DBS%22+OR+%22deep+brain%22+OR+%22Vercise%22+OR+%22neuromodulation%22%29&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://news.bostonscientific.com/\", null, null, [\"Parkinson\", \"DBS\", \"deep brain\", \"Vercise\", \"neuromodulation\"]]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-27T09:45:25Z"
  },
  "Serina Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22Serina+Therapeutics%22+OR+%22SER-252%22+OR+%22SER-290%22&hl=en-US&gl=US&ceid=US:en",
@@ -69,7 +69,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Acerevance.com&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.cerevance.com/news\", null, null, null]",
-  "checked": "2026-12-27T03:45:23Z"
+  "checked": "2026-12-27T09:45:25Z"
  },
  "Annovis Bio": {
   "feed": "https://news.google.com/rss/search?q=site%3Aannovisbio.com&hl=en-US&gl=US&ceid=US:en",
@@ -232,7 +232,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Azambon.com+%28%22Hopledo%22+OR+%22Crexont%22+OR+%22Parkinson%22+OR+%22levodopa%22+OR+%22Xadago%22+OR+%22safinamide%22%29&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.zambon.com/en/media\", null, null, [\"Hopledo\", \"Crexont\", \"Parkinson\", \"levodopa\", \"Xadago\", \"safinamide\"]]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-27T09:45:25Z"
  },
  "Oryon Cell Therapies": {
   "feed": "https://news.google.com/rss/search?q=%22Oryon+Cell%22+OR+%22Oryon+Cell+Therapies%22&hl=en-US&gl=US&ceid=US:en",
@@ -671,7 +671,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Astada.com+%28%22Britannia%22+OR+%22APO-go%22+OR+%22apomorphine%22+OR+%22Parkinson%22%29&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.stada.com/media/newsroom\", null, \"\\\"Britannia Pharmaceuticals\\\" OR \\\"APO-go\\\"\", [\"Britannia\", \"APO-go\", \"apomorphine\", \"Parkinson\"]]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-27T09:45:25Z"
  },
  "Lobe Sciences (acquired Cynaptec, 2025)": {
   "feed": "https://news.google.com/rss/search?q=site%3Alobesciences.com&hl=en-US&gl=US&ceid=US:en",
