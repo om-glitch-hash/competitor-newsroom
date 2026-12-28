@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:15:21Z",
+ "updated": "2026-12-28T08:30:34Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2702,7 +2702,7 @@
    "id": "550f0672cd557bdf",
    "company": "Alterity Therapeutics",
    "title": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) - StockTitan",
-   "summary": "Alterity Therapeutics Ltd Current Report (Foreign Issuer) StockTitan",
+   "summary": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) StockTitan",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRGZuRjJ3MUc5cnNQaWc5ZGFNaUltTDFKdFcybFB5QXJqVDBLTHpBcXlGbWRJa0hHR1hFVTBKVlFNbnZ2QlVIWmdMbHBnT25uYmtpM0tIamxzQjdOUkZrVUFrUlUyM0tzSnR1RmYwWm8weFR1VDNTQTFoR01odTJVNm1LN0NBcjA3MklwVXZyeXBoc1Y0RUd4aXpkRFc1UVQyZkwxRUtOVnM2aUpDbk1NNDRyZWhJSjlneS1HOXNR?oc=5",
    "published": "2026-12-21T11:04:46Z",
    "outlet": "StockTitan",
@@ -4360,17 +4360,6 @@
    "first_seen": null
   },
   {
-   "id": "9ad79f1dd4a176d3",
-   "company": "Alkermes",
-   "title": "Alkermes scores mid-stage sleep disorder win for OX2R agonist - Fierce Biotech",
-   "summary": "Alkermes scores mid-stage sleep disorder win for OX2R agonist Fierce Biotech",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM1YVFDckVpWjVwNDZHSDVYM21Ocmw0UkU1amtjYzhVbVhpUDRWTkp6SmhmZlhESENydGptUDJZcFJkVUE2b3FlNzRsZmFrd3owdFNnY25VYXlEcENtUG5FT3ZZcTQxbGtXOEtNTTEzcTYxb25icDltTUZnNV9lVFFvSUE3TTVvWXZZWjN5Zk1CT05OY0JVM2c1ZGxINzh6dTExSGdNWDU?oc=5",
-   "published": "2026-12-16T15:00:00Z",
-   "outlet": "Fierce Biotech",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T15:15:21Z"
-  },
-  {
    "id": "b6373ba8bc26d685",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Pharmaceuticals Stock Soars 27% As Azetukalner Wins Phase 3 Depression Trial With Striking Results - International Business Times Australia",
@@ -4842,6 +4831,17 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "9ad79f1dd4a176d3",
+   "company": "Alkermes",
+   "title": "Alkermes scores mid-stage sleep disorder win for OX2R agonist - Fierce Biotech",
+   "summary": "Alkermes scores mid-stage sleep disorder win for OX2R agonist Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM1YVFDckVpWjVwNDZHSDVYM21Ocmw0UkU1amtjYzhVbVhpUDRWTkp6SmhmZlhESENydGptUDJZcFJkVUE2b3FlNzRsZmFrd3owdFNnY25VYXlEcENtUG5FT3ZZcTQxbGtXOEtNTTEzcTYxb25icDltTUZnNV9lVFFvSUE3TTVvWXZZWjN5Zk1CT05OY0JVM2c1ZGxINzh6dTExSGdNWDU?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T15:15:21Z"
   },
   {
    "id": "974921a41b6fee62",
@@ -36813,7 +36813,7 @@
    "id": "8dcdcdcbf6712249",
    "company": "AtaiBeckley (Atai Beckley)",
    "title": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal - pharmaphorum",
-   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal pharmaphorum",
+   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjVsMXFWOU91YVNhWG0yR2xCcUJSZ09JUnI0S0hnc2pVNGd5aVVMU3R4RVBrSGZYcVFBNXhOQlU3YjI0M1lKSlFvQnVVT0wyWVE5N2RDZVh5eVlqOEl3S01PQkdxcVZFbS1ubTRWSTk5QjIyeEVBTzBDN0g0TG42eA?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -48154,7 +48154,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -49046,7 +49046,7 @@
    "company": "Newron Pharmaceuticals",
    "title": "Newron to present at the 2026 Annual Congress of the Schizophrenia International Research Society (SIRS) - Newron Pharmaceuticals SPA",
    "summary": "Newron to present at the 2026 Annual Congress of the Schizophrenia International Research Society (SIRS) Newron Pharmaceuticals SPA",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZVpnYXdLVzI1a1V4eHNqRGxYMTdVVDZvZFBoeGllQ20tX1ZMR3Y0SWxRNDJLRHNHRHk1YW1KanE5ZUZQRzRHVjZ1WTNmR2tZRThOQWltS29oYVB2ZmFoNUxwSzF2Vm1yV0E5S3RneDlzNkZTM3ROUWItMllibzljb096bUV1RUk5WFhOd2ZYc2x3RHJadG1QMTVFbGQ0bVR6R0I2VzJQTnp5SGkwci1kdzZDbzZzT05m?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNEpNSkFmVnB1WS1udEJQZ182dDlKbDlyemdnVEh6ZkNSX2pOTllqalRaUmNXdkF4TTBpQndkaWJzQ3ljLUI4WU1xZTBYQ01LTTdIUVNSTGpJX3Q0VjZzS0JmbWQ1aDdfazFlNkY5S2tNOExJRG9aa0pmNk1UYTZIYmpUWVJReFR2OUZpWjVDbVZKdXZzaklGeWtTTEFBUWNMeDJLVmV6R2dpLXFjOEFMa1hDQmxQcm5FclF4YzJMM3lzcU9URWluckpvRmUwOFh6UnZ5cHN1a3BqOVViZUFUSlZiMGZjNFF1MjVsbzBiUmQ2X2xHc3lHeW81NGdwT05JTzJTNA?oc=5",
    "published": "2026-03-20T07:00:00Z",
    "outlet": "Newron Pharmaceuticals SPA",
    "method": "newsroom via Google News (site:)",
@@ -54171,7 +54171,7 @@
    "id": "2d47fcc7b4a0fbb2",
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion - pharmaphorum",
-   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion pharmaphorum",
+   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWNaMkJBUHRnRFpCUDQydkJaQk1jeFpjdWRSazNJNUlsbFVkczhnRlhseGREel9JRF93Tm5TWUVENkpwOXNkVno1cnpxZmhFazI5eWdYcXo3LTJtWFBweVVZVWFqcjRPVGNqci0xUmE0elI2WER5TGs1dnc2bXlRWA?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "pharmaphorum",
