@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:30:32Z",
+ "updated": "2026-12-28T20:45:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -6479,6 +6479,17 @@
    "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNVnpiOTVIa1gtV0tZWHhNdUU3M1lCZmxsVzJhc0xoTE5SZTRlSWtmcWl2MG8tX25NVmRjbks2RjBEVF9QbEFoV2Uxa0t5bUZ0SUtfYWw1bmprVVhuZVNxZ0YxclVPbUtTQXdlZVl5Tm9MZ0FDV0FKUGFTbEdmX0JGNEdDLWZtMXlVSjAybmUxR3k1eTc1Qks2Q3VjNUFrVUxwQ0tPMU1iZnY2UkF5YlNkaUFGS2d0dnZaUzZSaWhDa0NhTFBBRXRZX0lDQzBreVhFWEhlTkJjRUpCS1dDTzNXVzg3N2FIb2hMTURVMGp4S1gyV1R1aEZ0cGQxZ1hPUExuR0FmWk1sbEtpNndtanM1NmJjU3hyd1hRWmNBNnlkampxR3N6dU1URVJvNklSTHEyenU3UXRiY2dtak9QV05XNw?oc=5",
    "published": "2026-12-11T08:00:00Z",
    "outlet": "cbs19news.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "338e51408c35754a",
+   "company": "Eli Lilly",
+   "title": "New accreditation program for psychedelic therapy training; Could sex influence how psychedelic therapy works? - The Microdose",
+   "summary": "New accreditation program for psychedelic therapy training; Could sex influence how psychedelic therapy works? The Microdose",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaWRBN1pXUVBuQ1g5eWtQdVlRd1pLODUxbVRtblRjYjBfdURtTklpQUZhMFk5ZEZDdTVMMjRUc25DcElaRHF0d0VERjloR2o1WGExdkFGdXZKMDliTWF2dnhvY2Z3WHdZaWxCMlpUSHBrOGZOc0ljRnVON0htT3R0b3R4dw?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "The Microdose",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -18506,17 +18517,6 @@
    "first_seen": null
   },
   {
-   "id": "55cd85fecf4a55ac",
-   "company": "S.Biomedics",
-   "title": "S-Biomedics, which is developing a Parkinson's disease cell therapy drug \"TED-A9\" derived from embry.. - 매일경제",
-   "summary": "S-Biomedics, which is developing a Parkinson's disease cell therapy drug \"TED-A9\" derived from embry.. 매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhSFJEYzZIMHpYUTcwTXpxRnlCdzhWMmVBajJPSU54MzVncy1mcmwxaTdtNDRhUDVrVFNjZzFWYThnekRNM21JWkhjLUtoNk0?oc=5",
-   "published": "2026-11-09T08:00:00Z",
-   "outlet": "매일경제",
-   "method": "news search (no newsroom found)",
-   "first_seen": null
-  },
-  {
    "id": "efacf246d7f90154",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics rises 5.83% in Monday's session - Global Banking & Finance Review",
@@ -18635,6 +18635,17 @@
    "published": "2026-11-09T06:44:30Z",
    "outlet": "Clinical Leader",
    "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "55cd85fecf4a55ac",
+   "company": "S.Biomedics",
+   "title": "S-Biomedics, which is developing a Parkinson's disease cell therapy drug \"TED-A9\" derived from embry.. - 매일경제",
+   "summary": "S-Biomedics, which is developing a Parkinson's disease cell therapy drug \"TED-A9\" derived from embry.. 매일경제",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhSFJEYzZIMHpYUTcwTXpxRnlCdzhWMmVBajJPSU54MzVncy1mcmwxaTdtNDRhUDVrVFNjZzFWYThnekRNM21JWkhjLUtoNk0?oc=5",
+   "published": "2026-11-09T00:05:17Z",
+   "outlet": "매일경제",
+   "method": "news search (no newsroom found)",
    "first_seen": null
   },
   {
@@ -54512,7 +54523,7 @@
    "id": "2d47fcc7b4a0fbb2",
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion - pharmaphorum",
-   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion Pharmaphorum",
+   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWNaMkJBUHRnRFpCUDQydkJaQk1jeFpjdWRSazNJNUlsbFVkczhnRlhseGREel9JRF93Tm5TWUVENkpwOXNkVno1cnpxZmhFazI5eWdYcXo3LTJtWFBweVVZVWFqcjRPVGNqci0xUmE0elI2WER5TGs1dnc2bXlRWA?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "pharmaphorum",
