@@ -48,16 +48,16 @@
   "checked": "2026-12-25T14:30:48Z"
  },
  "Supernus": {
-  "feed": "https://news.google.com/rss/search?q=site%3Asupernus.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Supernus%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://ir.supernus.com/news-releases\", null, null, null]",
-  "checked": "2026-12-27T06:15:23Z"
+  "checked": "2026-12-28T00:00:38Z"
  },
  "Johnson & Johnson (incl. Intra-Cellular)": {
-  "feed": "https://news.google.com/rss/search?q=site%3Ajnj.com+%28%22lenrispodun%22+OR+%22ITI-1284%22+OR+%22Caplyta%22+OR+%22lumateperone%22+OR+%22seltorexant%22+OR+%22aticaprant%22+OR+%22Parkinson%22+OR+%22depression%22+OR+%22schizophrenia%22+OR+%22bipolar%22+OR+%22anxiety%22+OR+%22Intra-Cellular%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Johnson+%26+Johnson%22+%28%22lenrispodun%22+OR+%22ITI-1284%22+OR+%22Caplyta%22+OR+%22lumateperone%22+OR+%22seltorexant%22+OR+%22aticaprant%22+OR+%22Parkinson%22+OR+%22depression%22+OR+%22schizophrenia%22+OR+%22bipolar%22+OR+%22anxiety%22+OR+%22Intra-Cellular%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.jnj.com/media-center/press-releases\", null, null, [\"lenrispodun\", \"ITI-1284\", \"Caplyta\", \"lumateperone\", \"seltorexant\", \"aticaprant\", \"Parkinson\", \"depression\", \"schizophrenia\", \"bipolar\", \"anxiety\", \"Intra-Cellular\", \"psychiatry\", \"neuroscience\"]]",
-  "checked": "2026-12-27T03:45:23Z"
+  "checked": "2026-12-28T00:00:38Z"
  },
  "Biogen": {
   "feed": "https://news.google.com/rss/search?q=site%3Abiogen.com+%28%22BIIB122%22+OR+%22DNL151%22+OR+%22LRRK2%22+OR+%22Parkinson%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -102,10 +102,10 @@
   "checked": "2026-12-27T20:36:03Z"
  },
  "Vertero": {
-  "feed": "https://news.google.com/rss/search?q=site%3Avertero.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=Vertero+VT-5006&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://vertero.com/news\", null, \"Vertero VT-5006\", null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T00:00:38Z"
  },
  "IRLAB Therapeutics": {
   "feed": "https://irlab.se/feed/",
@@ -205,10 +205,10 @@
   "checked": "2026-12-24T00:15:25Z"
  },
  "Gain Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=site%3Againtherapeutics.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Gain+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://gaintherapeutics.com/investors-media/news-events/\", null, null, null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T00:00:38Z"
  },
  "iCamuno": {
   "feed": "https://news.google.com/rss/search?q=iCamuno&hl=en-US&gl=US&ceid=US:en",
@@ -217,10 +217,10 @@
   "checked": "2026-12-25T11:00:31Z"
  },
  "Remepy": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aremepy.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Remepy%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.remepy.com/news\", null, null, null]",
-  "checked": "2026-12-27T03:45:23Z"
+  "checked": "2026-12-28T00:00:38Z"
  },
  "Shanghai Xinzhi": {
   "feed": "https://news.google.com/rss/search?q=%22Xinzhi%22+Parkinson&hl=en-US&gl=US&ceid=US:en",
@@ -344,10 +344,10 @@
   "checked": "2026-12-25T06:45:23Z"
  },
  "Helus Pharma (ex-Cybin)": {
-  "feed": "https://news.google.com/rss/search?q=site%3Ahelus.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Helus+Pharma%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://ir.helus.com/news-releases\", null, \"\\\"Helus Pharma\\\"\", null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T00:00:38Z"
  },
  "Transcend Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22Transcend+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
@@ -530,16 +530,16 @@
   "checked": "2026-12-24T09:15:26Z"
  },
  "Tonix Pharmaceuticals": {
-  "feed": "https://news.google.com/rss/search?q=site%3Atonixpharma.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://ir.tonixpharma.com/news-events/press-releases/rss",
+  "method": "newsroom rss",
   "sig": "[\"https://ir.tonixpharma.com/news-events/press-releases\", null, null, null]",
-  "checked": "2026-12-27T22:00:50Z"
+  "checked": "2026-12-28T00:00:38Z"
  },
  "Rapport Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=site%3Arapportrx.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Rapport+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://investors.rapportrx.com/news-releases\", null, null, null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T00:00:38Z"
  },
  "MapLight Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22MapLight+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
@@ -596,16 +596,16 @@
   "checked": "2026-12-27T02:30:27Z"
  },
  "Suven Pharmaceuticals": {
-  "feed": "https://news.google.com/rss/search?q=site%3Asuven.com+%28%22ropanicant%22+OR+%22SUVN-911%22+OR+%22depression%22+OR+%22CNS%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Suven+Pharmaceuticals%22+%28%22ropanicant%22+OR+%22SUVN-911%22+OR+%22depression%22+OR+%22CNS%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.suven.com/newsandevents.aspx\", null, null, [\"ropanicant\", \"SUVN-911\", \"depression\", \"CNS\", \"psychiatr\"]]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T00:00:38Z"
  },
  "Roche": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aroche.com+%28%22prasinezumab%22+OR+%22Parkinson%22+OR+%22synuclein%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Roche%22+%28%22prasinezumab%22+OR+%22Parkinson%22+OR+%22synuclein%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.roche.com/media/releases\", null, null, [\"prasinezumab\", \"Parkinson\", \"synuclein\"]]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T00:00:38Z"
  },
  "AC Immune": {
   "feed": "https://news.google.com/rss/search?q=site%3Aacimmune.com+%28%22ACI-7104%22+OR+%22AC-7104%22+OR+%22Parkinson%22+OR+%22synuclein%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -674,9 +674,9 @@
   "checked": "2026-12-27T09:45:25Z"
  },
  "Lobe Sciences (acquired Cynaptec, 2025)": {
-  "feed": "https://news.google.com/rss/search?q=site%3Alobesciences.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Lobe+Sciences%22+OR+%22Cynaptec%22+OR+%22L-130%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://lobesciences.com/investors/press/\", null, \"\\\"Lobe Sciences\\\" OR \\\"Cynaptec\\\" OR \\\"L-130\\\"\", null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T00:00:38Z"
  }
 }
