@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:45:45Z",
+ "updated": "2026-12-28T09:00:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -9904,17 +9904,6 @@
    "first_seen": "2026-12-04T03:16:51Z"
   },
   {
-   "id": "7ffc9a59b0cb76aa",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma closes $143.8M public offering of common shares - StreetInsider",
-   "summary": "Helus Pharma closes $143.8M public offering of common shares StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVThaX2ttUFYwQ09ob0hWek5nNVZYc3BiM3Bsbk5lM1Ztdmh1Wkw3VmxRSmxVa2tWWnlNLVBac0RJSlNVa1dQLXNwZ1dPRVpaa2FUTUViLWtQTEFnQkNNcXBldHk4Zzczb1J2SmE1UXZjZzlxNzl2bmhPbl8wbXlLWnk1YzBxaFJPUkpvN0ZtVkFkUG9TZFNncWZ1TGZoYm9sTWx5b3Q1VGd3OEZLUVhwaG1Scm5WRTZaazRYNFlEQ18?oc=5",
-   "published": "2026-12-03T15:57:44Z",
-   "outlet": "StreetInsider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "7f8f5edf8cb6d97b",
    "company": "Alkermes",
    "title": "Alkermes (ALKS) Up 13.2% Since Last Earnings Report: Can It Continue? - Nasdaq",
@@ -10034,6 +10023,17 @@
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-03T12:33:16Z"
+  },
+  {
+   "id": "7ffc9a59b0cb76aa",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma closes $143.8M public offering of common shares - StreetInsider",
+   "summary": "Helus Pharma closes $143.8M public offering of common shares StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVThaX2ttUFYwQ09ob0hWek5nNVZYc3BiM3Bsbk5lM1Ztdmh1Wkw3VmxRSmxVa2tWWnlNLVBac0RJSlNVa1dQLXNwZ1dPRVpaa2FUTUViLWtQTEFnQkNNcXBldHk4Zzczb1J2SmE1UXZjZzlxNzl2bmhPbl8wbXlLWnk1YzBxaFJPUkpvN0ZtVkFkUG9TZFNncWZ1TGZoYm9sTWx5b3Q1VGd3OEZLUVhwaG1Scm5WRTZaazRYNFlEQ18?oc=5",
+   "published": "2026-12-03T08:00:00Z",
+   "outlet": "StreetInsider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "b62a28d52def44bb",
@@ -38848,7 +38848,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -54171,7 +54171,7 @@
    "id": "2d47fcc7b4a0fbb2",
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion - pharmaphorum",
-   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion Pharmaphorum",
+   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWNaMkJBUHRnRFpCUDQydkJaQk1jeFpjdWRSazNJNUlsbFVkczhnRlhseGREel9JRF93Tm5TWUVENkpwOXNkVno1cnpxZmhFazI5eWdYcXo3LTJtWFBweVVZVWFqcjRPVGNqci0xUmE0elI2WER5TGs1dnc2bXlRWA?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "pharmaphorum",
