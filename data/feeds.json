@@ -440,10 +440,10 @@
   "checked": "2026-12-24T19:30:26Z"
  },
  "Neuphoria Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aneuphoriatx.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Neuphoria+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://ir.neuphoriatx.com/news-events/news-releases\", null, null, null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T03:00:35Z"
  },
  "Eli Lilly": {
   "feed": "https://news.google.com/rss/search?q=site%3Alilly.com+%28%22brenipatide%22+OR+%22BPL-003%22+OR+%22Atai%22+OR+%22psychiatry%22+OR+%22depression%22+OR+%22schizophrenia%22+OR+%22alcohol%22+OR+%22Prevail%22+OR+%22Parkinson%22+OR+%22Ventyx%22+OR+%22VTX3232%22%29&hl=en-US&gl=US&ceid=US:en",
