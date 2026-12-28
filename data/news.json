@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:00:31Z",
+ "updated": "2026-12-28T14:15:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,50 @@
   }
  },
  "items": [
+  {
+   "id": "d6eedbd3d5590285",
+   "company": "BlueRock Therapeutics",
+   "title": "Trial primary completion changed 2027-05 → 2030-04: Continued Evaluation of Patients With Parkinson's Disease Who Previously Received BRT-DA01",
+   "summary": "NCT05897957 · Enrolling by invitation · BlueRock Therapeutics · Parkinson Disease",
+   "link": "https://clinicaltrials.gov/study/NCT05897957",
+   "published": "2026-12-28T14:15:26Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-28T14:15:26Z"
+  },
+  {
+   "id": "22990f0941040a47",
+   "company": "Idorsia",
+   "title": "Trial status changed Suspended → Terminated: Department of Defense PTSD Adaptive Platform Trial - Master Protocol",
+   "summary": "NCT05422612 · Ph 2 · Terminated · Global Coalition for Adaptive Research · Post Traumatic Stress Disorder",
+   "link": "https://clinicaltrials.gov/study/NCT05422612",
+   "published": "2026-12-28T14:15:26Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-28T14:15:26Z"
+  },
+  {
+   "id": "cc46a84455d98a42",
+   "company": "Idorsia",
+   "title": "Trial primary completion changed 2028-07 → 2026-06-24: Department of Defense PTSD Adaptive Platform Trial - Master Protocol",
+   "summary": "NCT05422612 · Ph 2 · Terminated · Global Coalition for Adaptive Research · Post Traumatic Stress Disorder",
+   "link": "https://clinicaltrials.gov/study/NCT05422612",
+   "published": "2026-12-28T14:15:26Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-28T14:15:26Z"
+  },
+  {
+   "id": "7282de7ca54ed751",
+   "company": "Eli Lilly",
+   "title": "Trial status changed Not yet recruiting → Recruiting: A Study to Investigate Switching From Tirzepatide to Brenipatide in Adults With Obesity or Overweight",
+   "summary": "NCT07979920 · Ph 2 · Recruiting · Eli Lilly and Company · Obesity, Overweight",
+   "link": "https://clinicaltrials.gov/study/NCT07979920",
+   "published": "2026-12-28T14:15:26Z",
+   "outlet": "",
+   "method": "ClinicalTrials.gov",
+   "first_seen": "2026-12-28T14:15:26Z"
+  },
   {
    "id": "a6af947e6cd2214c",
    "company": "NRx Pharmaceuticals (Hope Therapeutics)",
