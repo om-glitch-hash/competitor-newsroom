@@ -6,10 +6,10 @@
   "checked": "2026-12-27T11:00:35Z"
  },
  "Boston Scientific": {
-  "feed": "https://news.google.com/rss/search?q=site%3Abostonscientific.com+%28%22Parkinson%22+OR+%22DBS%22+OR+%22deep+brain%22+OR+%22Vercise%22+OR+%22neuromodulation%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Boston+Scientific%22+%28%22Parkinson%22+OR+%22DBS%22+OR+%22deep+brain%22+OR+%22Vercise%22+OR+%22neuromodulation%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://news.bostonscientific.com/\", null, null, [\"Parkinson\", \"DBS\", \"deep brain\", \"Vercise\", \"neuromodulation\"]]",
-  "checked": "2026-12-27T12:00:54Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Serina Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22Serina+Therapeutics%22+OR+%22SER-252%22+OR+%22SER-290%22&hl=en-US&gl=US&ceid=US:en",
@@ -18,10 +18,10 @@
   "checked": "2026-12-25T10:30:29Z"
  },
  "Abbott": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aabbott.mediaroom.com+%28%22Parkinson%22+OR+%22DBS%22+OR+%22deep+brain%22+OR+%22Liberta%22+OR+%22Infinity%22+OR+%22neuromodulation%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Abbott%22+%28%22Parkinson%22+OR+%22DBS%22+OR+%22deep+brain%22+OR+%22Liberta%22+OR+%22Infinity%22+OR+%22neuromodulation%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://abbott.mediaroom.com/\", null, null, [\"Parkinson\", \"DBS\", \"deep brain\", \"Liberta\", \"Infinity\", \"neuromodulation\"]]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "BlueRock Therapeutics": {
   "feed": "https://www.bluerocktx.com/feed/",
@@ -60,28 +60,28 @@
   "checked": "2026-12-28T00:00:38Z"
  },
  "Biogen": {
-  "feed": "https://news.google.com/rss/search?q=site%3Abiogen.com+%28%22BIIB122%22+OR+%22DNL151%22+OR+%22LRRK2%22+OR+%22Parkinson%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Biogen%22+%28%22BIIB122%22+OR+%22DNL151%22+OR+%22LRRK2%22+OR+%22Parkinson%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://investors.biogen.com/news-releases\", null, null, [\"BIIB122\", \"DNL151\", \"LRRK2\", \"Parkinson\"]]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Cerevance": {
-  "feed": "https://news.google.com/rss/search?q=site%3Acerevance.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Cerevance%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.cerevance.com/news\", null, null, null]",
-  "checked": "2026-12-28T08:00:31Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Annovis Bio": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aannovisbio.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Annovis+Bio%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.annovisbio.com/press-releases\", null, null, null]",
-  "checked": "2026-12-28T09:00:30Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Denali Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=site%3Adenalitherapeutics.com+%28%22BIIB122%22+OR+%22DNL151%22+OR+%22LRRK2%22+OR+%22Parkinson%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Denali+Therapeutics%22+%28%22BIIB122%22+OR+%22DNL151%22+OR+%22LRRK2%22+OR+%22Parkinson%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://investors.denalitherapeutics.com/news-releases\", null, null, [\"BIIB122\", \"DNL151\", \"LRRK2\", \"Parkinson\"]]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Amneal": {
   "feed": "https://investors.amneal.com/rss/pressrelease.aspx",
@@ -96,10 +96,10 @@
   "checked": "2026-12-25T11:00:31Z"
  },
  "Newronika": {
-  "feed": "https://news.google.com/rss/search?q=site%3Anewronika.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Newronika%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://newronika.com/news\", null, null, null]",
-  "checked": "2026-12-28T07:30:43Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Vertero": {
   "feed": "https://news.google.com/rss/search?q=Vertero+VT-5006&hl=en-US&gl=US&ceid=US:en",
@@ -150,10 +150,10 @@
   "checked": "2026-12-25T10:00:29Z"
  },
  "NRG Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=site%3Anrgtherapeutics.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://www.nrgtherapeutics.com/feed/",
+  "method": "newsroom rss",
   "sig": "[\"https://www.nrgtherapeutics.com/news-events/\", null, null, null]",
-  "checked": "2026-12-26T03:00:31Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "IO Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=IO+Therapeutics+IRX4204&hl=en-US&gl=US&ceid=US:en",
@@ -247,16 +247,16 @@
   "checked": "2026-12-25T14:30:48Z"
  },
  "UCB": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aucb.com+%28%22Parkinson%22+OR+%22Neupro%22+OR+%22rotigotine%22+OR+%22UCB0022%22+OR+%22minzasolmin%22+OR+%22glovadalen%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22UCB%22+%28%22Parkinson%22+OR+%22Neupro%22+OR+%22rotigotine%22+OR+%22UCB0022%22+OR+%22minzasolmin%22+OR+%22glovadalen%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.ucb.com/newsroom\", null, null, [\"Parkinson\", \"Neupro\", \"rotigotine\", \"UCB0022\", \"minzasolmin\", \"glovadalen\"]]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Regeneron": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aregeneron.com+%28%22Parkinson%22+OR+%22synuclein%22+OR+%22LRRK2%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Regeneron%22+%28%22Parkinson%22+OR+%22synuclein%22+OR+%22LRRK2%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://investor.regeneron.com/news-releases\", null, null, [\"Parkinson\", \"synuclein\", \"LRRK2\"]]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Definium Therapeutics (formerly MindMed)": {
   "feed": "https://ir.definiumtx.com/news-events/press-releases/rss",
@@ -283,10 +283,10 @@
   "checked": "2026-12-25T15:45:26Z"
  },
  "NeuroDerm": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aneuroderm.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22NeuroDerm%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://neuroderm.com/our-company/news-and-events/\", null, null, null]",
-  "checked": "2026-12-27T11:15:25Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Otsuka": {
   "feed": "https://www.otsuka.co.jp/en/newsreleases/release.xml",
@@ -332,10 +332,10 @@
   "checked": "2026-12-25T15:45:26Z"
  },
  "Sensorium Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=site%3Asensorium.bio&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Sensorium+Therapeutics%22+OR+%22SENS-01%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.sensorium.bio/news\", null, \"\\\"Sensorium Therapeutics\\\" OR \\\"SENS-01\\\"\", null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Pharma Two B": {
   "feed": "https://news.google.com/rss/search?q=%22Pharma+Two+B%22+OR+%22P2B001%22&hl=en-US&gl=US&ceid=US:en",
@@ -356,10 +356,10 @@
   "checked": "2026-12-24T09:15:26Z"
  },
  "Usona Institute": {
-  "feed": "https://news.google.com/rss/search?q=site%3Ausonainstitute.org&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Usona+Institute%22+OR+%22Usona%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.usonainstitute.org/publications\", null, \"\\\"Usona Institute\\\" OR \\\"Usona\\\"\", null]",
-  "checked": "2026-12-28T05:45:28Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Alzamend Neuro": {
   "feed": "https://ir.alzamend.com/news-events/press-releases/rss",
@@ -392,10 +392,10 @@
   "checked": "2026-12-25T08:30:25Z"
  },
  "Boehringer Ingelheim": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aboehringer-ingelheim.com+%28%22BI+1358894%22+OR+%22BI-1358894%22+OR+%22BI+1569912%22+OR+%22PTSD%22+OR+%22schizophrenia%22+OR+%22depression%22+OR+%22psychiatry%22+OR+%22iclepertin%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Boehringer+Ingelheim%22+%28%22BI+1358894%22+OR+%22BI-1358894%22+OR+%22BI+1569912%22+OR+%22PTSD%22+OR+%22schizophrenia%22+OR+%22depression%22+OR+%22psychiatry%22+OR+%22iclepertin%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.boehringer-ingelheim.com/media/press-releases\", null, null, [\"BI 1358894\", \"BI-1358894\", \"BI 1569912\", \"PTSD\", \"schizophrenia\", \"depression\", \"psychiatr\", \"iclepertin\"]]",
-  "checked": "2026-12-27T12:00:54Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Protagenic Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22Protagenic+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
@@ -428,10 +428,10 @@
   "checked": "2026-12-24T15:00:43Z"
  },
  "Axsome Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aaxsometherapeuticsinc.gcs-web.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Axsome+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://axsometherapeuticsinc.gcs-web.com/news-releases\", null, null, null]",
-  "checked": "2026-12-26T22:00:53Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Compass Pathways": {
   "feed": "https://ir.compasspathways.com/rss/pressrelease.aspx",
@@ -446,10 +446,10 @@
   "checked": "2026-12-28T03:00:35Z"
  },
  "Eli Lilly": {
-  "feed": "https://news.google.com/rss/search?q=site%3Alilly.com+%28%22brenipatide%22+OR+%22BPL-003%22+OR+%22Atai%22+OR+%22psychiatry%22+OR+%22depression%22+OR+%22schizophrenia%22+OR+%22alcohol%22+OR+%22Prevail%22+OR+%22Parkinson%22+OR+%22Ventyx%22+OR+%22VTX3232%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Eli+Lilly%22+%28%22brenipatide%22+OR+%22BPL-003%22+OR+%22Atai%22+OR+%22psychiatry%22+OR+%22depression%22+OR+%22schizophrenia%22+OR+%22alcohol%22+OR+%22Prevail%22+OR+%22Parkinson%22+OR+%22Ventyx%22+OR+%22VTX3232%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://investor.lilly.com/news-releases\", null, null, [\"brenipatide\", \"BPL-003\", \"Atai\", \"psychiatr\", \"depression\", \"schizophrenia\", \"alcohol\", \"Prevail\", \"Parkinson\", \"Ventyx\", \"VTX3232\"]]",
-  "checked": "2026-12-28T08:15:21Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "NRx Pharmaceuticals (Hope Therapeutics)": {
   "feed": "https://news.google.com/rss/search?q=%22NRx+Pharmaceuticals%22&hl=en-US&gl=US&ceid=US:en",
@@ -458,10 +458,10 @@
   "checked": "2026-12-21T14:30:30Z"
  },
  "Neumora Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aneumoratx.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Neumora+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://ir.neumoratx.com/news-releases\", null, null, null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Reunion Neuroscience": {
   "feed": "https://news.google.com/rss/search?q=%22Reunion+Neuroscience%22&hl=en-US&gl=US&ceid=US:en",
@@ -482,10 +482,10 @@
   "checked": "2026-12-25T04:00:50Z"
  },
  "Neurocrine Biosciences": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aneurocrine.gcs-web.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Neurocrine+Biosciences%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://neurocrine.gcs-web.com/news-releases\", null, null, null]",
-  "checked": "2026-12-27T12:00:54Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Reviva Pharmaceuticals": {
   "feed": "https://revivapharma.com/feed/",
@@ -494,16 +494,16 @@
   "checked": "2026-12-24T19:30:26Z"
  },
  "Xenon Pharmaceuticals": {
-  "feed": "https://news.google.com/rss/search?q=site%3Axenon-pharma.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Xenon+Pharmaceuticals%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://investor.xenon-pharma.com/news-releases\", null, null, null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Vanda Pharmaceuticals": {
-  "feed": "https://news.google.com/rss/search?q=site%3Avandapharmaceuticalsinc.gcs-web.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Vanda+Pharmaceuticals%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://vandapharmaceuticalsinc.gcs-web.com/news-releases\", null, null, null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Filament Health": {
   "feed": "https://news.google.com/rss/search?q=%22Filament+Health%22&hl=en-US&gl=US&ceid=US:en",
@@ -548,22 +548,22 @@
   "checked": "2026-12-25T11:30:29Z"
  },
  "Newron Pharmaceuticals": {
-  "feed": "https://news.google.com/rss/search?q=site%3Anewron.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Newron%22+OR+%22evenamide%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.newron.com/news-and-media/regulatory-news\", null, \"\\\"Newron\\\" OR \\\"evenamide\\\"\", null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "TG Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=site%3Atgtherapeutics.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22TG+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://ir.tgtherapeutics.com/news-releases\", null, null, null]",
-  "checked": "2026-12-28T09:15:22Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Spinogenix": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aspinogenix.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Spinogenix%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://spinogenix.com/media/in-the-news/\", null, null, null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Autobahn Therapeutics": {
   "feed": "https://autobahntx.com/news/feed",
@@ -584,16 +584,16 @@
   "checked": "2026-12-25T08:30:25Z"
  },
  "Seaport Therapeutics": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aseaporttx.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Seaport+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://investors.seaporttx.com/news-events/news-releases\", null, null, null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Minerva Neurosciences": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aminervaneurosciences.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Minerva+Neurosciences%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://ir.minervaneurosciences.com/news-releases\", null, null, null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Suven Pharmaceuticals": {
   "feed": "https://news.google.com/rss/search?q=%22Suven+Pharmaceuticals%22+%28%22ropanicant%22+OR+%22SUVN-911%22+OR+%22depression%22+OR+%22CNS%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -608,16 +608,16 @@
   "checked": "2026-12-28T00:00:38Z"
  },
  "AC Immune": {
-  "feed": "https://news.google.com/rss/search?q=site%3Aacimmune.com+%28%22ACI-7104%22+OR+%22AC-7104%22+OR+%22Parkinson%22+OR+%22synuclein%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22AC+Immune%22+%28%22ACI-7104%22+OR+%22AC-7104%22+OR+%22Parkinson%22+OR+%22synuclein%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.acimmune.com/news/\", null, null, [\"ACI-7104\", \"AC-7104\", \"Parkinson\", \"synuclein\"]]",
-  "checked": "2026-12-28T08:45:45Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "LB Pharmaceuticals": {
-  "feed": "https://news.google.com/rss/search?q=site%3Albpharma.com&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22LB+Pharmaceuticals%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://ir.lbpharma.com/investors/news/\", null, null, null]",
-  "checked": "2026-12-27T02:30:27Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Luye Pharma": {
   "feed": "https://news.google.com/rss/search?q=%22Luye+Pharma%22+%28%22toludesvenlafaxine%22+OR+%22anxiety%22+OR+%22depression%22+OR+%22Ruoxinlin%22%29&hl=en-US&gl=US&ceid=US:en",
@@ -638,10 +638,10 @@
   "checked": "2026-12-25T15:30:27Z"
  },
  "Novartis": {
-  "feed": "https://news.google.com/rss/search?q=site%3Anovartis.com+%28%22GXV813%22+OR+%22depression%22+OR+%22schizophrenia%22+OR+%22psychiatry%22+OR+%22neuroscience%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Novartis%22+%28%22GXV813%22+OR+%22depression%22+OR+%22schizophrenia%22+OR+%22psychiatry%22+OR+%22neuroscience%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.novartis.com/news/news-archive\", null, null, [\"GXV813\", \"depression\", \"schizophrenia\", \"psychiatr\", \"neuroscience\"]]",
-  "checked": "2026-12-27T12:00:54Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Incannex Healthcare": {
   "feed": "https://news.google.com/rss/search?q=%22Incannex+Healthcare%22&hl=en-US&gl=US&ceid=US:en",
@@ -650,10 +650,10 @@
   "checked": "2026-12-27T12:00:54Z"
  },
  "Merz Therapeutics (Inbrija, ex-Acorda)": {
-  "feed": "https://news.google.com/rss/search?q=site%3Amerztherapeutics.com+%28%22Inbrija%22+OR+%22Parkinson%22+OR+%22levodopa%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Merz+Therapeutics%22+%28%22Inbrija%22+OR+%22Parkinson%22+OR+%22levodopa%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://merztherapeutics.com/news-media/\", null, null, [\"Inbrija\", \"Parkinson\", \"levodopa\"]]",
-  "checked": "2026-12-28T08:00:31Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Ventyx Biosciences (acquired by Lilly, Mar 2026)": {
   "feed": "https://news.google.com/rss/search?q=%22VTX3232%22+OR+%22VTX-3232%22+OR+%22Ventyx%22&hl=en-US&gl=US&ceid=US:en",
@@ -668,10 +668,10 @@
   "checked": "2026-12-24T09:15:26Z"
  },
  "Britannia Pharmaceuticals (Stada)": {
-  "feed": "https://news.google.com/rss/search?q=site%3Astada.com+%28%22Britannia%22+OR+%22APO-go%22+OR+%22apomorphine%22+OR+%22Parkinson%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "newsroom via Google News (site:)",
+  "feed": "https://news.google.com/rss/search?q=%22Britannia+Pharmaceuticals%22+OR+%22APO-go%22&hl=en-US&gl=US&ceid=US:en",
+  "method": "news search (newsroom not indexed)",
   "sig": "[\"https://www.stada.com/media/newsroom\", null, \"\\\"Britannia Pharmaceuticals\\\" OR \\\"APO-go\\\"\", [\"Britannia\", \"APO-go\", \"apomorphine\", \"Parkinson\"]]",
-  "checked": "2026-12-27T09:45:25Z"
+  "checked": "2026-12-28T10:00:43Z"
  },
  "Lobe Sciences (acquired Cynaptec, 2025)": {
   "feed": "https://news.google.com/rss/search?q=%22Lobe+Sciences%22+OR+%22Cynaptec%22+OR+%22L-130%22&hl=en-US&gl=US&ceid=US:en",
