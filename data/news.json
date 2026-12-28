@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:30:29Z",
+ "updated": "2026-12-28T17:45:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1786,6 +1786,17 @@
    "first_seen": "2026-12-28T12:15:25Z"
   },
   {
+   "id": "bc515b88a7d74752",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio to Present at Benzinga Global Small Cap Conference on December 8, 2020 - Quantisnow",
+   "summary": "Annovis Bio to Present at Benzinga Global Small Cap Conference on December 8, 2020 Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYW9IY0pfYjJzSHRITHp2RTV3U2pHLVhJNVJjcXNKWTZ3RGRYTHBoZXNMTVRuSU5MWDlwcmdOVVhheUg5bWc1UUVkUzVzYWdxemVUYzl4NGtFTkFTcG9sOG5aV0tZcTRNUFlocVlEdEVoUmRDLS1tMUhtRDBvNlhOVmtiZDhUclVHaUVTWG5sMkNRWEV0UHRSVFY3WWVXbjgwRzNNVldjcw?oc=5",
+   "published": "2026-12-28T11:43:32Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-28T10:15:26Z"
+  },
+  {
    "id": "da2847e9106bc4ce",
    "company": "Supernus",
    "title": "Supernus - The business of neuroscience - yespress.io",
@@ -1795,17 +1806,6 @@
    "outlet": "yespress.io",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-28T12:45:23Z"
-  },
-  {
-   "id": "bc515b88a7d74752",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio to Present at Benzinga Global Small Cap Conference on December 8, 2020 - Quantisnow",
-   "summary": "Annovis Bio to Present at Benzinga Global Small Cap Conference on December 8, 2020 Quantisnow",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYW9IY0pfYjJzSHRITHp2RTV3U2pHLVhJNVJjcXNKWTZ3RGRYTHBoZXNMTVRuSU5MWDlwcmdOVVhheUg5bWc1UUVkUzVzYWdxemVUYzl4NGtFTkFTcG9sOG5aV0tZcTRNUFlocVlEdEVoUmRDLS1tMUhtRDBvNlhOVmtiZDhUclVHaUVTWG5sMkNRWEV0UHRSVFY3WWVXbjgwRzNNVldjcw?oc=5",
-   "published": "2026-12-28T11:37:30Z",
-   "outlet": "Quantisnow",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-28T10:15:26Z"
   },
   {
    "id": "550f0672cd557bdf",
@@ -41507,17 +41507,6 @@
    "first_seen": null
   },
   {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T13:07:30Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -41526,6 +41515,17 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
