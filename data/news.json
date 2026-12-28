@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:15:42Z",
+ "updated": "2026-12-28T01:30:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2028,6 +2028,17 @@
    "first_seen": "2026-12-22T21:53:41Z"
   },
   {
+   "id": "6f01976ba2bf6038",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Thomas Reilly Appointed Chief Financial Officer at Helus Pharma - hrtoday.in",
+   "summary": "Thomas Reilly Appointed Chief Financial Officer at Helus Pharma hrtoday.in",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNS2xySWU3dktlWFBWMG14S0Jwb3pKYXMxaGtJdDlQaUxhc25GOXFRTXVFSG1oaTVJb1JDZXQ3MGo2OVdyRE8zSDNURnlYYjQxR0E3eFA0NUZSeTE1TUtoTG03Z2FoVE5jbnhLalA3SXhWczBLMXNEb1ZYNDJoQXNjRmoydk5zaE1mMFM0?oc=5",
+   "published": "2026-12-22T20:13:56Z",
+   "outlet": "hrtoday.in",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "f69d2994c0140ee6",
    "company": "Vanda Pharmaceuticals",
    "title": "Pomerantz investigates Vanda investor claims af... - Pluang",
@@ -2193,6 +2204,17 @@
    "first_seen": "2026-12-22T14:00:38Z"
   },
   {
+   "id": "e9c434a9416f394e",
+   "company": "Novartis",
+   "title": "Medical Science Liaison – Neuroscience, Northern CA Northern NV Territory - Novartis",
+   "summary": "Medical Science Liaison – Neuroscience, Northern CA Northern NV Territory Novartis",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR3JYamZ4RHFkSXZIcmktQ0RwRy0tOVZfRU4ydk1SdC1raE4xYTItZnA5dnl0bHRXeWEzN2hTRnhhTUdKTUthT2pkTnRsSG1QMXZmZ3hBUmx0TW5EZU5NZ09vZXRiTlZfakRwdTMwamhNMjhvYWt2M2o1QU51YlVHdE5NWGtmVlVYWlhvUGZELWZxbWliMC10MVBTZXRnV2UxUG5OcEdjbXpzYnIyaHRnUExBM3l4ZU5DOTBKMXBqZjQtbm9Ra2RlOTNpOUlzZE5jZmE3UlRzaHE3NlFMWmViWEV3?oc=5",
+   "published": "2026-12-22T10:57:26Z",
+   "outlet": "Novartis",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "d121e2c4b8832e78",
    "company": "NeuroOne Medical Technologies",
    "title": "NeuroOne (NMTC) Fiscal 2026 Results: Product Revenue Rises, Guidance Issued, Zimmer Biomet Deal Extended - Minichart",
@@ -2257,17 +2279,6 @@
    "outlet": "Reuters",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-22T05:15:28Z"
-  },
-  {
-   "id": "e9c434a9416f394e",
-   "company": "Novartis",
-   "title": "Medical Science Liaison – Neuroscience, Northern CA Northern NV Territory - Novartis",
-   "summary": "Medical Science Liaison – Neuroscience, Northern CA Northern NV Territory Novartis",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQS3RUbDBjUWJLbzlxcmNQcmZDdnVZZ0hvRUhDWS1GTHI0MDNlUkY5azRTUl9oWDVFeDlqUVFPdzR2aWJ4cE80VWpjRHJkbWhLSjBUOXRUcl9fbks5WFBGMGI1ZEt6ME1ISVg3OFBoMDFDRklob2x1NXRKRE5ZYW1NdGJIcTdjV0JvcHJBLXR0RS1lUTY4aHUwNkw0ck80Nm1kWWRkTkpPSHRLb1pQNzFlZkhjWlFZTGFqRVh1NzhTVHQxRTVwRHQ1bnlNcTl6Y2JXdzhMSGlQdWZmbWpyYklGWC1B?oc=5",
-   "published": "2026-12-22T02:58:56Z",
-   "outlet": "Novartis",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
   },
   {
    "id": "1958594e2cf909ad",
@@ -2680,7 +2691,7 @@
    "id": "550f0672cd557bdf",
    "company": "Alterity Therapeutics",
    "title": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) - StockTitan",
-   "summary": "Alterity Therapeutics Ltd Current Report (Foreign Issuer) StockTitan",
+   "summary": "ALTERITY THERAPEUTICS LTD Current Report (Foreign Issuer) StockTitan",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRGZuRjJ3MUc5cnNQaWc5ZGFNaUltTDFKdFcybFB5QXJqVDBLTHpBcXlGbWRJa0hHR1hFVTBKVlFNbnZ2QlVIWmdMbHBnT25uYmtpM0tIamxzQjdOUkZrVUFrUlUyM0tzSnR1RmYwWm8weFR1VDNTQTFoR01odTJVNm1LN0NBcjA3MklwVXZyeXBoc1Y0RUd4aXpkRFc1UVQyZkwxRUtOVnM2aUpDbk1NNDRyZWhJSjlneS1HOXNR?oc=5",
    "published": "2026-12-21T11:04:46Z",
    "outlet": "StockTitan",
@@ -47106,6 +47117,17 @@
    "first_seen": null
   },
   {
+   "id": "e8a6b6334431938c",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics Presents New Meta-Analysis Examining the Impact of Clinical Trial Design Factors on Placebo Response in Generalized Anxiety Disorder Trials - Seaport Therapeutics",
+   "summary": "Seaport Therapeutics Presents New Meta-Analysis Examining the Impact of Clinical Trial Design Factors on Placebo Response in Generalized Anxiety Disorder Trials Seaport Therapeutics",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNOEVMbkJfT3pock5Fd25ubkFKQVJiRDByQWNJWDh4UlBGWmJlV3p1UmhSSUY0cENRX0U5RVdkNGhfMFJrWkxGSjNXdXpRTzVlWkYyUUNZWUFnRXhmUzdGSFF2dzJtZ1JVT3FWRjRlTVh5ZzRkYy1HSEZqdklfTmlTTmMzRmlZTndlQ3UtUUhjaVZia29Pd3FKUmp3WnFOQXQ5Y1NEeVJHZkRlQTMwT3ZZRjRjNHc4UXJnUndDNXVJWmJuaXdiYklHRk02dzY5UUk2Y2U2OW5zSklQNnppRXp5VFRuZnBXYXljQkNFekRYTHVSeHU4bWluUkh4SnFjMjlGdVU2S0V1aGd0eUZNckJnOHI0dkFSaE9mLXVJeTN4aXd3Rkk?oc=5",
+   "published": "2026-04-09T04:33:57Z",
+   "outlet": "Seaport Therapeutics",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "13cde40d5f481b34",
    "company": "Autobahn Therapeutics",
    "title": "Autobahn Therapeutics to Present at the 25th Annual Needham Virtual Healthcare Conference",
@@ -48991,7 +49013,7 @@
    "company": "Newron Pharmaceuticals",
    "title": "Newron to present at the 2026 Annual Congress of the Schizophrenia International Research Society (SIRS) - Newron Pharmaceuticals SPA",
    "summary": "Newron to present at the 2026 Annual Congress of the Schizophrenia International Research Society (SIRS) Newron Pharmaceuticals SPA",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNEpNSkFmVnB1WS1udEJQZ182dDlKbDlyemdnVEh6ZkNSX2pOTllqalRaUmNXdkF4TTBpQndkaWJzQ3ljLUI4WU1xZTBYQ01LTTdIUVNSTGpJX3Q0VjZzS0JmbWQ1aDdfazFlNkY5S2tNOExJRG9aa0pmNk1UYTZIYmpUWVJReFR2OUZpWjVDbVZKdXZzaklGeWtTTEFBUWNMeDJLVmV6R2dpLXFjOEFMa1hDQmxQcm5FclF4YzJMM3lzcU9URWluckpvRmUwOFh6UnZ5cHN1a3BqOVViZUFUSlZiMGZjNFF1MjVsbzBiUmQ2X2xHc3lHeW81NGdwT05JTzJTNA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZVpnYXdLVzI1a1V4eHNqRGxYMTdVVDZvZFBoeGllQ20tX1ZMR3Y0SWxRNDJLRHNHRHk1YW1KanE5ZUZQRzRHVjZ1WTNmR2tZRThOQWltS29oYVB2ZmFoNUxwSzF2Vm1yV0E5S3RneDlzNkZTM3ROUWItMllibzljb096bUV1RUk5WFhOd2ZYc2x3RHJadG1QMTVFbGQ0bVR6R0I2VzJQTnp5SGkwci1kdzZDbzZzT05m?oc=5",
    "published": "2026-03-20T07:00:00Z",
    "outlet": "Newron Pharmaceuticals SPA",
    "method": "newsroom via Google News (site:)",
@@ -51084,17 +51106,6 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUkNuRHlHTlhJZWFWX0E3SWxwdnE2UmFxX1NfZjlFZTFEeDZaRnA3YkZVd1pfRG1WNno0d2lYZVpBcUJHa19LVG5zZGh6SVBkZUI4cHdHXzF6VkpsU1kxSmdVZGJ6aXJaT0xhNmZsblRKWFFYb1ZpNDFhSjJPZHVTZUtJY2M?oc=5",
    "published": "2026-02-21T08:49:11Z",
    "outlet": "Prevail Therapeutics",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "e8a6b6334431938c",
-   "company": "Seaport Therapeutics",
-   "title": "Seaport Therapeutics Presents New Meta-Analysis Examining the Impact of Clinical Trial Design Factors on Placebo Response in Generalized Anxiety Disorder Trials - Seaport Therapeutics",
-   "summary": "Seaport Therapeutics Presents New Meta-Analysis Examining the Impact of Clinical Trial Design Factors on Placebo Response in Generalized Anxiety Disorder Trials Seaport Therapeutics",
-   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNOEVMbkJfT3pock5Fd25ubkFKQVJiRDByQWNJWDh4UlBGWmJlV3p1UmhSSUY0cENRX0U5RVdkNGhfMFJrWkxGSjNXdXpRTzVlWkYyUUNZWUFnRXhmUzdGSFF2dzJtZ1JVT3FWRjRlTVh5ZzRkYy1HSEZqdklfTmlTTmMzRmlZTndlQ3UtUUhjaVZia29Pd3FKUmp3WnFOQXQ5Y1NEeVJHZkRlQTMwT3ZZRjRjNHc4UXJnUndDNXVJWmJuaXdiYklHRk02dzY5UUk2Y2U2OW5zSklQNnppRXp5VFRuZnBXYXljQkNFekRYTHVSeHU4bWluUkh4SnFjMjlGdVU2S0V1aGd0eUZNckJnOHI0dkFSaE9mLXVJeTN4aXd3Rkk?oc=5",
-   "published": "2026-02-20T08:00:00Z",
-   "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
   },
