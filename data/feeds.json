@@ -530,10 +530,10 @@
   "checked": "2026-12-24T09:15:26Z"
  },
  "Tonix Pharmaceuticals": {
-  "feed": "https://ir.tonixpharma.com/news-events/press-releases/rss",
-  "method": "newsroom rss",
+  "feed": "https://news.google.com/rss/search?q=site%3Atonixpharma.com&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://ir.tonixpharma.com/news-events/press-releases\", null, null, null]",
-  "checked": "2026-12-28T00:00:38Z"
+  "checked": "2026-12-28T15:30:34Z"
  },
  "Rapport Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22Rapport+Therapeutics%22&hl=en-US&gl=US&ceid=US:en",
