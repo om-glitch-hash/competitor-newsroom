@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:15:30Z",
+ "updated": "2026-12-28T05:30:35Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2820,17 +2820,6 @@
    "first_seen": "2026-12-20T18:30:27Z"
   },
   {
-   "id": "a5479ce50037baee",
-   "company": "Boehringer Ingelheim",
-   "title": "Search - Boehringer Ingelheim",
-   "summary": "Search Boehringer Ingelheim",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdkdZMXNIY0dCc0dsZm1FenVnWDZwQXhwM21INGpZTk1PT04tMk96LUFMM255eklfWjdSeU5ZbE83OFc3MWNKcldCTFdkTlZlR04zTFF5WXppajk3MXM5YmgzTnY4dUM5Tmk3Uk1zQ2dxcHBBckpSMDJnVkJTX3NNVFBySHdkYXFyYWJ1bUVpVzdHSlQ0aE9jMTJaZVF2eThE?oc=5",
-   "published": "2026-12-20T11:02:53Z",
-   "outlet": "Boehringer Ingelheim",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
    "id": "422e9a656596be90",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics, Inc. (GANX) Earnings Date, Reports and Estimates - Traders Union",
@@ -2862,6 +2851,17 @@
    "outlet": "Traders Union",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T19:00:30Z"
+  },
+  {
+   "id": "a5479ce50037baee",
+   "company": "Boehringer Ingelheim",
+   "title": "Search - Boehringer Ingelheim",
+   "summary": "Search Boehringer Ingelheim",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNb1FpR2JpX2wtR3RQaE9ZVmg5dlpsWkZ4X2tBNEdqeGNGVjEwTUs1cGtKZ29wTlVpemdsdDc3bkxiYWlOWlRJb3BzRTNCOXBETnIxYjE3bUFCQlRMVjVpUWVOTkFxNk1UWHlZWlhFNkg2VWF0SkFZR1JtcGktSkpXMWk4aTkyWTFhNlFmU3pERnNUcVdoUndNY1VMVjdRTlotSWg2Z243cHBwUkFUZWlGOXVjdXliQ1RVUERjRUt6WUFtV2NjRXNFT2ZMNDV1Rmt2UEh0cVlfaVBpOHNSN0pmQ25fYjJNaFRqcTRvaTZrVjZWb1d3R2JyQ3pQamtIclJRNmhGZVVRSDNoNU80Y0hXa0pkTQ?oc=5",
+   "published": "2026-12-19T13:54:20Z",
+   "outlet": "Boehringer Ingelheim",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
   },
   {
    "id": "e72b21e25c84c3ce",
@@ -4371,6 +4371,17 @@
    "first_seen": null
   },
   {
+   "id": "9ad79f1dd4a176d3",
+   "company": "Alkermes",
+   "title": "Alkermes scores mid-stage sleep disorder win for OX2R agonist - Fierce Biotech",
+   "summary": "Alkermes scores mid-stage sleep disorder win for OX2R agonist Fierce Biotech",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM1YVFDckVpWjVwNDZHSDVYM21Ocmw0UkU1amtjYzhVbVhpUDRWTkp6SmhmZlhESENydGptUDJZcFJkVUE2b3FlNzRsZmFrd3owdFNnY25VYXlEcENtUG5FT3ZZcTQxbGtXOEtNTTEzcTYxb25icDltTUZnNV9lVFFvSUE3TTVvWXZZWjN5Zk1CT05OY0JVM2c1ZGxINzh6dTExSGdNWDU?oc=5",
+   "published": "2026-12-16T15:00:00Z",
+   "outlet": "Fierce Biotech",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T15:15:21Z"
+  },
+  {
    "id": "b6373ba8bc26d685",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Pharmaceuticals Stock Soars 27% As Azetukalner Wins Phase 3 Depression Trial With Striking Results - International Business Times Australia",
@@ -4842,17 +4853,6 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
-  },
-  {
-   "id": "9ad79f1dd4a176d3",
-   "company": "Alkermes",
-   "title": "Alkermes scores mid-stage sleep disorder win for OX2R agonist - Fierce Biotech",
-   "summary": "Alkermes scores mid-stage sleep disorder win for OX2R agonist Fierce Biotech",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdkM1YVFDckVpWjVwNDZHSDVYM21Ocmw0UkU1amtjYzhVbVhpUDRWTkp6SmhmZlhESENydGptUDJZcFJkVUE2b3FlNzRsZmFrd3owdFNnY25VYXlEcENtUG5FT3ZZcTQxbGtXOEtNTTEzcTYxb25icDltTUZnNV9lVFFvSUE3TTVvWXZZWjN5Zk1CT05OY0JVM2c1ZGxINzh6dTExSGdNWDU?oc=5",
-   "published": "2026-12-16T08:00:00Z",
-   "outlet": "Fierce Biotech",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T15:15:21Z"
   },
   {
    "id": "974921a41b6fee62",
