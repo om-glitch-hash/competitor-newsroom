@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:45:23Z",
+ "updated": "2026-12-28T13:00:36Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,17 @@
   }
  },
  "items": [
+  {
+   "id": "5b29c2a66cbc954a",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Pharmaceuticals Announces Cooperative Research and Development Agreement to Advance Rapid Depression Trial for Active-Duty Military - Investing News Network",
+   "summary": "NRx Pharmaceuticals Announces Cooperative Research and Development Agreement to Advance Rapid Depression Trial for Active-Duty Military Investing News Network",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRDVLOUVEMnBmWlpNZEdTMFVONE1Ib1dELXJOYS1ndlhzRTh6bXNVamRNVzlPYmFSc3E5T0dWeUtYT0NPYi1McUdsTWFIRHc5Vk4wTEZNTFFSa1dKV2gtS0o3RW1RUXh0V3RMTzdKdy1sU0tVWjdzaFdsb0F2SlB5a3lGMDRkR0VJWHNpdnJwUGNzNS1Db2FDYlpqUTFZM2QxRHVsTFV3Q2plUVZjakRPNTk4X3JQU1RGbGdHeUh1Ulg4MjU4VE5DU0FPS0RQNzRWZVN6NVpqMjFjUGQ2SXZ0TzNyVlpNb0JqdFo0aFJMeGd0eUJK?oc=5",
+   "published": "2026-12-28T12:48:53Z",
+   "outlet": "Investing News Network",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-28T13:00:36Z"
+  },
   {
    "id": "eb15c16850edca0f",
    "company": "NRx Pharmaceuticals (Hope Therapeutics)",
@@ -5944,6 +5955,17 @@
    "first_seen": "2026-12-12T16:15:20Z"
   },
   {
+   "id": "5b9a75919c07d7ae",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals gets FDA complete response letter for Quimilza over plant issues - Mugglehead Investment Magazine",
+   "summary": "Vanda Pharmaceuticals gets FDA complete response letter for Quimilza over plant issues Mugglehead Investment Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSUZnUUJRanpaazR3YlVYcXVXbHgwa051MW1OVjA0UDIzNUtBT28xZ3l6X29rVl9ZdEVER1FXSXJjV0ZwdEVKRFZ5WlM1S1l5ZjA5TXVJQTR5M1RScm9sSmFscUt1dlBBUkstVS1NblBaU3hYRU1BTUFqWEtkMFNOd1p0NnFOQnNJblZR?oc=5",
+   "published": "2026-12-12T14:56:38Z",
+   "outlet": "Mugglehead Investment Magazine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
+  },
+  {
    "id": "87a381031690b756",
    "company": "Neurocrine Biosciences",
    "title": "How Neurocrine Biosciences Inc. (NBIX) Affects Rotational Strategy Timing - Stock Traders Daily",
@@ -5951,17 +5973,6 @@
    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWUc2cF9mOEVJcS1BeWN6UEp1RTRVc3BxLWFHS2o2V2g1dkRnU0lCb2Nhd2p2eGh5Ry1RWFQ2eVMwMFp1LUNTX2lZQnAxZkwtMTZhTHlRZVZ1azkyVFpTY0I5NHZTUmwxNHlNUmdHdHFZMlB5bmxNNU1sbWFvNWhfUVlydWZVVFlwVXFLOFRqTDluNDRnTkt1VFZZYnMzSVBzR2hETmVySlQxTmVDUTU1WUU2TUR5Szl6d3p0N2k5LXd1azB2NEJQZnpFWkRJUHd3UjEwbEUycEJhYnVrZldVMi1BSldudw?oc=5",
    "published": "2026-12-12T08:08:02Z",
    "outlet": "Stock Traders Daily",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
-   "id": "5b9a75919c07d7ae",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals gets FDA complete response letter for Quimilza over plant issues - Mugglehead Investment Magazine",
-   "summary": "Vanda Pharmaceuticals gets FDA complete response letter for Quimilza over plant issues Mugglehead Investment Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSUZnUUJRanpaazR3YlVYcXVXbHgwa051MW1OVjA0UDIzNUtBT28xZ3l6X29rVl9ZdEVER1FXSXJjV0ZwdEVKRFZ5WlM1S1l5ZjA5TXVJQTR5M1RScm9sSmFscUt1dlBBUkstVS1NblBaU3hYRU1BTUFqWEtkMFNOd1p0NnFOQnNJblZR?oc=5",
-   "published": "2026-12-12T08:00:00Z",
-   "outlet": "Mugglehead Investment Magazine",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-13T00:00:28Z"
   },
@@ -42093,7 +42104,7 @@
    "id": "36b7e9860454741f",
    "company": "Denali Therapeutics",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -48385,7 +48396,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
