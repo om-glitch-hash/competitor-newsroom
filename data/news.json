@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:30:28Z",
+ "updated": "2026-12-29T02:45:24Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,17 @@
   }
  },
  "items": [
+  {
+   "id": "a8c3f7b44a879c20",
+   "company": "NRx Pharmaceuticals (Hope Therapeutics)",
+   "title": "NRx Signs Agreement for U.S. Military Depression Trial - Gotrade",
+   "summary": "NRx Signs Agreement for U.S. Military Depression Trial Gotrade",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY1Q4SnBoTFl4SWdLQ0FFWkxJZS1udW1XV2F5cEp6NVBXNmFsQmVvVWhyaXlBMHRBNnZBLTBocXVxVmpHRFZIdEk1dlJRSGdST0VQbU9naUlINmhYY3JkRWdaX2o4dHNtWURPZ1IyeEFSb0xDOGdhUWF2V1RwMHpfYkY4MC00dHhaa25rTGZ6MXNFemFpYXctQlhB?oc=5",
+   "published": "2026-12-29T01:40:20Z",
+   "outlet": "Gotrade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T02:45:24Z"
+  },
   {
    "id": "a4a62fa912fb9d40",
    "company": "NRx Pharmaceuticals (Hope Therapeutics)",
@@ -13950,6 +13961,17 @@
    "outlet": "Voice of Healthcare",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-23T14:08:24Z"
+  },
+  {
+   "id": "dc55ed8f66fcf144",
+   "company": "Xenon Pharmaceuticals",
+   "title": "Wolf Popper LLP Continues Investigation on Behalf of Xenon Pharmaceuticals Inc. Investors - Quantisnow",
+   "summary": "Wolf Popper LLP Continues Investigation on Behalf of Xenon Pharmaceuticals Inc. Investors Quantisnow",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZWdVXzlEd3JNbW13cUNMdDJUNmVtaS1jckRFYUtLc3A0X2ZEVzJDcmpVV01vSnBNVW5FOEp5aGI1Snp2STBpTC11UzJHV0hIeGpkTVVXcmxiOGNCNzk0S180R2xZWXlCTWhPTS02TXFBTnhJZF9GSkwyMU56QkxHaU5yTlF5WHdaRC1iZkkwNTl2VWswUjVIQTdzYUJjS2VFRlBnRVg2djd3cDgzSFljNEttcVE3Yk1q?oc=5",
+   "published": "2026-11-23T08:00:00Z",
+   "outlet": "Quantisnow",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "8c073fe05eb5cc19",
@@ -41639,17 +41661,6 @@
    "first_seen": null
   },
   {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T13:07:30Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -41658,6 +41669,17 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
