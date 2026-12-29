@@ -301,10 +301,10 @@
   "checked": "2026-12-25T11:00:31Z"
  },
  "AskBio (Bayer)": {
-  "feed": "https://news.google.com/rss/search?q=%22AskBio%22+%28%22Parkinson%22+OR+%22AB-1005%22+OR+%22GDNF%22%29&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://news.google.com/rss/search?q=site%3Aaskbio.com+%28%22Parkinson%22+OR+%22AB-1005%22+OR+%22GDNF%22%29&hl=en-US&gl=US&ceid=US:en",
+  "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.askbio.com/news/\", null, null, [\"Parkinson\", \"AB-1005\", \"GDNF\"]]",
-  "checked": "2026-12-22T04:00:32Z"
+  "checked": "2026-12-29T04:15:28Z"
  },
  "Engrail Therapeutics": {
   "feed": "https://news.google.com/rss/search?q=%22Engrail+Therapeutics%22+OR+%22ENX-102%22+OR+%22ENX-205%22&hl=en-US&gl=US&ceid=US:en",
