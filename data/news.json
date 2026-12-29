@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:45:47Z",
+ "updated": "2026-12-29T19:00:32Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1940,6 +1940,17 @@
    "first_seen": "2026-12-29T04:30:25Z"
   },
   {
+   "id": "bec53c0b14d01d14",
+   "company": "Usona Institute",
+   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
+   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
+   "published": "2026-12-28T14:21:47Z",
+   "outlet": "Northern Transmissions",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "d6eedbd3d5590285",
    "company": "BlueRock Therapeutics",
    "title": "Trial primary completion changed 2027-05 → 2030-04: Continued Evaluation of Patients With Parkinson's Disease Who Previously Received BRT-DA01",
@@ -2158,17 +2169,6 @@
    "outlet": "Stock Traders Daily",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-26T12:00:31Z"
-  },
-  {
-   "id": "bec53c0b14d01d14",
-   "company": "Usona Institute",
-   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
-   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
-   "published": "2026-12-26T06:32:14Z",
-   "outlet": "Northern Transmissions",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "73798ba0d941acda",
@@ -4547,17 +4547,6 @@
    "first_seen": "2026-12-17T00:15:20Z"
   },
   {
-   "id": "c689710f4bfa1834",
-   "company": "Alkermes",
-   "title": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders - Investor's Business Daily",
-   "summary": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVl9odGo0ZElrX0FkelVuZmZIYnR2enBORXo2NlpjeXMyS3poMm4zbHo0bjRyZDNaeE1VVkdLUTV0eGRIamRMQmVOdmFhVDVzRXFsSGhUMW00dFhZNE1BOE1JM0xrRjZBVFdsbFNpNFZjOVA3Z1VTazNGY1BBZndIMVF4S3owZ1ExVUZ5WE5CWTR2eUtn?oc=5",
-   "published": "2026-12-16T21:14:00Z",
-   "outlet": "Investor's Business Daily",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T15:15:21Z"
-  },
-  {
    "id": "16d88745c8cca57d",
    "company": "Alkermes",
    "title": "0001193125-26-498464 | 8-K - Alkermes",
@@ -5249,6 +5238,17 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "c689710f4bfa1834",
+   "company": "Alkermes",
+   "title": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders - Investor's Business Daily",
+   "summary": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVl9odGo0ZElrX0FkelVuZmZIYnR2enBORXo2NlpjeXMyS3poMm4zbHo0bjRyZDNaeE1VVkdLUTV0eGRIamRMQmVOdmFhVDVzRXFsSGhUMW00dFhZNE1BOE1JM0xrRjZBVFdsbFNpNFZjOVA3Z1VTazNGY1BBZndIMVF4S3owZ1ExVUZ5WE5CWTR2eUtn?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "outlet": "Investor's Business Daily",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T15:15:21Z"
   },
   {
    "id": "5d29a33fa9135fb2",
@@ -6945,6 +6945,17 @@
    "first_seen": "2026-12-10T19:15:21Z"
   },
   {
+   "id": "4249ea592b7232e2",
+   "company": "BioVie",
+   "title": "BioVie outlines Phase 3 clinical trial plans for 2027 | NASDAQ:BIVI, NASDAQ:BIVIW - Proactive financial news",
+   "summary": "BioVie outlines Phase 3 clinical trial plans for 2027 | NASDAQ:BIVI, NASDAQ:BIVIW Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEFDWEZ3cjhnNlpOU29ZazViOVhiNW9zSDliaU91UG5tYmVSUHlRVWFCRldmYTVqWDRPMk04STBMeUZDNWdWQ2dGRGFvSUExeUxaT3JYQUxuR2RhVVRRMXdOb1hETWRTbWtqRnVrYUt5dlQ1TUtNZ3RjZ2pfc00zdk9rV1FnWElVSE9JRWQwZ3Jpa21uVmlRdVpHbnhSZXFoUHU0WnRSd2VHOVdMMnFRREs3NDRRdlE?oc=5",
+   "published": "2026-12-10T19:05:38Z",
+   "outlet": "Proactive financial news",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "a55f7e37e384c561",
    "company": "AC Immune",
    "title": "AC Immune secures CHF 58.5 million from Kiniksa deal - grafa.com",
@@ -7658,17 +7669,6 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
-  },
-  {
-   "id": "4249ea592b7232e2",
-   "company": "BioVie",
-   "title": "BioVie outlines Phase 3 clinical trial plans for 2027 | NASDAQ:BIVI, NASDAQ:BIVIW - Proactive financial news",
-   "summary": "BioVie outlines Phase 3 clinical trial plans for 2027 | NASDAQ:BIVI, NASDAQ:BIVIW Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEFDWEZ3cjhnNlpOU29ZazViOVhiNW9zSDliaU91UG5tYmVSUHlRVWFCRldmYTVqWDRPMk04STBMeUZDNWdWQ2dGRGFvSUExeUxaT3JYQUxuR2RhVVRRMXdOb1hETWRTbWtqRnVrYUt5dlQ1TUtNZ3RjZ2pfc00zdk9rV1FnWElVSE9JRWQwZ3Jpa21uVmlRdVpHbnhSZXFoUHU0WnRSd2VHOVdMMnFRREs3NDRRdlE?oc=5",
-   "published": "2026-12-10T08:00:00Z",
-   "outlet": "Proactive financial news",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "f08565a858077bcf",
@@ -37352,7 +37352,7 @@
    "id": "e238fb9f1df717ca",
    "company": "Eli Lilly",
    "title": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal - pharmaphorum",
-   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal pharmaphorum",
+   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjVsMXFWOU91YVNhWG0yR2xCcUJSZ09JUnI0S0hnc2pVNGd5aVVMU3R4RVBrSGZYcVFBNXhOQlU3YjI0M1lKSlFvQnVVT0wyWVE5N2RDZVh5eVlqOEl3S01PQkdxcVZFbS1ubTRWSTk5QjIyeEVBTzBDN0g0TG42eA?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -37506,7 +37506,7 @@
    "id": "8dcdcdcbf6712249",
    "company": "AtaiBeckley (Atai Beckley)",
    "title": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal - pharmaphorum",
-   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal pharmaphorum",
+   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjVsMXFWOU91YVNhWG0yR2xCcUJSZ09JUnI0S0hnc2pVNGd5aVVMU3R4RVBrSGZYcVFBNXhOQlU3YjI0M1lKSlFvQnVVT0wyWVE5N2RDZVh5eVlqOEl3S01PQkdxcVZFbS1ubTRWSTk5QjIyeEVBTzBDN0g0TG42eA?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -54963,7 +54963,7 @@
    "id": "2d47fcc7b4a0fbb2",
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion - pharmaphorum",
-   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion pharmaphorum",
+   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWNaMkJBUHRnRFpCUDQydkJaQk1jeFpjdWRSazNJNUlsbFVkczhnRlhseGREel9JRF93Tm5TWUVENkpwOXNkVno1cnpxZmhFazI5eWdYcXo3LTJtWFBweVVZVWFqcjRPVGNqci0xUmE0elI2WER5TGs1dnc2bXlRWA?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "pharmaphorum",
