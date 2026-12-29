@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T01:45:25Z",
+ "updated": "2026-12-29T02:00:43Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -6593,6 +6593,17 @@
    "first_seen": "2026-12-10T17:15:19Z"
   },
   {
+   "id": "7db0d34c4068062e",
+   "company": "Alkermes",
+   "title": "ALKS Stock Up More Than 10% in 3 Months: Here's What You Should Know - Nasdaq",
+   "summary": "ALKS Stock Up More Than 10% in 3 Months: Here's What You Should Know Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMV9tMnBmMzcwQjRTZGpWNEdWeERXMFFseGl2dFdScldXZ1B1R0lVbHJFU1VsdWpwbUgyZUVsS1Y4ZFdtRmlQV2F0M2gtSFhVT0VHemVhaDFLZ29IU09GNnZ2MFlEcGUwN1hqc2JPaDM5Z0psaDkyNmNXUWFrcVJpeVh6M1AwVEZtT1YtbzFQYw?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "247283e25cef17e3",
    "company": "Neuphoria Therapeutics",
    "title": "Neuphoria Therapeutics Inc. Common Stock (NEUP) Stock Price and Data - Business Insider",
@@ -6745,17 +6756,6 @@
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T21:15:23Z"
-  },
-  {
-   "id": "c32421da52c62cf1",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Bausch Health goes public with bid in hopes of bringing Vanda to the table - FirstWord Pharma",
-   "summary": "Bausch Health goes public with bid in hopes of bringing Vanda to the table FirstWord Pharma",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WWm5qVFh6cHVrU19POEpsMEhJVXlPeks1SGRvQXhMeTZKQlVDeEpYOGJMNE4xelM3R3I1OHI4TzNqUktjMzdxVWVmRlB6WHdKWVYw?oc=5",
-   "published": "2026-12-10T19:22:47Z",
-   "outlet": "FirstWord Pharma",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "c96a2b7755181601",
@@ -7504,6 +7504,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "c32421da52c62cf1",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Bausch Health goes public with bid in hopes of bringing Vanda to the table - FirstWord Pharma",
+   "summary": "Bausch Health goes public with bid in hopes of bringing Vanda to the table FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WWm5qVFh6cHVrU19POEpsMEhJVXlPeks1SGRvQXhMeTZKQlVDeEpYOGJMNE4xelM3R3I1OHI4TzNqUktjMzdxVWVmRlB6WHdKWVYw?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "22ddb9ff44ba068a",
@@ -25766,6 +25777,17 @@
    "first_seen": null
   },
   {
+   "id": "d231fe66e206810d",
+   "company": "Regeneron",
+   "title": "After Monotherapy Miss, Cerevance’s Solengepras Clears Phase III As Parkinson’s Add-On - insights.citeline.com",
+   "summary": "After Monotherapy Miss, Cerevance’s Solengepras Clears Phase III As Parkinson’s Add-On insights.citeline.com",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNOEY5cVhLUnNual9faHY3VUZvX0JPQ0lVNzJuU1c5cm0xa05wMnlDWkk1ZUF2eEcyY1dHZWlJMm1kWlZvXzlGSU5PNVBsaTk1bkZ2UjZOLXZJVjQ2NXlsWVE4VHpJaTdsLU8wRGxPYnF0VDlOWDlrbG04c3loNnYzanYzcE9PMUpmWE5WWWpkQVI3MnNtVjhzQ3FUZ2J0ZXNrWURjMnFjSTFPVS1xMlBQYnNJcVZHYVpWTGNTOGlIUkxhN3pmM2J2TVhCRW91Vnh4NDlCXy1MbzNISEZfNGRlcTdjbVRMOFhQRUZfbkk4UkptdG4tR0lsd0xlaWd5TTZY?oc=5",
+   "published": "2026-10-07T07:00:00Z",
+   "outlet": "insights.citeline.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "0d3e8e2abb798513",
    "company": "Novartis",
    "title": "Neuroscience Territory Account Specialist – New Orleans - Novartis",
@@ -42192,7 +42214,7 @@
    "id": "fcfe88e2cca4b407",
    "company": "Biogen",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -48926,6 +48948,17 @@
    "title": "Minerva Presents Safety Trial Data on Roluperidone, Olanzapine - The Clinical Trial Vanguard",
    "summary": "Minerva Presents Safety Trial Data on Roluperidone, Olanzapine The Clinical Trial Vanguard",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSm9OaUJRdDBhTUZqUlFpN0d5UnhzNVowWWxTaS1EcDF2TjVXZmVYZXdQZFp3eUN4TGFtOEVSY182cFliQ2ZOZEpyWWM4a0w3dU16MTZHM1hiTDZnVFRodVZKY2ItSnRYVlRtak5vekNVX1BaNHQyRkFTalNkRWpRekV2cVFyT0RUb0dlb3FJd1d0M193S0RiaDRDSW02UG9xSFpwRktCdDk?oc=5",
+   "published": "2026-03-27T07:00:00Z",
+   "outlet": "The Clinical Trial Vanguard",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "ba80a098aa9db4ce",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharma Begins Pivotal Phase 3 Schizophrenia Trial - The Clinical Trial Vanguard",
+   "summary": "LB Pharma Begins Pivotal Phase 3 Schizophrenia Trial The Clinical Trial Vanguard",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRmI5S1R2N21rWGpROWtQQlJjdWFHSnZybWl1S1d3dUZsaGJ5VndjR3VDZnkxSmVBVEdEUnR6WUR0Z3ZqMGU5dzBJUVNTd3pSeUl5VHBGOF90ME5pSHpJVk54WTJSZHJqTEg2cllid0tqQUMyR2RMZnEzZnNSUHZxbW5JR1M5T1RwdXJxWFpnMVUydDY0WURmUUlkLVI?oc=5",
    "published": "2026-03-27T07:00:00Z",
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (newsroom not indexed)",
