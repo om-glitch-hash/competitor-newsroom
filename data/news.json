@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:45:22Z",
+ "updated": "2026-12-29T18:45:47Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1940,17 +1940,6 @@
    "first_seen": "2026-12-29T04:30:25Z"
   },
   {
-   "id": "bec53c0b14d01d14",
-   "company": "Usona Institute",
-   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
-   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
-   "published": "2026-12-28T14:21:47Z",
-   "outlet": "Northern Transmissions",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "d6eedbd3d5590285",
    "company": "BlueRock Therapeutics",
    "title": "Trial primary completion changed 2027-05 → 2030-04: Continued Evaluation of Patients With Parkinson's Disease Who Previously Received BRT-DA01",
@@ -2169,6 +2158,17 @@
    "outlet": "Stock Traders Daily",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-26T12:00:31Z"
+  },
+  {
+   "id": "bec53c0b14d01d14",
+   "company": "Usona Institute",
+   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
+   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
+   "published": "2026-12-26T06:32:14Z",
+   "outlet": "Northern Transmissions",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "73798ba0d941acda",
@@ -4270,17 +4270,6 @@
    "outlet": "StreetInsider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T11:00:32Z"
-  },
-  {
-   "id": "808c5a2c7ebf91a8",
-   "company": "Alterity Therapeutics",
-   "title": "Alterity Therapeutics CEO to speak at Cantor Global Healthcare Conference - scanx.trade",
-   "summary": "Alterity Therapeutics CEO to speak at Cantor Global Healthcare Conference scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3FQV3FBREV2TklndGt3VmNvU2pDYVhYYTZNd09xdklxTUt1OGZLZFdHOGtMLW1aOUstMHQyMGZWMXdROUZPc1FSOHBIV1VKSWxrRVFlT1Fucm5aY2RSYUNsSjRlN1d3X1VlZUotRzRobVBfb3RhMG1PcS1ZTUFtUlFROEprbllhYjdHenIycnM0UWphUWhENnJwa0J1RjFyaE45anRxOFNJcTBpRVlTYkk2Y0JvejNWTkNJeDR4MXdIUQ?oc=5",
-   "published": "2026-12-17T10:38:15Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "9658df4f2c486c45",
@@ -31046,6 +31035,17 @@
    "first_seen": null
   },
   {
+   "id": "808c5a2c7ebf91a8",
+   "company": "Alterity Therapeutics",
+   "title": "Alterity Therapeutics CEO to speak at Cantor Global Healthcare Conference - scanx.trade",
+   "summary": "Alterity Therapeutics CEO to speak at Cantor Global Healthcare Conference scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT3FQV3FBREV2TklndGt3VmNvU2pDYVhYYTZNd09xdklxTUt1OGZLZFdHOGtMLW1aOUstMHQyMGZWMXdROUZPc1FSOHBIV1VKSWxrRVFlT1Fucm5aY2RSYUNsSjRlN1d3X1VlZUotRzRobVBfb3RhMG1PcS1ZTUFtUlFROEprbllhYjdHenIycnM0UWphUWhENnJwa0J1RjFyaE45anRxOFNJcTBpRVlTYkk2Y0JvejNWTkNJeDR4MXdIUQ?oc=5",
+   "published": "2026-09-03T07:00:00Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "51ba26aa6bff86a6",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon to Present at Wells Fargo Healthcare Conference - Xenon Pharmaceuticals Inc.",
@@ -44107,7 +44107,7 @@
    "company": "AskBio (Bayer)",
    "title": "AskBio Announces 6 Presentations at American Society of Gene and Cell Therapy (ASGCT) 29th Annual Meeting - AskBio",
    "summary": "AskBio Announces 6 Presentations at American Society of Gene and Cell Therapy (ASGCT) 29th Annual Meeting AskBio",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xZ2tfUV9PTXVYekhBZjkwdnNURWlSNWxWMWc5WFhvSmN6NVFQc0tRbUxMTG9iZnpjb29pVl9xSnhhc1c0Z0Y5elZaWDhrUmlkWDJ0REdrN010UHFaZE5zTHVMcFE0NkJ0N1BPR1lVdnhpVHRjV3Bz?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWTU5bjgtMnhDeU9DM3JFVTVFQUFVZVJQblAtYk1VUVdBTXZQYXE4eXJtLU5xWDVRSTRQU3VJaWJGYUotVzZha25UT3p4VmtNUFZkVjc3aVZhN0RvaDNNQlJyMTl2R2RvQ19jd1l3S3pWYnpzNE9tdE4tQ0tHcHhnUTZPcXdfTFU?oc=5",
    "published": "2026-05-07T07:00:00Z",
    "outlet": "AskBio",
    "method": "newsroom via Google News (site:)",
