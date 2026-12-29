@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:45:25Z",
+ "updated": "2026-12-29T21:00:33Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2853,6 +2853,17 @@
    "first_seen": "2026-12-23T19:30:32Z"
   },
   {
+   "id": "5eaec202c203b607",
+   "company": "Neumora Therapeutics",
+   "title": "Layoff Tracker: Vistagen cuts staff for 3rd time this year - BioSpace",
+   "summary": "Layoff Tracker: Vistagen cuts staff for 3rd time this year BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5",
+   "published": "2026-12-21T20:45:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "19a96ceb1aabe852",
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "FDA approves Hikma's generic of J&J's nasal spray for depression - Yahoo",
@@ -3148,17 +3159,6 @@
    "outlet": "Minichart",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-21T10:00:36Z"
-  },
-  {
-   "id": "5eaec202c203b607",
-   "company": "Neumora Therapeutics",
-   "title": "Layoff Tracker: Vistagen cuts staff for 3rd time this year - BioSpace",
-   "summary": "Layoff Tracker: Vistagen cuts staff for 3rd time this year BioSpace",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5",
-   "published": "2026-12-21T08:00:00Z",
-   "outlet": "BioSpace",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "908ebb384db4d08d",
@@ -6142,6 +6142,17 @@
    "first_seen": null
   },
   {
+   "id": "23fef29899cd4c11",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 - 더파마뉴스",
+   "summary": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVUwcFExcFVVejdkWnpRNjEtTFhldGh1dUVFWFpxaHEzYjc2YlJNdm0zS2t4S1R2b19rdkYya1dtVTJnSEo4aks1SjJwSVZ3bU9udl9oNVZ5LUxLSkpnbnZIckowNlZ1dHI0NndUS2tkNWpDY2lQeUR1UG1OMnFqVFNlMkc3M2FDcXRDRG9BY0hZaTZSSFdvMGlaUThpUQ?oc=5",
+   "published": "2026-12-14T08:00:00Z",
+   "outlet": "더파마뉴스",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "606629eeff814fbb",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health Proposes $7 Per Share All-Cash Acquisition Of Vanda Pharmaceuticals At 66% Premium - Pulse 2.0",
@@ -6162,17 +6173,6 @@
    "outlet": "Stock Traders Daily",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T07:00:34Z"
-  },
-  {
-   "id": "23fef29899cd4c11",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 - 더파마뉴스",
-   "summary": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 더파마뉴스",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVUwcFExcFVVejdkWnpRNjEtTFhldGh1dUVFWFpxaHEzYjc2YlJNdm0zS2t4S1R2b19rdkYya1dtVTJnSEo4aks1SjJwSVZ3bU9udl9oNVZ5LUxLSkpnbnZIckowNlZ1dHI0NndUS2tkNWpDY2lQeUR1UG1OMnFqVFNlMkc3M2FDcXRDRG9BY0hZaTZSSFdvMGlaUThpUQ?oc=5",
-   "published": "2026-12-13T16:47:00Z",
-   "outlet": "더파마뉴스",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "741fe16f8cec9d35",
@@ -6934,17 +6934,6 @@
    "first_seen": "2026-12-11T11:30:23Z"
   },
   {
-   "id": "4249ea592b7232e2",
-   "company": "BioVie",
-   "title": "BioVie outlines Phase 3 clinical trial plans for 2027 | NASDAQ:BIVI, NASDAQ:BIVIW - Proactive financial news",
-   "summary": "BioVie outlines Phase 3 clinical trial plans for 2027 | NASDAQ:BIVI, NASDAQ:BIVIW Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEFDWEZ3cjhnNlpOU29ZazViOVhiNW9zSDliaU91UG5tYmVSUHlRVWFCRldmYTVqWDRPMk04STBMeUZDNWdWQ2dGRGFvSUExeUxaT3JYQUxuR2RhVVRRMXdOb1hETWRTbWtqRnVrYUt5dlQ1TUtNZ3RjZ2pfc00zdk9rV1FnWElVSE9JRWQwZ3Jpa21uVmlRdVpHbnhSZXFoUHU0WnRSd2VHOVdMMnFRREs3NDRRdlE?oc=5",
-   "published": "2026-12-10T19:05:38Z",
-   "outlet": "Proactive financial news",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "a55f7e37e384c561",
    "company": "AC Immune",
    "title": "AC Immune secures CHF 58.5 million from Kiniksa deal - grafa.com",
@@ -7658,6 +7647,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "4249ea592b7232e2",
+   "company": "BioVie",
+   "title": "BioVie outlines Phase 3 clinical trial plans for 2027 | NASDAQ:BIVI, NASDAQ:BIVIW - Proactive financial news",
+   "summary": "BioVie outlines Phase 3 clinical trial plans for 2027 | NASDAQ:BIVI, NASDAQ:BIVIW Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEFDWEZ3cjhnNlpOU29ZazViOVhiNW9zSDliaU91UG5tYmVSUHlRVWFCRldmYTVqWDRPMk04STBMeUZDNWdWQ2dGRGFvSUExeUxaT3JYQUxuR2RhVVRRMXdOb1hETWRTbWtqRnVrYUt5dlQ1TUtNZ3RjZ2pfc00zdk9rV1FnWElVSE9JRWQwZ3Jpa21uVmlRdVpHbnhSZXFoUHU0WnRSd2VHOVdMMnFRREs3NDRRdlE?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "Proactive financial news",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "dcb4bd79380517e2",
@@ -9497,6 +9497,17 @@
    "first_seen": null
   },
   {
+   "id": "16bda980041a11f2",
+   "company": "Rapport Therapeutics",
+   "title": "Rapport Therapeutics (NDQ:RAPP): The Market Is Waiting For Phase 3, But RAP-219 Is Already Much Bigger Than An Epilepsy Drug - Stocks Down Under",
+   "summary": "Rapport Therapeutics (NDQ:RAPP): The Market Is Waiting For Phase 3, But RAP-219 Is Already Much Bigger Than An Epilepsy Drug Stocks Down Under",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XMk1rMGVZSTY0MXRNTGVvVV9GTmhydEFxVmYwZDNTT0p3MVhmWFNsemljVmh2WENwMEtSZ1k4TTA3X3VvTmNtZGNGcW51SGVKV1dWdnlHWmtaSld2OXBlbFBHbG9Tdll5OTdjaHc4bw?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "outlet": "Stocks Down Under",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
+  },
+  {
    "id": "13355a41349f2562",
    "company": "Gain Therapeutics",
    "title": "Gain Therapeutics (GANX) Stock Chart - Stock Titan",
@@ -9614,17 +9625,6 @@
    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLYS1haFViZVBLbHkyck5UcS01NUNuSE1RWGlJT2FkQks3aWhOR3FRT3NsRG9yYUpMcDV0WGktTldwUXJMS25nczhjamt6UTVu?oc=5",
    "published": "2026-12-07T00:08:19Z",
    "outlet": "Stock Titan",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
-   "id": "16bda980041a11f2",
-   "company": "Rapport Therapeutics",
-   "title": "Rapport Therapeutics (NDQ:RAPP): The Market Is Waiting For Phase 3, But RAP-219 Is Already Much Bigger Than An Epilepsy Drug - Stocks Down Under",
-   "summary": "Rapport Therapeutics (NDQ:RAPP): The Market Is Waiting For Phase 3, But RAP-219 Is Already Much Bigger Than An Epilepsy Drug Stocks Down Under",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XMk1rMGVZSTY0MXRNTGVvVV9GTmhydEFxVmYwZDNTT0p3MVhmWFNsemljVmh2WENwMEtSZ1k4TTA3X3VvTmNtZGNGcW51SGVKV1dWdnlHWmtaSld2OXBlbFBHbG9Tdll5OTdjaHc4bw?oc=5",
-   "published": "2026-12-06T18:57:26Z",
-   "outlet": "Stocks Down Under",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-08T04:30:21Z"
   },
@@ -54985,7 +54985,7 @@
    "id": "2d47fcc7b4a0fbb2",
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion - pharmaphorum",
-   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion pharmaphorum",
+   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWNaMkJBUHRnRFpCUDQydkJaQk1jeFpjdWRSazNJNUlsbFVkczhnRlhseGREel9JRF93Tm5TWUVENkpwOXNkVno1cnpxZmhFazI5eWdYcXo3LTJtWFBweVVZVWFqcjRPVGNqci0xUmE0elI2WER5TGs1dnc2bXlRWA?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "pharmaphorum",
