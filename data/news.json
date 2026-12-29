@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:45:24Z",
+ "updated": "2026-12-29T09:00:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1795,17 +1795,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T04:30:25Z"
-  },
-  {
-   "id": "bec53c0b14d01d14",
-   "company": "Usona Institute",
-   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
-   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
-   "published": "2026-12-28T14:21:47Z",
-   "outlet": "Northern Transmissions",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "d6eedbd3d5590285",
@@ -6428,17 +6417,6 @@
    "first_seen": "2026-12-13T00:00:28Z"
   },
   {
-   "id": "0d1a93e142da788a",
-   "company": "Eli Lilly",
-   "title": "Leal Therapeutics CEO Asa Abeliovich bets brain metabolism can crack schizophrenia and ALS with $30 million from Eli Lilly - BigGo Finance",
-   "summary": "Leal Therapeutics CEO Asa Abeliovich bets brain metabolism can crack schizophrenia and ALS with $30 million from Eli Lilly BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lT2lISFhCRzZ2ZzRhUjd4Zk1JRlVZdm93M0ZlRGRuc1R4Nm9OSHNlaHNlam5zZjFFQkJ4algxSlYxTnlpRFo5eFc2aktlaHYydjFZSVBKclRFVkE?oc=5",
-   "published": "2026-12-11T11:09:00Z",
-   "outlet": "BigGo Finance",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "94105a5c81fae9a9",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda soars on news of takeover bid from Bausch Health - The Pharma Letter",
@@ -6448,6 +6426,17 @@
    "outlet": "The Pharma Letter",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-11T11:30:23Z"
+  },
+  {
+   "id": "0d1a93e142da788a",
+   "company": "Eli Lilly",
+   "title": "Leal Therapeutics CEO Asa Abeliovich bets brain metabolism can crack schizophrenia and ALS with $30 million from Eli Lilly - BigGo Finance",
+   "summary": "Leal Therapeutics CEO Asa Abeliovich bets brain metabolism can crack schizophrenia and ALS with $30 million from Eli Lilly BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lT2lISFhCRzZ2ZzRhUjd4Zk1JRlVZdm93M0ZlRGRuc1R4Nm9OSHNlaHNlam5zZjFFQkJ4algxSlYxTnlpRFo5eFc2aktlaHYydjFZSVBKclRFVkE?oc=5",
+   "published": "2026-12-11T08:00:00Z",
+   "outlet": "BigGo Finance",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "6db172ffae473297",
@@ -8991,17 +8980,6 @@
    "first_seen": null
   },
   {
-   "id": "0ac6f14e61d3a5a4",
-   "company": "Eli Lilly",
-   "title": "Pharmaceutical company Eli Lilly presents data on monthly obesity drug — CNBC - UA.NEWS",
-   "summary": "Pharmaceutical company Eli Lilly presents data on monthly obesity drug — CNBC UA.NEWS",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWkJFQkRjWlR5YWtuXzYxXzIxTktiMVFGd0RUVVVTMDJ6QjJOQWpHbno5OHBVXzg3OG8tb3NBazBIQjFMNkRmT3lGczRNcG9yaFljTExfYmlVcFJCMHJiOHFUb1F0TDR3Z09tREdCbUZ5OWJsTHpRQndyZTIwQ3ZjZzI3V0tERVVMclIyRzRBekluTHpudU1HX0V3dzhyQU1jUkZ2U3BTUlJLY2xsaVJwTTRsSFk5Ym5iWkNIZXpSWQ?oc=5",
-   "published": "2026-12-07T17:16:15Z",
-   "outlet": "UA.NEWS",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
    "id": "3072d1984466f0a8",
    "company": "Eli Lilly",
    "title": "Lilly reports monthly brenipatide weight-loss d... - Pluang",
@@ -9088,6 +9066,17 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-07T12:17:50Z"
+  },
+  {
+   "id": "0ac6f14e61d3a5a4",
+   "company": "Eli Lilly",
+   "title": "Pharmaceutical company Eli Lilly presents data on monthly obesity drug — CNBC - UA.NEWS",
+   "summary": "Pharmaceutical company Eli Lilly presents data on monthly obesity drug — CNBC UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWkJFQkRjWlR5YWtuXzYxXzIxTktiMVFGd0RUVVVTMDJ6QjJOQWpHbno5OHBVXzg3OG8tb3NBazBIQjFMNkRmT3lGczRNcG9yaFljTExfYmlVcFJCMHJiOHFUb1F0TDR3Z09tREdCbUZ5OWJsTHpRQndyZTIwQ3ZjZzI3V0tERVVMclIyRzRBekluTHpudU1HX0V3dzhyQU1jUkZ2U3BTUlJLY2xsaVJwTTRsSFk5Ym5iWkNIZXpSWQ?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "outlet": "UA.NEWS",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "cf3613329d42219f",
@@ -15320,7 +15309,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -19503,6 +19492,17 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaG1ycVdicXhmWEVLUlJ1cUl2Q2dyNnVCNm9ZaWx0NUdfMkd4cHROSGYzM3RfeFBlNHZHSmhFTlZuTWVObWgxZ0NFc28yaVk4ZjdYclk3ZkM0WXo1cW9XRDUxV19QcnZtcHhreGpSZVA3dDZHNEpWeFFLNnBRZEJNdTE1b2oyY3A1Qlh5Z3FTMHg4QnhDclpZZlotNUJRU2VtZjhhX3BqN2pWSjUwdTN6RnlIallNSWdqZXB6SnhR?oc=5",
    "published": "2026-11-05T08:00:00Z",
    "outlet": "Stock Titan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "8bfdfcbd7971b969",
+   "company": "Eli Lilly",
+   "title": "Eli Lilly gets BofA target hike as non-obesity pipeline takes focus - Proactive financial news",
+   "summary": "Eli Lilly gets BofA target hike as non-obesity pipeline takes focus Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbEJ1VnoyMnhheUlQdUUydnVydHBsR1BGRDVxb0hfX2tNN2ZWZGxDb0M4cjBqbHc3dS00bldiTDF2TjcwQTkwYkVYMGZEaXg3VmVLMXhsUTZqLVQxUENvbDAydlNTR1hwZlp4Ymx1WC1fbWtUX0w5WHRKbFdyQVJQWFNMWlJtSkFEYnoxUGJWeFVCSVNNS21wUXYtODJBS2JKUXl3WXhqOFItVDhmTlZlU3I5ZG9ZbUV6N0JMTUZYNGZ2OEVzaFJfYy16VXl5Tl9HSGhlRg?oc=5",
+   "published": "2026-11-05T08:00:00Z",
+   "outlet": "Proactive financial news",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -36315,6 +36315,17 @@
    "first_seen": null
   },
   {
+   "id": "bec53c0b14d01d14",
+   "company": "Usona Institute",
+   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
+   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
+   "published": "2026-07-22T15:59:40Z",
+   "outlet": "Northern Transmissions",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "cdef108db2cb7b17",
    "company": "TG Therapeutics",
    "title": "Careers 196 SrMgr-QualitySystems - TG Therapeutics",
@@ -42412,7 +42423,7 @@
    "id": "36b7e9860454741f",
    "company": "Denali Therapeutics",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
