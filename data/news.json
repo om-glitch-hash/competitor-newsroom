@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:00:30Z",
+ "updated": "2026-12-29T13:15:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -6065,6 +6065,17 @@
    "first_seen": null
   },
   {
+   "id": "23fef29899cd4c11",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 - 더파마뉴스",
+   "summary": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVUwcFExcFVVejdkWnpRNjEtTFhldGh1dUVFWFpxaHEzYjc2YlJNdm0zS2t4S1R2b19rdkYya1dtVTJnSEo4aks1SjJwSVZ3bU9udl9oNVZ5LUxLSkpnbnZIckowNlZ1dHI0NndUS2tkNWpDY2lQeUR1UG1OMnFqVFNlMkc3M2FDcXRDRG9BY0hZaTZSSFdvMGlaUThpUQ?oc=5",
+   "published": "2026-12-14T08:00:00Z",
+   "outlet": "더파마뉴스",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "606629eeff814fbb",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health Proposes $7 Per Share All-Cash Acquisition Of Vanda Pharmaceuticals At 66% Premium - Pulse 2.0",
@@ -6085,17 +6096,6 @@
    "outlet": "Stock Traders Daily",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T07:00:34Z"
-  },
-  {
-   "id": "23fef29899cd4c11",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 - 더파마뉴스",
-   "summary": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 더파마뉴스",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVUwcFExcFVVejdkWnpRNjEtTFhldGh1dUVFWFpxaHEzYjc2YlJNdm0zS2t4S1R2b19rdkYya1dtVTJnSEo4aks1SjJwSVZ3bU9udl9oNVZ5LUxLSkpnbnZIckowNlZ1dHI0NndUS2tkNWpDY2lQeUR1UG1OMnFqVFNlMkc3M2FDcXRDRG9BY0hZaTZSSFdvMGlaUThpUQ?oc=5",
-   "published": "2026-12-13T16:47:00Z",
-   "outlet": "더파마뉴스",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "741fe16f8cec9d35",
@@ -39431,7 +39431,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -42489,7 +42489,7 @@
    "id": "36b7e9860454741f",
    "company": "Denali Therapeutics",
    "title": "Biogen, Denali pull Parkinson's drug after failed trial - pharmaphorum",
-   "summary": "Biogen, Denali pull Parkinson's drug after failed trial pharmaphorum",
+   "summary": "Biogen, Denali pull Parkinson's drug after failed trial Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa3ozNkV4d2Y0aUdVTmJLM2ROMTVuMDRlcVFrVi1rVmJHVzlweTdTZ1M4d2pjX3BRYlhaY0tLakZaODRjM2l0bUtCS3Y5clBBQ0ZobE9WSnNKWTJseVE4VmlzaXhsRktwUDVOUmhFTjVlS19UR0o4X1dQR0M1cUZKWFVxb29rMExBOG5V?oc=5",
    "published": "2026-05-22T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -54853,7 +54853,7 @@
    "id": "2d47fcc7b4a0fbb2",
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion - pharmaphorum",
-   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion Pharmaphorum",
+   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWNaMkJBUHRnRFpCUDQydkJaQk1jeFpjdWRSazNJNUlsbFVkczhnRlhseGREel9JRF93Tm5TWUVENkpwOXNkVno1cnpxZmhFazI5eWdYcXo3LTJtWFBweVVZVWFqcjRPVGNqci0xUmE0elI2WER5TGs1dnc2bXlRWA?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "pharmaphorum",
