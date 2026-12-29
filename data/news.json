@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:45:24Z",
+ "updated": "2026-12-29T03:00:31Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1729,6 +1729,17 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-28T21:30:27Z"
+  },
+  {
+   "id": "3c71b30d5fcd95f2",
+   "company": "Arvinas",
+   "title": "Arvinas shares Phase 1 ARV-102 data showing LRRK2 degradation - scanx.trade",
+   "summary": "Arvinas shares Phase 1 ARV-102 data showing LRRK2 degradation scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUDVqdEpVNTdxektzanh4LU9HSGl3dnJBTnd6azhybW1YOHVQSFBGNWdnY3N2RGJ1NEp1ckNtVVRwUmFGQU9WVVpEUTIyZjNIRFNUM1pWSzIyWGVKTkQ4U0twUDFMYm1TM0hRaEdma2RvbGxEMmE1SC1xX2lQcmRxRmVtR1JmSEZ0dkhPWm4ydTlkQ3lzN2Y4SWdXQUZpMlNPSzRZWGZRbDIxTkRRemhSU3Jaaw?oc=5",
+   "published": "2026-12-28T18:15:45Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T03:00:31Z"
   },
   {
    "id": "41c3d6e38ce307a6",
@@ -41661,6 +41672,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -41669,17 +41691,6 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
