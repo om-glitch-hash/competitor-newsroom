@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:00:32Z",
+ "updated": "2026-12-29T19:15:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2853,17 +2853,6 @@
    "first_seen": "2026-12-23T19:30:32Z"
   },
   {
-   "id": "5eaec202c203b607",
-   "company": "Neumora Therapeutics",
-   "title": "Layoff Tracker: Vistagen cuts staff for 3rd time this year - BioSpace",
-   "summary": "Layoff Tracker: Vistagen cuts staff for 3rd time this year BioSpace",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5",
-   "published": "2026-12-21T20:45:00Z",
-   "outlet": "BioSpace",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "19a96ceb1aabe852",
    "company": "Johnson & Johnson (incl. Intra-Cellular)",
    "title": "FDA approves Hikma's generic of J&J's nasal spray for depression - Yahoo",
@@ -3159,6 +3148,17 @@
    "outlet": "Minichart",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-21T10:00:36Z"
+  },
+  {
+   "id": "5eaec202c203b607",
+   "company": "Neumora Therapeutics",
+   "title": "Layoff Tracker: Vistagen cuts staff for 3rd time this year - BioSpace",
+   "summary": "Layoff Tracker: Vistagen cuts staff for 3rd time this year BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5",
+   "published": "2026-12-21T08:00:00Z",
+   "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "908ebb384db4d08d",
@@ -6142,17 +6142,6 @@
    "first_seen": null
   },
   {
-   "id": "23fef29899cd4c11",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 - 더파마뉴스",
-   "summary": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 더파마뉴스",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVUwcFExcFVVejdkWnpRNjEtTFhldGh1dUVFWFpxaHEzYjc2YlJNdm0zS2t4S1R2b19rdkYya1dtVTJnSEo4aks1SjJwSVZ3bU9udl9oNVZ5LUxLSkpnbnZIckowNlZ1dHI0NndUS2tkNWpDY2lQeUR1UG1OMnFqVFNlMkc3M2FDcXRDRG9BY0hZaTZSSFdvMGlaUThpUQ?oc=5",
-   "published": "2026-12-14T08:00:00Z",
-   "outlet": "더파마뉴스",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "606629eeff814fbb",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health Proposes $7 Per Share All-Cash Acquisition Of Vanda Pharmaceuticals At 66% Premium - Pulse 2.0",
@@ -6173,6 +6162,17 @@
    "outlet": "Stock Traders Daily",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T07:00:34Z"
+  },
+  {
+   "id": "23fef29899cd4c11",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 - 더파마뉴스",
+   "summary": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVUwcFExcFVVejdkWnpRNjEtTFhldGh1dUVFWFpxaHEzYjc2YlJNdm0zS2t4S1R2b19rdkYya1dtVTJnSEo4aks1SjJwSVZ3bU9udl9oNVZ5LUxLSkpnbnZIckowNlZ1dHI0NndUS2tkNWpDY2lQeUR1UG1OMnFqVFNlMkc3M2FDcXRDRG9BY0hZaTZSSFdvMGlaUThpUQ?oc=5",
+   "published": "2026-12-13T16:47:00Z",
+   "outlet": "더파마뉴스",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "741fe16f8cec9d35",
@@ -6945,17 +6945,6 @@
    "first_seen": "2026-12-10T19:15:21Z"
   },
   {
-   "id": "4249ea592b7232e2",
-   "company": "BioVie",
-   "title": "BioVie outlines Phase 3 clinical trial plans for 2027 | NASDAQ:BIVI, NASDAQ:BIVIW - Proactive financial news",
-   "summary": "BioVie outlines Phase 3 clinical trial plans for 2027 | NASDAQ:BIVI, NASDAQ:BIVIW Proactive financial news",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEFDWEZ3cjhnNlpOU29ZazViOVhiNW9zSDliaU91UG5tYmVSUHlRVWFCRldmYTVqWDRPMk04STBMeUZDNWdWQ2dGRGFvSUExeUxaT3JYQUxuR2RhVVRRMXdOb1hETWRTbWtqRnVrYUt5dlQ1TUtNZ3RjZ2pfc00zdk9rV1FnWElVSE9JRWQwZ3Jpa21uVmlRdVpHbnhSZXFoUHU0WnRSd2VHOVdMMnFRREs3NDRRdlE?oc=5",
-   "published": "2026-12-10T19:05:38Z",
-   "outlet": "Proactive financial news",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "a55f7e37e384c561",
    "company": "AC Immune",
    "title": "AC Immune secures CHF 58.5 million from Kiniksa deal - grafa.com",
@@ -7669,6 +7658,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "4249ea592b7232e2",
+   "company": "BioVie",
+   "title": "BioVie outlines Phase 3 clinical trial plans for 2027 | NASDAQ:BIVI, NASDAQ:BIVIW - Proactive financial news",
+   "summary": "BioVie outlines Phase 3 clinical trial plans for 2027 | NASDAQ:BIVI, NASDAQ:BIVIW Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUEFDWEZ3cjhnNlpOU29ZazViOVhiNW9zSDliaU91UG5tYmVSUHlRVWFCRldmYTVqWDRPMk04STBMeUZDNWdWQ2dGRGFvSUExeUxaT3JYQUxuR2RhVVRRMXdOb1hETWRTbWtqRnVrYUt5dlQ1TUtNZ3RjZ2pfc00zdk9rV1FnWElVSE9JRWQwZ3Jpa21uVmlRdVpHbnhSZXFoUHU0WnRSd2VHOVdMMnFRREs3NDRRdlE?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "Proactive financial news",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "f08565a858077bcf",
@@ -27669,6 +27669,17 @@
    "first_seen": null
   },
   {
+   "id": "8411b24cbd62b9d7",
+   "company": "Usona Institute",
+   "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
+   "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
+   "published": "2026-09-24T14:42:15Z",
+   "outlet": "Paste Magazine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "e51c162b1684797c",
    "company": "Transcend Therapeutics",
    "title": "Blake Mandell - BioSpace",
@@ -27676,17 +27687,6 @@
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVN0ZoZEw4UGdHNThqdmNSMVE0X001QnJuSXNQMGZjNzVDWmdqNHl0aVcweUVvRi1hYTFDX2FOSUFRZTI2VDA3STVaNHZES00?oc=5",
    "published": "2026-09-24T07:56:58Z",
    "outlet": "BioSpace",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "8411b24cbd62b9d7",
-   "company": "Usona Institute",
-   "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
-   "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
-   "published": "2026-09-24T07:00:00Z",
-   "outlet": "Paste Magazine",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -39541,7 +39541,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -44107,7 +44107,7 @@
    "company": "AskBio (Bayer)",
    "title": "AskBio Announces 6 Presentations at American Society of Gene and Cell Therapy (ASGCT) 29th Annual Meeting - AskBio",
    "summary": "AskBio Announces 6 Presentations at American Society of Gene and Cell Therapy (ASGCT) 29th Annual Meeting AskBio",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWTU5bjgtMnhDeU9DM3JFVTVFQUFVZVJQblAtYk1VUVdBTXZQYXE4eXJtLU5xWDVRSTRQU3VJaWJGYUotVzZha25UT3p4VmtNUFZkVjc3aVZhN0RvaDNNQlJyMTl2R2RvQ19jd1l3S3pWYnpzNE9tdE4tQ0tHcHhnUTZPcXdfTFU?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xZ2tfUV9PTXVYekhBZjkwdnNURWlSNWxWMWc5WFhvSmN6NVFQc0tRbUxMTG9iZnpjb29pVl9xSnhhc1c0Z0Y5elZaWDhrUmlkWDJ0REdrN010UHFaZE5zTHVMcFE0NkJ0N1BPR1lVdnhpVHRjV3Bz?oc=5",
    "published": "2026-05-07T07:00:00Z",
    "outlet": "AskBio",
    "method": "newsroom via Google News (site:)",
@@ -46288,6 +46288,17 @@
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZEdkQTFKemxfaDlZdFZiR3ZpMm8tbVZRUzFfX1VNTFlSdVBvOUFqU2JrUU8zNmxWV3dHSEJmdk1SVmVXQzJDdmFPaEhYR3hTZE45R3BCMEdxYUpZTW1ONzJOdVU1X3pqN056YUlEUjd2NW1LME9rQTJqZW1NVF9vWkFwMHNJWW1iYklKVWVxc1dFV3hxRDBNRDlFaVB3OWJGOGhrSGhya1NZUzJzSm1IWDQ5cGFpa0pvMERWNHBRLVFSbFIxUWY0cWR3cw?oc=5",
    "published": "2026-04-24T07:00:00Z",
    "outlet": "CGTLive®",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "1978a123eaef1ee8",
+   "company": "Usona Institute",
+   "title": "FDA grants quick review for 3 psychedelic drug trials - NBC News",
+   "summary": "FDA grants quick review for 3 psychedelic drug trials NBC News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORklDVGxzenB2RE5BWm1kZlJmRWRvemh6YU1oVHhsdV9ySjJjb1BlQ01VTnh1ejlpMVpQOHpTRFk5dFg1enFHenBvV0F0VEZvM1M1dkRTczhMZWJnOHMwNjhmMW9BS0RkbDdHcHRPY1hhTWwzcFhfVlZPS2tSY1dfRWJJeTl5Nmt3YUd0ZGhwS3ZMVjFrcUxEMVFmakNINTNGRDl2cDRQS0x0VnpYQWdtUlBRMmNhVFFPRzFN?oc=5",
+   "published": "2026-04-24T07:00:00Z",
+   "outlet": "NBC News",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
