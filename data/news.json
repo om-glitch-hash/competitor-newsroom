@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:15:25Z",
+ "updated": "2026-12-29T17:30:54Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -4558,17 +4558,6 @@
    "first_seen": "2026-12-17T00:15:20Z"
   },
   {
-   "id": "c689710f4bfa1834",
-   "company": "Alkermes",
-   "title": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders - Investor's Business Daily",
-   "summary": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVl9odGo0ZElrX0FkelVuZmZIYnR2enBORXo2NlpjeXMyS3poMm4zbHo0bjRyZDNaeE1VVkdLUTV0eGRIamRMQmVOdmFhVDVzRXFsSGhUMW00dFhZNE1BOE1JM0xrRjZBVFdsbFNpNFZjOVA3Z1VTazNGY1BBZndIMVF4S3owZ1ExVUZ5WE5CWTR2eUtn?oc=5",
-   "published": "2026-12-16T21:14:00Z",
-   "outlet": "Investor's Business Daily",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T15:15:21Z"
-  },
-  {
    "id": "16d88745c8cca57d",
    "company": "Alkermes",
    "title": "0001193125-26-498464 | 8-K - Alkermes",
@@ -5260,6 +5249,17 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "c689710f4bfa1834",
+   "company": "Alkermes",
+   "title": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders - Investor's Business Daily",
+   "summary": "Alkermes Rises And Shines On A First In Sleep-Wake Disorders Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVl9odGo0ZElrX0FkelVuZmZIYnR2enBORXo2NlpjeXMyS3poMm4zbHo0bjRyZDNaeE1VVkdLUTV0eGRIamRMQmVOdmFhVDVzRXFsSGhUMW00dFhZNE1BOE1JM0xrRjZBVFdsbFNpNFZjOVA3Z1VTazNGY1BBZndIMVF4S3owZ1ExVUZ5WE5CWTR2eUtn?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "outlet": "Investor's Business Daily",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T15:15:21Z"
   },
   {
    "id": "5d29a33fa9135fb2",
@@ -6153,17 +6153,6 @@
    "first_seen": null
   },
   {
-   "id": "23fef29899cd4c11",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 - 더파마뉴스",
-   "summary": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 더파마뉴스",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVUwcFExcFVVejdkWnpRNjEtTFhldGh1dUVFWFpxaHEzYjc2YlJNdm0zS2t4S1R2b19rdkYya1dtVTJnSEo4aks1SjJwSVZ3bU9udl9oNVZ5LUxLSkpnbnZIckowNlZ1dHI0NndUS2tkNWpDY2lQeUR1UG1OMnFqVFNlMkc3M2FDcXRDRG9BY0hZaTZSSFdvMGlaUThpUQ?oc=5",
-   "published": "2026-12-14T08:00:00Z",
-   "outlet": "더파마뉴스",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "606629eeff814fbb",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health Proposes $7 Per Share All-Cash Acquisition Of Vanda Pharmaceuticals At 66% Premium - Pulse 2.0",
@@ -6184,6 +6173,17 @@
    "outlet": "Stock Traders Daily",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T07:00:34Z"
+  },
+  {
+   "id": "23fef29899cd4c11",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 - 더파마뉴스",
+   "summary": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVUwcFExcFVVejdkWnpRNjEtTFhldGh1dUVFWFpxaHEzYjc2YlJNdm0zS2t4S1R2b19rdkYya1dtVTJnSEo4aks1SjJwSVZ3bU9udl9oNVZ5LUxLSkpnbnZIckowNlZ1dHI0NndUS2tkNWpDY2lQeUR1UG1OMnFqVFNlMkc3M2FDcXRDRG9BY0hZaTZSSFdvMGlaUThpUQ?oc=5",
+   "published": "2026-12-13T16:47:00Z",
+   "outlet": "더파마뉴스",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "741fe16f8cec9d35",
@@ -27680,17 +27680,6 @@
    "first_seen": null
   },
   {
-   "id": "8411b24cbd62b9d7",
-   "company": "Usona Institute",
-   "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
-   "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
-   "published": "2026-09-24T14:42:15Z",
-   "outlet": "Paste Magazine",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "e51c162b1684797c",
    "company": "Transcend Therapeutics",
    "title": "Blake Mandell - BioSpace",
@@ -27698,6 +27687,17 @@
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVN0ZoZEw4UGdHNThqdmNSMVE0X001QnJuSXNQMGZjNzVDWmdqNHl0aVcweUVvRi1hYTFDX2FOSUFRZTI2VDA3STVaNHZES00?oc=5",
    "published": "2026-09-24T07:56:58Z",
    "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "8411b24cbd62b9d7",
+   "company": "Usona Institute",
+   "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
+   "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "outlet": "Paste Magazine",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -41925,17 +41925,6 @@
    "first_seen": null
   },
   {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T13:07:30Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -41944,6 +41933,17 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -54963,7 +54963,7 @@
    "id": "2d47fcc7b4a0fbb2",
    "company": "Ventyx Biosciences (acquired by Lilly, Mar 2026)",
    "title": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion - pharmaphorum",
-   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion Pharmaphorum",
+   "summary": "Rumour confirmed as Lilly buys Ventyx for $1.2 billion pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUWNaMkJBUHRnRFpCUDQydkJaQk1jeFpjdWRSazNJNUlsbFVkczhnRlhseGREel9JRF93Tm5TWUVENkpwOXNkVno1cnpxZmhFazI5eWdYcXo3LTJtWFBweVVZVWFqcjRPVGNqci0xUmE0elI2WER5TGs1dnc2bXlRWA?oc=5",
    "published": "2026-01-07T08:00:00Z",
    "outlet": "pharmaphorum",
