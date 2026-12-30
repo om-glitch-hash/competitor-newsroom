@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:00:36Z",
+ "updated": "2026-12-30T00:15:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1907,6 +1907,17 @@
    "first_seen": "2026-12-28T22:45:21Z"
   },
   {
+   "id": "bec53c0b14d01d14",
+   "company": "Usona Institute",
+   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
+   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
+   "published": "2026-12-28T22:23:58Z",
+   "outlet": "Northern Transmissions",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "b74f2034dad24071",
    "company": "Alkermes",
    "title": "Alkermes to Present at the 45th Annual J.P. Morgan Healthcare Conference - Business Wire",
@@ -2004,17 +2015,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T04:30:25Z"
-  },
-  {
-   "id": "bec53c0b14d01d14",
-   "company": "Usona Institute",
-   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
-   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
-   "published": "2026-12-28T14:21:47Z",
-   "outlet": "Northern Transmissions",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "d6eedbd3d5590285",
@@ -6219,17 +6219,6 @@
    "first_seen": null
   },
   {
-   "id": "23fef29899cd4c11",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 - 더파마뉴스",
-   "summary": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 더파마뉴스",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVUwcFExcFVVejdkWnpRNjEtTFhldGh1dUVFWFpxaHEzYjc2YlJNdm0zS2t4S1R2b19rdkYya1dtVTJnSEo4aks1SjJwSVZ3bU9udl9oNVZ5LUxLSkpnbnZIckowNlZ1dHI0NndUS2tkNWpDY2lQeUR1UG1OMnFqVFNlMkc3M2FDcXRDRG9BY0hZaTZSSFdvMGlaUThpUQ?oc=5",
-   "published": "2026-12-14T08:00:00Z",
-   "outlet": "더파마뉴스",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "606629eeff814fbb",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health Proposes $7 Per Share All-Cash Acquisition Of Vanda Pharmaceuticals At 66% Premium - Pulse 2.0",
@@ -6250,6 +6239,17 @@
    "outlet": "Stock Traders Daily",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-14T07:00:34Z"
+  },
+  {
+   "id": "23fef29899cd4c11",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 - 더파마뉴스",
+   "summary": "Neumora cuts 66% of staff to focus on obesity drug candidate NMRA-215 더파마뉴스",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVUwcFExcFVVejdkWnpRNjEtTFhldGh1dUVFWFpxaHEzYjc2YlJNdm0zS2t4S1R2b19rdkYya1dtVTJnSEo4aks1SjJwSVZ3bU9udl9oNVZ5LUxLSkpnbnZIckowNlZ1dHI0NndUS2tkNWpDY2lQeUR1UG1OMnFqVFNlMkc3M2FDcXRDRG9BY0hZaTZSSFdvMGlaUThpUQ?oc=5",
+   "published": "2026-12-13T16:47:00Z",
+   "outlet": "더파마뉴스",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "741fe16f8cec9d35",
@@ -37451,7 +37451,7 @@
    "id": "e238fb9f1df717ca",
    "company": "Eli Lilly",
    "title": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal - pharmaphorum",
-   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal Pharmaphorum",
+   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjVsMXFWOU91YVNhWG0yR2xCcUJSZ09JUnI0S0hnc2pVNGd5aVVMU3R4RVBrSGZYcVFBNXhOQlU3YjI0M1lKSlFvQnVVT0wyWVE5N2RDZVh5eVlqOEl3S01PQkdxcVZFbS1ubTRWSTk5QjIyeEVBTzBDN0g0TG42eA?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "pharmaphorum",
