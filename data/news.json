@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:15:24Z",
+ "updated": "2026-12-30T12:30:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,28 @@
   }
  },
  "items": [
+  {
+   "id": "8f5edc7bbd73542c",
+   "company": "Gain Therapeutics",
+   "title": "Gain Therapeutics will attend two San Francisco... - Pluang",
+   "summary": "Gain Therapeutics will attend two San Francisco... Pluang",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOc1I3ZWxLckVzVDFxLWJPQWptTDF6QjdwTFZEWFJScTNQUV81alZLWGVkb3hMTVZTeFc3Tkc1OXVCRzM4ZVpnWFYzUGVuYm4xZEw5bjlTZ2NCdG1PQlppSm03eGNOQm54dFNDZWxaV0JYYTBfQ1NvMkkxTG9LSmxVMFFFaHdmVXM4dEdYNW5WaHV5ei1fS1hQN2JEWQ?oc=5",
+   "published": "2026-12-30T12:18:52Z",
+   "outlet": "Pluang",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-30T12:30:27Z"
+  },
+  {
+   "id": "dbca24d8ff88128b",
+   "company": "Gain Therapeutics",
+   "title": "Gain Therapeutics Announces Conference Participation During J.P. Morgan Healthcare Conference Week - The Manila Times",
+   "summary": "Gain Therapeutics Announces Conference Participation During J.P. Morgan Healthcare Conference Week The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNllfN0Zvc0ZidUFDS2dsU1ZMUUxFMlNJX0UtZGxtbThXZF8tREdNeXJ5MDFnSE1OY195cFdDRGVaWmJiZGxscDdjLUl1QnI4OFkwT2Q3dWJHeE5aaDVsN2RsczNWWTNzYVB0aG9LVnVoM3JIYjF2SnhVdW03TEpFQ01MeVctUkxrX1BYQ1dPRFZVaE1MbHVhX0RnUnNBYWpHNHp3V1N1Qy10cXVjTklpUFJ3WlFXdXV6Z0gxeG82Qk9OYU9idU9vaXRqUEVSQWhvcHNxM0R5YURwWWNlNU5zLWNqUjRFaDFibFJDWTRzZGFTRG9JdkJFVk9ydjBrNlXSAYQCQVVfeXFMT3RBTFVKb2JIN3hpODA1MlAyaGlxeFpaR0tmVkkzYmtMVlhsSzVpMDZkbm9oN1BJcUZYaTQ3YVd0SzhjN2ZFbWk1eEtCSzJEVUdFTWJhXzVaMVEyanNSYlFEdDNKcWVCanZ1MUw1NkFGZUJYbEhkTFd5cExJTUJ1RVo1d3pfdEgtTTg1Z1R1OWZBTHJLVUpzNUZEbEFXMlhRby1Ia2JJOC1ic2daYXNFZVFfVFNIM2I5SURCS0JoVWRnRk5wXzEwU09TVTJnN0xhTUNwa21kSFFoMkhrNlZ0czFTMGFWd2dlVG80Rko1OWtHYk9GQTFicHI3djNBYXdfV2xJSG0?oc=5",
+   "published": "2026-12-30T12:12:47Z",
+   "outlet": "The Manila Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-30T12:30:27Z"
+  },
   {
    "id": "f0e2836b4357b1cc",
    "company": "Neurocrine Biosciences",
@@ -7187,17 +7209,6 @@
    "first_seen": "2026-12-13T00:30:22Z"
   },
   {
-   "id": "a05118e80f5c6650",
-   "company": "Vanda Pharmaceuticals",
-   "title": "Vanda Pharmaceuticals rejects Bausch Health's $7-per-share buyout bid - StreetInsider",
-   "summary": "Vanda Pharmaceuticals rejects Bausch Health's $7-per-share buyout bid StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUlFuSGs5a2VBTHl4M1RpakM1WDhNb0swWGhXa2ltVVNpaGt2V0lDUkQyalEzWFVQMW1aVDdQb0F1OTQzSWZmcTNyTnZsTzlxb1h3WlRyM0VGeGtjMlJ3a3hwZ0YwbHlONmxzbDc2OWlMMTNHdDZpWXQ5S0EyY2hfeFZLdXZqX0VjeXhxN19zY2p6Tkh0bndNdkpUUVBXNXRMN0dtS0JBVHBMZXlFNURaY2RsWFVNTFFVcWVjSTEzZURlZWV1NUtwZw?oc=5",
-   "published": "2026-12-10T16:54:06Z",
-   "outlet": "StreetInsider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T16:00:26Z"
-  },
-  {
    "id": "9d9606fd22f03215",
    "company": "Vanda Pharmaceuticals",
    "title": "Vanda says no to Bausch Health’s M&A offer - Endpoints News",
@@ -7845,6 +7856,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "a05118e80f5c6650",
+   "company": "Vanda Pharmaceuticals",
+   "title": "Vanda Pharmaceuticals rejects Bausch Health's $7-per-share buyout bid - StreetInsider",
+   "summary": "Vanda Pharmaceuticals rejects Bausch Health's $7-per-share buyout bid StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUlFuSGs5a2VBTHl4M1RpakM1WDhNb0swWGhXa2ltVVNpaGt2V0lDUkQyalEzWFVQMW1aVDdQb0F1OTQzSWZmcTNyTnZsTzlxb1h3WlRyM0VGeGtjMlJ3a3hwZ0YwbHlONmxzbDc2OWlMMTNHdDZpWXQ5S0EyY2hfeFZLdXZqX0VjeXhxN19zY2p6Tkh0bndNdkpUUVBXNXRMN0dtS0JBVHBMZXlFNURaY2RsWFVNTFFVcWVjSTEzZURlZWV1NUtwZw?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "StreetInsider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T16:00:26Z"
   },
   {
    "id": "662867c6ed9aeb99",
@@ -37594,7 +37616,7 @@
    "id": "e238fb9f1df717ca",
    "company": "Eli Lilly",
    "title": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal - pharmaphorum",
-   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal Pharmaphorum",
+   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjVsMXFWOU91YVNhWG0yR2xCcUJSZ09JUnI0S0hnc2pVNGd5aVVMU3R4RVBrSGZYcVFBNXhOQlU3YjI0M1lKSlFvQnVVT0wyWVE5N2RDZVh5eVlqOEl3S01PQkdxcVZFbS1ubTRWSTk5QjIyeEVBTzBDN0g0TG42eA?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -37748,7 +37770,7 @@
    "id": "8dcdcdcbf6712249",
    "company": "AtaiBeckley (Atai Beckley)",
    "title": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal - pharmaphorum",
-   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal Pharmaphorum",
+   "summary": "Lilly buys into psychedelics with $3.8bn AtaiBeckley deal pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdjVsMXFWOU91YVNhWG0yR2xCcUJSZ09JUnI0S0hnc2pVNGd5aVVMU3R4RVBrSGZYcVFBNXhOQlU3YjI0M1lKSlFvQnVVT0wyWVE5N2RDZVh5eVlqOEl3S01PQkdxcVZFbS1ubTRWSTk5QjIyeEVBTzBDN0g0TG42eA?oc=5",
    "published": "2026-07-16T07:00:00Z",
    "outlet": "pharmaphorum",
