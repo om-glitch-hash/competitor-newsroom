@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T07:45:43Z",
+ "updated": "2026-12-30T07:50:40Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1962,6 +1962,17 @@
    "first_seen": "2026-12-28T22:45:21Z"
   },
   {
+   "id": "bec53c0b14d01d14",
+   "company": "Usona Institute",
+   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
+   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
+   "published": "2026-12-28T22:23:58Z",
+   "outlet": "Northern Transmissions",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "b74f2034dad24071",
    "company": "Alkermes",
    "title": "Alkermes to Present at the 45th Annual J.P. Morgan Healthcare Conference - Business Wire",
@@ -2059,17 +2070,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T04:30:25Z"
-  },
-  {
-   "id": "bec53c0b14d01d14",
-   "company": "Usona Institute",
-   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
-   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
-   "published": "2026-12-28T14:21:47Z",
-   "outlet": "Northern Transmissions",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "d6eedbd3d5590285",
@@ -11752,17 +11752,6 @@
    "first_seen": "2026-12-02T06:52:25Z"
   },
   {
-   "id": "9bf832a12b0c4f1b",
-   "company": "Rapport Therapeutics",
-   "title": "Rapport Therapeutics (RAPP) Reports Sustained Seizure Reductions With RAP-219 In Long-Term Trial - Nasdaq",
-   "summary": "Rapport Therapeutics (RAPP) Reports Sustained Seizure Reductions With RAP-219 In Long-Term Trial Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSmloZDZaS0dFdGxtNHhRSnc5cFJ1blJQODRNM0xTR1NLdTYydVVpNXp0UnBVMklLTThQaTAzTVYyUUliS3Vfd25BQjh0bGdYRWtLV3V2d0J6SXgwSTN2dzYzYUtHU0I3Ti0zYUVrZW81YVo1cHl2TEtVcE5FZWVEaUF1a0tjSDYyTW1NNGZzSk1kZ2lOc2hnbDhReVFjRVZ0dGNSMzlGLW9xX0VKY2FNZjg3eUh1QjFITGc?oc=5",
-   "published": "2026-12-01T13:23:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-04T01:25:08Z"
-  },
-  {
    "id": "ec1749b4a00950d2",
    "company": "Annovis Bio",
    "title": "Annovis Bio Gets NYSE Notice on $1 Minimum Price; Second Listing Deficiency Persists - Minichart",
@@ -11882,6 +11871,17 @@
    "outlet": "Boehringer Ingelheim",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "9bf832a12b0c4f1b",
+   "company": "Rapport Therapeutics",
+   "title": "Rapport Therapeutics (RAPP) Reports Sustained Seizure Reductions With RAP-219 In Long-Term Trial - Nasdaq",
+   "summary": "Rapport Therapeutics (RAPP) Reports Sustained Seizure Reductions With RAP-219 In Long-Term Trial Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSmloZDZaS0dFdGxtNHhRSnc5cFJ1blJQODRNM0xTR1NLdTYydVVpNXp0UnBVMklLTThQaTAzTVYyUUliS3Vfd25BQjh0bGdYRWtLV3V2d0J6SXgwSTN2dzYzYUtHU0I3Ti0zYUVrZW81YVo1cHl2TEtVcE5FZWVEaUF1a0tjSDYyTW1NNGZzSk1kZ2lOc2hnbDhReVFjRVZ0dGNSMzlGLW9xX0VKY2FNZjg3eUh1QjFITGc?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-04T01:25:08Z"
   },
   {
    "id": "296965ed9aa27362",
@@ -27856,17 +27856,6 @@
    "first_seen": null
   },
   {
-   "id": "8411b24cbd62b9d7",
-   "company": "Usona Institute",
-   "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
-   "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
-   "published": "2026-09-24T14:42:15Z",
-   "outlet": "Paste Magazine",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "e51c162b1684797c",
    "company": "Transcend Therapeutics",
    "title": "Blake Mandell - BioSpace",
@@ -27874,6 +27863,17 @@
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVN0ZoZEw4UGdHNThqdmNSMVE0X001QnJuSXNQMGZjNzVDWmdqNHl0aVcweUVvRi1hYTFDX2FOSUFRZTI2VDA3STVaNHZES00?oc=5",
    "published": "2026-09-24T07:56:58Z",
    "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "8411b24cbd62b9d7",
+   "company": "Usona Institute",
+   "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
+   "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "outlet": "Paste Magazine",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -49155,7 +49155,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
