@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T22:45:26Z",
+ "updated": "2026-12-30T23:00:35Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1940,6 +1940,17 @@
    "first_seen": "2026-12-30T06:30:36Z"
   },
   {
+   "id": "bec53c0b14d01d14",
+   "company": "Usona Institute",
+   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
+   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
+   "published": "2026-12-29T21:52:50Z",
+   "outlet": "Northern Transmissions",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9f84115fbfc3e307",
    "company": "Supernus",
    "title": "Supernus Commercial Operations SVP Receives 61,604 Shares - StockTitan",
@@ -2202,17 +2213,6 @@
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-28T22:45:21Z"
-  },
-  {
-   "id": "bec53c0b14d01d14",
-   "company": "Usona Institute",
-   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
-   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
-   "published": "2026-12-28T22:23:58Z",
-   "outlet": "Northern Transmissions",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "b74f2034dad24071",
@@ -4503,17 +4503,6 @@
    "first_seen": "2026-11-30T13:53:46Z"
   },
   {
-   "id": "03a6198e5dbca491",
-   "company": "NeuroOne Medical Technologies",
-   "title": "NeuroOne Medical Technologies Corp Q4 Results: Loss narrows 29% YoY - scanx.trade",
-   "summary": "NeuroOne Medical Technologies Corp Q4 Results: Loss narrows 29% YoY scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbm9TQ3JvMkxaMlJqTzkwcmRqcnJiTEt3U0FGTk9nUEZ1OUZLNTl2T0taaE9tU0F0UXJISUlibHJ5U1J4cGxVMjVxUnkzc1UzVVZaYm4wSWFnWTZWZzlOeWZnWTdzaElrd0dPYnBKVHJkYjlkOXk3b284VzBqX29UdEE3RDRFUE16bWNnVDh4TUhQcHF3RGJWa1Y0VDRLczRiUFc0clFXdVRjMi1Ob1d0RXF0YXhfbGF6d09wZ2oxUQ?oc=5",
-   "published": "2026-12-17T13:07:19Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-17T13:15:22Z"
-  },
-  {
    "id": "d5af0e9c4827ed58",
    "company": "NeuroOne Medical Technologies",
    "title": "NeuroOne’s FY26 Q4 Product Revenue Rises 38.6% YoY - StockTitan",
@@ -4666,6 +4655,17 @@
    "outlet": "ESPN",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "03a6198e5dbca491",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne Medical Technologies Corp Q4 Results: Loss narrows 29% YoY - scanx.trade",
+   "summary": "NeuroOne Medical Technologies Corp Q4 Results: Loss narrows 29% YoY scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbm9TQ3JvMkxaMlJqTzkwcmRqcnJiTEt3U0FGTk9nUEZ1OUZLNTl2T0taaE9tU0F0UXJISUlibHJ5U1J4cGxVMjVxUnkzc1UzVVZaYm4wSWFnWTZWZzlOeWZnWTdzaElrd0dPYnBKVHJkYjlkOXk3b284VzBqX29UdEE3RDRFUE16bWNnVDh4TUhQcHF3RGJWa1Y0VDRLczRiUFc0clFXdVRjMi1Ob1d0RXF0YXhfbGF6d09wZ2oxUQ?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T13:15:22Z"
   },
   {
    "id": "92e9cbe510d03dfd",
@@ -12826,6 +12826,17 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85bmVrUWJ0Z19DQTN6TjFUaXhMdF9mcVRueXZLOXJrSjhOWWwzVGZpWUZsQVlaTHJHZXhaQWhaU3BlUnpPdnI5emxIczdQUTg1TFRSYXQtVC01WThDVzZkNnBMclNjUHFLazRIRGp3?oc=5",
    "published": "2026-11-30T08:00:00Z",
    "outlet": "Psychiatry Online",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "8148291777cf372f",
+   "company": "Remepy",
+   "title": "Hybrid drug therapies: a new therapeutic paradigm for precision medicine - Nature",
+   "summary": "Hybrid drug therapies: a new therapeutic paradigm for precision medicine Nature",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE44aXJmUWlsOVAwQWs4X3RxV1VXQWdPZXliOTFFOUs0QXB2MHY5UFY1ZW8wM0xsUENXNklVWk1GWkdJQmd3Mm54VnpNSlZqaG1LMFJCMDJIeHZXWVpDNjNJ?oc=5",
+   "published": "2026-11-30T08:00:00Z",
+   "outlet": "Nature",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -46218,7 +46229,7 @@
    "id": "accada9278ffd173",
    "company": "Remepy",
    "title": "Merck partners Remepy in PDURS-focused alliance - pharmaphorum",
-   "summary": "Merck partners Remepy in PDURS-focused alliance Pharmaphorum",
+   "summary": "Merck partners Remepy in PDURS-focused alliance pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zbWZHQU1OTjBPbW93LWhvSmpmWU96aVBMUjhhZjlZNkJxR0JsM2lPT0lfaUJoQi05a3FuUklMLVRfQ0R2N1c2M0IzbjVGT0VqSlFtb25rTEpKSXRVdVZwVzA1d0M3Z1E0dGJybEFPLVB2N2QwNzdBcEt2SDduWjQ?oc=5",
    "published": "2026-04-28T07:00:00Z",
    "outlet": "pharmaphorum",
