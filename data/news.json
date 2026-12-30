@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:00:36Z",
+ "updated": "2026-12-30T06:15:44Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1951,6 +1951,17 @@
    "first_seen": "2026-12-28T22:45:21Z"
   },
   {
+   "id": "bec53c0b14d01d14",
+   "company": "Usona Institute",
+   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
+   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
+   "published": "2026-12-28T22:23:58Z",
+   "outlet": "Northern Transmissions",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "b74f2034dad24071",
    "company": "Alkermes",
    "title": "Alkermes to Present at the 45th Annual J.P. Morgan Healthcare Conference - Business Wire",
@@ -2048,17 +2059,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T04:30:25Z"
-  },
-  {
-   "id": "bec53c0b14d01d14",
-   "company": "Usona Institute",
-   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
-   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
-   "published": "2026-12-28T14:21:47Z",
-   "outlet": "Northern Transmissions",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "d6eedbd3d5590285",
@@ -7308,17 +7308,6 @@
    "first_seen": "2026-12-10T18:00:29Z"
   },
   {
-   "id": "662867c6ed9aeb99",
-   "company": "Newron Pharmaceuticals",
-   "title": "Newron Pharmaceuticals(NP5.DE) Expects Three Phase 3 Data Readouts For Evenamide In 2027 - Nasdaq",
-   "summary": "Newron Pharmaceuticals(NP5.DE) Expects Three Phase 3 Data Readouts For Evenamide In 2027 Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYmVacW94U2h4UldLZnJINkZkOWtDYzNJeFFHSnRYb3M1S3RTTFhsVElaVDVvMElyc1pmVlJRejVpdEptVWlCRU5hbXlvaGMxMnZPOVZPVEdKU2tjWThrMzY5V19nb09ybWo5T1didndEbTFCX1M0dTN3RTNuX092VmxlWlYtSFhLY2R5MVMwWkt1NzBmb1hJX3VIV0w5MllMdndWbVV1VmlZT1MzZklv?oc=5",
-   "published": "2026-12-10T14:39:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-11T03:00:36Z"
-  },
-  {
    "id": "e72e2e664da6b50d",
    "company": "Neumora Therapeutics",
    "title": "Neumora Therapeutics Cuts 66% of Workforce and Raises $30M From ARCH Venture to Fund Obesity Drug NMRA-215 - MLQ.ai",
@@ -7790,6 +7779,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "662867c6ed9aeb99",
+   "company": "Newron Pharmaceuticals",
+   "title": "Newron Pharmaceuticals(NP5.DE) Expects Three Phase 3 Data Readouts For Evenamide In 2027 - Nasdaq",
+   "summary": "Newron Pharmaceuticals(NP5.DE) Expects Three Phase 3 Data Readouts For Evenamide In 2027 Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYmVacW94U2h4UldLZnJINkZkOWtDYzNJeFFHSnRYb3M1S3RTTFhsVElaVDVvMElyc1pmVlJRejVpdEptVWlCRU5hbXlvaGMxMnZPOVZPVEdKU2tjWThrMzY5V19nb09ybWo5T1didndEbTFCX1M0dTN3RTNuX092VmxlWlYtSFhLY2R5MVMwWkt1NzBmb1hJX3VIV0w5MllMdndWbVV1VmlZT1MzZklv?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-11T03:00:36Z"
   },
   {
    "id": "4249ea592b7232e2",
@@ -27845,17 +27845,6 @@
    "first_seen": null
   },
   {
-   "id": "8411b24cbd62b9d7",
-   "company": "Usona Institute",
-   "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
-   "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
-   "published": "2026-09-24T14:42:15Z",
-   "outlet": "Paste Magazine",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "e51c162b1684797c",
    "company": "Transcend Therapeutics",
    "title": "Blake Mandell - BioSpace",
@@ -27863,6 +27852,17 @@
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBVN0ZoZEw4UGdHNThqdmNSMVE0X001QnJuSXNQMGZjNzVDWmdqNHl0aVcweUVvRi1hYTFDX2FOSUFRZTI2VDA3STVaNHZES00?oc=5",
    "published": "2026-09-24T07:56:58Z",
    "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "8411b24cbd62b9d7",
+   "company": "Usona Institute",
+   "title": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' - Paste Magazine",
+   "summary": "Review: Protomartyr dive headlong into the American nightmare on 'Hotel Usona' Paste Magazine",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbmVLdGtvNGtRcm01YUNvSGc3VzBna2J0cnNKamZaSzNudEtmOUgyOEowc081WDQ5Z3haUEYxTVlFb3QyWHF2VGJlY05XUkFxV3RIZEZNbmpDQ2xFTy1hSTcyYUFRVUZLbUM4aXgzLTlUSWwwbG5pRDBoRzZFWTVvcFdwYTM?oc=5",
+   "published": "2026-09-24T07:00:00Z",
+   "outlet": "Paste Magazine",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -31867,6 +31867,17 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kRENvdEgtbThTbjdfMWZIQk5hYmtmTVJWTGdlX012TWxSbUFTSU5RRGFaUGhPR2J4WjhVZ2VvMmp0cm1XT1ZmZ2hzUkFLMFhpVTdj?oc=5",
    "published": "2026-08-28T07:00:00Z",
    "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "2559734e90d72cf6",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences appoints Dr. David Kideckel as new CFO - scanx.trade",
+   "summary": "Lobe Sciences appoints Dr. David Kideckel as new CFO scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFI0bGhRd1FsbF9ubGpQX3ZzMmoyVVRWUHY2bjlITFItekI1WTlRTFZFaUFBTTZXZHA0NHN3V2V6QUZ1STNremhYbk4zRk15MDNhY2hvN19TZnF5cVFDVGhpUktWMlVoUnlRTl9zUDBQMVdpMHRVODRvWFRwaHBuWVdyclktRi1xeV9zZDBPNjVyX1o0SXJqZmMwZTlrNXVNVTRQSkEyN0c?oc=5",
+   "published": "2026-08-28T07:00:00Z",
+   "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
