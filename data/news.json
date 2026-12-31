@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:15:24Z",
+ "updated": "2026-12-31T05:30:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1687,17 +1687,6 @@
    "first_seen": "2026-12-30T21:15:27Z"
   },
   {
-   "id": "51a7fe86296ce40d",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences files circular for July 30, 2026 meeting - scanx.trade",
-   "summary": "Lobe Sciences files circular for July 30, 2026 meeting scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2psbGZTa3J6SUxQdXRzSFgxOHQ0TUpIYlJtT3hmcE5SNmdSaUtiUTRyU0ZLOENEampUMzVvZXVlTG00NDk1b2NPWmIxU0RvZmdEOXNsaEN0SmVtZGxaQzdNTUFPSHMwelFEZTJBLUxBVUhxbTNadmRpMExySmxsQ0FubVZJTkp2ZlpsZVdfMmpoT0g3bjJ5MlRJdjU4Q24zdzBLa0M4U1k1d2xRU1hB?oc=5",
-   "published": "2026-12-30T16:57:38Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-29T04:30:25Z"
-  },
-  {
    "id": "9e0adf60fe732404",
    "company": "Annovis Bio",
    "title": "ANVS: Amendment: SEC Form S-3/A filed by Annovis Bio Inc. - Quantisnow",
@@ -1960,6 +1949,17 @@
    "outlet": "NewMediaWire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T06:30:36Z"
+  },
+  {
+   "id": "bec53c0b14d01d14",
+   "company": "Usona Institute",
+   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
+   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
+   "published": "2026-12-29T21:52:50Z",
+   "outlet": "Northern Transmissions",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "9f84115fbfc3e307",
@@ -2226,17 +2226,6 @@
    "first_seen": "2026-12-28T22:45:21Z"
   },
   {
-   "id": "bec53c0b14d01d14",
-   "company": "Usona Institute",
-   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
-   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
-   "published": "2026-12-28T22:23:58Z",
-   "outlet": "Northern Transmissions",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "b74f2034dad24071",
    "company": "Alkermes",
    "title": "Alkermes to Present at the 45th Annual J.P. Morgan Healthcare Conference - Business Wire",
@@ -2323,6 +2312,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T11:45:25Z"
+  },
+  {
+   "id": "51a7fe86296ce40d",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences files circular for July 30, 2026 meeting - scanx.trade",
+   "summary": "Lobe Sciences files circular for July 30, 2026 meeting scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2psbGZTa3J6SUxQdXRzSFgxOHQ0TUpIYlJtT3hmcE5SNmdSaUtiUTRyU0ZLOENEampUMzVvZXVlTG00NDk1b2NPWmIxU0RvZmdEOXNsaEN0SmVtZGxaQzdNTUFPSHMwelFEZTJBLUxBVUhxbTNadmRpMExySmxsQ0FubVZJTkp2ZlpsZVdfMmpoT0g3bjJ5MlRJdjU4Q24zdzBLa0M4U1k1d2xRU1hB?oc=5",
+   "published": "2026-12-28T14:36:41Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T04:30:25Z"
   },
   {
    "id": "d6eedbd3d5590285",
@@ -6025,7 +6025,7 @@
    "company": "Filament Health",
    "title": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Ships PEX010 to ARQ National Psychotrauma Centre for Pilot Trial of Psilocybin-Assisted Psychotherapy for PTSD in Military Veterans - TMX Newsfile",
    "summary": "Rhelion Life Sciences' Wholly Owned Subsidiary Filament Health Ships PEX010 to ARQ National Psychotrauma Centre for Pilot Trial of Psilocybin-Assisted Psychotherapy for PTSD in Military Veterans TMX Newsfile",
-   "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNSFRZNDZ1aUFHMVVyZGVCbVgySWxzRWJ1eEdfYUYxV0lrcF9kWEJJY2hLNHN4YnVIUzB6LTZCVk5kZVQ2bkZJYk16OEkyQmE3MjBhcjl2UlVzclVxcVRudHlIR2hZQ3JJeHcyNFlxelFFdU43eTU3YnVXQzZBYXg2REFzUk82MWs2VEZqeWQxbmR5ZVp3bHVmUGpqZ0RYc0ZlZkhSMV9GdkJWbjJzNWpYQndidmw2eEZ5SEZ4UGJLQmx5M2pRQXdDNEViVW1jbm91YU5pdlRQbDV2U1NoMlFRTjhGMlgyOWN6aDlzQ0dYWGhZRzVJcXJ0YmRteEx5VFVLUHpKaThHNTdNeERkazRNWHFwdFhSSUM4YXc4TzJxYWFzN0tkdU13ZDlyYmlEWVI0SndJaXhkb1JhUmI0T0N0UlFNLVA3eGRRdndMSWF0QnU1QlN4eFA4ZGVVMk45U1NwT3c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQbEYzd2ZsVUIxNlVuNUZNbi1uYlFPUktDa2FPeF92MEtvRWZiTVpaYXJRQTVsNThCZEIzRFVKbEJYTWtsMVZmY3VjcDVSUldsUHVVQ2d3YXpzU2tyVTQ1VjdQVWVtMktkLWdHT24ycmhiaUpUc2pLcm5uQUh1azNaX2JUZkFPVXlvS20waTk1dGpVem1LbVpVRk1MUVEta0NXeHNOUjdmVVNPZHBkR2dxN0NDWXRINm5uODBuWW1yN0dXZmx2ZVdKdlo4YkVGRW42Zk1IYlhIM3EzMzI0aWV2VXZoaGV6aHVJRl9NWE1zV0tkZHg3eHhCbkwzQ2NiRENpOWlkRFkzUzZCMHhiTG9LaG1lX1NRMXYxejUzTnJSX184YzVtYWlaT3AyQkFPTXMxZF8xYzFGdWw1V1NETmNBR1MxYUVKZ2JRVHRXbVJCN0xHZUZXUXd3?oc=5",
    "published": "2026-12-15T13:16:00Z",
    "outlet": "TMX Newsfile",
    "method": "news search (newsroom not indexed)",
@@ -15848,7 +15848,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
