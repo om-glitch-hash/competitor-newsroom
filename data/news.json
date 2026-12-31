@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:00:31Z",
+ "updated": "2026-12-31T21:15:24Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1664,6 +1664,17 @@
   }
  },
  "items": [
+  {
+   "id": "5c536bfdd93847be",
+   "company": "Annovis Bio",
+   "title": "The trials to watch in 2027 - Longevity.Technology",
+   "summary": "The trials to watch in 2027 Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvUUt0MEJDZGJjbi1JdHpKbEdNMFZneWlBQ1FLR2pOXzBMN3JZdC1odDVmUE1jWm5sR25BSEJZeVVGOS1LTnBiSC1IZ1FwdTlENUExbDBrdC1TU251NGJtOXBKVTlqd0JreWZhcmlMQQ?oc=5",
+   "published": "2026-12-31T19:25:53Z",
+   "outlet": "Longevity.Technology",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-31T21:15:24Z"
+  },
   {
    "id": "cda9bfdba3ba5130",
    "company": "Alterity Therapeutics",
@@ -4690,17 +4701,6 @@
    "first_seen": "2026-12-17T12:15:21Z"
   },
   {
-   "id": "71fc39bce90c804d",
-   "company": "Annovis Bio",
-   "title": "Annovis’ Buntanetap Slows Decline by 44% Over 2-3 Years Off - GlobeNewswire",
-   "summary": "Annovis’ Buntanetap Slows Decline by 44% Over 2-3 Years Off GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMkVoRWM4cE5faGZiUVpqWlFxZmZtYVlBbTJ2b200cG42RVVreWZraVIydk9FUVRSVmhoSjk2Y3NQTU5saDh1d2lPVi1ZaG5qenI2UTd2QnAxbndyeXg4LU1UUWNoVXZHbVBNZ2NiVzlWYWZlcExubU5DU1pHV0dqWmZkTjAza29paWNmY2ZwY3AwdV8tMFBjcEVNNHFHbk9YZzJaYk9EbVV3VHNZcWRQcEpsQXN4YmJfTUVqRHVEbE4xZXg4eEZ1aG9rTWJIWV9QbW9pRktzY3pkc1BpSEpDWnpFUC1CSEUtT0Q2RnF2VldYM1ZxSDVXUDZsV2pRN0pNZE1VbWFzdnBQTHBuMms4bXhkYWg3dEV0R1lqUDZyUQ?oc=5",
-   "published": "2026-12-17T12:00:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-17T12:15:21Z"
-  },
-  {
    "id": "83cd36c1d6bfbc81",
    "company": "Annovis Bio",
    "title": "Annovis Reports Parkinson’s Results for Buntanetap Subgroup - StockTitan",
@@ -4765,6 +4765,17 @@
    "outlet": "ESPN",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "71fc39bce90c804d",
+   "company": "Annovis Bio",
+   "title": "Annovis’ Buntanetap Slows Decline by 44% Over 2-3 Years Off - GlobeNewswire",
+   "summary": "Annovis’ Buntanetap Slows Decline by 44% Over 2-3 Years Off GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPMkVoRWM4cE5faGZiUVpqWlFxZmZtYVlBbTJ2b200cG42RVVreWZraVIydk9FUVRSVmhoSjk2Y3NQTU5saDh1d2lPVi1ZaG5qenI2UTd2QnAxbndyeXg4LU1UUWNoVXZHbVBNZ2NiVzlWYWZlcExubU5DU1pHV0dqWmZkTjAza29paWNmY2ZwY3AwdV8tMFBjcEVNNHFHbk9YZzJaYk9EbVV3VHNZcWRQcEpsQXN4YmJfTUVqRHVEbE4xZXg4eEZ1aG9rTWJIWV9QbW9pRktzY3pkc1BpSEpDWnpFUC1CSEUtT0Q2RnF2VldYM1ZxSDVXUDZsV2pRN0pNZE1VbWFzdnBQTHBuMms4bXhkYWg3dEV0R1lqUDZyUQ?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T12:15:21Z"
   },
   {
    "id": "cb0e3835edbd0362",
