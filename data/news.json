@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:00:29Z",
+ "updated": "2026-12-31T22:15:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1709,17 +1709,6 @@
    "first_seen": "2026-12-31T18:45:22Z"
   },
   {
-   "id": "e8ce297aa14e4775",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences closes $2.16m private placement for S-100 development - scanx.trade",
-   "summary": "Lobe Sciences closes $2.16m private placement for S-100 development scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01xNkJzMl9aVko1ZHQ4aHRWaWZoZ2FacU9QOGdqeEwwb3A5a3VCVnVxNkdORURKUTQ4RHoyQ0s5X1o5TE1UR0d6T0p2X0p1cXBJaGhnYTQ4eDc0TVVpcExDeENyejRqSzVYUmhyUlRBd0tSZzV1S0pRYVFINGF2b1ZHNUdKbmRnNzZHcVFsUmNRTnItc3NLQ051R3RveGJ2MGV2XzdBYUVvZWE3VUE?oc=5",
-   "published": "2026-12-31T12:13:46Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-30T20:30:29Z"
-  },
-  {
    "id": "6a57687298956dcf",
    "company": "Minerva Neurosciences",
    "title": "Minerva Neurosciences Share News - Latest Updates, Live News & More - scanx.trade",
@@ -2037,6 +2026,17 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T02:15:24Z"
+  },
+  {
+   "id": "e8ce297aa14e4775",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences closes $2.16m private placement for S-100 development - scanx.trade",
+   "summary": "Lobe Sciences closes $2.16m private placement for S-100 development scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01xNkJzMl9aVko1ZHQ4aHRWaWZoZ2FacU9QOGdqeEwwb3A5a3VCVnVxNkdORURKUTQ4RHoyQ0s5X1o5TE1UR0d6T0p2X0p1cXBJaGhnYTQ4eDc0TVVpcExDeENyejRqSzVYUmhyUlRBd0tSZzV1S0pRYVFINGF2b1ZHNUdKbmRnNzZHcVFsUmNRTnItc3NLQ051R3RveGJ2MGV2XzdBYUVvZWE3VUE?oc=5",
+   "published": "2026-12-29T23:28:41Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-30T20:30:29Z"
   },
   {
    "id": "bd83966f46d52024",
@@ -7451,17 +7451,6 @@
    "first_seen": "2026-12-10T19:15:21Z"
   },
   {
-   "id": "a55f7e37e384c561",
-   "company": "AC Immune",
-   "title": "AC Immune secures CHF 58.5 million from Kiniksa deal - grafa.com",
-   "summary": "AC Immune secures CHF 58.5 million from Kiniksa deal grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODNiV0Q5UmVoQ2pxdXp6YjFvRWVwdEFJV1NKSEstb1JjcWt2bXdzTEhuSTVLaUowSnY5QjdrWUZkUmZMZmlLcDY2VG4xM2ZORTQ1WGtBZmJvMXRrMGNXMEhnSWdSS2tuWFdGSTlLUmtkOE9KMDlzSW53dTBmUkVPcXlIMmUxdHNHcExaRVpZSkprZw?oc=5",
-   "published": "2026-12-10T17:45:00Z",
-   "outlet": "grafa.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T13:00:33Z"
-  },
-  {
    "id": "3b2f9669faddcade",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health Is Said to Make Hostile Vanda Bid at 64% Premium - Bloomberg",
@@ -7990,17 +7979,6 @@
    "first_seen": null
   },
   {
-   "id": "78c39ee79794530c",
-   "company": "AC Immune",
-   "title": "AC Immune Announces Exclusive Global Licensing Agreement - GlobeNewswire",
-   "summary": "AC Immune Announces Exclusive Global Licensing Agreement GlobeNewswire",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQaWM3dnVISHR2TFAwMEozSlE5cGdBbmJVdFhWOTlFNThrUFFLY1EtOEN5Y0FZQmZyZ0RNWVkxSVAyZmNmemdlMWNocGkxREZVQ09rWWVGZTJtTW1aNnQyNTVmWjU1Wjh0RXg1ckJmZTVacTlTS19OUjhESmFiWnZkakNacG1zSWRfS0QtMmRROXk3a3F1R01QQW5YNTlXc0h4amo4NnNNaS1mbzFlZWVQYUJiUThfRUlIMWlWNkRfQVpjN0YyckNSWG92NVktNG41VUVhV0pmZWpKbnI5Rk9IaWZUeFhMeGpoRUU4blc3SFZMVzlSczg1ZDVDVGFhUG83aFZXR0RRVVlqZEZ3X2xLVEl5eDB4WVpYS2c?oc=5",
-   "published": "2026-12-10T12:30:00Z",
-   "outlet": "GlobeNewswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-12T11:30:21Z"
-  },
-  {
    "id": "82fd0ef7cab426a3",
    "company": "Newron Pharmaceuticals",
    "title": "Newron and Myung In Pharm announce license agreement for evenamide in South Korea - Newron Pharmaceuticals SPA",
@@ -8142,6 +8120,28 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "a55f7e37e384c561",
+   "company": "AC Immune",
+   "title": "AC Immune secures CHF 58.5 million from Kiniksa deal - grafa.com",
+   "summary": "AC Immune secures CHF 58.5 million from Kiniksa deal grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODNiV0Q5UmVoQ2pxdXp6YjFvRWVwdEFJV1NKSEstb1JjcWt2bXdzTEhuSTVLaUowSnY5QjdrWUZkUmZMZmlLcDY2VG4xM2ZORTQ1WGtBZmJvMXRrMGNXMEhnSWdSS2tuWFdGSTlLUmtkOE9KMDlzSW53dTBmUkVPcXlIMmUxdHNHcExaRVpZSkprZw?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "grafa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T13:00:33Z"
+  },
+  {
+   "id": "78c39ee79794530c",
+   "company": "AC Immune",
+   "title": "AC Immune Announces Exclusive Global Licensing Agreement - GlobeNewswire",
+   "summary": "AC Immune Announces Exclusive Global Licensing Agreement GlobeNewswire",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRDlDNGlaSXlub0UwdHBUeGVKYlZxMFhvMllxNzl2R2VfMHUzWXlucXR1ZHNLMjVTbHFvelBDYlVEeFIyY0dFZ1JDMTVfVThWSlJDSGlxektYYVBwaV9oeUJXNmZLZzE2S3NsOEg0LUZYYWE0T3BPSnZpTkkyWjVnQ09ZeHlVWVdtZ0NKT3dzWnphVTJIaS1oZXNVcGxfbnFMRjZ0M0t1aE1tUEc0SEI1bHhSQmFmQ2hLWDZhTEFHdzQyc0pmY05EMExYMjg4ZWU4T1h4R1B6SzNfOWVMc29Ub3hYYVlSaUNkSmViNC1mYW4taURMbEhVM0JNdW1pai1RY3NJTV9uWDBrTHM1R1BHRDRVQTAxUQ?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "GlobeNewswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-12T11:30:21Z"
   },
   {
    "id": "a05118e80f5c6650",
@@ -42607,6 +42607,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -42615,17 +42626,6 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -47978,7 +47978,7 @@
    "id": "2d3c4690e7b2a433",
    "company": "Denali Therapeutics",
    "title": "Parkinson's charity partners Biognosys on biomarker project - pharmaphorum",
-   "summary": "Parkinson's charity partners Biognosys on biomarker project pharmaphorum",
+   "summary": "Parkinson's charity partners Biognosys on biomarker project Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTnprMUFvN0lXNkNPWWdqMEZGTFBzUkV5RzE0YndjNEtBYVVxSExQbi1MVFNVN1lqQTFyMDdIYUR3T01uamxqVS1IYVZpc1JlQ3Q5enpNT2t0Wnpka2FZMVJiOXhqLURmZWhfZ3JPcXlJdlV4ZHZvMWl6YlpuRGotSXNmMVVmLWgtTzFMSVZB?oc=5",
    "published": "2026-04-15T07:00:00Z",
    "outlet": "pharmaphorum",
