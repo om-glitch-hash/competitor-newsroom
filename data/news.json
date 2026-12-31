@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:45:45Z",
+ "updated": "2026-12-31T18:00:37Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1709,6 +1709,17 @@
    "first_seen": "2026-12-31T06:15:25Z"
   },
   {
+   "id": "41c3d6e38ce307a6",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne Medical Technologies Corporation Common Stock (NMTC) Stock Price and Data - Business Insider",
+   "summary": "NeuroOne Medical Technologies Corporation Common Stock (NMTC) Stock Price and Data Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQWVBfV3ZZd1Ztcm1tMVdzTTJEMmJ5cHRySW8xWFlaMHNSbWVxMFk0RXVFVmd5RGpSSk5Wdmo4U2JIUWpVbzQ4UTdxZVR1em5feDBNazJ0aGE2MkN6b0lWTEFXam5IWGwt?oc=5",
+   "published": "2026-12-30T21:15:01Z",
+   "outlet": "Business Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T00:45:25Z"
+  },
+  {
    "id": "8bf1a41043ad9d6a",
    "company": "AtaiBeckley (Atai Beckley)",
    "title": "AtaiBeckley Inc Stock | Price | Dividend | News (A3CSB4, NL0015000DX5) - extraETF",
@@ -2345,17 +2356,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T03:00:31Z"
-  },
-  {
-   "id": "41c3d6e38ce307a6",
-   "company": "NeuroOne Medical Technologies",
-   "title": "NeuroOne Medical Technologies Corporation Common Stock (NMTC) Stock Price and Data - Business Insider",
-   "summary": "NeuroOne Medical Technologies Corporation Common Stock (NMTC) Stock Price and Data Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQWVBfV3ZZd1Ztcm1tMVdzTTJEMmJ5cHRySW8xWFlaMHNSbWVxMFk0RXVFVmd5RGpSSk5Wdmo4U2JIUWpVbzQ4UTdxZVR1em5feDBNazJ0aGE2MkN6b0lWTEFXam5IWGwt?oc=5",
-   "published": "2026-12-28T17:59:01Z",
-   "outlet": "Business Insider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-29T00:45:25Z"
   },
   {
    "id": "8a7323d1a8afff96",
@@ -5020,17 +5020,6 @@
    "first_seen": "2026-12-17T00:00:28Z"
   },
   {
-   "id": "9899c75343f5b22a",
-   "company": "Xenon Pharmaceuticals",
-   "title": "The Surprise Reason Xenon Pharmaceuticals Just Catapulted 25% - Investor's Business Daily",
-   "summary": "The Surprise Reason Xenon Pharmaceuticals Just Catapulted 25% Investor's Business Daily",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRkNGdVpxd3FlZHp2WVBiVmM4b3V0SWF5aU5YejJYZlpuLURVMkFtSXFNNzV3QTVCay0zVHQ4OU9lMnNWS1RubmwxR3BkS3hkOENZUG5LQnNTNHU4WjJpb214bERpb3psRnNLUVhuaVg4Rnp2bWMyTkNXUUVUTWtYaHlFN1AtNUxCdVFiaEU3ai1NbmItYkE?oc=5",
-   "published": "2026-12-16T21:14:00Z",
-   "outlet": "Investor's Business Daily",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T21:30:21Z"
-  },
-  {
    "id": "d1fafbb92111a06c",
    "company": "Xenon Pharmaceuticals",
    "title": "The Surprise Reason This Biotech Just Skyrocketed 25% - Investor's Business Daily",
@@ -5700,6 +5689,17 @@
    "outlet": "Seaport Therapeutics",
    "method": "newsroom via Google News (site:)",
    "first_seen": null
+  },
+  {
+   "id": "9899c75343f5b22a",
+   "company": "Xenon Pharmaceuticals",
+   "title": "The Surprise Reason Xenon Pharmaceuticals Just Catapulted 25% - Investor's Business Daily",
+   "summary": "The Surprise Reason Xenon Pharmaceuticals Just Catapulted 25% Investor's Business Daily",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRkNGdVpxd3FlZHp2WVBiVmM4b3V0SWF5aU5YejJYZlpuLURVMkFtSXFNNzV3QTVCay0zVHQ4OU9lMnNWS1RubmwxR3BkS3hkOENZUG5LQnNTNHU4WjJpb214bERpb3psRnNLUVhuaVg4Rnp2bWMyTkNXUUVUTWtYaHlFN1AtNUxCdVFiaEU3ai1NbmItYkE?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "outlet": "Investor's Business Daily",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T21:30:21Z"
   },
   {
    "id": "144ecb5e50c641c2",
@@ -49606,7 +49606,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
