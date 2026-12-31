@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:30:29Z",
+ "updated": "2026-12-31T09:45:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1687,6 +1687,17 @@
    "first_seen": "2026-12-31T06:15:25Z"
   },
   {
+   "id": "41c3d6e38ce307a6",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne Medical Technologies Corporation Common Stock (NMTC) Stock Price and Data - Business Insider",
+   "summary": "NeuroOne Medical Technologies Corporation Common Stock (NMTC) Stock Price and Data Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQWVBfV3ZZd1Ztcm1tMVdzTTJEMmJ5cHRySW8xWFlaMHNSbWVxMFk0RXVFVmd5RGpSSk5Wdmo4U2JIUWpVbzQ4UTdxZVR1em5feDBNazJ0aGE2MkN6b0lWTEFXam5IWGwt?oc=5",
+   "published": "2026-12-30T21:15:01Z",
+   "outlet": "Business Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T00:45:25Z"
+  },
+  {
    "id": "8bf1a41043ad9d6a",
    "company": "AtaiBeckley (Atai Beckley)",
    "title": "AtaiBeckley Inc Stock | Price | Dividend | News (A3CSB4, NL0015000DX5) - extraETF",
@@ -2290,17 +2301,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T03:00:31Z"
-  },
-  {
-   "id": "41c3d6e38ce307a6",
-   "company": "NeuroOne Medical Technologies",
-   "title": "NeuroOne Medical Technologies Corporation Common Stock (NMTC) Stock Price and Data - Business Insider",
-   "summary": "NeuroOne Medical Technologies Corporation Common Stock (NMTC) Stock Price and Data Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQWVBfV3ZZd1Ztcm1tMVdzTTJEMmJ5cHRySW8xWFlaMHNSbWVxMFk0RXVFVmd5RGpSSk5Wdmo4U2JIUWpVbzQ4UTdxZVR1em5feDBNazJ0aGE2MkN6b0lWTEFXam5IWGwt?oc=5",
-   "published": "2026-12-28T17:59:01Z",
-   "outlet": "Business Insider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-29T00:45:25Z"
   },
   {
    "id": "2b556b341175dbe5",
@@ -11697,6 +11697,17 @@
    "first_seen": null
   },
   {
+   "id": "f8f267789f047431",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - Wed, 12/02/2026 - 00:25 - Helus Pharma",
+   "summary": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - Wed, 12/02/2026 - 00:25 Helus Pharma",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWxpbXZ3QkQzdmNESU9hSUV2cVd4WnBEQWFsYU90ZWIzSEl0X1JVMmlzTGNETFF6MVhTZUJ5enFCdTNVeGZGSU5JM3VMc3ZFNXdfZGYtdjlwbml1QnZOelpKbm1mVkdRcklsN3AwRUdONDQ0UU13UHlrRnVnY1lPelNBR2RLakVOazBNVEZpY2dnNXBBakxRZDFYdTQ2ZHBTYm5hbE5wRDRWdXM4Z0dIU0l1aWtYTlU?oc=5",
+   "published": "2026-12-02T08:00:00Z",
+   "outlet": "Helus Pharma",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-02T06:52:25Z"
+  },
+  {
    "id": "92a65c44d67068f2",
    "company": "Novartis",
    "title": "Comparative Assessment of Inclisiran on Top of Standard of Care Versus Standard of Care Alone for LDL-C Evaluation in Acute Coronary Syndrome Patients in Saudi Arabia - Novartis",
@@ -11717,17 +11728,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-02T11:50:00Z"
-  },
-  {
-   "id": "f8f267789f047431",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - Wed, 12/02/2026 - 00:25 - Helus Pharma",
-   "summary": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - Wed, 12/02/2026 - 00:25 Helus Pharma",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWxpbXZ3QkQzdmNESU9hSUV2cVd4WnBEQWFsYU90ZWIzSEl0X1JVMmlzTGNETFF6MVhTZUJ5enFCdTNVeGZGSU5JM3VMc3ZFNXdfZGYtdjlwbml1QnZOelpKbm1mVkdRcklsN3AwRUdONDQ0UU13UHlrRnVnY1lPelNBR2RLakVOazBNVEZpY2dnNXBBakxRZDFYdTQ2ZHBTYm5hbE5wRDRWdXM4Z0dIU0l1aWtYTlU?oc=5",
-   "published": "2026-12-02T05:25:13Z",
-   "outlet": "Helus Pharma",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-02T06:52:25Z"
   },
   {
    "id": "db7e87576e02abc2",
@@ -49551,7 +49551,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
