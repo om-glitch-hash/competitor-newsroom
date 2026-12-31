@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:00:31Z",
+ "updated": "2026-12-31T23:15:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1709,17 +1709,6 @@
    "first_seen": "2026-12-31T18:45:22Z"
   },
   {
-   "id": "e8ce297aa14e4775",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences closes $2.16m private placement for S-100 development - scanx.trade",
-   "summary": "Lobe Sciences closes $2.16m private placement for S-100 development scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01xNkJzMl9aVko1ZHQ4aHRWaWZoZ2FacU9QOGdqeEwwb3A5a3VCVnVxNkdORURKUTQ4RHoyQ0s5X1o5TE1UR0d6T0p2X0p1cXBJaGhnYTQ4eDc0TVVpcExDeENyejRqSzVYUmhyUlRBd0tSZzV1S0pRYVFINGF2b1ZHNUdKbmRnNzZHcVFsUmNRTnItc3NLQ051R3RveGJ2MGV2XzdBYUVvZWE3VUE?oc=5",
-   "published": "2026-12-31T12:13:46Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-30T20:30:29Z"
-  },
-  {
    "id": "6a57687298956dcf",
    "company": "Minerva Neurosciences",
    "title": "Minerva Neurosciences Share News - Latest Updates, Live News & More - scanx.trade",
@@ -2048,6 +2037,17 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T02:15:24Z"
+  },
+  {
+   "id": "e8ce297aa14e4775",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences closes $2.16m private placement for S-100 development - scanx.trade",
+   "summary": "Lobe Sciences closes $2.16m private placement for S-100 development scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01xNkJzMl9aVko1ZHQ4aHRWaWZoZ2FacU9QOGdqeEwwb3A5a3VCVnVxNkdORURKUTQ4RHoyQ0s5X1o5TE1UR0d6T0p2X0p1cXBJaGhnYTQ4eDc0TVVpcExDeENyejRqSzVYUmhyUlRBd0tSZzV1S0pRYVFINGF2b1ZHNUdKbmRnNzZHcVFsUmNRTnItc3NLQ051R3RveGJ2MGV2XzdBYUVvZWE3VUE?oc=5",
+   "published": "2026-12-29T23:28:41Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-30T20:30:29Z"
   },
   {
    "id": "bd83966f46d52024",
@@ -19545,7 +19545,7 @@
    "title": "Firsthand Findings: How Incannex Is Designing Trials That Support Regulatory Approval - Clinical Leader",
    "summary": "Firsthand Findings: How Incannex Is Designing Trials That Support Regulatory Approval Clinical Leader",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd3RraW55aFlOR3VZdzF6M0lHSWllNlJCSUQyWG50M1k1c29HdjdQWk1NaVAxTlFrcUdBaDVrUVd4QUtCdGh0V1I4Ql9Db2w4RTU0MjZFTVBjU0YtTk1oSGJDTlFlbnF6TVFmMER6REJESEZDdXVhMVpJb29Jcm1PdDhxLWY2aEJHaWNYbm9QcldZZW5vRDJ6TzFfQ1lxaTNZYm1lVnFuQUhzNGhOMkNxU3NfNHVrRXRlTFlMZC1WYkgwQQ?oc=5",
-   "published": "2026-11-09T06:44:30Z",
+   "published": "2026-11-09T08:00:00Z",
    "outlet": "Clinical Leader",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
@@ -25927,6 +25927,17 @@
    "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPazZWdkVjcHpEb0g2cjNFN0dIdDF5cU5TQnZuRzNPZkhrMy1lYmxFbmE4blhIM0h6UVpkcTVlNklJcjgwVExTTTZpT1BRNWptVFhqQXJxcmdKamFCQlR6bDhwX1czdEU3VVo0YldOdmFHaVpialpRWFlLaXgwYlZxc1Y4YW9aYTRhR0k4cEdIbXNVdXh4Qk9uakxYWXZaRWJrLU1fWVV2UExUMmNxQ2JiSlBoT3V6Mm1DOEh4emNwV0FJSkZKRFNzMjJUeXBZVllwQnNIYWt2YXRtN0hTZHJtQmdPSERnWnJDSEVDaG44M2c3V0RXYTFBeXRBQ2M1X0RXcTV4cUF2Ul9VTzFUZ19WZE9JSzVjeWdMczVrUEFyZHpRT3Z1QjdkbGZxUEpzc3kzMEZaN2pn?oc=5",
    "published": "2026-10-09T07:00:00Z",
    "outlet": "BioSpace",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "be46ba30872ea355",
+   "company": "Teva",
+   "title": "Teva gets FDA green light for second long-acting schizophrenia drug - CTech by Calcalist",
+   "summary": "Teva gets FDA green light for second long-acting schizophrenia drug CTech by Calcalist",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XNjZnVWkwMlozeDlsXzlOT1JnYlRiUnZPMVdUZ2tXMmwxWWV5ajlzR0xmemppVF9WVFZBZjRkX0ZkejdTWHd6TER6bUtrc1RESmFwVnNFNUpJRjZBYkxpWE9lcGcxTWM?oc=5",
+   "published": "2026-10-09T07:00:00Z",
+   "outlet": "CTech by Calcalist",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
