@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:45:29Z",
+ "updated": "2026-12-31T01:00:55Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1940,17 +1940,6 @@
    "first_seen": "2026-12-30T06:30:36Z"
   },
   {
-   "id": "bec53c0b14d01d14",
-   "company": "Usona Institute",
-   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
-   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
-   "published": "2026-12-29T21:52:50Z",
-   "outlet": "Northern Transmissions",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9f84115fbfc3e307",
    "company": "Supernus",
    "title": "Supernus Commercial Operations SVP Receives 61,604 Shares - StockTitan",
@@ -2213,6 +2202,17 @@
    "outlet": "Quantisnow",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-28T22:45:21Z"
+  },
+  {
+   "id": "bec53c0b14d01d14",
+   "company": "Usona Institute",
+   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
+   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
+   "published": "2026-12-28T22:23:58Z",
+   "outlet": "Northern Transmissions",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "b74f2034dad24071",
@@ -6604,17 +6604,6 @@
    "first_seen": null
   },
   {
-   "id": "d197bb7085cdeb7f",
-   "company": "Spinogenix",
-   "title": "Spinogenix - 2026 Funding Rounds & List of Investors - Tracxn",
-   "summary": "Spinogenix - 2026 Funding Rounds & List of Investors Tracxn",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbExIMmY4bFQzSnF5V2lRX25rNkZiTmM4aEwzSV9GMXYxdXFIX1RaT3g1TTNLOWM5WmRWTlJBNmxkbWxjc3Q1UkNoRXhaSWRFNU5BWGZlbTZjUE9wT3dMQWI3VlpyQWhXZ0JiT1BQSVktZmx5V3M5TjBxUmVxU00yYk5jelJoOWlxVUl2ZXVrSW1RTkM4clZSaGx0RVB3UTY5N0JaanZhV001VFRuRXc?oc=5",
-   "published": "2026-12-13T08:00:00Z",
-   "outlet": "Tracxn",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "ad6bd6a4870851c4",
    "company": "TG Therapeutics",
    "title": "Kuehn Law investigates TG Therapeutics for potential breaches - scanx.trade",
@@ -6624,6 +6613,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-02T11:50:00Z"
+  },
+  {
+   "id": "d197bb7085cdeb7f",
+   "company": "Spinogenix",
+   "title": "Spinogenix - 2026 Funding Rounds & List of Investors - Tracxn",
+   "summary": "Spinogenix - 2026 Funding Rounds & List of Investors Tracxn",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbExIMmY4bFQzSnF5V2lRX25rNkZiTmM4aEwzSV9GMXYxdXFIX1RaT3g1TTNLOWM5WmRWTlJBNmxkbWxjc3Q1UkNoRXhaSWRFNU5BWGZlbTZjUE9wT3dMQWI3VlpyQWhXZ0JiT1BQSVktZmx5V3M5TjBxUmVxU00yYk5jelJoOWlxVUl2ZXVrSW1RTkM4clZSaGx0RVB3UTY5N0JaanZhV001VFRuRXc?oc=5",
+   "published": "2026-12-13T03:30:11Z",
+   "outlet": "Tracxn",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "c624e37ceb9b1f7f",
@@ -46240,7 +46240,7 @@
    "id": "accada9278ffd173",
    "company": "Remepy",
    "title": "Merck partners Remepy in PDURS-focused alliance - pharmaphorum",
-   "summary": "Merck partners Remepy in PDURS-focused alliance pharmaphorum",
+   "summary": "Merck partners Remepy in PDURS-focused alliance Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zbWZHQU1OTjBPbW93LWhvSmpmWU96aVBMUjhhZjlZNkJxR0JsM2lPT0lfaUJoQi05a3FuUklMLVRfQ0R2N1c2M0IzbjVGT0VqSlFtb25rTEpKSXRVdVZwVzA1d0M3Z1E0dGJybEFPLVB2N2QwNzdBcEt2SDduWjQ?oc=5",
    "published": "2026-04-28T07:00:00Z",
    "outlet": "pharmaphorum",
