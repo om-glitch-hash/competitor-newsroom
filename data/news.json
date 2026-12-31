@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T07:30:32Z",
+ "updated": "2026-12-31T07:45:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1687,6 +1687,17 @@
    "first_seen": "2026-12-31T06:15:25Z"
   },
   {
+   "id": "41c3d6e38ce307a6",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne Medical Technologies Corporation Common Stock (NMTC) Stock Price and Data - Business Insider",
+   "summary": "NeuroOne Medical Technologies Corporation Common Stock (NMTC) Stock Price and Data Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQWVBfV3ZZd1Ztcm1tMVdzTTJEMmJ5cHRySW8xWFlaMHNSbWVxMFk0RXVFVmd5RGpSSk5Wdmo4U2JIUWpVbzQ4UTdxZVR1em5feDBNazJ0aGE2MkN6b0lWTEFXam5IWGwt?oc=5",
+   "published": "2026-12-30T21:15:01Z",
+   "outlet": "Business Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T00:45:25Z"
+  },
+  {
    "id": "8bf1a41043ad9d6a",
    "company": "AtaiBeckley (Atai Beckley)",
    "title": "AtaiBeckley Inc Stock | Price | Dividend | News (A3CSB4, NL0015000DX5) - extraETF",
@@ -1696,6 +1707,17 @@
    "outlet": "extraETF",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T21:15:27Z"
+  },
+  {
+   "id": "51a7fe86296ce40d",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences files circular for July 30, 2026 meeting - scanx.trade",
+   "summary": "Lobe Sciences files circular for July 30, 2026 meeting scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2psbGZTa3J6SUxQdXRzSFgxOHQ0TUpIYlJtT3hmcE5SNmdSaUtiUTRyU0ZLOENEampUMzVvZXVlTG00NDk1b2NPWmIxU0RvZmdEOXNsaEN0SmVtZGxaQzdNTUFPSHMwelFEZTJBLUxBVUhxbTNadmRpMExySmxsQ0FubVZJTkp2ZlpsZVdfMmpoT0g3bjJ5MlRJdjU4Q24zdzBLa0M4U1k1d2xRU1hB?oc=5",
+   "published": "2026-12-30T16:57:38Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T04:30:25Z"
   },
   {
    "id": "9e0adf60fe732404",
@@ -2281,17 +2303,6 @@
    "first_seen": "2026-12-29T03:00:31Z"
   },
   {
-   "id": "41c3d6e38ce307a6",
-   "company": "NeuroOne Medical Technologies",
-   "title": "NeuroOne Medical Technologies Corporation Common Stock (NMTC) Stock Price and Data - Business Insider",
-   "summary": "NeuroOne Medical Technologies Corporation Common Stock (NMTC) Stock Price and Data Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQWVBfV3ZZd1Ztcm1tMVdzTTJEMmJ5cHRySW8xWFlaMHNSbWVxMFk0RXVFVmd5RGpSSk5Wdmo4U2JIUWpVbzQ4UTdxZVR1em5feDBNazJ0aGE2MkN6b0lWTEFXam5IWGwt?oc=5",
-   "published": "2026-12-28T17:59:01Z",
-   "outlet": "Business Insider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-29T00:45:25Z"
-  },
-  {
    "id": "2b556b341175dbe5",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics stock up 40% annually over last decade - scanx.trade",
@@ -2312,17 +2323,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T11:45:25Z"
-  },
-  {
-   "id": "51a7fe86296ce40d",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences files circular for July 30, 2026 meeting - scanx.trade",
-   "summary": "Lobe Sciences files circular for July 30, 2026 meeting scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2psbGZTa3J6SUxQdXRzSFgxOHQ0TUpIYlJtT3hmcE5SNmdSaUtiUTRyU0ZLOENEampUMzVvZXVlTG00NDk1b2NPWmIxU0RvZmdEOXNsaEN0SmVtZGxaQzdNTUFPSHMwelFEZTJBLUxBVUhxbTNadmRpMExySmxsQ0FubVZJTkp2ZlpsZVdfMmpoT0g3bjJ5MlRJdjU4Q24zdzBLa0M4U1k1d2xRU1hB?oc=5",
-   "published": "2026-12-28T14:36:41Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-29T04:30:25Z"
   },
   {
    "id": "d6eedbd3d5590285",
@@ -40058,7 +40058,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -45618,6 +45618,17 @@
    "published": "2026-05-01T07:00:00Z",
    "outlet": "Vanda Pharmaceuticals Inc.",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "65eb01131dc308a0",
+   "company": "Seaport Therapeutics",
+   "title": "Hemab, Seaport post gains on NASDAQ after raising $550M across their debuts - FirstWord Pharma",
+   "summary": "Hemab, Seaport post gains on NASDAQ after raising $550M across their debuts FirstWord Pharma",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41cEQza3BqeGhia3IwV0tpQ3hpcXhlSTJfZlJ0clJna2NMTTlXM01QOHlSVWpiRTlYUHctWVphR3ZpVGYtVkdLOHJaY0hsSWwwR2dR?oc=5",
+   "published": "2026-05-01T07:00:00Z",
+   "outlet": "FirstWord Pharma",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
