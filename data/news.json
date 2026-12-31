@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:45:18Z",
+ "updated": "2026-12-31T13:00:31Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2831,17 +2831,6 @@
    "first_seen": "2026-12-23T19:00:31Z"
   },
   {
-   "id": "d959b6389b37bb22",
-   "company": "Resilient Pharmaceuticals (ex-Lykos)",
-   "title": "Psychedelics are nearing FDA approval, but strict limits could remain - NPR",
-   "summary": "Psychedelics are nearing FDA approval, but strict limits could remain NPR",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GbWRNRTNrTnRUc0dPTTFtNHh3UmJwZm5aN0xtczY5aW1tOWZuRGdkS3FibDFoT0lfRHE2Z0I4REZ5UTdzWkhDWVA5OHBYSjVjVXlWbDNZUndNdEZhcVI3RlpxUE5XYlhGd21WcmVJRHNxbFVoYWNxM2VlYUZMZw?oc=5",
-   "published": "2026-12-23T10:00:00Z",
-   "outlet": "NPR",
-   "method": "news search (no newsroom found)",
-   "first_seen": "2026-12-23T16:15:24Z"
-  },
-  {
    "id": "0b208448b530047b",
    "company": "Filament Health",
    "title": "FILAMENT HEALTH ANNOUNCES SPRING 2023 EVENT AND MEDIA APPEARANCES - PR Newswire Canada",
@@ -2884,6 +2873,17 @@
    "outlet": "GlobeNewswire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-23T09:45:27Z"
+  },
+  {
+   "id": "d959b6389b37bb22",
+   "company": "Resilient Pharmaceuticals (ex-Lykos)",
+   "title": "Psychedelics are nearing FDA approval, but strict limits could remain - NPR",
+   "summary": "Psychedelics are nearing FDA approval, but strict limits could remain NPR",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GbWRNRTNrTnRUc0dPTTFtNHh3UmJwZm5aN0xtczY5aW1tOWZuRGdkS3FibDFoT0lfRHE2Z0I4REZ5UTdzWkhDWVA5OHBYSjVjVXlWbDNZUndNdEZhcVI3RlpxUE5XYlhGd21WcmVJRHNxbFVoYWNxM2VlYUZMZw?oc=5",
+   "published": "2026-12-23T08:00:00Z",
+   "outlet": "NPR",
+   "method": "news search (no newsroom found)",
+   "first_seen": "2026-12-23T16:15:24Z"
   },
   {
    "id": "6a7f2bc91c59c90f",
@@ -11730,6 +11730,17 @@
    "first_seen": null
   },
   {
+   "id": "f8f267789f047431",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - Wed, 12/02/2026 - 00:25 - Helus Pharma",
+   "summary": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - Wed, 12/02/2026 - 00:25 Helus Pharma",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWxpbXZ3QkQzdmNESU9hSUV2cVd4WnBEQWFsYU90ZWIzSEl0X1JVMmlzTGNETFF6MVhTZUJ5enFCdTNVeGZGSU5JM3VMc3ZFNXdfZGYtdjlwbml1QnZOelpKbm1mVkdRcklsN3AwRUdONDQ0UU13UHlrRnVnY1lPelNBR2RLakVOazBNVEZpY2dnNXBBakxRZDFYdTQ2ZHBTYm5hbE5wRDRWdXM4Z0dIU0l1aWtYTlU?oc=5",
+   "published": "2026-12-02T08:00:00Z",
+   "outlet": "Helus Pharma",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-02T06:52:25Z"
+  },
+  {
    "id": "92a65c44d67068f2",
    "company": "Novartis",
    "title": "Comparative Assessment of Inclisiran on Top of Standard of Care Versus Standard of Care Alone for LDL-C Evaluation in Acute Coronary Syndrome Patients in Saudi Arabia - Novartis",
@@ -11750,17 +11761,6 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-02T11:50:00Z"
-  },
-  {
-   "id": "f8f267789f047431",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - Wed, 12/02/2026 - 00:25 - Helus Pharma",
-   "summary": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - Wed, 12/02/2026 - 00:25 Helus Pharma",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWxpbXZ3QkQzdmNESU9hSUV2cVd4WnBEQWFsYU90ZWIzSEl0X1JVMmlzTGNETFF6MVhTZUJ5enFCdTNVeGZGSU5JM3VMc3ZFNXdfZGYtdjlwbml1QnZOelpKbm1mVkdRcklsN3AwRUdONDQ0UU13UHlrRnVnY1lPelNBR2RLakVOazBNVEZpY2dnNXBBakxRZDFYdTQ2ZHBTYm5hbE5wRDRWdXM4Z0dIU0l1aWtYTlU?oc=5",
-   "published": "2026-12-02T05:25:13Z",
-   "outlet": "Helus Pharma",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-02T06:52:25Z"
   },
   {
    "id": "db7e87576e02abc2",
