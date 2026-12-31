@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:30:30Z",
+ "updated": "2026-12-31T04:45:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1687,6 +1687,17 @@
    "first_seen": "2026-12-30T21:15:27Z"
   },
   {
+   "id": "51a7fe86296ce40d",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences files circular for July 30, 2026 meeting - scanx.trade",
+   "summary": "Lobe Sciences files circular for July 30, 2026 meeting scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2psbGZTa3J6SUxQdXRzSFgxOHQ0TUpIYlJtT3hmcE5SNmdSaUtiUTRyU0ZLOENEampUMzVvZXVlTG00NDk1b2NPWmIxU0RvZmdEOXNsaEN0SmVtZGxaQzdNTUFPSHMwelFEZTJBLUxBVUhxbTNadmRpMExySmxsQ0FubVZJTkp2ZlpsZVdfMmpoT0g3bjJ5MlRJdjU4Q24zdzBLa0M4U1k1d2xRU1hB?oc=5",
+   "published": "2026-12-30T16:57:38Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T04:30:25Z"
+  },
+  {
    "id": "9e0adf60fe732404",
    "company": "Annovis Bio",
    "title": "ANVS: Amendment: SEC Form S-3/A filed by Annovis Bio Inc. - Quantisnow",
@@ -1949,6 +1960,17 @@
    "outlet": "NewMediaWire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T06:30:36Z"
+  },
+  {
+   "id": "bec53c0b14d01d14",
+   "company": "Usona Institute",
+   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
+   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
+   "published": "2026-12-29T21:52:50Z",
+   "outlet": "Northern Transmissions",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "9f84115fbfc3e307",
@@ -2215,17 +2237,6 @@
    "first_seen": "2026-12-28T22:45:21Z"
   },
   {
-   "id": "bec53c0b14d01d14",
-   "company": "Usona Institute",
-   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
-   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
-   "published": "2026-12-28T22:23:58Z",
-   "outlet": "Northern Transmissions",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "b74f2034dad24071",
    "company": "Alkermes",
    "title": "Alkermes to Present at the 45th Annual J.P. Morgan Healthcare Conference - Business Wire",
@@ -2312,17 +2323,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T11:45:25Z"
-  },
-  {
-   "id": "51a7fe86296ce40d",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences files circular for July 30, 2026 meeting - scanx.trade",
-   "summary": "Lobe Sciences files circular for July 30, 2026 meeting scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2psbGZTa3J6SUxQdXRzSFgxOHQ0TUpIYlJtT3hmcE5SNmdSaUtiUTRyU0ZLOENEampUMzVvZXVlTG00NDk1b2NPWmIxU0RvZmdEOXNsaEN0SmVtZGxaQzdNTUFPSHMwelFEZTJBLUxBVUhxbTNadmRpMExySmxsQ0FubVZJTkp2ZlpsZVdfMmpoT0g3bjJ5MlRJdjU4Q24zdzBLa0M4U1k1d2xRU1hB?oc=5",
-   "published": "2026-12-28T14:36:41Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-29T04:30:25Z"
   },
   {
    "id": "d6eedbd3d5590285",
@@ -5218,17 +5218,6 @@
    "first_seen": "2026-12-16T14:53:54Z"
   },
   {
-   "id": "a31a90dd549486bf",
-   "company": "XellSmart",
-   "title": "FDA fast lane widens for XellSmart’s Parkinson’s stem cell shot - Longevity.Technology",
-   "summary": "FDA fast lane widens for XellSmart’s Parkinson’s stem cell shot Longevity.Technology",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaEx5NnI5d2t3bTQ5WVRoN1IzYXYtRUVXV2lkSi1ycmo4SkRoWGFpSUplaHEteXNkVEI3aEp1ZmxZLVAxMmpDQ21VZ0RYX3pjbHZVRGN6clBMdEQ0LUxmNFhZYmg2aWZ6Umk4czlaVkdfeTJlTS1aMDZuSlBfYkE2cG9sODNyd0x0NHRTY0VwbXhvUDV4MkxpSmdIWWY?oc=5",
-   "published": "2026-12-16T14:36:59Z",
-   "outlet": "Longevity.Technology",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T14:45:21Z"
-  },
-  {
    "id": "96c9b04b3254de09",
    "company": "Alkermes",
    "title": "Biotech Rises And Shines On A First In Sleep-Wake Disorders - Investor's Business Daily",
@@ -5603,6 +5592,17 @@
    "first_seen": "2026-12-16T17:39:20Z"
   },
   {
+   "id": "144ecb5e50c641c2",
+   "company": "Gain Therapeutics",
+   "title": "Gain Therapeutics Reports 12-month CSF Biomarker Data Confirming Sustained CNS Response to Rexaceract in People with Parkinson’s Disease - Nasdaq",
+   "summary": "Gain Therapeutics Reports 12-month CSF Biomarker Data Confirming Sustained CNS Response to Rexaceract in People with Parkinson’s Disease Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZUV0YkhiN0JwMm44cDB1UjhzdG1aWGIxQ1g2Vi1Od0NBNHVSRXZtdlduVmhydnkzVFliS3RVZGhqMlRMV293TDBQZ2NyRWhIZVFiYnlGVGw4a3FlQWFWY0VDd2gxdUJCWGdMUVcwLXZjZzlUQXEwYnZKT0NZdzZNZ1FOWUdhZWVjMXk0cnNNZVJObGVmNnhDVnhTQ2E1bjNvOEwySkNmYzhVVG56XzRvU0VkMnJ2UQ?oc=5",
+   "published": "2026-12-16T11:28:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "4607042915b3e2c9",
    "company": "Seaport Therapeutics",
    "title": "Form 8-K for Seaport Therapeutics INC filed 11/02/2026 - Seaport Therapeutics",
@@ -5614,15 +5614,15 @@
    "first_seen": null
   },
   {
-   "id": "144ecb5e50c641c2",
-   "company": "Gain Therapeutics",
-   "title": "Gain Therapeutics Reports 12-month CSF Biomarker Data Confirming Sustained CNS Response to Rexaceract in People with Parkinson’s Disease - Nasdaq",
-   "summary": "Gain Therapeutics Reports 12-month CSF Biomarker Data Confirming Sustained CNS Response to Rexaceract in People with Parkinson’s Disease Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZUV0YkhiN0JwMm44cDB1UjhzdG1aWGIxQ1g2Vi1Od0NBNHVSRXZtdlduVmhydnkzVFliS3RVZGhqMlRMV293TDBQZ2NyRWhIZVFiYnlGVGw4a3FlQWFWY0VDd2gxdUJCWGdMUVcwLXZjZzlUQXEwYnZKT0NZdzZNZ1FOWUdhZWVjMXk0cnNNZVJObGVmNnhDVnhTQ2E1bjNvOEwySkNmYzhVVG56XzRvU0VkMnJ2UQ?oc=5",
+   "id": "a31a90dd549486bf",
+   "company": "XellSmart",
+   "title": "FDA fast lane widens for XellSmart’s Parkinson’s stem cell shot - Longevity.Technology",
+   "summary": "FDA fast lane widens for XellSmart’s Parkinson’s stem cell shot Longevity.Technology",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaEx5NnI5d2t3bTQ5WVRoN1IzYXYtRUVXV2lkSi1ycmo4SkRoWGFpSUplaHEteXNkVEI3aEp1ZmxZLVAxMmpDQ21VZ0RYX3pjbHZVRGN6clBMdEQ0LUxmNFhZYmg2aWZ6Umk4czlaVkdfeTJlTS1aMDZuSlBfYkE2cG9sODNyd0x0NHRTY0VwbXhvUDV4MkxpSmdIWWY?oc=5",
    "published": "2026-12-16T08:00:00Z",
-   "outlet": "Nasdaq",
+   "outlet": "Longevity.Technology",
    "method": "news search (newsroom not indexed)",
-   "first_seen": null
+   "first_seen": "2026-12-16T14:45:21Z"
   },
   {
    "id": "3fe138559cb76726",
@@ -5867,17 +5867,6 @@
    "first_seen": "2026-12-16T05:00:26Z"
   },
   {
-   "id": "7a4a281673e83b49",
-   "company": "Neurocrine Biosciences",
-   "title": "Neurocrine Biosciences Maps 2027 Trial Readouts, Addresses VYKAT XR Safety Concerns - Nasdaq",
-   "summary": "Neurocrine Biosciences Maps 2027 Trial Readouts, Addresses VYKAT XR Safety Concerns Nasdaq",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV1NNWk1kak13cGt1dW1XRXA2OEItMWRoUGhZWk9HOWdVOS1OdUZ3Q0pKSDR5WTdYa0FwU3F1RU42TmNxa2c2elRaeGhMOFFBdmJvZWl1dUxxbkhmUDBhbHhvcTROdUdDRXNqM2NnUDZBUEZ0X2pGYU41T19KajF4NTYzLUZ1VzVVbzlaNElZZGhrdUdyUDgyVktaaThkc29BZnFkcHRQejdxa3FGSXcwc1BWalA?oc=5",
-   "published": "2026-12-16T01:12:00Z",
-   "outlet": "Nasdaq",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T15:44:19Z"
-  },
-  {
    "id": "3439e394fc186c23",
    "company": "Supernus",
    "title": "SEC Filings - Supernus Pharmaceuticals",
@@ -6096,6 +6085,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T20:15:20Z"
+  },
+  {
+   "id": "7a4a281673e83b49",
+   "company": "Neurocrine Biosciences",
+   "title": "Neurocrine Biosciences Maps 2027 Trial Readouts, Addresses VYKAT XR Safety Concerns - Nasdaq",
+   "summary": "Neurocrine Biosciences Maps 2027 Trial Readouts, Addresses VYKAT XR Safety Concerns Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV1NNWk1kak13cGt1dW1XRXA2OEItMWRoUGhZWk9HOWdVOS1OdUZ3Q0pKSDR5WTdYa0FwU3F1RU42TmNxa2c2elRaeGhMOFFBdmJvZWl1dUxxbkhmUDBhbHhvcTROdUdDRXNqM2NnUDZBUEZ0X2pGYU41T19KajF4NTYzLUZ1VzVVbzlaNElZZGhrdUdyUDgyVktaaThkc29BZnFkcHRQejdxa3FGSXcwc1BWalA?oc=5",
+   "published": "2026-12-15T08:00:00Z",
+   "outlet": "Nasdaq",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T15:44:19Z"
   },
   {
    "id": "5bfae7b023af70e5",
