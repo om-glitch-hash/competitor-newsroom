@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:15:20Z",
+ "updated": "2026-12-31T11:30:24Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1709,17 +1709,6 @@
    "first_seen": "2026-12-30T21:15:27Z"
   },
   {
-   "id": "51a7fe86296ce40d",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences files circular for July 30, 2026 meeting - scanx.trade",
-   "summary": "Lobe Sciences files circular for July 30, 2026 meeting scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2psbGZTa3J6SUxQdXRzSFgxOHQ0TUpIYlJtT3hmcE5SNmdSaUtiUTRyU0ZLOENEampUMzVvZXVlTG00NDk1b2NPWmIxU0RvZmdEOXNsaEN0SmVtZGxaQzdNTUFPSHMwelFEZTJBLUxBVUhxbTNadmRpMExySmxsQ0FubVZJTkp2ZlpsZVdfMmpoT0g3bjJ5MlRJdjU4Q24zdzBLa0M4U1k1d2xRU1hB?oc=5",
-   "published": "2026-12-30T16:57:38Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-29T04:30:25Z"
-  },
-  {
    "id": "9e0adf60fe732404",
    "company": "Annovis Bio",
    "title": "ANVS: Amendment: SEC Form S-3/A filed by Annovis Bio Inc. - Quantisnow",
@@ -2182,6 +2171,17 @@
    "first_seen": "2026-12-29T16:00:50Z"
   },
   {
+   "id": "7f95864de27ffbed",
+   "company": "TG Therapeutics",
+   "title": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI - scanx.trade",
+   "summary": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3ZCck5DaVlHb1hvTkE1eEN4TVVpcWRrMUE1TGxibG1WbFM1VFBwOXZoTnU3VDBYQWhaa0tDdjRkMWdKblBYeUpsOVpWX25ZcUYyNXZGYjQxS3dTekRiX3hBbFM3TVdEVkxLcHdRMWJuYlBKQ29GWGdhemk5TWlLMDVXR2E5elcwTlV5S05xbXlnaVNuX3BRYWlRZElnSTRtU3YwQUU2YmRVOEVlNnl6Q0tmOEJyY2dRYTNJNjVYTWIybUU?oc=5",
+   "published": "2026-12-29T06:42:35Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T01:15:21Z"
+  },
+  {
    "id": "bae3adbc295954f3",
    "company": "Axsome Therapeutics",
    "title": "Axsome doses first patient in SUMMIT Phase 3 trial for smoking cessation - scanx.trade",
@@ -2367,6 +2367,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T11:45:25Z"
+  },
+  {
+   "id": "51a7fe86296ce40d",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences files circular for July 30, 2026 meeting - scanx.trade",
+   "summary": "Lobe Sciences files circular for July 30, 2026 meeting scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ2psbGZTa3J6SUxQdXRzSFgxOHQ0TUpIYlJtT3hmcE5SNmdSaUtiUTRyU0ZLOENEampUMzVvZXVlTG00NDk1b2NPWmIxU0RvZmdEOXNsaEN0SmVtZGxaQzdNTUFPSHMwelFEZTJBLUxBVUhxbTNadmRpMExySmxsQ0FubVZJTkp2ZlpsZVdfMmpoT0g3bjJ5MlRJdjU4Q24zdzBLa0M4U1k1d2xRU1hB?oc=5",
+   "published": "2026-12-28T14:36:41Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T04:30:25Z"
   },
   {
    "id": "d6eedbd3d5590285",
@@ -4336,17 +4347,6 @@
    "outlet": "Boston Scientific",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-19T23:30:30Z"
-  },
-  {
-   "id": "7f95864de27ffbed",
-   "company": "TG Therapeutics",
-   "title": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI - scanx.trade",
-   "summary": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPV3ZCck5DaVlHb1hvTkE1eEN4TVVpcWRrMUE1TGxibG1WbFM1VFBwOXZoTnU3VDBYQWhaa0tDdjRkMWdKblBYeUpsOVpWX25ZcUYyNXZGYjQxS3dTekRiX3hBbFM3TVdEVkxLcHdRMWJuYlBKQ29GWGdhemk5TWlLMDVXR2E5elcwTlV5S05xbXlnaVNuX3BRYWlRZElnSTRtU3YwQUU2YmRVOEVlNnl6Q0tmOEJyY2dRYTNJNjVYTWIybUU?oc=5",
-   "published": "2026-12-18T05:41:13Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T01:15:21Z"
   },
   {
    "id": "2378d1adc157d4e5",
@@ -11730,17 +11730,6 @@
    "first_seen": null
   },
   {
-   "id": "f8f267789f047431",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - Wed, 12/02/2026 - 00:25 - Helus Pharma",
-   "summary": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - Wed, 12/02/2026 - 00:25 Helus Pharma",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWxpbXZ3QkQzdmNESU9hSUV2cVd4WnBEQWFsYU90ZWIzSEl0X1JVMmlzTGNETFF6MVhTZUJ5enFCdTNVeGZGSU5JM3VMc3ZFNXdfZGYtdjlwbml1QnZOelpKbm1mVkdRcklsN3AwRUdONDQ0UU13UHlrRnVnY1lPelNBR2RLakVOazBNVEZpY2dnNXBBakxRZDFYdTQ2ZHBTYm5hbE5wRDRWdXM4Z0dIU0l1aWtYTlU?oc=5",
-   "published": "2026-12-02T08:00:00Z",
-   "outlet": "Helus Pharma",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": "2026-12-02T06:52:25Z"
-  },
-  {
    "id": "92a65c44d67068f2",
    "company": "Novartis",
    "title": "Comparative Assessment of Inclisiran on Top of Standard of Care Versus Standard of Care Alone for LDL-C Evaluation in Acute Coronary Syndrome Patients in Saudi Arabia - Novartis",
@@ -11761,6 +11750,17 @@
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
    "first_seen": "2026-12-02T11:50:00Z"
+  },
+  {
+   "id": "f8f267789f047431",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - Wed, 12/02/2026 - 00:25 - Helus Pharma",
+   "summary": "Helus Pharma Announces Pricing of US$125 Million Public Offering of Common Shares - Wed, 12/02/2026 - 00:25 Helus Pharma",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObWxpbXZ3QkQzdmNESU9hSUV2cVd4WnBEQWFsYU90ZWIzSEl0X1JVMmlzTGNETFF6MVhTZUJ5enFCdTNVeGZGSU5JM3VMc3ZFNXdfZGYtdjlwbml1QnZOelpKbm1mVkdRcklsN3AwRUdONDQ0UU13UHlrRnVnY1lPelNBR2RLakVOazBNVEZpY2dnNXBBakxRZDFYdTQ2ZHBTYm5hbE5wRDRWdXM4Z0dIU0l1aWtYTlU?oc=5",
+   "published": "2026-12-02T05:25:13Z",
+   "outlet": "Helus Pharma",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2026-12-02T06:52:25Z"
   },
   {
    "id": "db7e87576e02abc2",
@@ -15936,7 +15936,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -40102,7 +40102,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -49573,7 +49573,7 @@
    "id": "32afadf0191d3ba7",
    "company": "Transcend Therapeutics",
    "title": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy - pharmaphorum",
-   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy Pharmaphorum",
+   "summary": "Otsuka grows in neuroplastogens with $1.225bn Transcend buy pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcXpraWFPT1ZjUjJrbUZ1QmtpUVgtY2N1clJTRUZOeHZiYll3ZDVITld2NFFPWjU2MHVCY05nMFNva3NfR2lCVVJyYTV3dlNGcjJiUW0yNGp5empZWXZhTGNwbVphZUM4QkFPVTlXc3dRQXNfbG55TXR2bHM3QXB3bWVoYjB5Zw?oc=5",
    "published": "2026-03-29T07:00:00Z",
    "outlet": "pharmaphorum",
