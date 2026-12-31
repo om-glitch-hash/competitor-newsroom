@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:15:24Z",
+ "updated": "2026-12-31T21:30:27Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -9673,17 +9673,6 @@
    "first_seen": "2026-12-07T13:53:55Z"
   },
   {
-   "id": "52916e0ee3c9f316",
-   "company": "Johnson & Johnson (incl. Intra-Cellular)",
-   "title": "Depression Care Has Moved On. “Fine” Hasn’t. - Fierce Healthcare",
-   "summary": "Depression Care Has Moved On. “Fine” Hasn’t. Fierce Healthcare",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMXlmb2FXaHBQRjdfLXR0d0c2dEE1akdZalh4YThuNDVUb1ZmMDhDYlp5NjNnUENaT1I5a3lCd1FEYVgtTVJLREFqMnBrWm9jc0pqLTNWb2NYb01wRVgzOUJtZS1SSTVGQ2dKX0J1bGtOUDlReG44d2dUX2JXMDJ0M2FfUXU3dw?oc=5",
-   "published": "2026-12-07T13:00:00Z",
-   "outlet": "Fierce Healthcare",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-08T04:30:21Z"
-  },
-  {
    "id": "84cae125db2d4f52",
    "company": "Tonix Pharmaceuticals",
    "title": "Tonix Pharmaceuticals Announces Alignment with FDA on Design of Adaptive Phase 2 TRAIL Field Study of TNX-4800, a Human, anti-OspA Monoclonal Antibody, to Prevent Lyme Disease in the U.S.",
@@ -9693,6 +9682,17 @@
    "outlet": "",
    "method": "newsroom rss",
    "first_seen": "2026-12-07T12:17:50Z"
+  },
+  {
+   "id": "52916e0ee3c9f316",
+   "company": "Johnson & Johnson (incl. Intra-Cellular)",
+   "title": "Depression Care Has Moved On. “Fine” Hasn’t. - Fierce Healthcare",
+   "summary": "Depression Care Has Moved On. “Fine” Hasn’t. Fierce Healthcare",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMXlmb2FXaHBQRjdfLXR0d0c2dEE1akdZalh4YThuNDVUb1ZmMDhDYlp5NjNnUENaT1I5a3lCd1FEYVgtTVJLREFqMnBrWm9jc0pqLTNWb2NYb01wRVgzOUJtZS1SSTVGQ2dKX0J1bGtOUDlReG44d2dUX2JXMDJ0M2FfUXU3dw?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "outlet": "Fierce Healthcare",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-08T04:30:21Z"
   },
   {
    "id": "0ac6f14e61d3a5a4",
@@ -56430,6 +56430,17 @@
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1YY0Y4OVptSXhTSEU5YURNWExtSW5pR0FtajVoYll6U29mamRid0Y1cXdOQ0hta2xFeldpa09TZHJ4WExxVnEyamQzSWZUbHE2ZWpKX2RsYTNuNE9Oa3VyMktJQkMzRHV3UXZhXzRucnZTTkk?oc=5",
    "published": "2026-01-05T08:00:00Z",
    "outlet": "MassDevice",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "8205142c1a6f47c5",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne’s Christianson Reports 253-Share Disposition - StockTitan",
+   "summary": "NeuroOne’s Christianson Reports 253-Share Disposition StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTVpodllKZjFLeEFnc29JQUpZeVVpbVNzcUlQUEZ3d0NXcjRIN1VjSHZ6MGV4OEJtVHRJZkZGVW11aUttYjV5Y1lXZVJkcDZndDlLYmVJUTdtLWVNQ195eThHVnBFQTVKUjRSVjlKOUt5UkFIYVY3bmxQZkRuNDBuSTdPYkt2V2xEQTRyaGp1ZG11eDRJM05Xd0lBWWs0SlBzaWtFdzF0blVwNEtJWkpwR2trcWVleXRNbUk1R3ZBSzZyMDFsTzdR?oc=5",
+   "published": "2026-01-05T08:00:00Z",
+   "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
