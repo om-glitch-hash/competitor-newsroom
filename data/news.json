@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T04:45:18Z",
+ "updated": "2027-01-01T05:00:29Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1709,6 +1709,17 @@
    "first_seen": "2026-12-31T18:45:22Z"
   },
   {
+   "id": "e8ce297aa14e4775",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences closes $2.16m private placement for S-100 development - scanx.trade",
+   "summary": "Lobe Sciences closes $2.16m private placement for S-100 development scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01xNkJzMl9aVko1ZHQ4aHRWaWZoZ2FacU9QOGdqeEwwb3A5a3VCVnVxNkdORURKUTQ4RHoyQ0s5X1o5TE1UR0d6T0p2X0p1cXBJaGhnYTQ4eDc0TVVpcExDeENyejRqSzVYUmhyUlRBd0tSZzV1S0pRYVFINGF2b1ZHNUdKbmRnNzZHcVFsUmNRTnItc3NLQ051R3RveGJ2MGV2XzdBYUVvZWE3VUE?oc=5",
+   "published": "2026-12-31T12:13:46Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-30T20:30:29Z"
+  },
+  {
    "id": "6a57687298956dcf",
    "company": "Minerva Neurosciences",
    "title": "Minerva Neurosciences Share News - Latest Updates, Live News & More - scanx.trade",
@@ -2037,17 +2048,6 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T02:15:24Z"
-  },
-  {
-   "id": "e8ce297aa14e4775",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences closes $2.16m private placement for S-100 development - scanx.trade",
-   "summary": "Lobe Sciences closes $2.16m private placement for S-100 development scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01xNkJzMl9aVko1ZHQ4aHRWaWZoZ2FacU9QOGdqeEwwb3A5a3VCVnVxNkdORURKUTQ4RHoyQ0s5X1o5TE1UR0d6T0p2X0p1cXBJaGhnYTQ4eDc0TVVpcExDeENyejRqSzVYUmhyUlRBd0tSZzV1S0pRYVFINGF2b1ZHNUdKbmRnNzZHcVFsUmNRTnItc3NLQ051R3RveGJ2MGV2XzdBYUVvZWE3VUE?oc=5",
-   "published": "2026-12-29T23:28:41Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-30T20:30:29Z"
   },
   {
    "id": "bd83966f46d52024",
@@ -5196,17 +5196,6 @@
    "first_seen": "2026-12-16T17:30:26Z"
   },
   {
-   "id": "d2118ecff2b11131",
-   "company": "Gain Therapeutics",
-   "title": "Gain Therapeutics Reports 87.1% Parkinson's Biomarker Reduction - grafa.com",
-   "summary": "Gain Therapeutics Reports 87.1% Parkinson's Biomarker Reduction grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSEJ6M2RlVHJwVXBUU1FCWENsbEJva21jcEplRHA5UkZmUHVoZTdjcXR3a2dJblJ1TElneDFQNXFzMUZBeDhpMDNiZWE2aWZPOFhid2tmUmVDYlNiVTJKZzh1MXVIU2JHT2RNQ0FGc0xnM29nZG5KVUtnUWxqRzFmMlp6bFJpQ0N1TW1sRFBiRkh6REE4ODJONVlGVEd6UQ?oc=5",
-   "published": "2026-12-16T16:40:00Z",
-   "outlet": "grafa.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-16T12:15:23Z"
-  },
-  {
    "id": "acce22fad47ed232",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Pharmaceuticals Soars 25% on Positive Phase 3 Depression Data: CEO Eyes Push “Into Psychiatry” - TIKR.com",
@@ -5724,6 +5713,17 @@
    "first_seen": null
   },
   {
+   "id": "d2118ecff2b11131",
+   "company": "Gain Therapeutics",
+   "title": "Gain Therapeutics Reports 87.1% Parkinson's Biomarker Reduction - grafa.com",
+   "summary": "Gain Therapeutics Reports 87.1% Parkinson's Biomarker Reduction grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSEJ6M2RlVHJwVXBUU1FCWENsbEJva21jcEplRHA5UkZmUHVoZTdjcXR3a2dJblJ1TElneDFQNXFzMUZBeDhpMDNiZWE2aWZPOFhid2tmUmVDYlNiVTJKZzh1MXVIU2JHT2RNQ0FGc0xnM29nZG5KVUtnUWxqRzFmMlp6bFJpQ0N1TW1sRFBiRkh6REE4ODJONVlGVEd6UQ?oc=5",
+   "published": "2026-12-16T08:00:00Z",
+   "outlet": "grafa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-16T12:15:23Z"
+  },
+  {
    "id": "9899c75343f5b22a",
    "company": "Xenon Pharmaceuticals",
    "title": "The Surprise Reason Xenon Pharmaceuticals Just Catapulted 25% - Investor's Business Daily",
@@ -6032,17 +6032,6 @@
    "first_seen": "2026-12-16T21:42:26Z"
   },
   {
-   "id": "d2834f101af232bf",
-   "company": "Neurocrine Biosciences",
-   "title": "Neurocrine Biosciences Highlights Proven R&D Execution and Multiple New Growth Opportunities at 2026 R&D Day - PR Newswire",
-   "summary": "Neurocrine Biosciences Highlights Proven R&D Execution and Multiple New Growth Opportunities at 2026 R&D Day PR Newswire",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOFQzUTJuSVE3QTJsMWxNRF9wRmJJWUdzaVUxTGpRakdCbjB0bUdVWXFjWWhnYy14T2Y4Q3AxS1NJcmpfMDV2RzltTjV2c3FjaVcwWmNmY0QyMmxnSGctbjFkNUZQREppdHRlXzQ1MU10XzY4N21SSTlBRzRkYTFxMGNmQXIwWVZZd0NQSG5EOGJCcmprSzJOak1oX01wbGxVckZvQWV6RXNUOFpZbmNnTXh2TFNFb05WVHpxM2lkRVhZMGpkbkZseXRMMHZLT0hPQlpWTC1ocFVrODJ5T25LUEhBVVV2b3JvUkRGbGNReFE1STU1?oc=5",
-   "published": "2026-12-15T21:30:00Z",
-   "outlet": "PR Newswire",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-15T21:45:21Z"
-  },
-  {
    "id": "1cb3a57f61583ee4",
    "company": "Rapport Therapeutics",
    "title": "RAPP Breaks Below $25.65 Support - Stock Traders Daily",
@@ -6195,6 +6184,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-15T20:15:20Z"
+  },
+  {
+   "id": "d2834f101af232bf",
+   "company": "Neurocrine Biosciences",
+   "title": "Neurocrine Biosciences Highlights Proven R&D Execution and Multiple New Growth Opportunities at 2026 R&D Day - PR Newswire",
+   "summary": "Neurocrine Biosciences Highlights Proven R&D Execution and Multiple New Growth Opportunities at 2026 R&D Day PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOFQzUTJuSVE3QTJsMWxNRF9wRmJJWUdzaVUxTGpRakdCbjB0bUdVWXFjWWhnYy14T2Y4Q3AxS1NJcmpfMDV2RzltTjV2c3FjaVcwWmNmY0QyMmxnSGctbjFkNUZQREppdHRlXzQ1MU10XzY4N21SSTlBRzRkYTFxMGNmQXIwWVZZd0NQSG5EOGJCcmprSzJOak1oX01wbGxVckZvQWV6RXNUOFpZbmNnTXh2TFNFb05WVHpxM2lkRVhZMGpkbkZseXRMMHZLT0hPQlpWTC1ocFVrODJ5T25LUEhBVVV2b3JvUkRGbGNReFE1STU1?oc=5",
+   "published": "2026-12-15T08:00:00Z",
+   "outlet": "PR Newswire",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-15T21:45:21Z"
   },
   {
    "id": "7a4a281673e83b49",
@@ -7451,17 +7451,6 @@
    "first_seen": "2026-12-10T19:15:21Z"
   },
   {
-   "id": "a55f7e37e384c561",
-   "company": "AC Immune",
-   "title": "AC Immune secures CHF 58.5 million from Kiniksa deal - grafa.com",
-   "summary": "AC Immune secures CHF 58.5 million from Kiniksa deal grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODNiV0Q5UmVoQ2pxdXp6YjFvRWVwdEFJV1NKSEstb1JjcWt2bXdzTEhuSTVLaUowSnY5QjdrWUZkUmZMZmlLcDY2VG4xM2ZORTQ1WGtBZmJvMXRrMGNXMEhnSWdSS2tuWFdGSTlLUmtkOE9KMDlzSW53dTBmUkVPcXlIMmUxdHNHcExaRVpZSkprZw?oc=5",
-   "published": "2026-12-10T17:45:00Z",
-   "outlet": "grafa.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T13:00:33Z"
-  },
-  {
    "id": "3b2f9669faddcade",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health Is Said to Make Hostile Vanda Bid at 64% Premium - Bloomberg",
@@ -8131,6 +8120,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "a55f7e37e384c561",
+   "company": "AC Immune",
+   "title": "AC Immune secures CHF 58.5 million from Kiniksa deal - grafa.com",
+   "summary": "AC Immune secures CHF 58.5 million from Kiniksa deal grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODNiV0Q5UmVoQ2pxdXp6YjFvRWVwdEFJV1NKSEstb1JjcWt2bXdzTEhuSTVLaUowSnY5QjdrWUZkUmZMZmlLcDY2VG4xM2ZORTQ1WGtBZmJvMXRrMGNXMEhnSWdSS2tuWFdGSTlLUmtkOE9KMDlzSW53dTBmUkVPcXlIMmUxdHNHcExaRVpZSkprZw?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "grafa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T13:00:33Z"
   },
   {
    "id": "78c39ee79794530c",
@@ -12955,7 +12955,7 @@
    "company": "Newron Pharmaceuticals",
    "title": "Med Check: Rapport's RAP-219 Advances to Phase 3 for Mania, Alkermes Launches Phase 2 for Novel OX2R for MDD, Newron’s Evenamide Trial Deaths Prompts Investigation, and More - Psychiatry Online",
    "summary": "Med Check: Rapport's RAP-219 Advances to Phase 3 for Mania, Alkermes Launches Phase 2 for Novel OX2R for MDD, Newron’s Evenamide Trial Deaths Prompts Investigation, and More Psychiatry Online",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85bmVrUWJ0Z19DQTN6TjFUaXhMdF9mcVRueXZLOXJrSjhOWWwzVGZpWUZsQVlaTHJHZXhaQWhaU3BlUnpPdnI5emxIczdQUTg1TFRSYXQtVC01WThDVzZkNnBMclNjUHFLazRIRGp3?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tLWFJMFdsMmdSN0NQT2RGcGRtYkJROGRpTzc0TnRGd2Z2eTgtRnZJbWd5d2dYZTh4bVZ3bERzY3d1Y2dXU0YyWkQzLVVvNXVXZUZNb1dRUnIyakNDZGt3Y2YzZlRGUTFRTHpGRjVzT3U3M28?oc=5",
    "published": "2026-11-30T08:00:00Z",
    "outlet": "Psychiatry Online",
    "method": "news search (newsroom not indexed)",
@@ -42640,6 +42640,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -42648,17 +42659,6 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -48011,7 +48011,7 @@
    "id": "2d3c4690e7b2a433",
    "company": "Denali Therapeutics",
    "title": "Parkinson's charity partners Biognosys on biomarker project - pharmaphorum",
-   "summary": "Parkinson's charity partners Biognosys on biomarker project Pharmaphorum",
+   "summary": "Parkinson's charity partners Biognosys on biomarker project pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTnprMUFvN0lXNkNPWWdqMEZGTFBzUkV5RzE0YndjNEtBYVVxSExQbi1MVFNVN1lqQTFyMDdIYUR3T01uamxqVS1IYVZpc1JlQ3Q5enpNT2t0Wnpka2FZMVJiOXhqLURmZWhfZ3JPcXlJdlV4ZHZvMWl6YlpuRGotSXNmMVVmLWgtTzFMSVZB?oc=5",
    "published": "2026-04-15T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -50369,6 +50369,17 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRkFjMkpySmdtSnY5dHdpVXcxS0J1UHYzYnNXN0NIUzdiTlJZY1llU0h1R1NRd1ZjWXdPVHBBVTZnOWJCV09lTzZWRGxZZjl6YmlhV1ZSNHQ2cVJlSHVJNHd0LWdkZHctV1BfU1hZRktFNFUxRGlNaW9wVXFXWVk0Z0xFSzkwZHFEQ1BDUXB4bHI4UnhkUjlaZmlyMWJFRkZkZ3NNU2dtekQ?oc=5",
    "published": "2026-03-24T07:00:00Z",
    "outlet": "Medical Product Outsourcing",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "cb0beca2bdb4022f",
+   "company": "Oryon Cell Therapies",
+   "title": "Oryon Cell Therapies Emerges From Stealth With $42M in Funding - GenomeWeb",
+   "summary": "Oryon Cell Therapies Emerges From Stealth With $42M in Funding GenomeWeb",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaGJacUNyNmtSUWtvRTR3ODBUbzRBRDdpTDBhWktBaUxjRjFoSUV1VWJRYUdfR3BZdzMzd1Y0UHBpNzRHZWpNU3JFNTlaMGV2cDdMeURLazNnMGFGSjdMa2REVVFLaXQ3NzVzV21oRWNZbF9ER3NXbUJHS0hVNVNscDR1akM1WF9FVHR6aFRaYTJzUQ?oc=5",
+   "published": "2026-03-24T07:00:00Z",
+   "outlet": "GenomeWeb",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
