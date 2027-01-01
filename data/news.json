@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:30:24Z",
+ "updated": "2027-01-01T12:45:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1973,17 +1973,6 @@
    "first_seen": "2026-12-30T16:15:28Z"
   },
   {
-   "id": "c10e4a4bbe5e4d46",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio, Inc. (ANVS) Stock Price and Data - Business Insider",
-   "summary": "Annovis Bio, Inc. (ANVS) Stock Price and Data Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ncjcwUzZVU3ZrUFc4eUJRNGFpMm14N3g4MUM2V01QTTZLSmZrVTc2cHNocjdVeUhUb2hjZV92WWNIc1FDcF9XbU1IRXc0SVhTZjhFRXRWSUxkZTRlUFN3MWE1bGxNRk1x?oc=5",
-   "published": "2026-12-30T05:27:56Z",
-   "outlet": "Business Insider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T21:15:20Z"
-  },
-  {
    "id": "8de70174b972f996",
    "company": "Axsome Therapeutics",
    "title": "Axsome survey: 97% say agitation harms Alzheimer's quality of life - scanx.trade",
@@ -2070,17 +2059,6 @@
    "outlet": "NewMediaWire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T06:30:36Z"
-  },
-  {
-   "id": "bec53c0b14d01d14",
-   "company": "Usona Institute",
-   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
-   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
-   "published": "2026-12-29T21:52:50Z",
-   "outlet": "Northern Transmissions",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "9f84115fbfc3e307",
@@ -9409,6 +9387,17 @@
    "first_seen": "2026-11-20T12:04:08Z"
   },
   {
+   "id": "c10e4a4bbe5e4d46",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio, Inc. (ANVS) Stock Price and Data - Business Insider",
+   "summary": "Annovis Bio, Inc. (ANVS) Stock Price and Data Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ncjcwUzZVU3ZrUFc4eUJRNGFpMm14N3g4MUM2V01QTTZLSmZrVTc2cHNocjdVeUhUb2hjZV92WWNIc1FDcF9XbU1IRXc0SVhTZjhFRXRWSUxkZTRlUFN3MWE1bGxNRk1x?oc=5",
+   "published": "2026-12-08T09:32:20Z",
+   "outlet": "Business Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T21:15:20Z"
+  },
+  {
    "id": "f05ebbddb2180b0b",
    "company": "Eli Lilly",
    "title": "Lilly to take monthly obesity shot brenipatide into phase 3 next year - MedWatch",
@@ -12988,7 +12977,7 @@
    "company": "Newron Pharmaceuticals",
    "title": "Med Check: Rapport's RAP-219 Advances to Phase 3 for Mania, Alkermes Launches Phase 2 for Novel OX2R for MDD, Newron’s Evenamide Trial Deaths Prompts Investigation, and More - Psychiatry Online",
    "summary": "Med Check: Rapport's RAP-219 Advances to Phase 3 for Mania, Alkermes Launches Phase 2 for Novel OX2R for MDD, Newron’s Evenamide Trial Deaths Prompts Investigation, and More Psychiatry Online",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tLWFJMFdsMmdSN0NQT2RGcGRtYkJROGRpTzc0TnRGd2Z2eTgtRnZJbWd5d2dYZTh4bVZ3bERzY3d1Y2dXU0YyWkQzLVVvNXVXZUZNb1dRUnIyakNDZGt3Y2YzZlRGUTFRTHpGRjVzT3U3M28?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85bmVrUWJ0Z19DQTN6TjFUaXhMdF9mcVRueXZLOXJrSjhOWWwzVGZpWUZsQVlaTHJHZXhaQWhaU3BlUnpPdnI5emxIczdQUTg1TFRSYXQtVC01WThDVzZkNnBMclNjUHFLazRIRGp3?oc=5",
    "published": "2026-11-30T08:00:00Z",
    "outlet": "Psychiatry Online",
    "method": "news search (newsroom not indexed)",
@@ -37195,6 +37184,17 @@
    "first_seen": null
   },
   {
+   "id": "bec53c0b14d01d14",
+   "company": "Usona Institute",
+   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
+   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
+   "published": "2026-07-22T15:59:40Z",
+   "outlet": "Northern Transmissions",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "cdef108db2cb7b17",
    "company": "TG Therapeutics",
    "title": "Careers 196 SrMgr-QualitySystems - TG Therapeutics",
@@ -48077,7 +48077,7 @@
    "id": "2d3c4690e7b2a433",
    "company": "Denali Therapeutics",
    "title": "Parkinson's charity partners Biognosys on biomarker project - pharmaphorum",
-   "summary": "Parkinson's charity partners Biognosys on biomarker project pharmaphorum",
+   "summary": "Parkinson's charity partners Biognosys on biomarker project Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTnprMUFvN0lXNkNPWWdqMEZGTFBzUkV5RzE0YndjNEtBYVVxSExQbi1MVFNVN1lqQTFyMDdIYUR3T01uamxqVS1IYVZpc1JlQ3Q5enpNT2t0Wnpka2FZMVJiOXhqLURmZWhfZ3JPcXlJdlV4ZHZvMWl6YlpuRGotSXNmMVVmLWgtTzFMSVZB?oc=5",
    "published": "2026-04-15T07:00:00Z",
    "outlet": "pharmaphorum",
