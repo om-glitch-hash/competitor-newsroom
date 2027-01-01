@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:00:32Z",
+ "updated": "2027-01-01T00:15:20Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1949,17 +1949,6 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T16:15:28Z"
-  },
-  {
-   "id": "c10e4a4bbe5e4d46",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio, Inc. (ANVS) Stock Price and Data - Business Insider",
-   "summary": "Annovis Bio, Inc. (ANVS) Stock Price and Data Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ncjcwUzZVU3ZrUFc4eUJRNGFpMm14N3g4MUM2V01QTTZLSmZrVTc2cHNocjdVeUhUb2hjZV92WWNIc1FDcF9XbU1IRXc0SVhTZjhFRXRWSUxkZTRlUFN3MWE1bGxNRk1x?oc=5",
-   "published": "2026-12-30T05:27:56Z",
-   "outlet": "Business Insider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T21:15:20Z"
   },
   {
    "id": "8de70174b972f996",
@@ -7462,17 +7451,6 @@
    "first_seen": "2026-12-10T19:15:21Z"
   },
   {
-   "id": "a55f7e37e384c561",
-   "company": "AC Immune",
-   "title": "AC Immune secures CHF 58.5 million from Kiniksa deal - grafa.com",
-   "summary": "AC Immune secures CHF 58.5 million from Kiniksa deal grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODNiV0Q5UmVoQ2pxdXp6YjFvRWVwdEFJV1NKSEstb1JjcWt2bXdzTEhuSTVLaUowSnY5QjdrWUZkUmZMZmlLcDY2VG4xM2ZORTQ1WGtBZmJvMXRrMGNXMEhnSWdSS2tuWFdGSTlLUmtkOE9KMDlzSW53dTBmUkVPcXlIMmUxdHNHcExaRVpZSkprZw?oc=5",
-   "published": "2026-12-10T17:45:00Z",
-   "outlet": "grafa.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T13:00:33Z"
-  },
-  {
    "id": "3b2f9669faddcade",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health Is Said to Make Hostile Vanda Bid at 64% Premium - Bloomberg",
@@ -8142,6 +8120,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "a55f7e37e384c561",
+   "company": "AC Immune",
+   "title": "AC Immune secures CHF 58.5 million from Kiniksa deal - grafa.com",
+   "summary": "AC Immune secures CHF 58.5 million from Kiniksa deal grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODNiV0Q5UmVoQ2pxdXp6YjFvRWVwdEFJV1NKSEstb1JjcWt2bXdzTEhuSTVLaUowSnY5QjdrWUZkUmZMZmlLcDY2VG4xM2ZORTQ1WGtBZmJvMXRrMGNXMEhnSWdSS2tuWFdGSTlLUmtkOE9KMDlzSW53dTBmUkVPcXlIMmUxdHNHcExaRVpZSkprZw?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "grafa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T13:00:33Z"
   },
   {
    "id": "78c39ee79794530c",
@@ -9407,6 +9396,17 @@
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-20T12:04:08Z"
+  },
+  {
+   "id": "c10e4a4bbe5e4d46",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio, Inc. (ANVS) Stock Price and Data - Business Insider",
+   "summary": "Annovis Bio, Inc. (ANVS) Stock Price and Data Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ncjcwUzZVU3ZrUFc4eUJRNGFpMm14N3g4MUM2V01QTTZLSmZrVTc2cHNocjdVeUhUb2hjZV92WWNIc1FDcF9XbU1IRXc0SVhTZjhFRXRWSUxkZTRlUFN3MWE1bGxNRk1x?oc=5",
+   "published": "2026-12-08T09:32:20Z",
+   "outlet": "Business Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T21:15:20Z"
   },
   {
    "id": "f05ebbddb2180b0b",
@@ -19545,7 +19545,7 @@
    "title": "Firsthand Findings: How Incannex Is Designing Trials That Support Regulatory Approval - Clinical Leader",
    "summary": "Firsthand Findings: How Incannex Is Designing Trials That Support Regulatory Approval Clinical Leader",
    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPd3RraW55aFlOR3VZdzF6M0lHSWllNlJCSUQyWG50M1k1c29HdjdQWk1NaVAxTlFrcUdBaDVrUVd4QUtCdGh0V1I4Ql9Db2w4RTU0MjZFTVBjU0YtTk1oSGJDTlFlbnF6TVFmMER6REJESEZDdXVhMVpJb29Jcm1PdDhxLWY2aEJHaWNYbm9QcldZZW5vRDJ6TzFfQ1lxaTNZYm1lVnFuQUhzNGhOMkNxU3NfNHVrRXRlTFlMZC1WYkgwQQ?oc=5",
-   "published": "2026-11-09T06:44:30Z",
+   "published": "2026-11-09T08:00:00Z",
    "outlet": "Clinical Leader",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
@@ -40201,7 +40201,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -42640,6 +42640,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -42648,17 +42659,6 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
