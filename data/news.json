@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:45:43Z",
+ "updated": "2027-01-01T04:00:30Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -12234,6 +12234,17 @@
    "outlet": "mykxlg.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-01T18:24:55Z"
+  },
+  {
+   "id": "0d2acb7bc8403de9",
+   "company": "Boehringer Ingelheim",
+   "title": "Mental Health Research - Boehringer Ingelheim",
+   "summary": "Mental Health Research Boehringer Ingelheim",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjVEUV96dXZ0aFdsR1RJTHpvdzVoM0tjNk54Z2hqLV9XbHpfRmY5S0NMLWN5MDdCdFlXQVhlSTJhQjI3QVNtamFuVl9yX3FYWl9MbDMwd2l5NEsxeTdqa1lETXh1aDVuMkFSeW5MQkNlbi1xemh5R1BmZHc2OFJCOEduRFgwSEYtT1ZZZ1g0em01b0tRdTE4Yg?oc=5",
+   "published": "2026-12-01T10:43:34Z",
+   "outlet": "Boehringer Ingelheim",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "9bf832a12b0c4f1b",
@@ -28923,17 +28934,6 @@
    "first_seen": null
   },
   {
-   "id": "0d2acb7bc8403de9",
-   "company": "Boehringer Ingelheim",
-   "title": "Mental Health Research - Boehringer Ingelheim",
-   "summary": "Mental Health Research Boehringer Ingelheim",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjVEUV96dXZ0aFdsR1RJTHpvdzVoM0tjNk54Z2hqLV9XbHpfRmY5S0NMLWN5MDdCdFlXQVhlSTJhQjI3QVNtamFuVl9yX3FYWl9MbDMwd2l5NEsxeTdqa1lETXh1aDVuMkFSeW5MQkNlbi1xemh5R1BmZHc2OFJCOEduRFgwSEYtT1ZZZ1g0em01b0tRdTE4Yg?oc=5",
-   "published": "2026-09-21T09:50:02Z",
-   "outlet": "Boehringer Ingelheim",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "79fd64937ed44ee0",
    "company": "Newron Pharmaceuticals",
    "title": "Half-Year Report 2026 - Newron Pharmaceuticals SPA",
@@ -40201,7 +40201,7 @@
    "id": "af9796edf8de9151",
    "company": "Lundbeck",
    "title": "Tarek Samad takes on task of delivering on Lundbeck's R&D - pharmaphorum",
-   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D Pharmaphorum",
+   "summary": "Tarek Samad takes on task of delivering on Lundbeck's R&D pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeE5VSzN0YS0wME40MjFLUW1qRnhEUXdacGVUZHBGUkxfYUNpMHRIUmdPMWJiWldxcHFQUnNtODBJd01pWHBHcEFRZmZQTEU0b2NUTkpEUHNmd0JULWl3V0xySzV0WlRTX0kycUFsRF9ZeFp1LWNFakZ4TkdBaENUcEd3?oc=5",
    "published": "2026-06-25T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -42640,17 +42640,6 @@
    "first_seen": null
   },
   {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T13:07:30Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -42659,6 +42648,17 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
