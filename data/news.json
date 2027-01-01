@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:15:20Z",
+ "updated": "2027-01-01T08:30:47Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1709,6 +1709,17 @@
    "first_seen": "2026-12-31T18:45:22Z"
   },
   {
+   "id": "e8ce297aa14e4775",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences closes $2.16m private placement for S-100 development - scanx.trade",
+   "summary": "Lobe Sciences closes $2.16m private placement for S-100 development scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01xNkJzMl9aVko1ZHQ4aHRWaWZoZ2FacU9QOGdqeEwwb3A5a3VCVnVxNkdORURKUTQ4RHoyQ0s5X1o5TE1UR0d6T0p2X0p1cXBJaGhnYTQ4eDc0TVVpcExDeENyejRqSzVYUmhyUlRBd0tSZzV1S0pRYVFINGF2b1ZHNUdKbmRnNzZHcVFsUmNRTnItc3NLQ051R3RveGJ2MGV2XzdBYUVvZWE3VUE?oc=5",
+   "published": "2026-12-31T12:13:46Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-30T20:30:29Z"
+  },
+  {
    "id": "6a57687298956dcf",
    "company": "Minerva Neurosciences",
    "title": "Minerva Neurosciences Share News - Latest Updates, Live News & More - scanx.trade",
@@ -1951,17 +1962,6 @@
    "first_seen": "2026-12-30T16:15:28Z"
   },
   {
-   "id": "c10e4a4bbe5e4d46",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio, Inc. (ANVS) Stock Price and Data - Business Insider",
-   "summary": "Annovis Bio, Inc. (ANVS) Stock Price and Data Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ncjcwUzZVU3ZrUFc4eUJRNGFpMm14N3g4MUM2V01QTTZLSmZrVTc2cHNocjdVeUhUb2hjZV92WWNIc1FDcF9XbU1IRXc0SVhTZjhFRXRWSUxkZTRlUFN3MWE1bGxNRk1x?oc=5",
-   "published": "2026-12-30T05:27:56Z",
-   "outlet": "Business Insider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T21:15:20Z"
-  },
-  {
    "id": "8de70174b972f996",
    "company": "Axsome Therapeutics",
    "title": "Axsome survey: 97% say agitation harms Alzheimer's quality of life - scanx.trade",
@@ -2037,28 +2037,6 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T02:15:24Z"
-  },
-  {
-   "id": "e8ce297aa14e4775",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences closes $2.16m private placement for S-100 development - scanx.trade",
-   "summary": "Lobe Sciences closes $2.16m private placement for S-100 development scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01xNkJzMl9aVko1ZHQ4aHRWaWZoZ2FacU9QOGdqeEwwb3A5a3VCVnVxNkdORURKUTQ4RHoyQ0s5X1o5TE1UR0d6T0p2X0p1cXBJaGhnYTQ4eDc0TVVpcExDeENyejRqSzVYUmhyUlRBd0tSZzV1S0pRYVFINGF2b1ZHNUdKbmRnNzZHcVFsUmNRTnItc3NLQ051R3RveGJ2MGV2XzdBYUVvZWE3VUE?oc=5",
-   "published": "2026-12-29T23:28:41Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-30T20:30:29Z"
-  },
-  {
-   "id": "2559734e90d72cf6",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences appoints Dr. David Kideckel as new CFO - scanx.trade",
-   "summary": "Lobe Sciences appoints Dr. David Kideckel as new CFO scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFI0bGhRd1FsbF9ubGpQX3ZzMmoyVVRWUHY2bjlITFItekI1WTlRTFZFaUFBTTZXZHA0NHN3V2V6QUZ1STNremhYbk4zRk15MDNhY2hvN19TZnF5cVFDVGhpUktWMlVoUnlRTl9zUDBQMVdpMHRVODRvWFRwaHBuWVdyclktRi1xeV9zZDBPNjVyX1o0SXJqZmMwZTlrNXVNVTRQSkEyN0c?oc=5",
-   "published": "2026-12-29T23:15:36Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "bd83966f46d52024",
@@ -9396,6 +9374,17 @@
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-20T12:04:08Z"
+  },
+  {
+   "id": "c10e4a4bbe5e4d46",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio, Inc. (ANVS) Stock Price and Data - Business Insider",
+   "summary": "Annovis Bio, Inc. (ANVS) Stock Price and Data Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ncjcwUzZVU3ZrUFc4eUJRNGFpMm14N3g4MUM2V01QTTZLSmZrVTc2cHNocjdVeUhUb2hjZV92WWNIc1FDcF9XbU1IRXc0SVhTZjhFRXRWSUxkZTRlUFN3MWE1bGxNRk1x?oc=5",
+   "published": "2026-12-08T09:32:20Z",
+   "outlet": "Business Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T21:15:20Z"
   },
   {
    "id": "f05ebbddb2180b0b",
@@ -29715,6 +29704,17 @@
    "first_seen": null
   },
   {
+   "id": "18622d34caabee5b",
+   "company": "Teva",
+   "title": "Teva Highlights New Real-World Data Showing UZEDY® (risperidone) Outperforms Other Long-Acting Injectable - Teva Pharmaceuticals",
+   "summary": "Teva Highlights New Real-World Data Showing UZEDY® (risperidone) Outperforms Other Long-Acting Injectable Teva Pharmaceuticals",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMmVGdUNtYnBMVjdLZnVHLXhKRHJUanFWdjJKZ3puTXZSS1p4Qk9HOFVYamplRHpNeTE5Q1NESU1LbkVUektEN083bjhoOVowVjRLenZnYUVmS1paOVVIT09wTFVocDg0V3pGRW1sY2taSWJnMk4zMGlZMUhHa2Vjcm1IdFNlSEtyck9pRGU2ZkRhRzl4dGJTQ01BbkRfM0tZekxGTkFNZzNZZE1tS29PN3NaeDBaWFBmRlZhUzF2SkNHOTV2RTVNX21OanRaNmNsc2ZRNjdSbC1CaS1ZbWVRNVAyWmxMakZueExUQQ?oc=5",
+   "published": "2026-09-18T07:00:00Z",
+   "outlet": "Teva Pharmaceuticals",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
    "id": "175772e2e85dcdcf",
    "company": "Aspen Neuroscience",
    "title": "Peter Thompson, M.D.",
@@ -32175,6 +32175,17 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmRmYlJfRjVsWjN6ajJ1bi1ab21iTUVKWU90ZWtDMWVSZ1QwUy1KMVU5dURxT0pEMGRfRnBiUjJabEdXcVludTl5Ulc1cnFmbHNidFBCYnhTSWdmSk1NYWFBME9GY0JvQ3d0eFYtTjVmVXVTenhVVHFYdW5tR0JFbHpscjctaENRdkV2RXJCT1BILVJadkY2bkcycUVJRGMxa1E?oc=5",
    "published": "2026-08-30T19:02:51Z",
    "outlet": "Value Research",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "2559734e90d72cf6",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences appoints Dr. David Kideckel as new CFO - scanx.trade",
+   "summary": "Lobe Sciences appoints Dr. David Kideckel as new CFO scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFI0bGhRd1FsbF9ubGpQX3ZzMmoyVVRWUHY2bjlITFItekI1WTlRTFZFaUFBTTZXZHA0NHN3V2V6QUZ1STNremhYbk4zRk15MDNhY2hvN19TZnF5cVFDVGhpUktWMlVoUnlRTl9zUDBQMVdpMHRVODRvWFRwaHBuWVdyclktRi1xeV9zZDBPNjVyX1o0SXJqZmMwZTlrNXVNVTRQSkEyN0c?oc=5",
+   "published": "2026-08-28T07:00:00Z",
+   "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -42651,17 +42662,6 @@
    "first_seen": null
   },
   {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T13:07:30Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -42670,6 +42670,17 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
+   "first_seen": null
+  },
+  {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T07:00:00Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
@@ -43447,7 +43458,7 @@
    "company": "Teva",
    "title": "The European Medicines Agency Accepts Teva’s Marketing Authorization Application for Olanzapine Long-Acting Injectable (TEV-‘749) for the Treatment of Schizophrenia in Adults - Teva Pharmaceuticals",
    "summary": "The European Medicines Agency Accepts Teva’s Marketing Authorization Application for Olanzapine Long-Acting Injectable (TEV-‘749) for the Treatment of Schizophrenia in Adults Teva Pharmaceuticals",
-   "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQM3g0N2lYcURURTVON2hDNHp4MlJzVWFFVjB3TDVEai1BQWJNRk0yazNVZ21CVEY3MEhFMENPaUpEenZrQ0JvcUczQk0xSVBFN3ZUN21qTkxBSVZBODhzRXBXOTM5UWw0UHROdFdUX3dqdHQyeU9qeVBxbURUcENRd1luZU1rUF9ERWdXNTV4WVVPV3BlZGNFM1Z5VWswZ1V6ck5QbTJuTjIzY2FaQ19Rdm1OMVZsa05CZC1YcndGMERrUG8tZGhjZTRkVGwtOGFzajU0RVRFcEl6VHc5OTU5eGpReFZIMFlmRzBhNU02dWhKci0wVnUzQVhCZ0FucjM4bUxOVFd2UERUVm5ibUI0dnNvRF9rR19mQ25fVHBLQmJpdUMxdEZZNGk1c1FtaHcxQ0thUTVYcUs4WWFmQWdVbjlNWXBBR05BWFJDQ09TcHNTR2xBVmhsMkhqOUIwNjJvbjg3VW5sOG1lTmYxSnc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxPX0E4eER5dXNoMlFRbjJ0OVkxX3dfSVZGWl9aUWZMNU4wUGdqWC12VWJ5NkZscURNeUdYYWVxLTRLWHdIQV9rbUZWZm5pYWtuSXBJU19NZmJDN3pfaEFiOFRxQVNyVlVXUUlvM0NETV9ZYWE5R185YW9uY1BnWGdJRnlFVWx0eFgtd2JIbjIzQnV6YjNqX25tbU9TV1hHZG54c2hSbGpIVGtuS1hnYU9QcnF0cHFvYndHd2hSNWhuRE44R2hNX21fYWlMRWVnOHZfNTlnbFM1ZF9jY21hbDUyOExNckl4OUgtcGw0d1JSRTdTRy1ubTJWdGRsd0hmODZkVUlkY0lNUmVlal9vRnY4LXdfVm8tT1ZFeU1zdTZBcy13dWVhVHZmeFhOZHFEZnhTUUt3QjBKbU5jcnl6WjVMckJpTWx6MHpvWnZka2dkTmtva1JGSlZMTmIzSDQ4OUNhaHQ1WWlneFZ3cXNwejZkZjI5RUpVVzZaR2ZST21XOA?oc=5",
    "published": "2026-05-21T07:00:00Z",
    "outlet": "Teva Pharmaceuticals",
    "method": "newsroom via Google News (site:)",
@@ -52533,7 +52544,7 @@
    "company": "Arvinas",
    "title": "Arvinas Reports Fourth Quarter and Full Year 2025 Financial Results and Provides Corporate Update - Arvinas",
    "summary": "Arvinas Reports Fourth Quarter and Full Year 2025 Financial Results and Provides Corporate Update Arvinas",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcVFyWlItOWN3c0hnUDhJQ2VPUXBBXzZNN3VMT0cyZGdDNmNxUE1YSy1CV2hlODNwZjVrZmFVZFE0eXNhTF9sdXNPWF9RVDUwWEw0cDRoSGFKZVBhSjEtenA3OFBwb3phYV85ZWlSLTlBaG9DOS1MdmpPb3lIRGkxeGlpNVR0VFlqbEstSHpVLTVSMXp4NnZEOFFsZ0diazBhT05lVjBpNmtDMG5iaHdXRk9vVWp1NWdKTFE?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1adTNvMmFhb3Q3UEhVSTVDM1gxNTJodk1uWU1BS25MY2pnNFY2RmpDUWk4U2lMeURZeWtDNHdndEhlcnJRbGtwb2xIWGJ5UQ?oc=5",
    "published": "2026-02-24T08:00:00Z",
    "outlet": "Arvinas",
    "method": "newsroom via Google News (site:)",
