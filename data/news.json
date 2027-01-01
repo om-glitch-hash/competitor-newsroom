@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:00:29Z",
+ "updated": "2027-01-01T16:15:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1665,6 +1665,17 @@
  },
  "items": [
   {
+   "id": "bc5f63ea85c05c56",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More - scanx.trade",
+   "summary": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sMEt3U1c0bzhJU0c5aWlqc2hmeVBMX3dOWHcxcW5DeFhZX3JyVFJ3emo2VzN5SVZuTWYzT2JFM1ZuVWdSamkwN1hrRGZsNFpQb0pNdlMwdEVrVktKSGlsWDJJVV9pZ01rNU5lOS13THhtNlFxMjI2SkxvSGdadw?oc=5",
+   "published": "2027-01-01T09:56:41Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T10:15:23Z"
+  },
+  {
    "id": "bae3adbc295954f3",
    "company": "Axsome Therapeutics",
    "title": "Axsome doses first patient in SUMMIT Phase 3 trial for smoking cessation - scanx.trade",
@@ -1692,7 +1703,7 @@
    "title": "ALTERITY THERAPEUTICS LTD (PRNAF) Stock Price and Data - Business Insider",
    "summary": "ALTERITY THERAPEUTICS LTD (PRNAF) Stock Price and Data Business Insider",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9GZjBqdGFxXzRIc19MWTF4MzBHUk8zWllFQ3dzTXBmNlVOQWVnR25XNmI0dlRtWDZXeDdQd2RpbTE5MTNERGpCZTJnUy1ER1NUdkJSQXUtdV9RZ0ZLS0lrZUY2MHh6ai0tZnc?oc=5",
-   "published": "2026-12-31T17:05:19Z",
+   "published": "2026-12-31T17:05:18Z",
    "outlet": "Business Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-31T18:15:21Z"
@@ -2072,17 +2083,6 @@
    "first_seen": "2026-12-30T02:15:24Z"
   },
   {
-   "id": "2559734e90d72cf6",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences appoints Dr. David Kideckel as new CFO - scanx.trade",
-   "summary": "Lobe Sciences appoints Dr. David Kideckel as new CFO scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFI0bGhRd1FsbF9ubGpQX3ZzMmoyVVRWUHY2bjlITFItekI1WTlRTFZFaUFBTTZXZHA0NHN3V2V6QUZ1STNremhYbk4zRk15MDNhY2hvN19TZnF5cVFDVGhpUktWMlVoUnlRTl9zUDBQMVdpMHRVODRvWFRwaHBuWVdyclktRi1xeV9zZDBPNjVyX1o0SXJqZmMwZTlrNXVNVTRQSkEyN0c?oc=5",
-   "published": "2026-12-29T23:15:36Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "bd83966f46d52024",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Announces EUR 5.5 Million Share Subscription, Bringing Total Proceeds Raised to EUR 26 million, as Part of up to EUR 38 Million Total Funding - NewMediaWire",
@@ -2290,17 +2290,6 @@
    "outlet": "Legal 500",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T15:45:29Z"
-  },
-  {
-   "id": "bc5f63ea85c05c56",
-   "company": "NeuroOne Medical Technologies",
-   "title": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More - scanx.trade",
-   "summary": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sMEt3U1c0bzhJU0c5aWlqc2hmeVBMX3dOWHcxcW5DeFhZX3JyVFJ3emo2VzN5SVZuTWYzT2JFM1ZuVWdSamkwN1hrRGZsNFpQb0pNdlMwdEVrVktKSGlsWDJJVV9pZ01rNU5lOS13THhtNlFxMjI2SkxvSGdadw?oc=5",
-   "published": "2026-12-29T02:51:53Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-29T10:15:23Z"
   },
   {
    "id": "49d6d5e26eeb3974",
@@ -2618,6 +2607,17 @@
    "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1ZMnZpNXhJMmJIcUdoRTRoOHQtQzFYV3g5TnBrNlM4U0dySUxkLUhBUXNjNVdoREQ0Y0M0YUtuelF5UQ?oc=5",
    "published": "2026-12-28T11:40:35Z",
    "outlet": "yespress.io",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "af84f395351650fa",
+   "company": "LB Pharmaceuticals",
+   "title": "LB Pharmaceuticals Inc Common Stock (LBRX) Stock Price and Data - Business Insider",
+   "summary": "LB Pharmaceuticals Inc Common Stock (LBRX) Stock Price and Data Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1seUM4eGZHdEhyMjVLcjRROG5pTVBwWDYwMjBYYy11bUFVYTFCR3NmS2VLYjJUUVRMQ0hQaV9kYVRHX1l2dDk0UXpnYnpkdFV2SVo0Wm9LOXlVOXd6TkxpMG5YajlRVi1S?oc=5",
+   "published": "2026-12-27T23:29:33Z",
+   "outlet": "Business Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -32252,6 +32252,17 @@
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdmRmYlJfRjVsWjN6ajJ1bi1ab21iTUVKWU90ZWtDMWVSZ1QwUy1KMVU5dURxT0pEMGRfRnBiUjJabEdXcVludTl5Ulc1cnFmbHNidFBCYnhTSWdmSk1NYWFBME9GY0JvQ3d0eFYtTjVmVXVTenhVVHFYdW5tR0JFbHpscjctaENRdkV2RXJCT1BILVJadkY2bkcycUVJRGMxa1E?oc=5",
    "published": "2026-08-30T19:02:51Z",
    "outlet": "Value Research",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "2559734e90d72cf6",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences appoints Dr. David Kideckel as new CFO - scanx.trade",
+   "summary": "Lobe Sciences appoints Dr. David Kideckel as new CFO scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFI0bGhRd1FsbF9ubGpQX3ZzMmoyVVRWUHY2bjlITFItekI1WTlRTFZFaUFBTTZXZHA0NHN3V2V6QUZ1STNremhYbk4zRk15MDNhY2hvN19TZnF5cVFDVGhpUktWMlVoUnlRTl9zUDBQMVdpMHRVODRvWFRwaHBuWVdyclktRi1xeV9zZDBPNjVyX1o0SXJqZmMwZTlrNXVNVTRQSkEyN0c?oc=5",
+   "published": "2026-08-28T07:00:00Z",
+   "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
