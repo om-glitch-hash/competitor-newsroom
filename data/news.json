@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:30:47Z",
+ "updated": "2027-01-01T08:45:22Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1709,17 +1709,6 @@
    "first_seen": "2026-12-31T18:45:22Z"
   },
   {
-   "id": "e8ce297aa14e4775",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences closes $2.16m private placement for S-100 development - scanx.trade",
-   "summary": "Lobe Sciences closes $2.16m private placement for S-100 development scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01xNkJzMl9aVko1ZHQ4aHRWaWZoZ2FacU9QOGdqeEwwb3A5a3VCVnVxNkdORURKUTQ4RHoyQ0s5X1o5TE1UR0d6T0p2X0p1cXBJaGhnYTQ4eDc0TVVpcExDeENyejRqSzVYUmhyUlRBd0tSZzV1S0pRYVFINGF2b1ZHNUdKbmRnNzZHcVFsUmNRTnItc3NLQ051R3RveGJ2MGV2XzdBYUVvZWE3VUE?oc=5",
-   "published": "2026-12-31T12:13:46Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-30T20:30:29Z"
-  },
-  {
    "id": "6a57687298956dcf",
    "company": "Minerva Neurosciences",
    "title": "Minerva Neurosciences Share News - Latest Updates, Live News & More - scanx.trade",
@@ -1762,6 +1751,17 @@
    "outlet": "Business Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T00:45:25Z"
+  },
+  {
+   "id": "5c308c6aef0f3c0c",
+   "company": "Insightec",
+   "title": "Job opportunity: Market Development Manager - West - Insightec",
+   "summary": "Job opportunity: Market Development Manager - West Insightec",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObm1jZEcyaUdXcmN0NHlhTEtvOXNrNXhxZ01Sc1I2UWNhMkdtQWxJSUtwRkw3c2x1dEhMUVpsNVR6dlR2OUZwdmpvTGZrOThTRmdXNFJRODFPSmNFTVc4YzJqaHY2SzRTUVN0OEZET1ZMdjhDdHVGTDZST0p6S1pJdjFDUXMzYVFiQ2xBa1cwTzlrdi00ZG1zTw?oc=5",
+   "published": "2026-12-30T18:42:43Z",
+   "outlet": "Insightec",
+   "method": "newsroom via Google News (site:)",
+   "first_seen": "2027-01-01T08:45:22Z"
   },
   {
    "id": "8bf1a41043ad9d6a",
@@ -2037,6 +2037,28 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T02:15:24Z"
+  },
+  {
+   "id": "e8ce297aa14e4775",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences closes $2.16m private placement for S-100 development - scanx.trade",
+   "summary": "Lobe Sciences closes $2.16m private placement for S-100 development scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01xNkJzMl9aVko1ZHQ4aHRWaWZoZ2FacU9QOGdqeEwwb3A5a3VCVnVxNkdORURKUTQ4RHoyQ0s5X1o5TE1UR0d6T0p2X0p1cXBJaGhnYTQ4eDc0TVVpcExDeENyejRqSzVYUmhyUlRBd0tSZzV1S0pRYVFINGF2b1ZHNUdKbmRnNzZHcVFsUmNRTnItc3NLQ051R3RveGJ2MGV2XzdBYUVvZWE3VUE?oc=5",
+   "published": "2026-12-29T23:28:41Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-30T20:30:29Z"
+  },
+  {
+   "id": "2559734e90d72cf6",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences appoints Dr. David Kideckel as new CFO - scanx.trade",
+   "summary": "Lobe Sciences appoints Dr. David Kideckel as new CFO scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFI0bGhRd1FsbF9ubGpQX3ZzMmoyVVRWUHY2bjlITFItekI1WTlRTFZFaUFBTTZXZHA0NHN3V2V6QUZ1STNremhYbk4zRk15MDNhY2hvN19TZnF5cVFDVGhpUktWMlVoUnlRTl9zUDBQMVdpMHRVODRvWFRwaHBuWVdyclktRi1xeV9zZDBPNjVyX1o0SXJqZmMwZTlrNXVNVTRQSkEyN0c?oc=5",
+   "published": "2026-12-29T23:15:36Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "bd83966f46d52024",
@@ -3568,17 +3590,6 @@
    "first_seen": null
   },
   {
-   "id": "6796c99dee650161",
-   "company": "Helus Pharma (ex-Cybin)",
-   "title": "Helus Pharma Announces Appointment of Thomas Reilly as Chief Financial Officer - Mon, 12/21/2026 - 08:30 - Helus Pharma",
-   "summary": "Helus Pharma Announces Appointment of Thomas Reilly as Chief Financial Officer - Mon, 12/21/2026 - 08:30 Helus Pharma",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPakpSamFEM0dUVUJLVVBrMkFqUVZrd2JzNG5pWm45NXJ5UTEwRlBXMXMyaFJhTXJfb2R1RFZCU0k5YnZscVI3bGZ4Q2dFZ2ZxZDhkVThmM0FMbEpsdW5URkdsQTF5ckpJbEdxWGRMQ2hUOEl0TmYtU0JiWTR1R1FrWmdOVXRLME9UTW5Ua3dDMlF5a0VJYWxrd0FEd3dKT0s3ZFNUU0Y0c2M5Z0dIaFRtR0R4UmduREZzZjJWOA?oc=5",
-   "published": "2026-12-21T13:30:42Z",
-   "outlet": "Helus Pharma",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-21T14:00:37Z"
-  },
-  {
    "id": "66652ffe465bf006",
    "company": "Alzamend Neuro",
    "title": "Alzamend Neuro Announces Full Data from Massachusetts General Hospital Brain Imaging Study: AL001 Bioequivalent to Lithium Carbonate in the Blood, with Favorable Trends in Brain Lithium Delivery",
@@ -3643,6 +3654,17 @@
    "outlet": "Minichart",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-21T10:00:36Z"
+  },
+  {
+   "id": "6796c99dee650161",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Announces Appointment of Thomas Reilly as Chief Financial Officer - Mon, 12/21/2026 - 08:30 - Helus Pharma",
+   "summary": "Helus Pharma Announces Appointment of Thomas Reilly as Chief Financial Officer - Mon, 12/21/2026 - 08:30 Helus Pharma",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPakpSamFEM0dUVUJLVVBrMkFqUVZrd2JzNG5pWm45NXJ5UTEwRlBXMXMyaFJhTXJfb2R1RFZCU0k5YnZscVI3bGZ4Q2dFZ2ZxZDhkVThmM0FMbEpsdW5URkdsQTF5ckpJbEdxWGRMQ2hUOEl0TmYtU0JiWTR1R1FrWmdOVXRLME9UTW5Ua3dDMlF5a0VJYWxrd0FEd3dKT0s3ZFNUU0Y0c2M5Z0dIaFRtR0R4UmduREZzZjJWOA?oc=5",
+   "published": "2026-12-21T08:00:00Z",
+   "outlet": "Helus Pharma",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-21T14:00:37Z"
   },
   {
    "id": "5eaec202c203b607",
@@ -9977,6 +9999,17 @@
    "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOc2llYW5qXzk3NVo3T3k1R3Fjc2pRdGZ5RzFKY1NvR1F4bVJmLTJSQWdOTTBmLVIxR2d3bnpNZVgwcDVrVzN0ZUpIMlY4RTN6RDJQWU5YWUJxLUZYVjRaeFdEaHIwc3dKNmRFajI2alVwUWo0bkVUM3cwak1RX2pyeFhQOVprTTBaRV8xRkpMSklpSHZQRktyV3k5V0MwQ0h4bVVrN0RLOUV6bDVTZ0tndm5zR3NmVzFqLUNSQWJYSUZETGh4dGx1OGRBNnNLVzM1X0FVRHFwUXN1aFp6X1RtbHNWR0drX01tbGxJaThvMnN4N1VGSVBDWVF4bDhaSUowVUF1N2Fwc0pzcHFmQktCX3NONXV0WUZSazhfUQ?oc=5",
    "published": "2026-12-07T08:00:00Z",
    "outlet": "The Joplin Globe",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "7ef94c33f90cf7f6",
+   "company": "Alkermes",
+   "title": "Alkermes Appoints Michelle L. Kramer, M.D., M.P.H. as Chief Development Officer - BioSpace",
+   "summary": "Alkermes Appoints Michelle L. Kramer, M.D., M.P.H. as Chief Development Officer BioSpace",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVkRVOC1MRzFmRHJIV1M2eC0zc2RHLUJHNXZOUzZ4TXdxRzNOdm01U293djdMeTM0SjZIeUlZcUZEMU8ybDlCTm9YNGNibEo2aFYySEZUMFVyYUJMa0xpbTIyQXRJUHpYZFFaYVJNaGNhQ2JfcDdTWkRmRVlDbjNDeFNZNjB5SGF0clJ5LUVSbDdOOXNTNUdXc3I2YTBsS1lSNk5tbmZjRmlES2tfWWhCYzFDNWI?oc=5",
+   "published": "2026-12-07T08:00:00Z",
+   "outlet": "BioSpace",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -32179,17 +32212,6 @@
    "first_seen": null
   },
   {
-   "id": "2559734e90d72cf6",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences appoints Dr. David Kideckel as new CFO - scanx.trade",
-   "summary": "Lobe Sciences appoints Dr. David Kideckel as new CFO scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFI0bGhRd1FsbF9ubGpQX3ZzMmoyVVRWUHY2bjlITFItekI1WTlRTFZFaUFBTTZXZHA0NHN3V2V6QUZ1STNremhYbk4zRk15MDNhY2hvN19TZnF5cVFDVGhpUktWMlVoUnlRTl9zUDBQMVdpMHRVODRvWFRwaHBuWVdyclktRi1xeV9zZDBPNjVyX1o0SXJqZmMwZTlrNXVNVTRQSkEyN0c?oc=5",
-   "published": "2026-08-28T07:00:00Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "54ec92c4ab0cec79",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Pharmaceuticals Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) - Xenon Pharmaceuticals Inc.",
@@ -42662,6 +42684,17 @@
    "first_seen": null
   },
   {
+   "id": "d7dd938634e89043",
+   "company": "Spinogenix",
+   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
+   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
+   "published": "2026-05-28T13:07:30Z",
+   "outlet": "Drug Discovery News",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "9bffb0958c00039a",
    "company": "Alto Neuroscience",
    "title": "Alto Neuroscience Appoints Karuna Therapeutics Founder Andrew Miller, Ph.D. to Board of Directors",
@@ -42670,17 +42703,6 @@
    "published": "2026-05-28T12:03:00Z",
    "outlet": "",
    "method": "newsroom rss",
-   "first_seen": null
-  },
-  {
-   "id": "d7dd938634e89043",
-   "company": "Spinogenix",
-   "title": "Can one drug repair the brain across multiple CNS diseases? - Drug Discovery News",
-   "summary": "Can one drug repair the brain across multiple CNS diseases? Drug Discovery News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQ2Z6bV90SDF1ck9jTkIzNktENXg4eEpjRDlhek1VcDMtY1FHWDRUakRUYjk4WXlWSFlXaTdYSUFGM0xMMUdRVkRBWllYOW1NN0J5c2I1c1Nyamo0a25GVHNlQy15eVpnLTFkbkxnVVk1a0gtdTg1aTBXZmw0RnBpc3JuSEFvMjRIMnhwODJLZ19aOEpWUkVDLXF2UzI2U3M?oc=5",
-   "published": "2026-05-28T07:00:00Z",
-   "outlet": "Drug Discovery News",
-   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
