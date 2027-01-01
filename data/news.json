@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:30:24Z",
+ "updated": "2027-01-01T11:45:23Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2059,17 +2059,6 @@
    "outlet": "NewMediaWire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T06:30:36Z"
-  },
-  {
-   "id": "bec53c0b14d01d14",
-   "company": "Usona Institute",
-   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
-   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
-   "published": "2026-12-29T21:52:50Z",
-   "outlet": "Northern Transmissions",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
   },
   {
    "id": "9f84115fbfc3e307",
@@ -37180,6 +37169,17 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWTBDVF9WRzZnVnZqVzNpZi1feVRBZlhHUURadnZEckRkNkVmaGJCdy00TUlvZ1lxS0RCdkxzVEJhZ3V0SVBMQmhLNEVfVzRseHFqV19NQ3dRUkZLVUhBWE1BZGJjQkpXcEx0WUxkMHNBWGhydnlWVHhkcVF6WEx4amhKU1N5WUdSUWNJbTF3NDJCTUlzYjVYdGdWVXJlNVVGS2xDV2xuWnJBci1JZVR0TE5n?oc=5",
    "published": "2026-07-23T07:00:00Z",
    "outlet": "Psychiatric Times",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "bec53c0b14d01d14",
+   "company": "Usona Institute",
+   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
+   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
+   "published": "2026-07-22T15:59:40Z",
+   "outlet": "Northern Transmissions",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
