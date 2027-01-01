@@ -235,10 +235,10 @@
   "checked": "2026-12-27T11:00:35Z"
  },
  "Oryon Cell Therapies": {
-  "feed": "https://news.google.com/rss/search?q=%22Oryon+Cell%22+OR+%22Oryon+Cell+Therapies%22&hl=en-US&gl=US&ceid=US:en",
-  "method": "news search (newsroom not indexed)",
+  "feed": "https://oryoncelltherapies.com/category/news/feed/",
+  "method": "rss (configured)",
   "sig": "[\"https://oryoncelltherapies.com/category/news/\", \"https://oryoncelltherapies.com/category/news/feed/\", \"\\\"Oryon Cell\\\" OR \\\"Oryon Cell Therapies\\\"\", null]",
-  "checked": "2026-12-25T16:30:42Z"
+  "checked": "2027-01-01T16:39:32Z"
  },
  "Prevail Therapeutics (Lilly)": {
   "feed": "https://news.google.com/rss/search?q=%22Prevail+Therapeutics%22+OR+%22PR001%22+OR+%22LY3884961%22&hl=en-US&gl=US&ceid=US:en",
