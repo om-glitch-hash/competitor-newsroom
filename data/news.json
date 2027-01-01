@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:15:20Z",
+ "updated": "2027-01-01T11:30:24Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1709,6 +1709,17 @@
    "first_seen": "2026-12-31T18:45:22Z"
   },
   {
+   "id": "e8ce297aa14e4775",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences closes $2.16m private placement for S-100 development - scanx.trade",
+   "summary": "Lobe Sciences closes $2.16m private placement for S-100 development scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01xNkJzMl9aVko1ZHQ4aHRWaWZoZ2FacU9QOGdqeEwwb3A5a3VCVnVxNkdORURKUTQ4RHoyQ0s5X1o5TE1UR0d6T0p2X0p1cXBJaGhnYTQ4eDc0TVVpcExDeENyejRqSzVYUmhyUlRBd0tSZzV1S0pRYVFINGF2b1ZHNUdKbmRnNzZHcVFsUmNRTnItc3NLQ051R3RveGJ2MGV2XzdBYUVvZWE3VUE?oc=5",
+   "published": "2026-12-31T12:13:46Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-30T20:30:29Z"
+  },
+  {
    "id": "6a57687298956dcf",
    "company": "Minerva Neurosciences",
    "title": "Minerva Neurosciences Share News - Latest Updates, Live News & More - scanx.trade",
@@ -2039,28 +2050,6 @@
    "first_seen": "2026-12-30T02:15:24Z"
   },
   {
-   "id": "e8ce297aa14e4775",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences closes $2.16m private placement for S-100 development - scanx.trade",
-   "summary": "Lobe Sciences closes $2.16m private placement for S-100 development scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01xNkJzMl9aVko1ZHQ4aHRWaWZoZ2FacU9QOGdqeEwwb3A5a3VCVnVxNkdORURKUTQ4RHoyQ0s5X1o5TE1UR0d6T0p2X0p1cXBJaGhnYTQ4eDc0TVVpcExDeENyejRqSzVYUmhyUlRBd0tSZzV1S0pRYVFINGF2b1ZHNUdKbmRnNzZHcVFsUmNRTnItc3NLQ051R3RveGJ2MGV2XzdBYUVvZWE3VUE?oc=5",
-   "published": "2026-12-29T23:28:41Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-30T20:30:29Z"
-  },
-  {
-   "id": "2559734e90d72cf6",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences appoints Dr. David Kideckel as new CFO - scanx.trade",
-   "summary": "Lobe Sciences appoints Dr. David Kideckel as new CFO scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFI0bGhRd1FsbF9ubGpQX3ZzMmoyVVRWUHY2bjlITFItekI1WTlRTFZFaUFBTTZXZHA0NHN3V2V6QUZ1STNremhYbk4zRk15MDNhY2hvN19TZnF5cVFDVGhpUktWMlVoUnlRTl9zUDBQMVdpMHRVODRvWFRwaHBuWVdyclktRi1xeV9zZDBPNjVyX1o0SXJqZmMwZTlrNXVNVTRQSkEyN0c?oc=5",
-   "published": "2026-12-29T23:15:36Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "bd83966f46d52024",
    "company": "Newron Pharmaceuticals",
    "title": "Newron Announces EUR 5.5 Million Share Subscription, Bringing Total Proceeds Raised to EUR 26 million, as Part of up to EUR 38 Million Total Funding - NewMediaWire",
@@ -2070,6 +2059,17 @@
    "outlet": "NewMediaWire",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T06:30:36Z"
+  },
+  {
+   "id": "bec53c0b14d01d14",
+   "company": "Usona Institute",
+   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
+   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
+   "published": "2026-12-29T21:52:50Z",
+   "outlet": "Northern Transmissions",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "9f84115fbfc3e307",
@@ -3914,7 +3914,7 @@
    "title": "SER-252 Shows Tolerability in Phase 1b, Serina to Seek FDA Meeting, Serina to Seek FDA Meeting - The Clinical Trial Vanguard",
    "summary": "SER-252 Shows Tolerability in Phase 1b, Serina to Seek FDA Meeting, Serina to Seek FDA Meeting The Clinical Trial Vanguard",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaXBxVFdpNXBjcGNyYkZMdW5WTjNFaU0tSjRhcHFPQ3RBWUJENkZCYnhWTF82cnRLbE9BOTI3U3BfUG8wWDZaTHJ1dEs3UGFPVkVSZHl1bTVqVHFEQUl0YllhM1pLS0tkX2lNTUI0U1RBTHE0MzhnTElGRlZFanBETWVfSk00M2JTRnNoTjN0dUlvN19ULTFFYmdjQnpEclVIOHNwSHd1NktXSV9OdnlYdV9XSjl6Uk1Oa3BkaFhPalE4YnJtNi1NTFJKZHpIczNmaVE?oc=5",
-   "published": "2026-12-19T08:00:00Z",
+   "published": "2026-12-19T07:44:35Z",
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T07:45:21Z"
@@ -4448,17 +4448,6 @@
    "first_seen": "2026-12-19T07:15:26Z"
   },
   {
-   "id": "7aa853a4134e776f",
-   "company": "Serina Therapeutics",
-   "title": "Serina Therapeutics Reports Early SER-252 Trial Results - StockTitan",
-   "summary": "Serina Therapeutics Reports Early SER-252 Trial Results StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZkhNMWNZSWlIZ21xUEpTZ2ZWeGpZNXNzM29LeXhPVWFaVzdxWlBjSmtHNXRDTS1EeExzYkNSeW5tMnpiRHJFbHp4VURKVlpVMnlEcmVpR1A0RExzaFU2T1hEQzRLRWxkV19RY0YzR3h1S3RKR0lMZ1VhSHFNbGVtRG53ZjRqZkdwMTBQcVBqUXZlc1g5ZXBaeUVSdlV2Wm9RZTUwMHd0YVhmMGhfTWI4U0REeE82djdxTGNj?oc=5",
-   "published": "2026-12-17T23:40:00Z",
-   "outlet": "StockTitan",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-18T00:00:29Z"
-  },
-  {
    "id": "41d10665658cd5a2",
    "company": "Incannex Healthcare",
    "title": "IXHL: Incannex Healthcare Inc. filed SEC Form 8-K: Submission of Matters to a Vote of Security Holders - Quantisnow",
@@ -4776,6 +4765,17 @@
    "outlet": "ESPN",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "7aa853a4134e776f",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics Reports Early SER-252 Trial Results - StockTitan",
+   "summary": "Serina Therapeutics Reports Early SER-252 Trial Results StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZkhNMWNZSWlIZ21xUEpTZ2ZWeGpZNXNzM29LeXhPVWFaVzdxWlBjSmtHNXRDTS1EeExzYkNSeW5tMnpiRHJFbHp4VURKVlpVMnlEcmVpR1A0RExzaFU2T1hEQzRLRWxkV19RY0YzR3h1S3RKR0lMZ1VhSHFNbGVtRG53ZjRqZkdwMTBQcVBqUXZlc1g5ZXBaeUVSdlV2Wm9RZTUwMHd0YVhmMGhfTWI4U0REeE82djdxTGNj?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-18T00:00:29Z"
   },
   {
    "id": "71fc39bce90c804d",
@@ -32212,6 +32212,17 @@
    "first_seen": null
   },
   {
+   "id": "2559734e90d72cf6",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences appoints Dr. David Kideckel as new CFO - scanx.trade",
+   "summary": "Lobe Sciences appoints Dr. David Kideckel as new CFO scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFI0bGhRd1FsbF9ubGpQX3ZzMmoyVVRWUHY2bjlITFItekI1WTlRTFZFaUFBTTZXZHA0NHN3V2V6QUZ1STNremhYbk4zRk15MDNhY2hvN19TZnF5cVFDVGhpUktWMlVoUnlRTl9zUDBQMVdpMHRVODRvWFRwaHBuWVdyclktRi1xeV9zZDBPNjVyX1o0SXJqZmMwZTlrNXVNVTRQSkEyN0c?oc=5",
+   "published": "2026-08-28T07:00:00Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "54ec92c4ab0cec79",
    "company": "Xenon Pharmaceuticals",
    "title": "Xenon Pharmaceuticals Reports Inducement Grants Under Nasdaq Listing Rule 5635(c)(4) - Xenon Pharmaceuticals Inc.",
@@ -37169,17 +37180,6 @@
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWTBDVF9WRzZnVnZqVzNpZi1feVRBZlhHUURadnZEckRkNkVmaGJCdy00TUlvZ1lxS0RCdkxzVEJhZ3V0SVBMQmhLNEVfVzRseHFqV19NQ3dRUkZLVUhBWE1BZGJjQkpXcEx0WUxkMHNBWGhydnlWVHhkcVF6WEx4amhKU1N5WUdSUWNJbTF3NDJCTUlzYjVYdGdWVXJlNVVGS2xDV2xuWnJBci1JZVR0TE5n?oc=5",
    "published": "2026-07-23T07:00:00Z",
    "outlet": "Psychiatric Times",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "bec53c0b14d01d14",
-   "company": "Usona Institute",
-   "title": "Protomartyr announce their new album, Hotel Usona - Northern Transmissions",
-   "summary": "Protomartyr announce their new album, Hotel Usona Northern Transmissions",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT3VXMWxpWUtHUlNObC1haTBucERneV91OUVsbzFuZUZRZWRlbVgya1BPTmx2TFVXNjZkcndQUEJWVHZyVFNLYkZ4Mnd5NGNiS1o1cVZuWFRRZ0NVdnNBNV9PY1hDb0FKaVJkZ3NqWHpOVkgwNkgxQ3hfeklnZHoweFZlY2I1RDVCWGU4?oc=5",
-   "published": "2026-07-22T15:59:40Z",
-   "outlet": "Northern Transmissions",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -48066,7 +48066,7 @@
    "id": "2d3c4690e7b2a433",
    "company": "Denali Therapeutics",
    "title": "Parkinson's charity partners Biognosys on biomarker project - pharmaphorum",
-   "summary": "Parkinson's charity partners Biognosys on biomarker project Pharmaphorum",
+   "summary": "Parkinson's charity partners Biognosys on biomarker project pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTnprMUFvN0lXNkNPWWdqMEZGTFBzUkV5RzE0YndjNEtBYVVxSExQbi1MVFNVN1lqQTFyMDdIYUR3T01uamxqVS1IYVZpc1JlQ3Q5enpNT2t0Wnpka2FZMVJiOXhqLURmZWhfZ3JPcXlJdlV4ZHZvMWl6YlpuRGotSXNmMVVmLWgtTzFMSVZB?oc=5",
    "published": "2026-04-15T07:00:00Z",
    "outlet": "pharmaphorum",
