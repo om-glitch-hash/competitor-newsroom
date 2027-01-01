@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T06:45:19Z",
+ "updated": "2027-01-01T07:00:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1709,17 +1709,6 @@
    "first_seen": "2026-12-31T18:45:22Z"
   },
   {
-   "id": "e8ce297aa14e4775",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences closes $2.16m private placement for S-100 development - scanx.trade",
-   "summary": "Lobe Sciences closes $2.16m private placement for S-100 development scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01xNkJzMl9aVko1ZHQ4aHRWaWZoZ2FacU9QOGdqeEwwb3A5a3VCVnVxNkdORURKUTQ4RHoyQ0s5X1o5TE1UR0d6T0p2X0p1cXBJaGhnYTQ4eDc0TVVpcExDeENyejRqSzVYUmhyUlRBd0tSZzV1S0pRYVFINGF2b1ZHNUdKbmRnNzZHcVFsUmNRTnItc3NLQ051R3RveGJ2MGV2XzdBYUVvZWE3VUE?oc=5",
-   "published": "2026-12-31T12:13:46Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-30T20:30:29Z"
-  },
-  {
    "id": "6a57687298956dcf",
    "company": "Minerva Neurosciences",
    "title": "Minerva Neurosciences Share News - Latest Updates, Live News & More - scanx.trade",
@@ -1962,17 +1951,6 @@
    "first_seen": "2026-12-30T16:15:28Z"
   },
   {
-   "id": "c10e4a4bbe5e4d46",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio, Inc. (ANVS) Stock Price and Data - Business Insider",
-   "summary": "Annovis Bio, Inc. (ANVS) Stock Price and Data Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ncjcwUzZVU3ZrUFc4eUJRNGFpMm14N3g4MUM2V01QTTZLSmZrVTc2cHNocjdVeUhUb2hjZV92WWNIc1FDcF9XbU1IRXc0SVhTZjhFRXRWSUxkZTRlUFN3MWE1bGxNRk1x?oc=5",
-   "published": "2026-12-30T05:27:56Z",
-   "outlet": "Business Insider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-09T21:15:20Z"
-  },
-  {
    "id": "8de70174b972f996",
    "company": "Axsome Therapeutics",
    "title": "Axsome survey: 97% say agitation harms Alzheimer's quality of life - scanx.trade",
@@ -2048,6 +2026,28 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T02:15:24Z"
+  },
+  {
+   "id": "e8ce297aa14e4775",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences closes $2.16m private placement for S-100 development - scanx.trade",
+   "summary": "Lobe Sciences closes $2.16m private placement for S-100 development scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV01xNkJzMl9aVko1ZHQ4aHRWaWZoZ2FacU9QOGdqeEwwb3A5a3VCVnVxNkdORURKUTQ4RHoyQ0s5X1o5TE1UR0d6T0p2X0p1cXBJaGhnYTQ4eDc0TVVpcExDeENyejRqSzVYUmhyUlRBd0tSZzV1S0pRYVFINGF2b1ZHNUdKbmRnNzZHcVFsUmNRTnItc3NLQ051R3RveGJ2MGV2XzdBYUVvZWE3VUE?oc=5",
+   "published": "2026-12-29T23:28:41Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-30T20:30:29Z"
+  },
+  {
+   "id": "2559734e90d72cf6",
+   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
+   "title": "Lobe Sciences appoints Dr. David Kideckel as new CFO - scanx.trade",
+   "summary": "Lobe Sciences appoints Dr. David Kideckel as new CFO scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFI0bGhRd1FsbF9ubGpQX3ZzMmoyVVRWUHY2bjlITFItekI1WTlRTFZFaUFBTTZXZHA0NHN3V2V6QUZ1STNremhYbk4zRk15MDNhY2hvN19TZnF5cVFDVGhpUktWMlVoUnlRTl9zUDBQMVdpMHRVODRvWFRwaHBuWVdyclktRi1xeV9zZDBPNjVyX1o0SXJqZmMwZTlrNXVNVTRQSkEyN0c?oc=5",
+   "published": "2026-12-29T23:15:36Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "bd83966f46d52024",
@@ -3903,7 +3903,7 @@
    "title": "SER-252 Shows Tolerability in Phase 1b, Serina to Seek FDA Meeting, Serina to Seek FDA Meeting - The Clinical Trial Vanguard",
    "summary": "SER-252 Shows Tolerability in Phase 1b, Serina to Seek FDA Meeting, Serina to Seek FDA Meeting The Clinical Trial Vanguard",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaXBxVFdpNXBjcGNyYkZMdW5WTjNFaU0tSjRhcHFPQ3RBWUJENkZCYnhWTF82cnRLbE9BOTI3U3BfUG8wWDZaTHJ1dEs3UGFPVkVSZHl1bTVqVHFEQUl0YllhM1pLS0tkX2lNTUI0U1RBTHE0MzhnTElGRlZFanBETWVfSk00M2JTRnNoTjN0dUlvN19ULTFFYmdjQnpEclVIOHNwSHd1NktXSV9OdnlYdV9XSjl6Uk1Oa3BkaFhPalE4YnJtNi1NTFJKZHpIczNmaVE?oc=5",
-   "published": "2026-12-19T07:44:35Z",
+   "published": "2026-12-19T08:00:00Z",
    "outlet": "The Clinical Trial Vanguard",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-19T07:45:21Z"
@@ -7440,17 +7440,6 @@
    "first_seen": "2026-12-10T19:15:21Z"
   },
   {
-   "id": "a55f7e37e384c561",
-   "company": "AC Immune",
-   "title": "AC Immune secures CHF 58.5 million from Kiniksa deal - grafa.com",
-   "summary": "AC Immune secures CHF 58.5 million from Kiniksa deal grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODNiV0Q5UmVoQ2pxdXp6YjFvRWVwdEFJV1NKSEstb1JjcWt2bXdzTEhuSTVLaUowSnY5QjdrWUZkUmZMZmlLcDY2VG4xM2ZORTQ1WGtBZmJvMXRrMGNXMEhnSWdSS2tuWFdGSTlLUmtkOE9KMDlzSW53dTBmUkVPcXlIMmUxdHNHcExaRVpZSkprZw?oc=5",
-   "published": "2026-12-10T17:45:00Z",
-   "outlet": "grafa.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-10T13:00:33Z"
-  },
-  {
    "id": "3b2f9669faddcade",
    "company": "Vanda Pharmaceuticals",
    "title": "Bausch Health Is Said to Make Hostile Vanda Bid at 64% Premium - Bloomberg",
@@ -8120,6 +8109,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "a55f7e37e384c561",
+   "company": "AC Immune",
+   "title": "AC Immune secures CHF 58.5 million from Kiniksa deal - grafa.com",
+   "summary": "AC Immune secures CHF 58.5 million from Kiniksa deal grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODNiV0Q5UmVoQ2pxdXp6YjFvRWVwdEFJV1NKSEstb1JjcWt2bXdzTEhuSTVLaUowSnY5QjdrWUZkUmZMZmlLcDY2VG4xM2ZORTQ1WGtBZmJvMXRrMGNXMEhnSWdSS2tuWFdGSTlLUmtkOE9KMDlzSW53dTBmUkVPcXlIMmUxdHNHcExaRVpZSkprZw?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "grafa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-10T13:00:33Z"
   },
   {
    "id": "78c39ee79794530c",
@@ -9385,6 +9385,17 @@
    "outlet": "Stock Titan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-11-20T12:04:08Z"
+  },
+  {
+   "id": "c10e4a4bbe5e4d46",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio, Inc. (ANVS) Stock Price and Data - Business Insider",
+   "summary": "Annovis Bio, Inc. (ANVS) Stock Price and Data Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ncjcwUzZVU3ZrUFc4eUJRNGFpMm14N3g4MUM2V01QTTZLSmZrVTc2cHNocjdVeUhUb2hjZV92WWNIc1FDcF9XbU1IRXc0SVhTZjhFRXRWSUxkZTRlUFN3MWE1bGxNRk1x?oc=5",
+   "published": "2026-12-08T09:32:20Z",
+   "outlet": "Business Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-09T21:15:20Z"
   },
   {
    "id": "f05ebbddb2180b0b",
@@ -12511,6 +12522,17 @@
    "first_seen": null
   },
   {
+   "id": "f197d937c53ca34c",
+   "company": "BioVie",
+   "title": "Join BioVie's Live Investor Webinar: Advancing a First-in-Class Therapeutic Across Parkinson's Disease, Long COVID, and Alzheimer's Disease - The Des Moines Register",
+   "summary": "Join BioVie's Live Investor Webinar: Advancing a First-in-Class Therapeutic Across Parkinson's Disease, Long COVID, and Alzheimer's Disease The Des Moines Register",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQTG4waDFPZXE3NmtnbkcyODFiQy1lcUx0dzdsQzZ1NXBLdlkzY3lReDVFQnFEd1ktWWQzRWI0dk9UcEtPMmx4UTJscDRsaFlpTG1xZDgzdkZNbTNyakl2cnRNRG15QzRfZlQ0em5HWGs1dmxZdmEzNnNtY0RncGZ1OGt5RmZ3d0Zkb1pNVk5uRFZKQkVPR1hhWUNzWllZeklkLVlHVWkyN2UycnVCUkJnVzQ3QktVd01sNFplTFc1Qm5LOTJZSFBQUlFMd3NIZjZpT1lrcGhzZkx4dVNaUlRzbUhwWnhIRXJkZm5qeU8tVHIyS2MxSmNUMVg0Tk5yS1RaUzNZZHRkalhlWXdvcFgxZjdUemJCX0J5Z1hUSVZadnE?oc=5",
+   "published": "2026-12-01T08:00:00Z",
+   "outlet": "The Des Moines Register",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "10ca61f211fd2fd4",
    "company": "Novartis",
    "title": "Medical Science Liaison - Neuroscience - Novartis",
@@ -12944,7 +12966,7 @@
    "company": "Newron Pharmaceuticals",
    "title": "Med Check: Rapport's RAP-219 Advances to Phase 3 for Mania, Alkermes Launches Phase 2 for Novel OX2R for MDD, Newron’s Evenamide Trial Deaths Prompts Investigation, and More - Psychiatry Online",
    "summary": "Med Check: Rapport's RAP-219 Advances to Phase 3 for Mania, Alkermes Launches Phase 2 for Novel OX2R for MDD, Newron’s Evenamide Trial Deaths Prompts Investigation, and More Psychiatry Online",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tLWFJMFdsMmdSN0NQT2RGcGRtYkJROGRpTzc0TnRGd2Z2eTgtRnZJbWd5d2dYZTh4bVZ3bERzY3d1Y2dXU0YyWkQzLVVvNXVXZUZNb1dRUnIyakNDZGt3Y2YzZlRGUTFRTHpGRjVzT3U3M28?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE85bmVrUWJ0Z19DQTN6TjFUaXhMdF9mcVRueXZLOXJrSjhOWWwzVGZpWUZsQVlaTHJHZXhaQWhaU3BlUnpPdnI5emxIczdQUTg1TFRSYXQtVC01WThDVzZkNnBMclNjUHFLazRIRGp3?oc=5",
    "published": "2026-11-30T08:00:00Z",
    "outlet": "Psychiatry Online",
    "method": "news search (newsroom not indexed)",
@@ -32318,17 +32340,6 @@
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kRENvdEgtbThTbjdfMWZIQk5hYmtmTVJWTGdlX012TWxSbUFTSU5RRGFaUGhPR2J4WjhVZ2VvMmp0cm1XT1ZmZ2hzUkFLMFhpVTdj?oc=5",
    "published": "2026-08-28T07:00:00Z",
    "outlet": "FirstWord Pharma",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "2559734e90d72cf6",
-   "company": "Lobe Sciences (acquired Cynaptec, 2025)",
-   "title": "Lobe Sciences appoints Dr. David Kideckel as new CFO - scanx.trade",
-   "summary": "Lobe Sciences appoints Dr. David Kideckel as new CFO scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFI0bGhRd1FsbF9ubGpQX3ZzMmoyVVRWUHY2bjlITFItekI1WTlRTFZFaUFBTTZXZHA0NHN3V2V6QUZ1STNremhYbk4zRk15MDNhY2hvN19TZnF5cVFDVGhpUktWMlVoUnlRTl9zUDBQMVdpMHRVODRvWFRwaHBuWVdyclktRi1xeV9zZDBPNjVyX1o0SXJqZmMwZTlrNXVNVTRQSkEyN0c?oc=5",
-   "published": "2026-08-28T07:00:00Z",
-   "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
