@@ -93,7 +93,7 @@
   "feed": "https://news.google.com/rss/search?q=site%3Alundbeck.com+%28%22Lu+AF28996%22+OR+%22Parkinson%22+OR+%22Rexulti%22+OR+%22brexpiprazole%22+OR+%22schizophrenia%22+OR+%22depression%22+OR+%22PTSD%22+OR+%22anxiety%22+OR+%22psychiatry%22%29&hl=en-US&gl=US&ceid=US:en",
   "method": "newsroom via Google News (site:)",
   "sig": "[\"https://www.lundbeck.com/global/media/media-releases\", null, null, [\"Lu AF28996\", \"Parkinson\", \"Rexulti\", \"brexpiprazole\", \"schizophrenia\", \"depression\", \"PTSD\", \"anxiety\", \"psychiatr\"]]",
-  "checked": "2027-01-01T11:15:20Z"
+  "checked": "2027-01-01T14:15:20Z"
  },
  "Newronika": {
   "feed": "https://news.google.com/rss/search?q=%22Newronika%22&hl=en-US&gl=US&ceid=US:en",
@@ -159,7 +159,7 @@
   "feed": "https://news.google.com/rss/search?q=IO+Therapeutics+IRX4204&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (newsroom not indexed)",
   "sig": "[\"https://io-therapeutics.com/news-pess/\", null, \"IO Therapeutics IRX4204\", null]",
-  "checked": "2026-12-25T14:00:38Z"
+  "checked": "2027-01-01T14:15:20Z"
  },
  "S.Biomedics": {
   "feed": "https://news.google.com/rss/search?q=S.Biomedics+Parkinson&hl=en-US&gl=US&ceid=US:en",
@@ -196,7 +196,7 @@
   "feed": "https://news.google.com/rss/search?q=iRegene+Therapeutics&hl=en-US&gl=US&ceid=US:en",
   "method": "news search (no newsroom found)",
   "sig": "[null, null, \"iRegene Therapeutics\", null]",
-  "checked": "2026-12-25T14:00:38Z"
+  "checked": "2027-01-01T14:15:20Z"
  },
  "Kenai Therapeutics": {
   "feed": "https://www.kenaitx.com/feed/",
