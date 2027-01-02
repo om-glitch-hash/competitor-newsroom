@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T16:00:30Z",
+ "updated": "2027-01-02T16:15:24Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -2325,6 +2325,17 @@
    "first_seen": "2026-12-29T16:00:50Z"
   },
   {
+   "id": "1bdeea3b11877ace",
+   "company": "Helus Pharma (ex-Cybin)",
+   "title": "Helus Pharma Inc Stocks - Oninvest",
+   "summary": "Helus Pharma Inc Stocks Oninvest",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA3MzdSdC1pdjJ4bjJzNnNGenBuY1EwMEsxNkpURVpsdUhfTWJJSWExRmtzcFl1dFFjVFZzN0ZYU0lZR3lOSkp5ZjNpU1E?oc=5",
+   "published": "2026-12-29T08:00:00Z",
+   "outlet": "Oninvest",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "7f95864de27ffbed",
    "company": "TG Therapeutics",
    "title": "TG Therapeutics starts Phase 2 clinical study of BRIUMVI - scanx.trade",
@@ -4635,17 +4646,6 @@
    "first_seen": null
   },
   {
-   "id": "10b7849285595cc9",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio reports 44% less Parkinson's subgroup decline - grafa.com",
-   "summary": "Annovis Bio reports 44% less Parkinson's subgroup decline grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUZ0NXVkYk5wYmlId2NrUGJCNlZ2VHVlOTVKR0tRTlJQbFdJQVM3dTRqQUExUmQ2cXgwYnA4OHptZERieVZMNmFPY1JIaGFmc2Rrdm9FQWlncnZBRWRjZFA0LS1tSVdCWURDVVpfUWVDajQ0YnJxMVlTbUhDaU1CQ1h3UW1kdEI1NWFGaXBxcV9iWGhlazh1djRvWlNlQWZUSDNsRDRSRWlodw?oc=5",
-   "published": "2026-12-17T17:29:00Z",
-   "outlet": "grafa.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-17T12:45:29Z"
-  },
-  {
    "id": "959bc6d30d864c4f",
    "company": "NeuroOne Medical Technologies",
    "title": "NeuroOne Posts Record Q4 Sales And Guides Higher, But Shrinking Margins, Thin Cash And A Nasdaq Hearing Overshadow The Growth - Finviz",
@@ -4831,6 +4831,17 @@
    "outlet": "ESPN",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "10b7849285595cc9",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio reports 44% less Parkinson's subgroup decline - grafa.com",
+   "summary": "Annovis Bio reports 44% less Parkinson's subgroup decline grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUZ0NXVkYk5wYmlId2NrUGJCNlZ2VHVlOTVKR0tRTlJQbFdJQVM3dTRqQUExUmQ2cXgwYnA4OHptZERieVZMNmFPY1JIaGFmc2Rrdm9FQWlncnZBRWRjZFA0LS1tSVdCWURDVVpfUWVDajQ0YnJxMVlTbUhDaU1CQ1h3UW1kdEI1NWFGaXBxcV9iWGhlazh1djRvWlNlQWZUSDNsRDRSRWlodw?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "outlet": "grafa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T12:45:29Z"
   },
   {
    "id": "7eb01fe8bb0b158e",
