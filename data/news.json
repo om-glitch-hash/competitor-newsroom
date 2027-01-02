@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:30:23Z",
+ "updated": "2027-01-02T15:45:35Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1731,17 +1731,6 @@
    "first_seen": "2026-12-09T21:15:20Z"
   },
   {
-   "id": "4180daba291ab48a",
-   "company": "Seaport Therapeutics",
-   "title": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data - Business Insider",
-   "summary": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OV0N6UERtd1NfX1JIbzlpRHJYU0NoeVg5Z2UwSjNqbUplWkp6ejNGZ2g5a1VpemM3YkF0WWYwcXhzZEszQVhwYkgtS1VQdFA0QUNPOWZtMC1HNXliTDk4WWlrR0s3UWFh?oc=5",
-   "published": "2026-12-31T21:15:01Z",
-   "outlet": "Business Insider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-19T15:45:25Z"
-  },
-  {
    "id": "5c536bfdd93847be",
    "company": "Annovis Bio",
    "title": "The trials to watch in 2027 - Longevity.Technology",
@@ -1850,6 +1839,17 @@
    "outlet": "Business Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T00:45:25Z"
+  },
+  {
+   "id": "db0783a8dccf70bb",
+   "company": "Supernus",
+   "title": "Halper Sadeh probes Bowhead, Atkore, Supernus deal fairness - scanx.trade",
+   "summary": "Halper Sadeh probes Bowhead, Atkore, Supernus deal fairness scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSnVYUkN3VE1Rbm15cnB6MzBvODhRZE84cDhVZHdqMEl3ZUlXMDZOejNHNU1RenRYN3c0VlNDSF85SnhWd3ctc1lxYzdxd0dSQ2t1M3JEWXUzUTFzSDVWWEtKT2NiNnpsM1VYLVo2bmNEb3AzQnozX2Z1bzhULTdCR1RGMThTUE5yTkcxQkRJWldTNFAyWFpjUGFzd2pLZXM2MnZ5UjFVak1pdDVZZTU0MGRGNkg?oc=5",
+   "published": "2026-12-30T20:28:29Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-31T09:15:24Z"
   },
   {
    "id": "5c308c6aef0f3c0c",
@@ -2213,17 +2213,6 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T22:15:25Z"
-  },
-  {
-   "id": "db0783a8dccf70bb",
-   "company": "Supernus",
-   "title": "Halper Sadeh probes Bowhead, Atkore, Supernus deal fairness - scanx.trade",
-   "summary": "Halper Sadeh probes Bowhead, Atkore, Supernus deal fairness scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSnVYUkN3VE1Rbm15cnB6MzBvODhRZE84cDhVZHdqMEl3ZUlXMDZOejNHNU1RenRYN3c0VlNDSF85SnhWd3ctc1lxYzdxd0dSQ2t1M3JEWXUzUTFzSDVWWEtKT2NiNnpsM1VYLVo2bmNEb3AzQnozX2Z1bzhULTdCR1RGMThTUE5yTkcxQkRJWldTNFAyWFpjUGFzd2pLZXM2MnZ5UjFVak1pdDVZZTU0MGRGNkg?oc=5",
-   "published": "2026-12-29T20:28:29Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-31T09:15:24Z"
   },
   {
    "id": "f46ffa9ce73e42b4",
@@ -3018,17 +3007,6 @@
    "first_seen": "2026-12-24T12:15:23Z"
   },
   {
-   "id": "7b2f9135de09d9df",
-   "company": "Herantis Pharma",
-   "title": "Herantis Pharma submits Clinical Trial Application to advance HER-096 into Phase 2 efficacy study in Parkinson’s disease - The Manila Times",
-   "summary": "Herantis Pharma submits Clinical Trial Application to advance HER-096 into Phase 2 efficacy study in Parkinson’s disease The Manila Times",
-   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOODVXRTRYNmY3YVYySHdBNjNWcVhwbTF6MWU1SGNFWWhTMXphbmx2TFJpTGtjaXBHWkY2Z0daZjVHbl83X2NPbUJ0RTdTZ2dVXzY2aGtHdTcxUDV6SDF6ZWhaS3ZMSGtZSURBZjBkcjBmZll2Q0RRMVpPYi04WTNLM2VsNl9JMHhEQUozNjNsSWYtbXRadzU2anVza2ZJX3NkTVBYR2lVQnhnSHQ3LUJSOGUxcF9TV1ZwWW5SMWR0WHRmRGN6dkJvZ1NBV3dvWXVab0NZZTRQc3lkVEQyTVVVQTJROUVlaDRvaXJETFFVM1BaV200WDktREVKdlpzWF9xNlFidEVfclJsMk41RzdvcUJHUUw2b2VHWVowMzN30gGjAkFVX3lxTE9fYjR4RE1ET1E5OGZhTmZUTDNkMGRBSVFuMnBXbmNtbHgxZmZqUTdCbURaSHlYNS1wakJoNEtPU0tNelFNRGVDM1NmOTdSbVFWeWRFNXdWUU80N1dZWFc5VjNQRjRRR3FPOHJySkVrbk5CRGhmZWdFZnlneFlBOUVRSnc3LUxfTXlXVUoyaWJxbjAwSzZvS0pVRXlFQlBGLWlvb2otZjJzS1RLXzlXcmVidERHM2N0clU3WUlPT0doa2lqeXpOQlM0ZXJkY2ZINnlYbnRBQXZNSWU2Umt1TkpkU3BsN0I4UGRBYWtKdThYcE5ZamlTSm9ub3lnVF9mVUlWZkZtMTdQZGU5cTF0bG0yTkx3WGx6S0pyWjhxbjlFQ1kxRQ?oc=5",
-   "published": "2026-12-23T08:00:00Z",
-   "outlet": "The Manila Times",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-22T17:30:28Z"
-  },
-  {
    "id": "5be4c9f82f0fdcb4",
    "company": "Resilient Pharmaceuticals (ex-Lykos)",
    "title": "FDA Decisions on Psilocybin and MDMA Could Come in 2027. Patients May Still Wait for Treatment - Medical Daily",
@@ -3124,6 +3102,17 @@
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9vUGRCSUMzNnlRTi1WYXJTY1FPbjM0blpwczYzaVRDWTkyaG1XMnFKaFFIS00yeFZWUkhPQmdTcXpOSlJtUEw2WGtmVERfRUZ3bWtIUDVQMzFCQ1VxQk9GZnZ1QlBmT3JJZU01LVhsMTRGZml4ZGU2RExCVkgxQQ?oc=5",
    "published": "2026-12-22T17:26:51Z",
    "outlet": "Pluang",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-22T17:30:28Z"
+  },
+  {
+   "id": "7b2f9135de09d9df",
+   "company": "Herantis Pharma",
+   "title": "Herantis Pharma submits Clinical Trial Application to advance HER-096 into Phase 2 efficacy study in Parkinson’s disease - The Manila Times",
+   "summary": "Herantis Pharma submits Clinical Trial Application to advance HER-096 into Phase 2 efficacy study in Parkinson’s disease The Manila Times",
+   "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxOODVXRTRYNmY3YVYySHdBNjNWcVhwbTF6MWU1SGNFWWhTMXphbmx2TFJpTGtjaXBHWkY2Z0daZjVHbl83X2NPbUJ0RTdTZ2dVXzY2aGtHdTcxUDV6SDF6ZWhaS3ZMSGtZSURBZjBkcjBmZll2Q0RRMVpPYi04WTNLM2VsNl9JMHhEQUozNjNsSWYtbXRadzU2anVza2ZJX3NkTVBYR2lVQnhnSHQ3LUJSOGUxcF9TV1ZwWW5SMWR0WHRmRGN6dkJvZ1NBV3dvWXVab0NZZTRQc3lkVEQyTVVVQTJROUVlaDRvaXJETFFVM1BaV200WDktREVKdlpzWF9xNlFidEVfclJsMk41RzdvcUJHUUw2b2VHWVowMzN30gGjAkFVX3lxTE9fYjR4RE1ET1E5OGZhTmZUTDNkMGRBSVFuMnBXbmNtbHgxZmZqUTdCbURaSHlYNS1wakJoNEtPU0tNelFNRGVDM1NmOTdSbVFWeWRFNXdWUU80N1dZWFc5VjNQRjRRR3FPOHJySkVrbk5CRGhmZWdFZnlneFlBOUVRSnc3LUxfTXlXVUoyaWJxbjAwSzZvS0pVRXlFQlBGLWlvb2otZjJzS1RLXzlXcmVidERHM2N0clU3WUlPT0doa2lqeXpOQlM0ZXJkY2ZINnlYbnRBQXZNSWU2Umt1TkpkU3BsN0I4UGRBYWtKdThYcE5ZamlTSm9ub3lnVF9mVUlWZkZtMTdQZGU5cTF0bG0yTkx3WGx6S0pyWjhxbjlFQ1kxRQ?oc=5",
+   "published": "2026-12-22T17:16:30Z",
+   "outlet": "The Manila Times",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-22T17:30:28Z"
   },
@@ -4646,17 +4635,6 @@
    "first_seen": null
   },
   {
-   "id": "10b7849285595cc9",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio reports 44% less Parkinson's subgroup decline - grafa.com",
-   "summary": "Annovis Bio reports 44% less Parkinson's subgroup decline grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUZ0NXVkYk5wYmlId2NrUGJCNlZ2VHVlOTVKR0tRTlJQbFdJQVM3dTRqQUExUmQ2cXgwYnA4OHptZERieVZMNmFPY1JIaGFmc2Rrdm9FQWlncnZBRWRjZFA0LS1tSVdCWURDVVpfUWVDajQ0YnJxMVlTbUhDaU1CQ1h3UW1kdEI1NWFGaXBxcV9iWGhlazh1djRvWlNlQWZUSDNsRDRSRWlodw?oc=5",
-   "published": "2026-12-17T17:29:00Z",
-   "outlet": "grafa.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-17T12:45:29Z"
-  },
-  {
    "id": "959bc6d30d864c4f",
    "company": "NeuroOne Medical Technologies",
    "title": "NeuroOne Posts Record Q4 Sales And Guides Higher, But Shrinking Margins, Thin Cash And A Nasdaq Hearing Overshadow The Growth - Finviz",
@@ -4844,6 +4822,17 @@
    "first_seen": null
   },
   {
+   "id": "10b7849285595cc9",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio reports 44% less Parkinson's subgroup decline - grafa.com",
+   "summary": "Annovis Bio reports 44% less Parkinson's subgroup decline grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUZ0NXVkYk5wYmlId2NrUGJCNlZ2VHVlOTVKR0tRTlJQbFdJQVM3dTRqQUExUmQ2cXgwYnA4OHptZERieVZMNmFPY1JIaGFmc2Rrdm9FQWlncnZBRWRjZFA0LS1tSVdCWURDVVpfUWVDajQ0YnJxMVlTbUhDaU1CQ1h3UW1kdEI1NWFGaXBxcV9iWGhlazh1djRvWlNlQWZUSDNsRDRSRWlodw?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "outlet": "grafa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T12:45:29Z"
+  },
+  {
    "id": "7eb01fe8bb0b158e",
    "company": "Serina Therapeutics",
    "title": "Serina Therapeutics Reports Positive Unblinded Results from First Two Single-Dose Cohorts of SER-252 Registrational Study in Advanced Parkinson’s Disease - GlobeNewswire",
@@ -4974,6 +4963,17 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T22:15:22Z"
+  },
+  {
+   "id": "4180daba291ab48a",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data - Business Insider",
+   "summary": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OV0N6UERtd1NfX1JIbzlpRHJYU0NoeVg5Z2UwSjNqbUplWkp6ejNGZ2g5a1VpemM3YkF0WWYwcXhzZEszQVhwYkgtS1VQdFA0QUNPOWZtMC1HNXliTDk4WWlrR0s3UWFh?oc=5",
+   "published": "2026-12-17T07:48:49Z",
+   "outlet": "Business Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-19T15:45:25Z"
   },
   {
    "id": "0e2f29e5457cba89",
@@ -13168,6 +13168,17 @@
    "published": "2026-11-29T08:00:00Z",
    "outlet": "Novartis",
    "method": "newsroom via Google News (site:)",
+   "first_seen": null
+  },
+  {
+   "id": "30ed384e2ff47f50",
+   "company": "BioVie",
+   "title": "BioVie Announces EfficacyData from Phase 3 Trial of NE3107 in Patientswith Mild to Moderate Alzheimer's Disease - SEC.gov",
+   "summary": "BioVie Announces EfficacyData from Phase 3 Trial of NE3107 in Patientswith Mild to Moderate Alzheimer's Disease SEC.gov",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelNwSktHbUpOQ1VPNDdPbzVpUXZsOXN1R2I4VUV2ay0ta1p0ellsc0FiUDJnajFuSVp4cEFMSG1mZzhRUVloOUFJempJZFFNTFFlbDdlRFZ3d2g2Y0RrT2hrWUNwTzc4OC1hVHgtNTlQY1oxU1dSODZRLVNyVlFRN0tWME04VzFLbzF1TWpQYlo0czcxa0p5Tg?oc=5",
+   "published": "2026-11-29T08:00:00Z",
+   "outlet": "SEC.gov",
+   "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
   {
