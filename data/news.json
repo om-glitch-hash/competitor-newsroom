@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T14:15:19Z",
+ "updated": "2027-01-02T14:30:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1729,6 +1729,17 @@
    "outlet": "Business Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T21:15:20Z"
+  },
+  {
+   "id": "4180daba291ab48a",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data - Business Insider",
+   "summary": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OV0N6UERtd1NfX1JIbzlpRHJYU0NoeVg5Z2UwSjNqbUplWkp6ejNGZ2g5a1VpemM3YkF0WWYwcXhzZEszQVhwYkgtS1VQdFA0QUNPOWZtMC1HNXliTDk4WWlrR0s3UWFh?oc=5",
+   "published": "2026-12-31T21:15:01Z",
+   "outlet": "Business Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-19T15:45:25Z"
   },
   {
    "id": "5c536bfdd93847be",
@@ -4963,17 +4974,6 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T22:15:22Z"
-  },
-  {
-   "id": "4180daba291ab48a",
-   "company": "Seaport Therapeutics",
-   "title": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data - Business Insider",
-   "summary": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OV0N6UERtd1NfX1JIbzlpRHJYU0NoeVg5Z2UwSjNqbUplWkp6ejNGZ2g5a1VpemM3YkF0WWYwcXhzZEszQVhwYkgtS1VQdFA0QUNPOWZtMC1HNXliTDk4WWlrR0s3UWFh?oc=5",
-   "published": "2026-12-17T07:48:49Z",
-   "outlet": "Business Insider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-19T15:45:25Z"
   },
   {
    "id": "0e2f29e5457cba89",
@@ -16101,7 +16101,7 @@
    "company": "Prevail Therapeutics (Lilly)",
    "title": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) - Facebook",
    "summary": "The Philippine Air Force escorted the PR001, President Ferdinand Marcos Jr.‘s flight to Shenzhen, China on Wednesday. Marcos Jr. flew to China to join the 2026 APEC following the Philippines’ chairship of 49th ASEAN Summit. (Video by Ryan Baldemor/The Philippine STAR) Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSngzUTliMVRpWFV3bTZPX05VZ0xmOUlyMTRaVnlpenNHYjk0OUlUcW0zajFROVdYYWtzRzFSU0ZfRUdrcGkzZWQ4T1RuQnJ6R2VHM2MyNk9GTjk3Zmp4WXZMYmJEVFZXNHhlRjl4bXoteVdLd2dyWWZPeERlWDZDdmNJODNSZVhyM3hKN244UHBzQ013QzBvMVRYdm4tYlR2TlJ1TXJIc2kzV2UzS1RiekdaR1U0dlpCZnp4TWg2RlJsUVZXaUE0cmZWMDhWTkZGRFBpaFVBWGJVajB4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRmJpWXNpMjJiZmFZRFVXNXBoOWU3V0g2bUFiTHhoMEJUXzhNdHhMMlNmN1hFNHpObkhCRmh1eGNJUEtOYjk3OXhna1JYRTFlSzcxVlRSbTlEUVNkMzFxdjA4Ti1VWktZZVVUM0l3R2lpX1AwalhiNzlMLWRVemVqcGJVSUFnWTNJcGVJbE1FUUhKVzdGUGZaS0hPa0tSQjZpRFhQVWhmRThIendrTk00SlNhM3pJajJudE0yaVowdXRwZ3JkNWt6WEdPS1NsdDZuRGRaSkhlVlVMVlVkTWc?oc=5",
    "published": "2026-11-18T08:00:00Z",
    "outlet": "Facebook",
    "method": "news search (no newsroom found)",
@@ -40286,6 +40286,17 @@
    "first_seen": null
   },
   {
+   "id": "d03b310fbe3b51a5",
+   "company": "Unixell",
+   "title": "New Parkinson’s stem cell therapy UX-DA003 cleared for US trials - Parkinson's News Today",
+   "summary": "New Parkinson’s stem cell therapy UX-DA003 cleared for US trials Parkinson's News Today",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZllnZUZTdG1MYTEwQjI0TUpyZGhXbU0tQkJoQ3FWYzNfQnhFbk5jV2hVdlhnMTh5YVBWaWRwWUxLTE9CX3FSRC1oUFI0RGh0SnFYb1lJOHJFS2sxcUp6TE1nd0ZXN1ZGV1dZVWR0ZGtLM3FSM0RrWWxDb3V5dDJXQXVRMkcwTllRbUVuUmZLUVhscEdHOUFiNElVMEZPQQ?oc=5",
+   "published": "2026-06-26T07:00:00Z",
+   "outlet": "Parkinson's News Today",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "1afd710a5b95c4da",
    "company": "Newronika",
    "title": "Careers - Newronika",
@@ -48726,7 +48737,7 @@
    "id": "7485e889aa60d118",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer transfers schizophrenia DTx selling rights to Click - pharmaphorum",
-   "summary": "Boehringer transfers schizophrenia DTx selling rights to Click pharmaphorum",
+   "summary": "Boehringer transfers schizophrenia DTx selling rights to Click Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRG1CWU90eVdSUjBxRXJRV081WnZueUEwN3UwazNsN0JIakxnZTRQVVlYQ3NtVDd0WDlMTUpySzhaV01tcmlwdFNrOWMtX2t3ZURrZ3M4ajNLOXBrQlN4VkIzUC00VklqVmFjY1IzYU1sZzhwUWJFbjdLZ0JrNU5VdGdDcFhqbzBLUU9NMDN1ZVlFRmc?oc=5",
    "published": "2026-04-10T07:00:00Z",
    "outlet": "pharmaphorum",
