@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:15:20Z",
+ "updated": "2027-01-02T02:30:25Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1687,17 +1687,6 @@
    "first_seen": "2027-01-01T17:00:28Z"
   },
   {
-   "id": "bc5f63ea85c05c56",
-   "company": "NeuroOne Medical Technologies",
-   "title": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More - scanx.trade",
-   "summary": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sMEt3U1c0bzhJU0c5aWlqc2hmeVBMX3dOWHcxcW5DeFhZX3JyVFJ3emo2VzN5SVZuTWYzT2JFM1ZuVWdSamkwN1hrRGZsNFpQb0pNdlMwdEVrVktKSGlsWDJJVV9pZ01rNU5lOS13THhtNlFxMjI2SkxvSGdadw?oc=5",
-   "published": "2027-01-01T09:56:41Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-29T10:15:23Z"
-  },
-  {
    "id": "bae3adbc295954f3",
    "company": "Axsome Therapeutics",
    "title": "Axsome doses first patient in SUMMIT Phase 3 trial for smoking cessation - scanx.trade",
@@ -2323,6 +2312,17 @@
    "outlet": "Legal 500",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T15:45:29Z"
+  },
+  {
+   "id": "bc5f63ea85c05c56",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More - scanx.trade",
+   "summary": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sMEt3U1c0bzhJU0c5aWlqc2hmeVBMX3dOWHcxcW5DeFhZX3JyVFJ3emo2VzN5SVZuTWYzT2JFM1ZuVWdSamkwN1hrRGZsNFpQb0pNdlMwdEVrVktKSGlsWDJJVV9pZ01rNU5lOS13THhtNlFxMjI2SkxvSGdadw?oc=5",
+   "published": "2026-12-29T02:51:53Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T10:15:23Z"
   },
   {
    "id": "49d6d5e26eeb3974",
@@ -4514,17 +4514,6 @@
    "first_seen": "2026-12-19T07:15:26Z"
   },
   {
-   "id": "7aa853a4134e776f",
-   "company": "Serina Therapeutics",
-   "title": "Serina Therapeutics Reports Early SER-252 Trial Results - StockTitan",
-   "summary": "Serina Therapeutics Reports Early SER-252 Trial Results StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZkhNMWNZSWlIZ21xUEpTZ2ZWeGpZNXNzM29LeXhPVWFaVzdxWlBjSmtHNXRDTS1EeExzYkNSeW5tMnpiRHJFbHp4VURKVlpVMnlEcmVpR1A0RExzaFU2T1hEQzRLRWxkV19RY0YzR3h1S3RKR0lMZ1VhSHFNbGVtRG53ZjRqZkdwMTBQcVBqUXZlc1g5ZXBaeUVSdlV2Wm9RZTUwMHd0YVhmMGhfTWI4U0REeE82djdxTGNj?oc=5",
-   "published": "2026-12-17T23:40:00Z",
-   "outlet": "StockTitan",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-18T00:00:29Z"
-  },
-  {
    "id": "41d10665658cd5a2",
    "company": "Incannex Healthcare",
    "title": "IXHL: Incannex Healthcare Inc. filed SEC Form 8-K: Submission of Matters to a Vote of Security Holders - Quantisnow",
@@ -4842,6 +4831,17 @@
    "outlet": "ESPN",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
+  },
+  {
+   "id": "7aa853a4134e776f",
+   "company": "Serina Therapeutics",
+   "title": "Serina Therapeutics Reports Early SER-252 Trial Results - StockTitan",
+   "summary": "Serina Therapeutics Reports Early SER-252 Trial Results StockTitan",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZkhNMWNZSWlIZ21xUEpTZ2ZWeGpZNXNzM29LeXhPVWFaVzdxWlBjSmtHNXRDTS1EeExzYkNSeW5tMnpiRHJFbHp4VURKVlpVMnlEcmVpR1A0RExzaFU2T1hEQzRLRWxkV19RY0YzR3h1S3RKR0lMZ1VhSHFNbGVtRG53ZjRqZkdwMTBQcVBqUXZlc1g5ZXBaeUVSdlV2Wm9RZTUwMHd0YVhmMGhfTWI4U0REeE82djdxTGNj?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "outlet": "StockTitan",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-18T00:00:29Z"
   },
   {
    "id": "71fc39bce90c804d",
