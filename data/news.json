@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:45:19Z",
+ "updated": "2027-01-02T08:00:28Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1687,17 +1687,6 @@
    "first_seen": "2027-01-01T17:00:28Z"
   },
   {
-   "id": "bc5f63ea85c05c56",
-   "company": "NeuroOne Medical Technologies",
-   "title": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More - scanx.trade",
-   "summary": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sMEt3U1c0bzhJU0c5aWlqc2hmeVBMX3dOWHcxcW5DeFhZX3JyVFJ3emo2VzN5SVZuTWYzT2JFM1ZuVWdSamkwN1hrRGZsNFpQb0pNdlMwdEVrVktKSGlsWDJJVV9pZ01rNU5lOS13THhtNlFxMjI2SkxvSGdadw?oc=5",
-   "published": "2027-01-01T09:56:41Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-29T10:15:23Z"
-  },
-  {
    "id": "bae3adbc295954f3",
    "company": "Axsome Therapeutics",
    "title": "Axsome doses first patient in SUMMIT Phase 3 trial for smoking cessation - scanx.trade",
@@ -1707,6 +1696,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T22:00:51Z"
+  },
+  {
+   "id": "4180daba291ab48a",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data - Business Insider",
+   "summary": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OV0N6UERtd1NfX1JIbzlpRHJYU0NoeVg5Z2UwSjNqbUplWkp6ejNGZ2g5a1VpemM3YkF0WWYwcXhzZEszQVhwYkgtS1VQdFA0QUNPOWZtMC1HNXliTDk4WWlrR0s3UWFh?oc=5",
+   "published": "2026-12-31T21:15:01Z",
+   "outlet": "Business Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-19T15:45:25Z"
   },
   {
    "id": "5c536bfdd93847be",
@@ -2323,6 +2323,17 @@
    "outlet": "Legal 500",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T15:45:29Z"
+  },
+  {
+   "id": "bc5f63ea85c05c56",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More - scanx.trade",
+   "summary": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sMEt3U1c0bzhJU0c5aWlqc2hmeVBMX3dOWHcxcW5DeFhZX3JyVFJ3emo2VzN5SVZuTWYzT2JFM1ZuVWdSamkwN1hrRGZsNFpQb0pNdlMwdEVrVktKSGlsWDJJVV9pZ01rNU5lOS13THhtNlFxMjI2SkxvSGdadw?oc=5",
+   "published": "2026-12-29T02:51:53Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T10:15:23Z"
   },
   {
    "id": "49d6d5e26eeb3974",
@@ -4624,17 +4635,6 @@
    "first_seen": null
   },
   {
-   "id": "10b7849285595cc9",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio reports 44% less Parkinson's subgroup decline - grafa.com",
-   "summary": "Annovis Bio reports 44% less Parkinson's subgroup decline grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUZ0NXVkYk5wYmlId2NrUGJCNlZ2VHVlOTVKR0tRTlJQbFdJQVM3dTRqQUExUmQ2cXgwYnA4OHptZERieVZMNmFPY1JIaGFmc2Rrdm9FQWlncnZBRWRjZFA0LS1tSVdCWURDVVpfUWVDajQ0YnJxMVlTbUhDaU1CQ1h3UW1kdEI1NWFGaXBxcV9iWGhlazh1djRvWlNlQWZUSDNsRDRSRWlodw?oc=5",
-   "published": "2026-12-17T17:29:00Z",
-   "outlet": "grafa.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-17T12:45:29Z"
-  },
-  {
    "id": "959bc6d30d864c4f",
    "company": "NeuroOne Medical Technologies",
    "title": "NeuroOne Posts Record Q4 Sales And Guides Higher, But Shrinking Margins, Thin Cash And A Nasdaq Hearing Overshadow The Growth - Finviz",
@@ -4822,6 +4822,17 @@
    "first_seen": null
   },
   {
+   "id": "10b7849285595cc9",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio reports 44% less Parkinson's subgroup decline - grafa.com",
+   "summary": "Annovis Bio reports 44% less Parkinson's subgroup decline grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUZ0NXVkYk5wYmlId2NrUGJCNlZ2VHVlOTVKR0tRTlJQbFdJQVM3dTRqQUExUmQ2cXgwYnA4OHptZERieVZMNmFPY1JIaGFmc2Rrdm9FQWlncnZBRWRjZFA0LS1tSVdCWURDVVpfUWVDajQ0YnJxMVlTbUhDaU1CQ1h3UW1kdEI1NWFGaXBxcV9iWGhlazh1djRvWlNlQWZUSDNsRDRSRWlodw?oc=5",
+   "published": "2026-12-17T08:00:00Z",
+   "outlet": "grafa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T12:45:29Z"
+  },
+  {
    "id": "7eb01fe8bb0b158e",
    "company": "Serina Therapeutics",
    "title": "Serina Therapeutics Reports Positive Unblinded Results from First Two Single-Dose Cohorts of SER-252 Registrational Study in Advanced Parkinson’s Disease - GlobeNewswire",
@@ -4952,17 +4963,6 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T22:15:22Z"
-  },
-  {
-   "id": "4180daba291ab48a",
-   "company": "Seaport Therapeutics",
-   "title": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data - Business Insider",
-   "summary": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OV0N6UERtd1NfX1JIbzlpRHJYU0NoeVg5Z2UwSjNqbUplWkp6ejNGZ2g5a1VpemM3YkF0WWYwcXhzZEszQVhwYkgtS1VQdFA0QUNPOWZtMC1HNXliTDk4WWlrR0s3UWFh?oc=5",
-   "published": "2026-12-17T07:48:49Z",
-   "outlet": "Business Insider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-19T15:45:25Z"
   },
   {
    "id": "0e2f29e5457cba89",
@@ -48671,7 +48671,7 @@
    "id": "7485e889aa60d118",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer transfers schizophrenia DTx selling rights to Click - pharmaphorum",
-   "summary": "Boehringer transfers schizophrenia DTx selling rights to Click Pharmaphorum",
+   "summary": "Boehringer transfers schizophrenia DTx selling rights to Click pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRG1CWU90eVdSUjBxRXJRV081WnZueUEwN3UwazNsN0JIakxnZTRQVVlYQ3NtVDd0WDlMTUpySzhaV01tcmlwdFNrOWMtX2t3ZURrZ3M4ajNLOXBrQlN4VkIzUC00VklqVmFjY1IzYU1sZzhwUWJFbjdLZ0JrNU5VdGdDcFhqbzBLUU9NMDN1ZVlFRmc?oc=5",
    "published": "2026-04-10T07:00:00Z",
    "outlet": "pharmaphorum",
@@ -56738,83 +56738,6 @@
    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPY1hvbXhNYk5ZaUR4TWZWbkE1NXRDRm1xR0RRVlY5djU5YVZ2YjJ6b21uWDU0M1pfR1R2MmUwcW8zMGo5RmUyNU9QUE5CYWVwa19oaVdpc2tmdHNtQUpLN1JHb2l6a2hpT00zQWVTUVFwNGtZZHB3M3kwUFoyNVRBcUNhUm5ELWN6NkhFeFBxN3N4M3dVM1h0UXJhc3FQXzdVODlYSl9Hb3dRQWF6Z0tSUEVYSjEyQkhXYkdxNldfd1VPT0M1UXJvRE5hajRBUGJZdi14T3R0bGg2SEdGUlBuM1NNenNfbTM2d1R2Rnlyd2xqZ9IB9wFBVV95cUxPNk56MHR4TGVDUjN5RnlxSXhUU3dyWmk4RFdOSU9NY3AzUk44UGp3XzVJXzk0QXliMWo5cHJUc2NQSXJOQmV3N19pdW05Z0VQaTVfeFdvUDFPbnhteEdVR3pCcm1nVmU4VnZfREN0a09jX3J3Sk5EbWo5Tm5ob2VGakFvOHlKYjBxR3dWVHVtME10eVRIdkZhVXEzSE1CZV9HLVRETXJtYWdUUE1vdTA5VXkyRFEtX2VSSzJqRzhJTjJGaUJwSDRfNVRTUmVOcUozR3VtT3lETW9SVm9hcktQVGZ6SGdmc2dzeXZ4Rlhza19meXNNT0NF?oc=5",
    "published": "2026-01-03T08:00:00Z",
    "outlet": "Medical Dialogues",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "daab807fe502397f",
-   "company": "Kyowa Kirin",
-   "title": "Results Presentation Fiscal 2025 - Kyowa Kirin",
-   "summary": "Results Presentation Fiscal 2025 Kyowa Kirin",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZ2VIRkFFN3ZaM0ozaXQzRnN0ZUdlU1JjbVh3cmRtSDRqWWRsX3ZrX2NrYS1MNjc4aTY0eE9saUFGQ0ZjSFNMdVlkRW1GQndKOFhtU0c3QlZuOGpjczVsN3BDcS1VeXV0SmJlMWk4X0h0OVc5WE9yaXNfQTRGaXdLa0hJOVFzSjhGT1RwTEpZS084cS1DQk43ZUs0cXNFeDBMeXVYd0pjN0JkVGVTbVhKcUtWcXVROFg3LXJySHBWX0JIYnhrT3g5Z2NPSmZQOXdW?oc=5",
-   "published": "2026-01-02T08:00:00Z",
-   "outlet": "Kyowa Kirin",
-   "method": "newsroom via Google News (site:)",
-   "first_seen": null
-  },
-  {
-   "id": "3f3cb877b371280a",
-   "company": "Zambon",
-   "title": "Trial testing Crexont for advanced Parkinson’s kicks off in Europe - Parkinson's News Today",
-   "summary": "Trial testing Crexont for advanced Parkinson’s kicks off in Europe Parkinson's News Today",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdzFHSGZtZC1NUzdMTF90LXI1YTJEQ194cEVHWEhHNTBGYjNHaXkwZUxkeTlNRU9MWTI5NHczOC1mSndnQ3JCQWt3OG1GN3BadGRzQjNqR0lYZ0NGQVo1LXNnc1F1U3Y2OXlnTDdzWEVaNnI3dDlqaDRrRFN4VkdmT1JrQUZzck9WRjljV2xYdFd0TGJTSFFYRWVRWHIyUF9McDc0S0QxTThZZw?oc=5",
-   "published": "2026-01-02T08:00:00Z",
-   "outlet": "Parkinson's News Today",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "c6a54ffe11deaddb",
-   "company": "Biogen",
-   "title": "Previewing Parkinson Disease Pipeline: Emerging Trials to Watch in 2026 - NeurologyLive",
-   "summary": "Previewing Parkinson Disease Pipeline: Emerging Trials to Watch in 2026 NeurologyLive",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUhsX1J5UmVTTzFHdkg4RWlGLW05QnZFVlVRRUVaY0ZFMGNxMVZWNWw0SFlkVmJEUFliU0M2QkNNNEp0M0c0eHlBUENuRkFyY212a3A2SlMyRmhpRFVwUXE2LXNZM00xbmZwUWt2VEdwQzUzeGw1MW5HTmY1ZjZTVzJ4V2l3d0VqaVlad2d1UDlSckl3NXBUbXp6U2d3QThBM3JKMEVvRFg?oc=5",
-   "published": "2026-01-02T08:00:00Z",
-   "outlet": "NeurologyLive",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "00d2bad0def6ef03",
-   "company": "Dizlin Pharmaceuticals",
-   "title": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements - pharmaphorum",
-   "summary": "Closed & Collaborative H2 2025: Mergers, acquisitions, partnerships, collaborations, and strategic agreements pharmaphorum",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQjJBT2tLTnFxTEctUE5ZV19KaUhwa29vb3pOcllRbU1RMlYwVWpWYWJIVjB0elRjTUpHcHQzUjhscGxuRzBKRElIN09IRTlBOWlQMjB1STdkZzhQMldoS2ZuVWxHeWZobkpmU3hteXVLVVJEb09oTjNsQUlkRU02N05NaG1kQ2MwRU1uZ2pyNW81TVdObW43UUNPX0NSMHpvODhpSkd6WXlYeHFnUElzeG1JMzVKZGVWVXVv?oc=5",
-   "published": "2026-01-02T08:00:00Z",
-   "outlet": "pharmaphorum",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "4d8904f9a44728a8",
-   "company": "Corcept Therapeutics",
-   "title": "FDA rejects Corcept’s cortisol-targeting drug for Cushing’s syndrome - Endpoints News",
-   "summary": "FDA rejects Corcept’s cortisol-targeting drug for Cushing’s syndrome Endpoints News",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOVNSVF85LURySFJORFdTdHFZTlQzU0k1TjBDQm5JeHQ0UkJZUlozSDctXzFsaUpqUzZ0T2NrNDNyZUVEMnNZalZlRjJKRlU3MG55aXZsbmVBck1MUktJbE9WTVBESDhXUUFuRHg3NEdwenVPOG5UR3NHYUY5RFBaTm1uVExYZW5ueXIyM1ROUzVodmd1?oc=5",
-   "published": "2026-01-02T08:00:00Z",
-   "outlet": "Endpoints News",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "a95e0c0338e4936c",
-   "company": "AskBio (Bayer)",
-   "title": "Previewing Parkinson Disease Pipeline: Emerging Trials to Watch in 2026 - NeurologyLive",
-   "summary": "Previewing Parkinson Disease Pipeline: Emerging Trials to Watch in 2026 NeurologyLive",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUhsX1J5UmVTTzFHdkg4RWlGLW05QnZFVlVRRUVaY0ZFMGNxMVZWNWw0SFlkVmJEUFliU0M2QkNNNEp0M0c0eHlBUENuRkFyY212a3A2SlMyRmhpRFVwUXE2LXNZM00xbmZwUWt2VEdwQzUzeGw1MW5HTmY1ZjZTVzJ4V2l3d0VqaVlad2d1UDlSckl3NXBUbXp6U2d3QThBM3JKMEVvRFg?oc=5",
-   "published": "2026-01-02T08:00:00Z",
-   "outlet": "NeurologyLive",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
-   "id": "8a9b91dbbe5ff10a",
-   "company": "NeuroOne Medical Technologies",
-   "title": "NeuroOne Medical Technologies Corp Initial Statement of Beneficial Ownership - StockTitan",
-   "summary": "NeuroOne Medical Technologies Corp Initial Statement of Beneficial Ownership StockTitan",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU3I3OG9aYS1BUU05SzhJVldGNXBSc1hkSDVUV2hOTmhZRDhiNWxmbFIzaFpXNkxlNVRWWjVqZzh0NU1nQk9kY1VuZXREYThwejVTbXo5T3hraUlkYTBFR0ZtdHhBZi1XNkQ3UDNVTnRvMXR1N0xERi1IWWZlbzBBb1Q1NFFHZkloWUZlN3JyY1lUWmxYa2FVVTJ6bGNQSndiZ1psM3dIWE9QVmZYWGs0QkduYmhpRzFqVVNmQmNHclhsaGpXcTdoeTBORQ?oc=5",
-   "published": "2026-01-02T08:00:00Z",
-   "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   }
