@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:00:28Z",
+ "updated": "2027-01-02T08:15:18Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1687,6 +1687,17 @@
    "first_seen": "2027-01-01T17:00:28Z"
   },
   {
+   "id": "bc5f63ea85c05c56",
+   "company": "NeuroOne Medical Technologies",
+   "title": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More - scanx.trade",
+   "summary": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sMEt3U1c0bzhJU0c5aWlqc2hmeVBMX3dOWHcxcW5DeFhZX3JyVFJ3emo2VzN5SVZuTWYzT2JFM1ZuVWdSamkwN1hrRGZsNFpQb0pNdlMwdEVrVktKSGlsWDJJVV9pZ01rNU5lOS13THhtNlFxMjI2SkxvSGdadw?oc=5",
+   "published": "2027-01-01T09:56:41Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-29T10:15:23Z"
+  },
+  {
    "id": "bae3adbc295954f3",
    "company": "Axsome Therapeutics",
    "title": "Axsome doses first patient in SUMMIT Phase 3 trial for smoking cessation - scanx.trade",
@@ -1696,17 +1707,6 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T22:00:51Z"
-  },
-  {
-   "id": "4180daba291ab48a",
-   "company": "Seaport Therapeutics",
-   "title": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data - Business Insider",
-   "summary": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OV0N6UERtd1NfX1JIbzlpRHJYU0NoeVg5Z2UwSjNqbUplWkp6ejNGZ2g5a1VpemM3YkF0WWYwcXhzZEszQVhwYkgtS1VQdFA0QUNPOWZtMC1HNXliTDk4WWlrR0s3UWFh?oc=5",
-   "published": "2026-12-31T21:15:01Z",
-   "outlet": "Business Insider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-19T15:45:25Z"
   },
   {
    "id": "5c536bfdd93847be",
@@ -2323,17 +2323,6 @@
    "outlet": "Legal 500",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-30T15:45:29Z"
-  },
-  {
-   "id": "bc5f63ea85c05c56",
-   "company": "NeuroOne Medical Technologies",
-   "title": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More - scanx.trade",
-   "summary": "NeuroOne Medical Technologies Share News - Latest Updates, Live News & More scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5sMEt3U1c0bzhJU0c5aWlqc2hmeVBMX3dOWHcxcW5DeFhZX3JyVFJ3emo2VzN5SVZuTWYzT2JFM1ZuVWdSamkwN1hrRGZsNFpQb0pNdlMwdEVrVktKSGlsWDJJVV9pZ01rNU5lOS13THhtNlFxMjI2SkxvSGdadw?oc=5",
-   "published": "2026-12-29T02:51:53Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-29T10:15:23Z"
   },
   {
    "id": "49d6d5e26eeb3974",
@@ -4963,6 +4952,17 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T22:15:22Z"
+  },
+  {
+   "id": "4180daba291ab48a",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data - Business Insider",
+   "summary": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OV0N6UERtd1NfX1JIbzlpRHJYU0NoeVg5Z2UwSjNqbUplWkp6ejNGZ2g5a1VpemM3YkF0WWYwcXhzZEszQVhwYkgtS1VQdFA0QUNPOWZtMC1HNXliTDk4WWlrR0s3UWFh?oc=5",
+   "published": "2026-12-17T07:48:49Z",
+   "outlet": "Business Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-19T15:45:25Z"
   },
   {
    "id": "0e2f29e5457cba89",
