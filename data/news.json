@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:45:20Z",
+ "updated": "2027-01-02T00:00:32Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -7517,17 +7517,6 @@
    "first_seen": "2026-12-10T17:30:32Z"
   },
   {
-   "id": "01b1954f679d8b4a",
-   "company": "Neumora Therapeutics",
-   "title": "Neumora cuts 66% of workforce, raises USD 30M to focus on NLRP3 program after Phase 3 failures - AllSci",
-   "summary": "Neumora cuts 66% of workforce, raises USD 30M to focus on NLRP3 program after Phase 3 failures AllSci",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTE9MekRCWnRXTjY5OGlhU21YN3Z5WkZELWFpcFNwMlR1SjV5d21wRWZqZUszRUV4SGVoRU9Mbno5Q01VUElFZ1ZhTkQwRkV2Ry1GeWVBa0JMVXpJaUFnUEtVSzVkRmlXLXBXZzVWVnBnTWplU1VVUllCeWVlQnZWR1pnS3lkZDc3Vm4tLUY0SXNvbndYakZUWl9n?oc=5",
-   "published": "2026-12-10T17:12:28Z",
-   "outlet": "AllSci",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-13T00:00:28Z"
-  },
-  {
    "id": "4c5bb7e5514fe8b1",
    "company": "Vanda Pharmaceuticals",
    "title": "VNDA: Vanda Pharmaceuticals Inc. filed SEC Form 8-K: Entry into a... - Quantisnow",
@@ -8164,6 +8153,17 @@
    "outlet": "MyChesCo",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-10T12:15:21Z"
+  },
+  {
+   "id": "01b1954f679d8b4a",
+   "company": "Neumora Therapeutics",
+   "title": "Neumora cuts 66% of workforce, raises USD 30M to focus on NLRP3 program after Phase 3 failures - AllSci",
+   "summary": "Neumora cuts 66% of workforce, raises USD 30M to focus on NLRP3 program after Phase 3 failures AllSci",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTE9MekRCWnRXTjY5OGlhU21YN3Z5WkZELWFpcFNwMlR1SjV5d21wRWZqZUszRUV4SGVoRU9Mbno5Q01VUElFZ1ZhTkQwRkV2Ry1GeWVBa0JMVXpJaUFnUEtVSzVkRmlXLXBXZzVWVnBnTWplU1VVUllCeWVlQnZWR1pnS3lkZDc3Vm4tLUY0SXNvbndYakZUWl9n?oc=5",
+   "published": "2026-12-10T08:00:00Z",
+   "outlet": "AllSci",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-13T00:00:28Z"
   },
   {
    "id": "71f683f5796deb74",
