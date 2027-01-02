@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:15:21Z",
+ "updated": "2027-01-02T13:30:26Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1731,17 +1731,6 @@
    "first_seen": "2026-12-09T21:15:20Z"
   },
   {
-   "id": "4180daba291ab48a",
-   "company": "Seaport Therapeutics",
-   "title": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data - Business Insider",
-   "summary": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OV0N6UERtd1NfX1JIbzlpRHJYU0NoeVg5Z2UwSjNqbUplWkp6ejNGZ2g5a1VpemM3YkF0WWYwcXhzZEszQVhwYkgtS1VQdFA0QUNPOWZtMC1HNXliTDk4WWlrR0s3UWFh?oc=5",
-   "published": "2026-12-31T21:15:01Z",
-   "outlet": "Business Insider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-19T15:45:25Z"
-  },
-  {
    "id": "5c536bfdd93847be",
    "company": "Annovis Bio",
    "title": "The trials to watch in 2027 - Longevity.Technology",
@@ -1850,17 +1839,6 @@
    "outlet": "Business Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T00:45:25Z"
-  },
-  {
-   "id": "db0783a8dccf70bb",
-   "company": "Supernus",
-   "title": "Halper Sadeh probes Bowhead, Atkore, Supernus deal fairness - scanx.trade",
-   "summary": "Halper Sadeh probes Bowhead, Atkore, Supernus deal fairness scanx.trade",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSnVYUkN3VE1Rbm15cnB6MzBvODhRZE84cDhVZHdqMEl3ZUlXMDZOejNHNU1RenRYN3c0VlNDSF85SnhWd3ctc1lxYzdxd0dSQ2t1M3JEWXUzUTFzSDVWWEtKT2NiNnpsM1VYLVo2bmNEb3AzQnozX2Z1bzhULTdCR1RGMThTUE5yTkcxQkRJWldTNFAyWFpjUGFzd2pLZXM2MnZ5UjFVak1pdDVZZTU0MGRGNkg?oc=5",
-   "published": "2026-12-30T20:28:29Z",
-   "outlet": "scanx.trade",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-31T09:15:24Z"
   },
   {
    "id": "5c308c6aef0f3c0c",
@@ -2224,6 +2202,17 @@
    "outlet": "StockTitan",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-29T22:15:25Z"
+  },
+  {
+   "id": "db0783a8dccf70bb",
+   "company": "Supernus",
+   "title": "Halper Sadeh probes Bowhead, Atkore, Supernus deal fairness - scanx.trade",
+   "summary": "Halper Sadeh probes Bowhead, Atkore, Supernus deal fairness scanx.trade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSnVYUkN3VE1Rbm15cnB6MzBvODhRZE84cDhVZHdqMEl3ZUlXMDZOejNHNU1RenRYN3c0VlNDSF85SnhWd3ctc1lxYzdxd0dSQ2t1M3JEWXUzUTFzSDVWWEtKT2NiNnpsM1VYLVo2bmNEb3AzQnozX2Z1bzhULTdCR1RGMThTUE5yTkcxQkRJWldTNFAyWFpjUGFzd2pLZXM2MnZ5UjFVak1pdDVZZTU0MGRGNkg?oc=5",
+   "published": "2026-12-29T20:28:29Z",
+   "outlet": "scanx.trade",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-31T09:15:24Z"
   },
   {
    "id": "f46ffa9ce73e42b4",
@@ -4974,6 +4963,17 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T22:15:22Z"
+  },
+  {
+   "id": "4180daba291ab48a",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data - Business Insider",
+   "summary": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OV0N6UERtd1NfX1JIbzlpRHJYU0NoeVg5Z2UwSjNqbUplWkp6ejNGZ2g5a1VpemM3YkF0WWYwcXhzZEszQVhwYkgtS1VQdFA0QUNPOWZtMC1HNXliTDk4WWlrR0s3UWFh?oc=5",
+   "published": "2026-12-17T07:48:49Z",
+   "outlet": "Business Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-19T15:45:25Z"
   },
   {
    "id": "0e2f29e5457cba89",
