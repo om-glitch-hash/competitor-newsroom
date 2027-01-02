@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:30:28Z",
+ "updated": "2027-01-02T12:45:19Z",
  "companies": {
   "Tanabe Pharma / NeuroDerm (ex-Mitsubishi Tanabe; Bain)": {
    "site": "https://www.tanabe-pharma.com/en/news.html",
@@ -1720,17 +1720,6 @@
    "first_seen": "2026-12-29T22:00:51Z"
   },
   {
-   "id": "bb7818a788be075c",
-   "company": "Filament Health",
-   "title": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property - TMX Newsfile",
-   "summary": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property TMX Newsfile",
-   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOUTdDckdONDRCa2J4UHlpUzJrbDlPZXRGTHB2NlduZldZRVhVRzYydzVqV29DVWlucXRFOVppME9sOFpPWmxXZ053WXR2TTMwcXFYaGwzQWQ1Yzlmdkk2Q2l6MVY2UzdqemxPQlF3SDljUHczSlZ5OWQ0R0k3MkFEUVRDT2hZcXV1dFYxTnlFd3lpNTlGVFM3Y0V3eGZYRkE4MkJ6cGROVXdJalJ1ZDg4LWpxR0ZQZHlwd29XUElwUzR2THVaakF1enVhaERFNmh2LXhpMXVEMXVFVEo1aV8yWll3OWtNM2tyZGoyVU5RZHc1X09YWUdDMUg0U3VzQmxfaUpOQmFQUXNXMzMyVDVrVmM0Q3FaUlNYT3VYNVZydy1GdDhVZHp1dTl1QW1Ja19mQ1BNazZIWTFiSzZKSjctdGg0QmRLT1RsT3ZIUnVGdTV0UmNZMm1zbGlqa2N6X3RraVc2Mkc4SGl3cTMxckt0SzRYUWg?oc=5",
-   "published": "2027-01-01T02:26:52Z",
-   "outlet": "TMX Newsfile",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": null
-  },
-  {
    "id": "3b8826c832660feb",
    "company": "Axsome Therapeutics",
    "title": "Axsome Therapeutics, Inc (AXSM) Stock Price and Data - Business Insider",
@@ -1740,6 +1729,17 @@
    "outlet": "Business Insider",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-09T21:15:20Z"
+  },
+  {
+   "id": "4180daba291ab48a",
+   "company": "Seaport Therapeutics",
+   "title": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data - Business Insider",
+   "summary": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data Business Insider",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OV0N6UERtd1NfX1JIbzlpRHJYU0NoeVg5Z2UwSjNqbUplWkp6ejNGZ2g5a1VpemM3YkF0WWYwcXhzZEszQVhwYkgtS1VQdFA0QUNPOWZtMC1HNXliTDk4WWlrR0s3UWFh?oc=5",
+   "published": "2026-12-31T21:15:01Z",
+   "outlet": "Business Insider",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-19T15:45:25Z"
   },
   {
    "id": "5c536bfdd93847be",
@@ -4646,6 +4646,17 @@
    "first_seen": null
   },
   {
+   "id": "10b7849285595cc9",
+   "company": "Annovis Bio",
+   "title": "Annovis Bio reports 44% less Parkinson's subgroup decline - grafa.com",
+   "summary": "Annovis Bio reports 44% less Parkinson's subgroup decline grafa.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUZ0NXVkYk5wYmlId2NrUGJCNlZ2VHVlOTVKR0tRTlJQbFdJQVM3dTRqQUExUmQ2cXgwYnA4OHptZERieVZMNmFPY1JIaGFmc2Rrdm9FQWlncnZBRWRjZFA0LS1tSVdCWURDVVpfUWVDajQ0YnJxMVlTbUhDaU1CQ1h3UW1kdEI1NWFGaXBxcV9iWGhlazh1djRvWlNlQWZUSDNsRDRSRWlodw?oc=5",
+   "published": "2026-12-17T17:29:00Z",
+   "outlet": "grafa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": "2026-12-17T12:45:29Z"
+  },
+  {
    "id": "959bc6d30d864c4f",
    "company": "NeuroOne Medical Technologies",
    "title": "NeuroOne Posts Record Q4 Sales And Guides Higher, But Shrinking Margins, Thin Cash And A Nasdaq Hearing Overshadow The Growth - Finviz",
@@ -4833,17 +4844,6 @@
    "first_seen": null
   },
   {
-   "id": "10b7849285595cc9",
-   "company": "Annovis Bio",
-   "title": "Annovis Bio reports 44% less Parkinson's subgroup decline - grafa.com",
-   "summary": "Annovis Bio reports 44% less Parkinson's subgroup decline grafa.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUZ0NXVkYk5wYmlId2NrUGJCNlZ2VHVlOTVKR0tRTlJQbFdJQVM3dTRqQUExUmQ2cXgwYnA4OHptZERieVZMNmFPY1JIaGFmc2Rrdm9FQWlncnZBRWRjZFA0LS1tSVdCWURDVVpfUWVDajQ0YnJxMVlTbUhDaU1CQ1h3UW1kdEI1NWFGaXBxcV9iWGhlazh1djRvWlNlQWZUSDNsRDRSRWlodw?oc=5",
-   "published": "2026-12-17T08:00:00Z",
-   "outlet": "grafa.com",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-17T12:45:29Z"
-  },
-  {
    "id": "7eb01fe8bb0b158e",
    "company": "Serina Therapeutics",
    "title": "Serina Therapeutics Reports Positive Unblinded Results from First Two Single-Dose Cohorts of SER-252 Registrational Study in Advanced Parkinson’s Disease - GlobeNewswire",
@@ -4974,17 +4974,6 @@
    "outlet": "Nasdaq",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-17T22:15:22Z"
-  },
-  {
-   "id": "4180daba291ab48a",
-   "company": "Seaport Therapeutics",
-   "title": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data - Business Insider",
-   "summary": "Seaport Therapeutics, Inc. Common Stock (SPTX) Stock Price and Data Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OV0N6UERtd1NfX1JIbzlpRHJYU0NoeVg5Z2UwSjNqbUplWkp6ejNGZ2g5a1VpemM3YkF0WWYwcXhzZEszQVhwYkgtS1VQdFA0QUNPOWZtMC1HNXliTDk4WWlrR0s3UWFh?oc=5",
-   "published": "2026-12-17T07:48:49Z",
-   "outlet": "Business Insider",
-   "method": "news search (newsroom not indexed)",
-   "first_seen": "2026-12-19T15:45:25Z"
   },
   {
    "id": "0e2f29e5457cba89",
@@ -6041,6 +6030,17 @@
    "outlet": "scanx.trade",
    "method": "news search (newsroom not indexed)",
    "first_seen": "2026-12-16T09:00:24Z"
+  },
+  {
+   "id": "bb7818a788be075c",
+   "company": "Filament Health",
+   "title": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property - TMX Newsfile",
+   "summary": "Red Light Holland Highlights Publication of Randomized Clinical Trial Showing a Single Dose of Psilocybin Reduced Cocaine Use, with Filament Health Holding the Exclusive License to the Data and Intellectual Property TMX Newsfile",
+   "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOUTdDckdONDRCa2J4UHlpUzJrbDlPZXRGTHB2NlduZldZRVhVRzYydzVqV29DVWlucXRFOVppME9sOFpPWmxXZ053WXR2TTMwcXFYaGwzQWQ1Yzlmdkk2Q2l6MVY2UzdqemxPQlF3SDljUHczSlZ5OWQ0R0k3MkFEUVRDT2hZcXV1dFYxTnlFd3lpNTlGVFM3Y0V3eGZYRkE4MkJ6cGROVXdJalJ1ZDg4LWpxR0ZQZHlwd29XUElwUzR2THVaakF1enVhaERFNmh2LXhpMXVEMXVFVEo1aV8yWll3OWtNM2tyZGoyVU5RZHc1X09YWUdDMUg0U3VzQmxfaUpOQmFQUXNXMzMyVDVrVmM0Q3FaUlNYT3VYNVZydy1GdDhVZHp1dTl1QW1Ja19mQ1BNazZIWTFiSzZKSjctdGg0QmRLT1RsT3ZIUnVGdTV0UmNZMm1zbGlqa2N6X3RraVc2Mkc4SGl3cTMxckt0SzRYUWg?oc=5",
+   "published": "2026-12-16T04:27:16Z",
+   "outlet": "TMX Newsfile",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
   },
   {
    "id": "8ee210c1eeeba180",
@@ -20097,6 +20097,17 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeFI1em9DczFzRXJob2Y5cDdnTGlINFlSZk83ejVhZEh0WnNmZUoyMU1WaTVQQTkzSTE0ZHhCazZLZzc0VXpwb3pVSFlLaURrYnFDbHlSUmRNa3FvNUZlVGV0bW5qaEVnWWRySW0tX2JZQTk0MHFqZkhmV2N0RHZYZ0JJR3RfdkVzMzJJbmNiZUxxLUozZ2Rua1UzeUpRQktBOUQwaA?oc=5",
    "published": "2026-11-06T08:00:00Z",
    "outlet": "grafa.com",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
+   "id": "72f987531a7514d6",
+   "company": "Medtronic",
+   "title": "Medtronic Makes Ninth CIIE Appearance With Over 120 Products, China Phase III Fund in Preparation - finance.biggo.com",
+   "summary": "Medtronic Makes Ninth CIIE Appearance With Over 120 Products, China Phase III Fund in Preparation finance.biggo.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tbTA3NlJCclFiU3dVRkFKNU1HNU96WTdsWXpQcmNpczRNeWFCRm1lV3VhZHhlY0hiSS1HMGRaVENxMWJpLWsya0Q3U01uMUVQT3NCWktNUG5UcnFISWt4Z0ZPSjBOelJqRHBRNDJ1WWdiZ3JpWEE?oc=5",
+   "published": "2026-11-06T08:00:00Z",
+   "outlet": "finance.biggo.com",
    "method": "news search (newsroom not indexed)",
    "first_seen": null
   },
@@ -47403,6 +47414,17 @@
    "first_seen": null
   },
   {
+   "id": "0b5953c9fc8f1eaa",
+   "company": "Medtronic",
+   "title": "Medtronic brings in device for Parkinson’s disease - BusinessLine",
+   "summary": "Medtronic brings in device for Parkinson’s disease BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQlFvd2NJVzNkTTFUaGlQeXRNemNQOExmV3hXWjBON2FGNTJYWHR0RTRfWFlHMUtxYUhxVGNCS1FXcmlabU05akZEa19WSXJLUk1TWkhTQ2FNenllRWc3N09kSDJhVlRmSTN6YUNvU0JyN3d1SUlvY3FnU2xJLUFGVHRRX2E1bUNiWlZIcXZ3cTRmTzNCa0l6ZU95c05vTEtSdFB5c2hqTnhTeFQyTkRmbGdXT1JuWjE0b2ZyQdIBwwFBVV95cUxOV0JJd2V5Y2FYVHRjMy1MUDdFMFNGN3ZMNzBOVzZJd1VWckp0M041RFltZi03Sk9PTFE2Nlh0MTBTUnBib05TeU84WkVjaGxKdzAyMGF3dFI1c3hwbXc2Y084THRyTHdMajFVTV9MSW9QNnRTVkc1NjIzRmZNOU82cHo1amZFamtaRnV2aFVmc1V5SG5SMjJqNy15c2FTQVU2LVNJMzA0czFsZE8yQWR2ZUhfRE5yTWlYYXVJTDYyQ0dhbjA?oc=5",
+   "published": "2026-04-23T07:00:00Z",
+   "outlet": "BusinessLine",
+   "method": "news search (newsroom not indexed)",
+   "first_seen": null
+  },
+  {
    "id": "ef6e3d5a3d27d613",
    "company": "Arvinas",
    "title": "Safety, Pharmacokinetics, and Pharmacodynamics of Multiple Doses of ARV-102, a PROTAC LRRK2 Degrader, in Participants With Parkinson's Disease - Arvinas",
@@ -48671,7 +48693,7 @@
    "id": "7485e889aa60d118",
    "company": "Boehringer Ingelheim",
    "title": "Boehringer transfers schizophrenia DTx selling rights to Click - pharmaphorum",
-   "summary": "Boehringer transfers schizophrenia DTx selling rights to Click pharmaphorum",
+   "summary": "Boehringer transfers schizophrenia DTx selling rights to Click Pharmaphorum",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRG1CWU90eVdSUjBxRXJRV081WnZueUEwN3UwazNsN0JIakxnZTRQVVlYQ3NtVDd0WDlMTUpySzhaV01tcmlwdFNrOWMtX2t3ZURrZ3M4ajNLOXBrQlN4VkIzUC00VklqVmFjY1IzYU1sZzhwUWJFbjdLZ0JrNU5VdGdDcFhqbzBLUU9NMDN1ZVlFRmc?oc=5",
    "published": "2026-04-10T07:00:00Z",
    "outlet": "pharmaphorum",
